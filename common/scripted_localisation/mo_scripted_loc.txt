@@ -1,0 +1,33 @@
+defined_text = {
+	name = GetDoomsdayTimeString
+	text = {
+		trigger = {
+			check_variable = { global.doomsday_clock < 25 }
+		}
+		localization_key = mo_time_2355
+	}
+	text = {
+		trigger = {
+			check_variable = { global.doomsday_clock < 50 }
+		}
+		localization_key = mo_time_2357
+	}
+	text = {
+		trigger = {
+			check_variable = { global.doomsday_clock < 75 }
+		}
+		localization_key = mo_time_2358
+	}
+	text = {
+		trigger = {
+			check_variable = { global.doomsday_clock < 95 }
+		}
+		localization_key = mo_time_2359
+	}
+	text = {
+		trigger = {
+			always = yes
+		}
+		localization_key = mo_time_0000
+	}
+}

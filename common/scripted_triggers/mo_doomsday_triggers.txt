@@ -1,0 +1,14 @@
+# Триггеры фаз Часов Судного дня
+
+mo_is_nuclear_locked = {
+	check_variable = { global.doomsday_clock < 75 }
+}
+
+mo_is_tactical_nuclear_window = {
+	check_variable = { global.doomsday_clock > 74 }
+	check_variable = { global.doomsday_clock < 95 }
+}
+
+mo_is_midnight = {
+	check_variable = { global.doomsday_clock > 94 }
+}

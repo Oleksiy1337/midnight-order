@@ -1,0 +1,37 @@
+bookmarks = {
+	bookmark = {
+		name = "MO_2027_NAME"
+		desc = "MO_2027_DESC"
+		date = 2027.1.1.12
+		picture = "GFX_select_date_1936"
+		default_country = "UKR"
+		default = yes
+
+		"UKR" = {
+			history = "MO_UKR_2027_DESC"
+		}
+		"SOV" = {
+			history = "MO_SOV_2027_DESC"
+		}
+		"USA" = {
+			history = "MO_USA_2027_DESC"
+		}
+		"CHI" = {
+			history = "MO_CHI_2027_DESC"
+		}
+		"PER" = {
+			history = "MO_PER_2027_DESC"
+		}
+		"ISR" = {
+			history = "MO_ISR_2027_DESC"
+		}
+
+		"---" = {
+			history = "MO_OTHER_2027_DESC"
+		}
+
+		effect = {
+			randomize_weather = 22345
+		}
+	}
+}

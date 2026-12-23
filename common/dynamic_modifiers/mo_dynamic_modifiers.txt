@@ -1,0 +1,19 @@
+# Динамические модификаторы Midnight Order
+# Заготовка под эффект «растянутого одеяла», топливный шок Ормузского пролива и последствия 00:00
+
+mo_hormuz_oil_shock = {
+	enable = {
+		has_global_flag = mo_hormuz_blocked
+	}
+	fuel_gain_factor = -0.20
+	industrial_capacity_factory = -0.05
+	stability_factor = -0.05
+}
+
+mo_overstretched_war = {
+	enable = {
+		has_variable = mo_overstretch_penalty
+	}
+	supply_consumption_factor = 0.05
+	production_factory_max_efficiency_factor = -0.05
+}

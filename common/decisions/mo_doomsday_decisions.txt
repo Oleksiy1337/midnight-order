@@ -9,11 +9,7 @@ mo_doomsday_category = {
 		}
 		complete_effect = {
 			add_to_variable = { global.doomsday_clock = -3 }
-			clamp_variable = {
-				var = global.doomsday_clock
-				min = 0
-				max = 100
-			}
+			mo_clamp_doomsday_clock = yes
 		}
 	}
 
@@ -28,17 +24,8 @@ mo_doomsday_category = {
 		complete_effect = {
 			add_war_support = 0.05
 			add_to_variable = { global.doomsday_clock = 5 }
-			clamp_variable = {
-				var = global.doomsday_clock
-				min = 0
-				max = 100
-			}
-			if = {
-				limit = {
-					check_variable = { global.doomsday_clock > 99 }
-				}
-				country_event = { id = mo_doomsday.1 days = 1 }
-			}
+			mo_clamp_doomsday_clock = yes
+			mo_trigger_midnight_if_ready = yes
 		}
 	}
 }
