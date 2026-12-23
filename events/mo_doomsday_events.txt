@@ -1,0 +1,16 @@
+add_namespace = mo_doomsday
+
+# Midnight (00:00) placeholder trigger event
+country_event = {
+	id = mo_doomsday.1
+	title = mo_doomsday.1.t
+	desc = mo_doomsday.1.d
+	picture = GFX_report_event_generic_ruins
+
+	is_triggered_only = yes
+
+	option = {
+		name = mo_doomsday.1.a
+		# Act III transition hook goes here
+	}
+}

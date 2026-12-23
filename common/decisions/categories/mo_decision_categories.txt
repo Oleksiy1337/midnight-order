@@ -1,0 +1,15 @@
+mo_doomsday_category = {
+	icon = generic_crisis
+	priority = 100
+	visible = {
+		always = yes
+	}
+}
+
+mo_survival_category = {
+	icon = generic_fortification
+	priority = 95
+	visible = {
+		always = yes
+	}
+}

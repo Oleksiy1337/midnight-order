@@ -1,0 +1,12 @@
+﻿l_english:
+ mo_doomsday_category:0 "Doomsday Clock"
+ mo_doomsday_category_desc:0 "Current global escalation level: §R[?global.doomsday_clock|0] / 100§!.\nUkraine: [?global.ukraine_escalation|0] | Taiwan: [?global.taiwan_tension|0] | Middle East: [?global.middle_east_tension|0] | Korea: [?global.korea_tension|0] | South Asia: [?global.south_asia_tension|0]"
+ mo_emergency_hotline:0 "Open Emergency Hotline"
+ mo_raise_nuclear_readiness:0 "Raise Strategic Readiness"
+ mo_survival_category:0 "Preparation for Midnight"
+ mo_survival_category_desc:0 "Industry: [?survival_industry|0]% | Shelters: [?survival_population|0]% | Stockpiles: [?survival_stockpile|0]% | Command: [?survival_command|0]% | BMD: [?survival_bmd|0]%"
+ mo_decentralize_industry:0 "Decentralize Critical Industry"
+ mo_expand_civil_shelters:0 "Expand Civil Defense Shelters"
+ mo_doomsday.1.t:0 "00:00 — Midnight"
+ mo_doomsday.1.d:0 "The last safeguards have failed. The Old World ends tonight."
+ mo_doomsday.1.a:0 "May whatever survives rebuild."
