@@ -23,7 +23,9 @@
 midnight-order/
 ├── assets/                          # Логотипы и брендинг
 ├── docs/
-│   └── GDD.md                       # Дизайн-документ мода (концепт, механики, дорожная карта)
+│   ├── GDD.md                       # Общий дизайн-документ и дорожная карта
+│   ├── LORE.md                      # Подробный лор (2027, 3 акта, театры, отличия от TFR)
+│   └── MECHANICS.md                 # Описание всех механик, переменных и связей с файлами
 ├── common/
 │   ├── decisions/
 │   │   ├── categories/              # Категории решений (Часы Судного дня, подготовка)
@@ -48,4 +50,4 @@ midnight-order/
 2. Создай рядом файл `midnight-order.mod` с содержимым `descriptor.mod` + строкой `path="<путь_к_папке>"`.
 3. Включи **Midnight Order: Last Days of the Old World** в лаунчере HOI4.
 
-Более подробное описание концепта и план разработки — в [docs/GDD.md](docs/GDD.md).
+Документация проекта: [docs/GDD.md](docs/GDD.md) | [docs/LORE.md](docs/LORE.md) | [docs/MECHANICS.md](docs/MECHANICS.md).
