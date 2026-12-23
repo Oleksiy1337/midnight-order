@@ -1,0 +1,12 @@
+﻿l_russian:
+ mo_doomsday_category:0 "Часы Судного дня"
+ mo_doomsday_category_desc:0 "Текущий уровень глобальной эскалации: §R[?global.doomsday_clock|0] / 100§!.\nУкраина: [?global.ukraine_escalation|0] | Тайвань: [?global.taiwan_tension|0] | Ближний Восток: [?global.middle_east_tension|0] | Корея: [?global.korea_tension|0] | Южная Азия: [?global.south_asia_tension|0]"
+ mo_emergency_hotline:0 "Открыть экстренную горячую линию"
+ mo_raise_nuclear_readiness:0 "Повысить стратегическую готовность"
+ mo_survival_category:0 "Подготовка к Полуночи"
+ mo_survival_category_desc:0 "Промышленность: [?survival_industry|0]% | Убежища: [?survival_population|0]% | Резервы: [?survival_stockpile|0]% | Управление: [?survival_command|0]% | ПРО: [?survival_bmd|0]%"
+ mo_decentralize_industry:0 "Децентрализовать критическую промышленность"
+ mo_expand_civil_shelters:0 "Расширить сеть убежищ ГО"
+ mo_doomsday.1.t:0 "00:00 — Полночь"
+ mo_doomsday.1.d:0 "Последние предохранители не выдержали. Старый мир заканчивается этой ночью."
+ mo_doomsday.1.a:0 "Пусть выжившие восстановят его."
