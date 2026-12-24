@@ -1,0 +1,431 @@
+spriteTypes = {
+	# Реактивные двигатели (6 поколений) и ракетно-бомбовое вооружение авиации (CC BY-SA 4.0)
+	SpriteType = {
+		name = "GFX_engines_1_medium"
+		texturefile = "gfx/interface/technologies/mo_modules/jet_tech_1.dds"
+	}
+	SpriteType = {
+		name = "GFX_engines_2_medium"
+		texturefile = "gfx/interface/technologies/mo_modules/jet_tech_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_engines_3_medium"
+		texturefile = "gfx/interface/technologies/mo_modules/jet_tech_3.dds"
+	}
+	SpriteType = {
+		name = "GFX_engines_4_medium"
+		texturefile = "gfx/interface/technologies/mo_modules/jet_tech_4.dds"
+	}
+	SpriteType = {
+		name = "GFX_mo_jet_engines_5_medium"
+		texturefile = "gfx/interface/technologies/mo_modules/jet_tech_5.dds"
+	}
+	SpriteType = {
+		name = "GFX_mo_jet_engines_6_medium"
+		texturefile = "gfx/interface/technologies/mo_modules/jet_tech_6.dds"
+	}
+	SpriteType = {
+		name = "GFX_EMI_mo_jet_engine_1_1x"
+		texturefile = "gfx/interface/technologies/mo_modules/jet_mod_1_1x.dds"
+	}
+	SpriteType = {
+		name = "GFX_EMI_engine_1_1x"
+		texturefile = "gfx/interface/technologies/mo_modules/jet_mod_1_1x.dds"
+	}
+	SpriteType = {
+		name = "GFX_EMI_mo_jet_engine_1_2x"
+		texturefile = "gfx/interface/technologies/mo_modules/jet_mod_1_2x.dds"
+	}
+	SpriteType = {
+		name = "GFX_EMI_engine_1_2x"
+		texturefile = "gfx/interface/technologies/mo_modules/jet_mod_1_2x.dds"
+	}
+	SpriteType = {
+		name = "GFX_EMI_mo_jet_engine_1_3x"
+		texturefile = "gfx/interface/technologies/mo_modules/jet_mod_1_3x.dds"
+	}
+	SpriteType = {
+		name = "GFX_EMI_engine_1_3x"
+		texturefile = "gfx/interface/technologies/mo_modules/jet_mod_1_3x.dds"
+	}
+	SpriteType = {
+		name = "GFX_EMI_mo_jet_engine_1_4x"
+		texturefile = "gfx/interface/technologies/mo_modules/jet_mod_1_4x.dds"
+	}
+	SpriteType = {
+		name = "GFX_EMI_engine_1_4x"
+		texturefile = "gfx/interface/technologies/mo_modules/jet_mod_1_4x.dds"
+	}
+	SpriteType = {
+		name = "GFX_EMI_mo_jet_engine_1_6x"
+		texturefile = "gfx/interface/technologies/mo_modules/jet_mod_1_6x.dds"
+	}
+	SpriteType = {
+		name = "GFX_EMI_engine_1_6x"
+		texturefile = "gfx/interface/technologies/mo_modules/jet_mod_1_6x.dds"
+	}
+	SpriteType = {
+		name = "GFX_EMI_mo_jet_engine_2_1x"
+		texturefile = "gfx/interface/technologies/mo_modules/jet_mod_2_1x.dds"
+	}
+	SpriteType = {
+		name = "GFX_EMI_engine_2_1x"
+		texturefile = "gfx/interface/technologies/mo_modules/jet_mod_2_1x.dds"
+	}
+	SpriteType = {
+		name = "GFX_EMI_mo_jet_engine_2_2x"
+		texturefile = "gfx/interface/technologies/mo_modules/jet_mod_2_2x.dds"
+	}
+	SpriteType = {
+		name = "GFX_EMI_engine_2_2x"
+		texturefile = "gfx/interface/technologies/mo_modules/jet_mod_2_2x.dds"
+	}
+	SpriteType = {
+		name = "GFX_EMI_mo_jet_engine_2_3x"
+		texturefile = "gfx/interface/technologies/mo_modules/jet_mod_2_3x.dds"
+	}
+	SpriteType = {
+		name = "GFX_EMI_engine_2_3x"
+		texturefile = "gfx/interface/technologies/mo_modules/jet_mod_2_3x.dds"
+	}
+	SpriteType = {
+		name = "GFX_EMI_mo_jet_engine_2_4x"
+		texturefile = "gfx/interface/technologies/mo_modules/jet_mod_2_4x.dds"
+	}
+	SpriteType = {
+		name = "GFX_EMI_engine_2_4x"
+		texturefile = "gfx/interface/technologies/mo_modules/jet_mod_2_4x.dds"
+	}
+	SpriteType = {
+		name = "GFX_EMI_mo_jet_engine_2_6x"
+		texturefile = "gfx/interface/technologies/mo_modules/jet_mod_2_6x.dds"
+	}
+	SpriteType = {
+		name = "GFX_EMI_engine_2_6x"
+		texturefile = "gfx/interface/technologies/mo_modules/jet_mod_2_6x.dds"
+	}
+	SpriteType = {
+		name = "GFX_EMI_mo_jet_engine_3_1x"
+		texturefile = "gfx/interface/technologies/mo_modules/jet_mod_3_1x.dds"
+	}
+	SpriteType = {
+		name = "GFX_EMI_engine_3_1x"
+		texturefile = "gfx/interface/technologies/mo_modules/jet_mod_3_1x.dds"
+	}
+	SpriteType = {
+		name = "GFX_EMI_mo_jet_engine_3_2x"
+		texturefile = "gfx/interface/technologies/mo_modules/jet_mod_3_2x.dds"
+	}
+	SpriteType = {
+		name = "GFX_EMI_engine_3_2x"
+		texturefile = "gfx/interface/technologies/mo_modules/jet_mod_3_2x.dds"
+	}
+	SpriteType = {
+		name = "GFX_EMI_mo_jet_engine_3_3x"
+		texturefile = "gfx/interface/technologies/mo_modules/jet_mod_3_3x.dds"
+	}
+	SpriteType = {
+		name = "GFX_EMI_engine_3_3x"
+		texturefile = "gfx/interface/technologies/mo_modules/jet_mod_3_3x.dds"
+	}
+	SpriteType = {
+		name = "GFX_EMI_mo_jet_engine_3_4x"
+		texturefile = "gfx/interface/technologies/mo_modules/jet_mod_3_4x.dds"
+	}
+	SpriteType = {
+		name = "GFX_EMI_engine_3_4x"
+		texturefile = "gfx/interface/technologies/mo_modules/jet_mod_3_4x.dds"
+	}
+	SpriteType = {
+		name = "GFX_EMI_mo_jet_engine_3_6x"
+		texturefile = "gfx/interface/technologies/mo_modules/jet_mod_3_6x.dds"
+	}
+	SpriteType = {
+		name = "GFX_EMI_engine_3_6x"
+		texturefile = "gfx/interface/technologies/mo_modules/jet_mod_3_6x.dds"
+	}
+	SpriteType = {
+		name = "GFX_EMI_mo_jet_engine_4_1x"
+		texturefile = "gfx/interface/technologies/mo_modules/jet_mod_4_1x.dds"
+	}
+	SpriteType = {
+		name = "GFX_EMI_engine_4_1x"
+		texturefile = "gfx/interface/technologies/mo_modules/jet_mod_4_1x.dds"
+	}
+	SpriteType = {
+		name = "GFX_EMI_mo_jet_engine_4_2x"
+		texturefile = "gfx/interface/technologies/mo_modules/jet_mod_4_2x.dds"
+	}
+	SpriteType = {
+		name = "GFX_EMI_engine_4_2x"
+		texturefile = "gfx/interface/technologies/mo_modules/jet_mod_4_2x.dds"
+	}
+	SpriteType = {
+		name = "GFX_EMI_mo_jet_engine_4_3x"
+		texturefile = "gfx/interface/technologies/mo_modules/jet_mod_4_3x.dds"
+	}
+	SpriteType = {
+		name = "GFX_EMI_engine_4_3x"
+		texturefile = "gfx/interface/technologies/mo_modules/jet_mod_4_3x.dds"
+	}
+	SpriteType = {
+		name = "GFX_EMI_mo_jet_engine_4_4x"
+		texturefile = "gfx/interface/technologies/mo_modules/jet_mod_4_4x.dds"
+	}
+	SpriteType = {
+		name = "GFX_EMI_engine_4_4x"
+		texturefile = "gfx/interface/technologies/mo_modules/jet_mod_4_4x.dds"
+	}
+	SpriteType = {
+		name = "GFX_EMI_mo_jet_engine_4_6x"
+		texturefile = "gfx/interface/technologies/mo_modules/jet_mod_4_6x.dds"
+	}
+	SpriteType = {
+		name = "GFX_EMI_engine_4_6x"
+		texturefile = "gfx/interface/technologies/mo_modules/jet_mod_4_6x.dds"
+	}
+	SpriteType = {
+		name = "GFX_EMI_mo_jet_engine_5_1x"
+		texturefile = "gfx/interface/technologies/mo_modules/jet_mod_5_1x.dds"
+	}
+	SpriteType = {
+		name = "GFX_EMI_jet_engine_1x"
+		texturefile = "gfx/interface/technologies/mo_modules/jet_mod_5_1x.dds"
+	}
+	SpriteType = {
+		name = "GFX_EMI_mo_jet_engine_5_2x"
+		texturefile = "gfx/interface/technologies/mo_modules/jet_mod_5_2x.dds"
+	}
+	SpriteType = {
+		name = "GFX_EMI_jet_engine_2x"
+		texturefile = "gfx/interface/technologies/mo_modules/jet_mod_5_2x.dds"
+	}
+	SpriteType = {
+		name = "GFX_EMI_mo_jet_engine_5_3x"
+		texturefile = "gfx/interface/technologies/mo_modules/jet_mod_5_3x.dds"
+	}
+	SpriteType = {
+		name = "GFX_EMI_jet_engine_3x"
+		texturefile = "gfx/interface/technologies/mo_modules/jet_mod_5_3x.dds"
+	}
+	SpriteType = {
+		name = "GFX_EMI_mo_jet_engine_5_4x"
+		texturefile = "gfx/interface/technologies/mo_modules/jet_mod_5_4x.dds"
+	}
+	SpriteType = {
+		name = "GFX_EMI_jet_engine_4x"
+		texturefile = "gfx/interface/technologies/mo_modules/jet_mod_5_4x.dds"
+	}
+	SpriteType = {
+		name = "GFX_EMI_mo_jet_engine_5_6x"
+		texturefile = "gfx/interface/technologies/mo_modules/jet_mod_5_6x.dds"
+	}
+	SpriteType = {
+		name = "GFX_EMI_jet_engine_6x"
+		texturefile = "gfx/interface/technologies/mo_modules/jet_mod_5_6x.dds"
+	}
+	SpriteType = {
+		name = "GFX_EMI_mo_jet_engine_6_1x"
+		texturefile = "gfx/interface/technologies/mo_modules/jet_mod_6_1x.dds"
+	}
+	SpriteType = {
+		name = "GFX_EMI_jet_engine_axial_1x"
+		texturefile = "gfx/interface/technologies/mo_modules/jet_mod_6_1x.dds"
+	}
+	SpriteType = {
+		name = "GFX_EMI_mo_jet_engine_6_2x"
+		texturefile = "gfx/interface/technologies/mo_modules/jet_mod_6_2x.dds"
+	}
+	SpriteType = {
+		name = "GFX_EMI_jet_engine_axial_2x"
+		texturefile = "gfx/interface/technologies/mo_modules/jet_mod_6_2x.dds"
+	}
+	SpriteType = {
+		name = "GFX_EMI_mo_jet_engine_6_3x"
+		texturefile = "gfx/interface/technologies/mo_modules/jet_mod_6_3x.dds"
+	}
+	SpriteType = {
+		name = "GFX_EMI_jet_engine_axial_3x"
+		texturefile = "gfx/interface/technologies/mo_modules/jet_mod_6_3x.dds"
+	}
+	SpriteType = {
+		name = "GFX_EMI_mo_jet_engine_6_4x"
+		texturefile = "gfx/interface/technologies/mo_modules/jet_mod_6_4x.dds"
+	}
+	SpriteType = {
+		name = "GFX_EMI_jet_engine_axial_4x"
+		texturefile = "gfx/interface/technologies/mo_modules/jet_mod_6_4x.dds"
+	}
+	SpriteType = {
+		name = "GFX_EMI_mo_jet_engine_6_6x"
+		texturefile = "gfx/interface/technologies/mo_modules/jet_mod_6_6x.dds"
+	}
+	SpriteType = {
+		name = "GFX_EMI_jet_engine_axial_6x"
+		texturefile = "gfx/interface/technologies/mo_modules/jet_mod_6_6x.dds"
+	}
+	SpriteType = {
+		name = "GFX_aa_lmg_medium"
+		texturefile = "gfx/interface/technologies/mo_modules/aam_1.dds"
+	}
+	SpriteType = {
+		name = "GFX_aa_hmg_medium"
+		texturefile = "gfx/interface/technologies/mo_modules/aam_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_aa_cannon_1_medium"
+		texturefile = "gfx/interface/technologies/mo_modules/aam_3.dds"
+	}
+	SpriteType = {
+		name = "GFX_aa_cannon_2_medium"
+		texturefile = "gfx/interface/technologies/mo_modules/aam_4.dds"
+	}
+	SpriteType = {
+		name = "GFX_aa_cannon_3_medium"
+		texturefile = "gfx/interface/technologies/mo_modules/aam_6.dds"
+	}
+	SpriteType = {
+		name = "GFX_early_bombs_medium"
+		texturefile = "gfx/interface/technologies/mo_modules/ag_1.dds"
+	}
+	SpriteType = {
+		name = "GFX_armor_piercing_bombs_medium"
+		texturefile = "gfx/interface/technologies/mo_modules/ag_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_heavy_bombs_medium"
+		texturefile = "gfx/interface/technologies/mo_modules/ag_3.dds"
+	}
+	SpriteType = {
+		name = "GFX_air_torpedoe_1_medium"
+		texturefile = "gfx/interface/technologies/mo_modules/asm_1.dds"
+	}
+	SpriteType = {
+		name = "GFX_air_torpedoe_2_medium"
+		texturefile = "gfx/interface/technologies/mo_modules/asm_3.dds"
+	}
+	SpriteType = {
+		name = "GFX_air_torpedoe_3_medium"
+		texturefile = "gfx/interface/technologies/mo_modules/asm_5.dds"
+	}
+	SpriteType = {
+		name = "GFX_EMI_mo_autocannon_modern"
+		texturefile = "gfx/interface/technologies/mo_modules/autocannon_modern.dds"
+	}
+	SpriteType = {
+		name = "GFX_EMI_mo_aam_ir_1"
+		texturefile = "gfx/interface/technologies/mo_modules/aam_1.dds"
+	}
+	SpriteType = {
+		name = "GFX_EMI_mo_aam_ir_2"
+		texturefile = "gfx/interface/technologies/mo_modules/aam_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_EMI_mo_aam_ir_3"
+		texturefile = "gfx/interface/technologies/mo_modules/aam_3.dds"
+	}
+	SpriteType = {
+		name = "GFX_EMI_mo_aam_ir_4"
+		texturefile = "gfx/interface/technologies/mo_modules/aam_4.dds"
+	}
+	SpriteType = {
+		name = "GFX_EMI_mo_aam_bvr_1"
+		texturefile = "gfx/interface/technologies/mo_modules/aam_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_EMI_mo_aam_bvr_2"
+		texturefile = "gfx/interface/technologies/mo_modules/aam_3.dds"
+	}
+	SpriteType = {
+		name = "GFX_EMI_mo_aam_bvr_3"
+		texturefile = "gfx/interface/technologies/mo_modules/aam_5.dds"
+	}
+	SpriteType = {
+		name = "GFX_EMI_mo_aam_bvr_4"
+		texturefile = "gfx/interface/technologies/mo_modules/aam_6.dds"
+	}
+	SpriteType = {
+		name = "GFX_EMI_mo_kab_1"
+		texturefile = "gfx/interface/technologies/mo_modules/ag_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_EMI_mo_kab_2"
+		texturefile = "gfx/interface/technologies/mo_modules/ag_3.dds"
+	}
+	SpriteType = {
+		name = "GFX_EMI_mo_kab_3"
+		texturefile = "gfx/interface/technologies/mo_modules/ag_4.dds"
+	}
+	SpriteType = {
+		name = "GFX_EMI_mo_agm_1"
+		texturefile = "gfx/interface/technologies/mo_modules/ag_1.dds"
+	}
+	SpriteType = {
+		name = "GFX_EMI_mo_agm_2"
+		texturefile = "gfx/interface/technologies/mo_modules/ag_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_EMI_mo_agm_3"
+		texturefile = "gfx/interface/technologies/mo_modules/ag_3.dds"
+	}
+	SpriteType = {
+		name = "GFX_EMI_mo_ashm_1"
+		texturefile = "gfx/interface/technologies/mo_modules/asm_1.dds"
+	}
+	SpriteType = {
+		name = "GFX_EMI_mo_ashm_2"
+		texturefile = "gfx/interface/technologies/mo_modules/asm_3.dds"
+	}
+	SpriteType = {
+		name = "GFX_EMI_mo_ashm_3"
+		texturefile = "gfx/interface/technologies/mo_modules/asm_5.dds"
+	}
+	SpriteType = {
+		name = "GFX_EMI_light_mg_2x"
+		texturefile = "gfx/interface/technologies/mo_modules/autocannon_modern.dds"
+	}
+	SpriteType = {
+		name = "GFX_EMI_light_mg_4x"
+		texturefile = "gfx/interface/technologies/mo_modules/aam_1.dds"
+	}
+	SpriteType = {
+		name = "GFX_EMI_heavy_mg_2x"
+		texturefile = "gfx/interface/technologies/mo_modules/aam_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_EMI_heavy_mg_4x"
+		texturefile = "gfx/interface/technologies/mo_modules/aam_3.dds"
+	}
+	SpriteType = {
+		name = "GFX_EMI_aircraft_cannon_1_1x"
+		texturefile = "gfx/interface/technologies/mo_modules/aam_3.dds"
+	}
+	SpriteType = {
+		name = "GFX_EMI_aircraft_cannon_1_2x"
+		texturefile = "gfx/interface/technologies/mo_modules/aam_4.dds"
+	}
+	SpriteType = {
+		name = "GFX_EMI_aircraft_cannon_2_1x"
+		texturefile = "gfx/interface/technologies/mo_modules/aam_5.dds"
+	}
+	SpriteType = {
+		name = "GFX_EMI_aircraft_cannon_2_2x"
+		texturefile = "gfx/interface/technologies/mo_modules/aam_6.dds"
+	}
+	SpriteType = {
+		name = "GFX_EMI_bomb_locks"
+		texturefile = "gfx/interface/technologies/mo_modules/ag_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_EMI_torpedo_mounting"
+		texturefile = "gfx/interface/technologies/mo_modules/asm_1.dds"
+	}
+	SpriteType = {
+		name = "GFX_EMI_torpedo_mounting_2"
+		texturefile = "gfx/interface/technologies/mo_modules/asm_3.dds"
+	}
+	SpriteType = {
+		name = "GFX_EMI_torpedo_mounting_3"
+		texturefile = "gfx/interface/technologies/mo_modules/asm_5.dds"
+	}
+}

@@ -1924,4 +1924,400 @@ spriteTypes = {
 		name = "GFX_BLR_improved_small_airframe_medium"
 		texturefile = "gfx/interface/technologies/mo_countries/BLR/small_plane_airframe_2.dds"
 	}
+	SpriteType = {
+		name = "GFX_GER_train_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/GER/train_equipment_1.dds"
+	}
+	SpriteType = {
+		name = "GFX_GER_basic_train_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/GER/train_equipment_1.dds"
+	}
+	SpriteType = {
+		name = "GFX_GER_train_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/GER/train_equipment_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_GER_wartime_train_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/GER/train_equipment_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_ENG_train_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/ENG/train_equipment_1.dds"
+	}
+	SpriteType = {
+		name = "GFX_ENG_basic_train_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/ENG/train_equipment_1.dds"
+	}
+	SpriteType = {
+		name = "GFX_ENG_train_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/ENG/train_equipment_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_ENG_wartime_train_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/ENG/train_equipment_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_FRA_train_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/FRA/train_equipment_1.dds"
+	}
+	SpriteType = {
+		name = "GFX_FRA_basic_train_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/FRA/train_equipment_1.dds"
+	}
+	SpriteType = {
+		name = "GFX_FRA_train_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/FRA/train_equipment_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_FRA_wartime_train_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/FRA/train_equipment_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_CHI_train_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/CHI/train_equipment_1.dds"
+	}
+	SpriteType = {
+		name = "GFX_CHI_basic_train_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/CHI/train_equipment_1.dds"
+	}
+	SpriteType = {
+		name = "GFX_CHI_train_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/CHI/train_equipment_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_CHI_wartime_train_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/CHI/train_equipment_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_RUS_train_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/RUS/train_equipment_1.dds"
+	}
+	SpriteType = {
+		name = "GFX_RUS_basic_train_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/RUS/train_equipment_1.dds"
+	}
+	SpriteType = {
+		name = "GFX_RUS_train_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/RUS/train_equipment_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_RUS_wartime_train_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/RUS/train_equipment_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_ISR_mo_heli_util_eq_1995_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/ISR/mo_heli_util_eq_1995.dds"
+	}
+	SpriteType = {
+		name = "GFX_ISR_mo_heli_atk_eq_2010_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/ISR/mo_heli_atk_eq_2010.dds"
+	}
+	SpriteType = {
+		name = "GFX_ISR_mo_heli_util_eq_2027_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/ISR/mo_heli_util_eq_2027.dds"
+	}
+	SpriteType = {
+		name = "GFX_ISR_mo_heli_atk_eq_1995_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/ISR/mo_heli_atk_eq_1995.dds"
+	}
+	SpriteType = {
+		name = "GFX_ENG_mo_heli_atk_eq_2024_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/ENG/mo_heli_atk_eq_2024.dds"
+	}
+	SpriteType = {
+		name = "GFX_ENG_mo_heli_util_eq_1995_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/ENG/mo_heli_util_eq_1995.dds"
+	}
+	SpriteType = {
+		name = "GFX_ENG_mo_heli_util_eq_2015_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/ENG/mo_heli_util_eq_2015.dds"
+	}
+	SpriteType = {
+		name = "GFX_ENG_mo_heli_atk_eq_1995_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/ENG/mo_heli_atk_eq_1995.dds"
+	}
+	SpriteType = {
+		name = "GFX_USA_mo_heli_util_eq_2027_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/USA/mo_heli_util_eq_2027.dds"
+	}
+	SpriteType = {
+		name = "GFX_USA_mo_heli_util_eq_2015_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/USA/mo_heli_util_eq_2015.dds"
+	}
+	SpriteType = {
+		name = "GFX_USA_mo_heli_atk_eq_1967_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/USA/mo_heli_atk_eq_1967.dds"
+	}
+	SpriteType = {
+		name = "GFX_USA_mo_heli_atk_eq_1995_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/USA/mo_heli_atk_eq_1995.dds"
+	}
+	SpriteType = {
+		name = "GFX_USA_mo_heli_util_eq_1960_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/USA/mo_heli_util_eq_1960.dds"
+	}
+	SpriteType = {
+		name = "GFX_USA_mo_heli_atk_eq_2010_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/USA/mo_heli_atk_eq_2010.dds"
+	}
+	SpriteType = {
+		name = "GFX_USA_mo_heli_util_eq_2035_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/USA/mo_heli_util_eq_2035.dds"
+	}
+	SpriteType = {
+		name = "GFX_USA_mo_heli_util_eq_1995_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/USA/mo_heli_util_eq_1995.dds"
+	}
+	SpriteType = {
+		name = "GFX_USA_mo_heli_atk_eq_2032_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/USA/mo_heli_atk_eq_2032.dds"
+	}
+	SpriteType = {
+		name = "GFX_USA_mo_heli_atk_eq_1980_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/USA/mo_heli_atk_eq_1980.dds"
+	}
+	SpriteType = {
+		name = "GFX_USA_mo_heli_atk_eq_2024_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/USA/mo_heli_atk_eq_2024.dds"
+	}
+	SpriteType = {
+		name = "GFX_USA_mo_heli_util_eq_1978_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/USA/mo_heli_util_eq_1978.dds"
+	}
+	SpriteType = {
+		name = "GFX_FRA_mo_heli_util_eq_2015_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/FRA/mo_heli_util_eq_2015.dds"
+	}
+	SpriteType = {
+		name = "GFX_FRA_mo_heli_atk_eq_2010_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/FRA/mo_heli_atk_eq_2010.dds"
+	}
+	SpriteType = {
+		name = "GFX_CHI_mo_heli_util_eq_2015_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/CHI/mo_heli_util_eq_2015.dds"
+	}
+	SpriteType = {
+		name = "GFX_CHI_mo_heli_atk_eq_1967_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/CHI/mo_heli_atk_eq_1967.dds"
+	}
+	SpriteType = {
+		name = "GFX_CHI_mo_heli_atk_eq_1995_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/CHI/mo_heli_atk_eq_1995.dds"
+	}
+	SpriteType = {
+		name = "GFX_CHI_mo_heli_util_eq_1960_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/CHI/mo_heli_util_eq_1960.dds"
+	}
+	SpriteType = {
+		name = "GFX_CHI_mo_heli_atk_eq_2010_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/CHI/mo_heli_atk_eq_2010.dds"
+	}
+	SpriteType = {
+		name = "GFX_CHI_mo_heli_util_eq_1995_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/CHI/mo_heli_util_eq_1995.dds"
+	}
+	SpriteType = {
+		name = "GFX_CHI_mo_heli_atk_eq_2032_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/CHI/mo_heli_atk_eq_2032.dds"
+	}
+	SpriteType = {
+		name = "GFX_CHI_mo_heli_atk_eq_1980_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/CHI/mo_heli_atk_eq_1980.dds"
+	}
+	SpriteType = {
+		name = "GFX_CHI_mo_heli_atk_eq_2024_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/CHI/mo_heli_atk_eq_2024.dds"
+	}
+	SpriteType = {
+		name = "GFX_CHI_mo_heli_util_eq_1978_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/CHI/mo_heli_util_eq_1978.dds"
+	}
+	SpriteType = {
+		name = "GFX_RUS_mo_heli_util_eq_2027_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/RUS/mo_heli_util_eq_2027.dds"
+	}
+	SpriteType = {
+		name = "GFX_RUS_mo_heli_util_eq_2015_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/RUS/mo_heli_util_eq_2015.dds"
+	}
+	SpriteType = {
+		name = "GFX_RUS_mo_heli_atk_eq_1967_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/RUS/mo_heli_atk_eq_1967.dds"
+	}
+	SpriteType = {
+		name = "GFX_RUS_mo_heli_atk_eq_1995_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/RUS/mo_heli_atk_eq_1995.dds"
+	}
+	SpriteType = {
+		name = "GFX_RUS_mo_heli_util_eq_1960_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/RUS/mo_heli_util_eq_1960.dds"
+	}
+	SpriteType = {
+		name = "GFX_RUS_mo_heli_atk_eq_2010_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/RUS/mo_heli_atk_eq_2010.dds"
+	}
+	SpriteType = {
+		name = "GFX_RUS_mo_heli_util_eq_2035_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/RUS/mo_heli_util_eq_2035.dds"
+	}
+	SpriteType = {
+		name = "GFX_RUS_mo_heli_util_eq_1995_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/RUS/mo_heli_util_eq_1995.dds"
+	}
+	SpriteType = {
+		name = "GFX_RUS_mo_heli_atk_eq_2032_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/RUS/mo_heli_atk_eq_2032.dds"
+	}
+	SpriteType = {
+		name = "GFX_RUS_mo_heli_atk_eq_1980_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/RUS/mo_heli_atk_eq_1980.dds"
+	}
+	SpriteType = {
+		name = "GFX_RUS_mo_heli_atk_eq_2024_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/RUS/mo_heli_atk_eq_2024.dds"
+	}
+	SpriteType = {
+		name = "GFX_RUS_mo_heli_util_eq_1978_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/RUS/mo_heli_util_eq_1978.dds"
+	}
+	SpriteType = {
+		name = "GFX_UKR_mo_heli_atk_eq_1980_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/UKR/mo_heli_atk_eq_1980.dds"
+	}
+	SpriteType = {
+		name = "GFX_UKR_mo_heli_atk_eq_2010_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/UKR/mo_heli_atk_eq_2010.dds"
+	}
+	SpriteType = {
+		name = "GFX_UKR_mo_heli_util_eq_1978_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/UKR/mo_heli_util_eq_1978.dds"
+	}
+	SpriteType = {
+		name = "GFX_UKR_mo_heli_util_eq_2015_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/UKR/mo_heli_util_eq_2015.dds"
+	}
+	SpriteType = {
+		name = "GFX_TUR_mo_heli_atk_eq_1980_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/TUR/mo_heli_atk_eq_1980.dds"
+	}
+	SpriteType = {
+		name = "GFX_TUR_mo_heli_atk_eq_2024_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/TUR/mo_heli_atk_eq_2024.dds"
+	}
+	SpriteType = {
+		name = "GFX_TUR_mo_heli_atk_eq_2010_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/TUR/mo_heli_atk_eq_2010.dds"
+	}
+	SpriteType = {
+		name = "GFX_TUR_mo_heli_util_eq_2027_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/TUR/mo_heli_util_eq_2027.dds"
+	}
+	SpriteType = {
+		name = "GFX_TUR_mo_heli_util_eq_1995_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/TUR/mo_heli_util_eq_1995.dds"
+	}
+	SpriteType = {
+		name = "GFX_GER_mo_heli_atk_eq_1980_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/GER/mo_heli_atk_eq_1980.dds"
+	}
+	SpriteType = {
+		name = "GFX_GER_mo_heli_util_eq_1995_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/GER/mo_heli_util_eq_1995.dds"
+	}
+	SpriteType = {
+		name = "GFX_GER_mo_heli_atk_eq_2010_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/GER/mo_heli_atk_eq_2010.dds"
+	}
+	SpriteType = {
+		name = "GFX_GER_mo_heli_util_eq_2015_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/GER/mo_heli_util_eq_2015.dds"
+	}
+	SpriteType = {
+		name = "GFX_RUS_artillery_equipment_3_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/RUS/artillery_equipment_3.dds"
+	}
+	SpriteType = {
+		name = "GFX_RUS_mo_arty_1960_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/RUS/mo_arty_1960.dds"
+	}
+	SpriteType = {
+		name = "GFX_RUS_mo_arty_2035_cheap_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/RUS/mo_arty_2035_cheap.dds"
+	}
+	SpriteType = {
+		name = "GFX_RUS_mo_mlrs_1970_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/RUS/mo_mlrs_1970.dds"
+	}
+	SpriteType = {
+		name = "GFX_RUS_mo_mlrs_1990_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/RUS/mo_mlrs_1990.dds"
+	}
+	SpriteType = {
+		name = "GFX_RUS_mo_mlrs_2020_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/RUS/mo_mlrs_2020.dds"
+	}
+	SpriteType = {
+		name = "GFX_RUS_mo_mlrs_2027_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/RUS/mo_mlrs_2027.dds"
+	}
+	SpriteType = {
+		name = "GFX_RUS_mo_mlrs_2035_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/RUS/mo_mlrs_2035.dds"
+	}
+	SpriteType = {
+		name = "GFX_RUS_anti_tank_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/RUS/anti_tank_equipment_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_RUS_anti_tank_equipment_3_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/RUS/anti_tank_equipment_3.dds"
+	}
+	SpriteType = {
+		name = "GFX_RUS_mo_atgm_2027_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/RUS/mo_atgm_2027.dds"
+	}
+	SpriteType = {
+		name = "GFX_RUS_mo_sam_1970_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/RUS/mo_sam_1970.dds"
+	}
+	SpriteType = {
+		name = "GFX_RUS_mo_sam_2035_mob_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/RUS/mo_sam_2035_mob.dds"
+	}
+	SpriteType = {
+		name = "GFX_RUS_mechanized_equipment_3_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/RUS/mechanized_equipment_3.dds"
+	}
+	SpriteType = {
+		name = "GFX_RUS_mo_apc_eq_1978_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/RUS/mo_apc_eq_1978.dds"
+	}
+	SpriteType = {
+		name = "GFX_RUS_mo_apc_eq_1990_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/RUS/mo_apc_eq_1990.dds"
+	}
+	SpriteType = {
+		name = "GFX_RUS_mo_apc_eq_2015_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/RUS/mo_apc_eq_2015.dds"
+	}
+	SpriteType = {
+		name = "GFX_RUS_mo_apc_eq_2027_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/RUS/mo_apc_eq_2027.dds"
+	}
+	SpriteType = {
+		name = "GFX_RUS_mo_mrap_eq_1990_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/RUS/mo_mrap_eq_1990.dds"
+	}
+	SpriteType = {
+		name = "GFX_RUS_mo_mrap_eq_2015_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/RUS/mo_mrap_eq_2015.dds"
+	}
+	SpriteType = {
+		name = "GFX_RUS_mo_mrap_eq_2027_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/RUS/mo_mrap_eq_2027.dds"
+	}
+	SpriteType = {
+		name = "GFX_RUS_mo_mot_truck_2015_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/RUS/mo_mot_truck_2015.dds"
+	}
 }

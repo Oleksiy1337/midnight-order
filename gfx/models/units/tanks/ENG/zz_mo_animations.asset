@@ -1,0 +1,12 @@
+animation = {
+	name = "ENG_IFV_FV_430_Warrior_attack_animation"
+	file = "ENG_IFV_FV_430_Warrior_attack.anim"
+}
+animation = {
+	name = "ENG_IFV_FV_430_Warrior_idle_animation"
+	file = "ENG_IFV_FV_430_Warrior_idle.anim"
+}
+animation = {
+	name = "ENG_IFV_FV_430_Warrior_moving_animation"
+	file = "ENG_IFV_FV_430_Warrior_moving.anim"
+}

@@ -1,0 +1,60 @@
+animation = {
+	name = "geo_m1a1_idle_animation"
+	file = "geo_m1a1_idle.anim"
+}
+animation = {
+	name = "geo_m1a1_move_animation"
+	file = "geo_m1a1_move.anim"
+}
+animation = {
+	name = "geo_m1a1_attack_animation"
+	file = "geo_m1a1_attack.anim"
+}
+animation = {
+	name = "M60A3_idle_animation"
+	file = "M60A3_idle.anim"
+}
+animation = {
+	name = "M60A3_move_animation"
+	file = "M60A3_move.anim"
+}
+animation = {
+	name = "M60A3_attack_animation"
+	file = "M60A3_attack.anim"
+}
+animation = {
+	name = "generictank_idle_animation"
+	file = "generictank_idle.anim"
+}
+animation = {
+	name = "generictank_moving_animation"
+	file = "generictank_moving.anim"
+}
+animation = {
+	name = "generictank_attack_animation"
+	file = "generictank_attack.anim"
+}
+animation = {
+	name = "m2a2bradley_idle_animation"
+	file = "m2a2bradley_idle.anim"
+}
+animation = {
+	name = "m2a2bradley_move_animation"
+	file = "m2a2bradley_move.anim"
+}
+animation = {
+	name = "m2a2bradley_attack_animation"
+	file = "m2a2bradley_attack.anim"
+}
+animation = {
+	name = "USA_APC_Stryker_attack_animation"
+	file = "USA_APC_Stryker_attack.anim"
+}
+animation = {
+	name = "USA_APC_Stryker_idle_animation"
+	file = "USA_APC_Stryker_idle.anim"
+}
+animation = {
+	name = "USA_APC_Stryker_moving_animation"
+	file = "USA_APC_Stryker_moving.anim"
+}

@@ -1,0 +1,8 @@
+animation = {
+	name = "aileron_roll_animation"
+	file = "aileron_roll.anim"
+}
+animation = {
+	name = "jet_acceleration_animation"
+	file = "jet_acceleration.anim"
+}

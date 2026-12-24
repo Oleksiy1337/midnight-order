@@ -28,6 +28,11 @@ set_popularities = {
 recruit_character = NKO_kim_jong_un
 
 set_technology = {
+	engines_1 = 1
+	engines_2 = 1
+	aa_lmg = 1
+	aa_hmg = 1
+	early_bombs = 1
 	mo_arty_spg_1990 = 1
 	mo_arty_towed_1960 = 1
 	mo_coastal_ashm_1990 = 1
