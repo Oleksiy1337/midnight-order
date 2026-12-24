@@ -1,0 +1,23 @@
+# Совместимость со штатными системными файлами HOI4 1.20,
+# которые вызывают ванильные scripted triggers.
+
+anti_submarine_strategy_required_trigger = { always = no }
+can_unlock_second_track_of_sf_doctrine = { always = no }
+HABSBURG_is_a_habsburg_viable_nation = { always = no }
+IRQ_PER_should_seek_independence = { always = no }
+is_available_to_collaboration_government = { always = no }
+is_chinese_warlord = { always = no }
+is_literally_china = { always = no }
+is_raj_or_raj_inheritor = { always = no }
+NOR_AAT = { always = no }
+NORDIC_basic_joint_trigger = { always = no }
+PHI_SEA = { always = no }
+WTT_is_chinese_country = { always = no }
+ETH_is_horn_of_africa_original_tag = { always = no }
+ITA_is_italian_tag_for_music = { always = no }
+is_controlled_by_ROOT_or_ally = {
+	OR = {
+		is_controlled_by = ROOT
+		controller = { is_in_faction_with = ROOT }
+	}
+}

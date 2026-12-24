@@ -33,14 +33,9 @@ state = {
 			dockyard = 2
 			air_base = 4
 			industrial_complex = 7
-			nuclear_reactor = 3
+			nuclear_reactor = 1
 			3878 = {
 				naval_base = 4
-			}
-			16137 = {
-				landmark_statue_of_liberty = {
-					level = 1
-				}
 			}
 		}
 		add_core_of = USA

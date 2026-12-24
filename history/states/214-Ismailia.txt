@@ -36,7 +36,6 @@ state = {
 			dockyard = 1
 			12049 = {
 				naval_base = 2
-				canal_locks = 1
 			}
 		}
 		add_core_of = EGY

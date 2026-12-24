@@ -20,7 +20,7 @@ state = {
 			infrastructure = 3
 			industrial_complex = 1
 			air_base = 7
-			nuclear_reactor = 3
+			nuclear_reactor = 1
 			6449 = {
 				naval_base = 5
 				# naval group

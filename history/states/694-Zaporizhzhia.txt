@@ -22,7 +22,7 @@ state = {
 			arms_factory = 1
 			air_base = 2
 			anti_air_building = 2
-			nuclear_reactor = 2
+			nuclear_reactor = 1
 			fuel_silo = 1
 
 			9571 = { #Berdiansk

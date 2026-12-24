@@ -38,7 +38,7 @@ state = {
 			industrial_complex = 7
 			arms_factory = 2
 			air_base = 2
-			nuclear_reactor = 2
+			nuclear_reactor = 1
 			10125 = {
 				naval_base = 8
 				naval_supply_hub = {
@@ -46,11 +46,6 @@ state = {
 					allowed = {
 						has_dlc = "No Compromise, No Surrender"
 					}
-				}
-			}
-			12072 = {
-				landmark_fuji = {
-					level = 1
 				}
 			}
 			12097 = {

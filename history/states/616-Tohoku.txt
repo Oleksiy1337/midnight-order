@@ -35,7 +35,7 @@ state = {
 			arms_factory = 1
 			dockyard = 2
 			air_base = 7
-			nuclear_reactor = 2
+			nuclear_reactor = 1
 			9859 = {
 				naval_base = 6
 			}

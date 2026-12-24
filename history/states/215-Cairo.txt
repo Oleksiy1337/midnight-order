@@ -29,11 +29,6 @@ state = {
 			4143 = {
 				land_facility = 1
 			}
-			7011 = {
-				landmark_giza = {
-					level = 1
-				}
-			}
 		}
 		add_core_of = EGY
 

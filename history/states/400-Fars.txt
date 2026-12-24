@@ -28,7 +28,6 @@ state = {
 			4928 1
 		}
 		buildings = {
-			10881 = { landmark_tomb_of_cyrus_the_great = { level = 1 } }
 			infrastructure = 2
 			air_base = 5
 			nuclear_reactor = 1

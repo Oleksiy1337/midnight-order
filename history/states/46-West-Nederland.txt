@@ -32,11 +32,6 @@ state = {
 					}
 				}
 			}
-			3211 = {
-				landmark_binnenhof = {
-					level = 1
-				}
-			}
 			synthetic_refinery = 1
 		}
 

@@ -9,11 +9,6 @@ state = {
 		add_core_of = USA
 		buildings = {
 			infrastructure = 3
-			16093 = {
-				landmark_UScongress = {
-					level = 1
-				}
-			}
 			16092 = {
 				# GD
 				land_facility = 1

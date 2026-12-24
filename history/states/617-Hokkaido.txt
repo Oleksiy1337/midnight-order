@@ -27,7 +27,7 @@ state = {
 			industrial_complex = 3
 			fuel_silo = 2
 			air_base = 4
-			nuclear_reactor = 2
+			nuclear_reactor = 1
 			10444 = {
 				naval_base = 2
 			}

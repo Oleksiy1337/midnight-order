@@ -80,7 +80,7 @@ state = {
 			arms_factory = 4
 			industrial_complex = 5
 			air_base = 8
-			nuclear_reactor = 2
+			nuclear_reactor = 1
 			10621 = {
 				naval_base = 2
 			}

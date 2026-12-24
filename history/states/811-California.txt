@@ -75,9 +75,6 @@ state = {
 			9671 = {
 				naval_base = 4
 
-				landmark_goldengate = {
-					level = 1
-				}
 			}
 			3678 = { naval_base = 2 }
 			610 = { naval_base = 2 }

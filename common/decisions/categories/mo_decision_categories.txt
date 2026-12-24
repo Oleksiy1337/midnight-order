@@ -13,3 +13,10 @@ mo_survival_category = {
 		always = yes
 	}
 }
+
+# Заглушка системной категории La Resistance (упоминается движком)
+lar_local_recruitment = {
+	allowed = {
+		always = no
+	}
+}
