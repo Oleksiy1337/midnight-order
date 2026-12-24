@@ -30,7 +30,7 @@ characters = {
 		name = RUS_vladimir_putin
 		portraits = {
 			civilian = {
-				large = "gfx/leaders/SOV/Vladimir_Putin.dds"
+				large = "gfx/leaders/SOV/Vladimir_Putin_older.dds"
 			}
 		}
 		country_leader = {

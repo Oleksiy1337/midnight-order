@@ -12,6 +12,11 @@ state = {
 		owner = UKR
 		add_core_of = UKR
 
+		RUS = {
+			set_province_controller = 6420
+			set_province_controller = 16467
+			set_province_controller = 16479
+		}
 		victory_points = { 6420 4 } #Mariupol
 		victory_points = { 502 2 } #Kramatorsk
 		victory_points = { 16467 1 } #Avdiyivka

@@ -11,6 +11,11 @@ state = {
 		owner = UKR
 		add_core_of = UKR
 
+		RUS = {
+			set_province_controller = 11700
+			set_province_controller = 9571
+			set_province_controller = 14440
+		}
 		victory_points = { 11405 6 } #Zaporizhzhia
 		victory_points = { 11700 2 } #Melitopol
 		victory_points = { 9571 1 } #Berdiansk

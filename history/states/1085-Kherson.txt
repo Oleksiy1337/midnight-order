@@ -10,6 +10,10 @@ state = {
 		owner = UKR
 		add_core_of = UKR
 
+		RUS = {
+			set_province_controller = 737
+			set_province_controller = 14435
+		}
 		victory_points = { 3755 3 } #Kherson
 		victory_points = { 737 1 } #Nova Kakhovka
 		victory_points = { 14435 1 } #Henichesk
