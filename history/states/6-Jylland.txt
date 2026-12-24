@@ -20,7 +20,7 @@ state = {
 			air_base = 4
 			394 = {
 				naval_base = 3
-				naval_facility = 1
+				#naval_facility = 1
 			}
 			14583 = {
 				naval_base = 1

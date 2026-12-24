@@ -25,3 +25,26 @@ add_ideas = {
 }
 
 recruit_character = ENG_andy_burnham
+
+set_technology = {
+	iw_small_airframe = 1
+	basic_small_airframe = 1
+	improved_small_airframe = 1
+	advanced_small_airframe = 1
+	modern_small_airframe = 1
+	mo_inf_small_arms_1960 = 1
+	mo_inf_small_arms_1980 = 1
+	mo_inf_small_arms_2000 = 1
+	mo_inf_optics_2018 = 1
+	mo_inf_kit_2027 = 1
+	mo_mbt_gen1_1960 = 1
+	mo_mbt_gen2_1980 = 1
+	mo_mbt_gen3_2000 = 1
+	mo_mbt_gen3p_2024 = 1
+	mo_arty_towed_1960 = 1
+	mo_arty_spg_1990 = 1
+	mo_manpads_shorad_2020 = 1
+	mo_sam_long_range_2024 = 1
+	mo_uav_recon_2020 = 1
+	mo_tactical_ew_2021 = 1
+}

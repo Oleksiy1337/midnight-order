@@ -29,7 +29,7 @@ state = {
 			}
 			16110 = {
 				# bath iron
-				naval_facility = 1
+				#naval_facility = 1
 			}
 		}
 		add_core_of = USA

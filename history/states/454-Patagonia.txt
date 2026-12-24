@@ -25,7 +25,7 @@ state = {
 			dockyard = 1
 			5173 = {
 				naval_base = 2
-				naval_facility = 1
+				#naval_facility = 1
 			}
 			10953 = {
 				naval_base = 2

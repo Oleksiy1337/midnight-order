@@ -24,7 +24,7 @@ state = {
 			air_base = 2
 			7798 = {
 				naval_base = 2
-				naval_facility = 1
+				#naval_facility = 1
 			}
 			synthetic_refinery = 1
 		}

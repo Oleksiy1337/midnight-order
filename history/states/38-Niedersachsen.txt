@@ -52,7 +52,7 @@ state = {
 			}
 			6349 = {
 				# Lurrsen
-				naval_facility = 1
+				#naval_facility = 1
 			}
 		}
 		add_core_of = GER

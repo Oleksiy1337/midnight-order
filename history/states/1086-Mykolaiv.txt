@@ -29,7 +29,7 @@ state = {
 			}
 			11683 = { #Mykolayiv
 				# DPTsK
-				naval_facility = 1
+				#naval_facility = 1
 			}
 		}
 

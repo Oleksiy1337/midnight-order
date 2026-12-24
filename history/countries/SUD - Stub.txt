@@ -23,3 +23,7 @@ add_ideas = {
 	export_focus
 	volunteer_only
 }
+declare_war_on = {
+	target = DAR
+	type = annex_everything
+}

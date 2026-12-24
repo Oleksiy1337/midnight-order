@@ -26,3 +26,24 @@ set_popularities = {
 }
 
 recruit_character = PAK_shehbaz_sharif
+
+set_technology = {
+	mo_arty_spg_1990 = 1
+	mo_arty_towed_1960 = 1
+	mo_coastal_ashm_1990 = 1
+	mo_fpv_drones_2023 = 1
+	mo_inf_atgm_1990 = 1
+	mo_inf_manpads_2010 = 1
+	mo_inf_optics_2018 = 1
+	mo_inf_small_arms_1960 = 1
+	mo_inf_small_arms_1980 = 1
+	mo_inf_small_arms_2000 = 1
+	mo_manpads_shorad_2020 = 1
+	mo_mbt_gen1_1960 = 1
+	mo_mbt_gen2_1980 = 1
+	mo_mbt_gen3_2000 = 1
+	mo_precision_mlrs_2021 = 1
+	mo_sam_long_range_2024 = 1
+	mo_tactical_ew_2021 = 1
+	mo_uav_recon_2020 = 1
+}

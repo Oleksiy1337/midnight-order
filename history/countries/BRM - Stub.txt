@@ -23,3 +23,11 @@ add_ideas = {
 	export_focus
 	volunteer_only
 }
+declare_war_on = {
+	target = KAC
+	type = annex_everything
+}
+declare_war_on = {
+	target = SHN
+	type = annex_everything
+}
