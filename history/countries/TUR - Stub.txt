@@ -20,7 +20,9 @@ set_politics = {
 
 set_popularities = {
 	democratic = 35
-	neutrality = 50
-	communism = 5
+	neutrality = 52
+	communism = 3
 	fascism = 10
 }
+
+recruit_character = TUR_recep_tayyip_erdogan

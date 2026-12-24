@@ -19,8 +19,10 @@ set_politics = {
 }
 
 set_popularities = {
-	democratic = 75
-	neutrality = 18
+	democratic = 80
+	neutrality = 12
 	communism = 2
-	fascism = 5
+	fascism = 6
 }
+
+recruit_character = FIN_petteri_orpo

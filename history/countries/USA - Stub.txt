@@ -20,8 +20,10 @@ set_politics = {
 }
 
 set_popularities = {
-	democratic = 68
-	neutrality = 17
-	communism = 5
-	fascism = 10
+	democratic = 78
+	neutrality = 12
+	communism = 4
+	fascism = 6
 }
+
+recruit_character = USA_donald_trump

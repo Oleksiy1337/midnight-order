@@ -23,7 +23,9 @@ set_politics = {
 
 set_popularities = {
 	democratic = 10
-	neutrality = 60
+	neutrality = 65
 	communism = 15
-	fascism = 15
+	fascism = 10
 }
+
+recruit_character = RUS_vladimir_putin

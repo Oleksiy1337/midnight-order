@@ -20,8 +20,10 @@ set_politics = {
 }
 
 set_popularities = {
-	democratic = 15
-	neutrality = 65
+	democratic = 12
+	neutrality = 68
 	communism = 5
 	fascism = 15
 }
+
+recruit_character = PER_mojtaba_khamenei

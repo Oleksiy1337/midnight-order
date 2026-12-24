@@ -24,3 +24,5 @@ set_popularities = {
 	communism = 5
 	fascism = 5
 }
+
+recruit_character = PHI_ferdinand_marcos_jr

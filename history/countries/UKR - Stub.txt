@@ -22,8 +22,10 @@ set_politics = {
 }
 
 set_popularities = {
-	democratic = 55
-	neutrality = 25
-	communism = 5
-	fascism = 15
+	democratic = 68
+	neutrality = 20
+	communism = 2
+	fascism = 10
 }
+
+recruit_character = UKR_volodymyr_zelenskyy

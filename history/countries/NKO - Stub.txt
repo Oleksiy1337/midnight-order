@@ -19,8 +19,10 @@ set_politics = {
 }
 
 set_popularities = {
-	democratic = 0
+	democratic = 2
 	neutrality = 10
 	communism = 85
-	fascism = 5
+	fascism = 3
 }
+
+recruit_character = NKO_kim_jong_un

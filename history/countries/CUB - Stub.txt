@@ -20,7 +20,9 @@ set_politics = {
 
 set_popularities = {
 	democratic = 10
-	neutrality = 15
-	communism = 70
-	fascism = 5
+	neutrality = 12
+	communism = 76
+	fascism = 2
 }
+
+recruit_character = CUB_miguel_diaz_canel

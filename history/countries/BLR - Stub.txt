@@ -19,8 +19,10 @@ set_politics = {
 }
 
 set_popularities = {
-	democratic = 20
-	neutrality = 60
-	communism = 15
+	democratic = 15
+	neutrality = 68
+	communism = 12
 	fascism = 5
 }
+
+recruit_character = BLR_alexander_lukashenko

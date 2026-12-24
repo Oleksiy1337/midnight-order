@@ -19,8 +19,10 @@ set_politics = {
 }
 
 set_popularities = {
-	democratic = 55
+	democratic = 60
 	neutrality = 25
-	communism = 5
-	fascism = 15
+	communism = 3
+	fascism = 12
 }
+
+recruit_character = ISR_benjamin_netanyahu

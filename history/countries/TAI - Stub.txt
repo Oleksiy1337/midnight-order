@@ -19,8 +19,10 @@ set_politics = {
 }
 
 set_popularities = {
-	democratic = 75
-	neutrality = 20
-	communism = 5
-	fascism = 0
+	democratic = 80
+	neutrality = 15
+	communism = 2
+	fascism = 3
 }
+
+recruit_character = TAI_lai_ching_te

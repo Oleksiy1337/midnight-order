@@ -22,6 +22,8 @@ set_politics = {
 set_popularities = {
 	democratic = 5
 	neutrality = 15
-	communism = 75
-	fascism = 5
+	communism = 78
+	fascism = 2
 }
+
+recruit_character = CHI_xi_jinping

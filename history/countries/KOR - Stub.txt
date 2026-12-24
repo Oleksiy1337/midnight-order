@@ -19,8 +19,10 @@ set_politics = {
 }
 
 set_popularities = {
-	democratic = 70
-	neutrality = 20
-	communism = 5
-	fascism = 5
+	democratic = 78
+	neutrality = 14
+	communism = 4
+	fascism = 4
 }
+
+recruit_character = KOR_lee_jae_myung

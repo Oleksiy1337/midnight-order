@@ -12,10 +12,10 @@ set_politics = {
 }
 
 set_popularities = {
-	democratic = 25
-	neutrality = 50
-	communism = 15
-	fascism = 10
+	democratic = 22
+	neutrality = 66
+	communism = 6
+	fascism = 6
 }
 
 add_ideas = {
@@ -23,3 +23,5 @@ add_ideas = {
 	export_focus
 	volunteer_only
 }
+
+recruit_character = ALG_abdelmadjid_tebboune

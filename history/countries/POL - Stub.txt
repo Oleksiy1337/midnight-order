@@ -19,8 +19,10 @@ set_politics = {
 }
 
 set_popularities = {
-	democratic = 65
-	neutrality = 25
+	democratic = 74
+	neutrality = 14
 	communism = 2
-	fascism = 8
+	fascism = 10
 }
+
+recruit_character = POL_donald_tusk

@@ -20,7 +20,9 @@ set_politics = {
 
 set_popularities = {
 	democratic = 60
-	neutrality = 25
-	communism = 5
-	fascism = 10
+	neutrality = 30
+	communism = 4
+	fascism = 6
 }
+
+recruit_character = IND_prabowo_subianto

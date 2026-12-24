@@ -19,8 +19,10 @@ set_politics = {
 }
 
 set_popularities = {
-	democratic = 75
-	neutrality = 18
-	communism = 2
-	fascism = 5
+	democratic = 82
+	neutrality = 10
+	communism = 4
+	fascism = 4
 }
+
+recruit_character = AST_anthony_albanese

@@ -1,3 +1,773 @@
-# Midnight Order: персонажи и лидеры стран.
+# Midnight Order: актуальные правители мира (конец 2026 / старт 2027)
 characters = {
+	UKR_volodymyr_zelenskyy = {
+		name = UKR_volodymyr_zelenskyy
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/UKR/Volodymyr_Zelensky.dds"
+			}
+		}
+		country_leader = {
+			ideology = liberalism
+			expire = "2045.1.1.1"
+			id = -1
+		}
+	}
+	USA_donald_trump = {
+		name = USA_donald_trump
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/USA/Donald_Trump.dds"
+			}
+		}
+		country_leader = {
+			ideology = conservatism
+			expire = "2045.1.1.1"
+			id = -1
+		}
+	}
+	RUS_vladimir_putin = {
+		name = RUS_vladimir_putin
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/SOV/Vladimir_Putin.dds"
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			expire = "2045.1.1.1"
+			id = -1
+		}
+	}
+	CHI_xi_jinping = {
+		name = CHI_xi_jinping
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/CHI/Xi_Jinping.dds"
+			}
+		}
+		country_leader = {
+			ideology = leninism
+			expire = "2045.1.1.1"
+			id = -1
+		}
+	}
+	PER_mojtaba_khamenei = {
+		name = PER_mojtaba_khamenei
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/PER/sayyid_ali_hosseini_khamenei.dds"
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			expire = "2045.1.1.1"
+			id = -1
+		}
+	}
+	ISR_benjamin_netanyahu = {
+		name = ISR_benjamin_netanyahu
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/ISR/Benjamin_Netanyahu.dds"
+			}
+		}
+		country_leader = {
+			ideology = conservatism
+			expire = "2045.1.1.1"
+			id = -1
+		}
+	}
+	GER_friedrich_merz = {
+		name = GER_friedrich_merz
+		country_leader = {
+			ideology = conservatism
+			expire = "2045.1.1.1"
+			id = -1
+		}
+	}
+	FRA_emmanuel_macron = {
+		name = FRA_emmanuel_macron
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/FRA/Emmanuel_Macron.dds"
+			}
+		}
+		country_leader = {
+			ideology = liberalism
+			expire = "2045.1.1.1"
+			id = -1
+		}
+	}
+	ENG_andy_burnham = {
+		name = ENG_andy_burnham
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/ENG/keir_starmer.dds"
+			}
+		}
+		country_leader = {
+			ideology = socialism
+			expire = "2045.1.1.1"
+			id = -1
+		}
+	}
+	ITA_giorgia_meloni = {
+		name = ITA_giorgia_meloni
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/ITA/giorgia_meloni.dds"
+			}
+		}
+		country_leader = {
+			ideology = conservatism
+			expire = "2045.1.1.1"
+			id = -1
+		}
+	}
+	JAP_sanae_takaichi = {
+		name = JAP_sanae_takaichi
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/JAP/sanae_takaichi.dds"
+			}
+		}
+		country_leader = {
+			ideology = conservatism
+			expire = "2045.1.1.1"
+			id = -1
+		}
+	}
+	CAN_mark_carney = {
+		name = CAN_mark_carney
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/CAN/Mark_Carney.dds"
+			}
+		}
+		country_leader = {
+			ideology = liberalism
+			expire = "2045.1.1.1"
+			id = -1
+		}
+	}
+	POL_donald_tusk = {
+		name = POL_donald_tusk
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/POL/POL_Donald_Tusk.dds"
+			}
+		}
+		country_leader = {
+			ideology = liberalism
+			expire = "2045.1.1.1"
+			id = -1
+		}
+	}
+	TUR_recep_tayyip_erdogan = {
+		name = TUR_recep_tayyip_erdogan
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/TUR/Recep_Tayyip_Erdogan.dds"
+			}
+		}
+		country_leader = {
+			ideology = moderatism
+			expire = "2045.1.1.1"
+			id = -1
+		}
+	}
+	KOR_lee_jae_myung = {
+		name = KOR_lee_jae_myung
+		country_leader = {
+			ideology = liberalism
+			expire = "2045.1.1.1"
+			id = -1
+		}
+	}
+	NKO_kim_jong_un = {
+		name = NKO_kim_jong_un
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/NKO/Kim_Jong-un.dds"
+			}
+		}
+		country_leader = {
+			ideology = stalinism
+			expire = "2045.1.1.1"
+			id = -1
+		}
+	}
+	TAI_lai_ching_te = {
+		name = TAI_lai_ching_te
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/TAI/Lai_Ching-te.dds"
+			}
+		}
+		country_leader = {
+			ideology = liberalism
+			expire = "2045.1.1.1"
+			id = -1
+		}
+	}
+	RAJ_narendra_modi = {
+		name = RAJ_narendra_modi
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/RAJ/narendra_modi.dds"
+			}
+		}
+		country_leader = {
+			ideology = conservatism
+			expire = "2045.1.1.1"
+			id = -1
+		}
+	}
+	PAK_shehbaz_sharif = {
+		name = PAK_shehbaz_sharif
+		country_leader = {
+			ideology = conservatism
+			expire = "2045.1.1.1"
+			id = -1
+		}
+	}
+	IND_prabowo_subianto = {
+		name = IND_prabowo_subianto
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/IND/prabowo_subianto.dds"
+			}
+		}
+		country_leader = {
+			ideology = conservatism
+			expire = "2045.1.1.1"
+			id = -1
+		}
+	}
+	VIE_to_lam = {
+		name = VIE_to_lam
+		country_leader = {
+			ideology = leninism
+			expire = "2045.1.1.1"
+			id = -1
+		}
+	}
+	PHI_ferdinand_marcos_jr = {
+		name = PHI_ferdinand_marcos_jr
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/PHI/bongbong_marcos.dds"
+			}
+		}
+		country_leader = {
+			ideology = conservatism
+			expire = "2045.1.1.1"
+			id = -1
+		}
+	}
+	AST_anthony_albanese = {
+		name = AST_anthony_albanese
+		country_leader = {
+			ideology = socialism
+			expire = "2045.1.1.1"
+			id = -1
+		}
+	}
+	NZL_christopher_luxon = {
+		name = NZL_christopher_luxon
+		country_leader = {
+			ideology = conservatism
+			expire = "2045.1.1.1"
+			id = -1
+		}
+	}
+	BRA_lula_da_silva = {
+		name = BRA_lula_da_silva
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/BRA/luiz_inacio_lula_da_silva.dds"
+			}
+		}
+		country_leader = {
+			ideology = socialism
+			expire = "2045.1.1.1"
+			id = -1
+		}
+	}
+	MEX_claudia_sheinbaum = {
+		name = MEX_claudia_sheinbaum
+		country_leader = {
+			ideology = socialism
+			expire = "2045.1.1.1"
+			id = -1
+		}
+	}
+	ARG_javier_milei = {
+		name = ARG_javier_milei
+		country_leader = {
+			ideology = liberalism
+			expire = "2045.1.1.1"
+			id = -1
+		}
+	}
+	CHL_jose_antonio_kast = {
+		name = CHL_jose_antonio_kast
+		country_leader = {
+			ideology = conservatism
+			expire = "2045.1.1.1"
+			id = -1
+		}
+	}
+	COL_abelardo_de_la_espriella = {
+		name = COL_abelardo_de_la_espriella
+		country_leader = {
+			ideology = conservatism
+			expire = "2045.1.1.1"
+			id = -1
+		}
+	}
+	VEN_delcy_rodriguez = {
+		name = VEN_delcy_rodriguez
+		country_leader = {
+			ideology = marxism
+			expire = "2045.1.1.1"
+			id = -1
+		}
+	}
+	CUB_miguel_diaz_canel = {
+		name = CUB_miguel_diaz_canel
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/CUB/miguel_diaz_canel.dds"
+			}
+		}
+		country_leader = {
+			ideology = leninism
+			expire = "2045.1.1.1"
+			id = -1
+		}
+	}
+	SPR_pedro_sanchez = {
+		name = SPR_pedro_sanchez
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/SPR/pedro_sanchez.dds"
+			}
+		}
+		country_leader = {
+			ideology = socialism
+			expire = "2045.1.1.1"
+			id = -1
+		}
+	}
+	HOL_rob_jetten = {
+		name = HOL_rob_jetten
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/HOL/hol_rob_jetten.dds"
+			}
+		}
+		country_leader = {
+			ideology = liberalism
+			expire = "2045.1.1.1"
+			id = -1
+		}
+	}
+	BEL_bart_de_wever = {
+		name = BEL_bart_de_wever
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/BEL/BEL_Bart_De_Wever.dds"
+			}
+		}
+		country_leader = {
+			ideology = conservatism
+			expire = "2045.1.1.1"
+			id = -1
+		}
+	}
+	SWE_ulf_kristersson = {
+		name = SWE_ulf_kristersson
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/SWE/Ulf_Kristersson.dds"
+			}
+		}
+		country_leader = {
+			ideology = conservatism
+			expire = "2045.1.1.1"
+			id = -1
+		}
+	}
+	NOR_jonas_gahr_store = {
+		name = NOR_jonas_gahr_store
+		country_leader = {
+			ideology = socialism
+			expire = "2045.1.1.1"
+			id = -1
+		}
+	}
+	FIN_petteri_orpo = {
+		name = FIN_petteri_orpo
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/FIN/petteri_orpo.dds"
+			}
+		}
+		country_leader = {
+			ideology = conservatism
+			expire = "2045.1.1.1"
+			id = -1
+		}
+	}
+	DEN_mette_frederiksen = {
+		name = DEN_mette_frederiksen
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/DEN/mette_frederiksen.dds"
+			}
+		}
+		country_leader = {
+			ideology = socialism
+			expire = "2045.1.1.1"
+			id = -1
+		}
+	}
+	AUS_christian_stocker = {
+		name = AUS_christian_stocker
+		country_leader = {
+			ideology = conservatism
+			expire = "2045.1.1.1"
+			id = -1
+		}
+	}
+	GRE_kyriakos_mitsotakis = {
+		name = GRE_kyriakos_mitsotakis
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/GRE/kyriakos_mitsotakis.dds"
+			}
+		}
+		country_leader = {
+			ideology = conservatism
+			expire = "2045.1.1.1"
+			id = -1
+		}
+	}
+	BUL_rumen_radev = {
+		name = BUL_rumen_radev
+		country_leader = {
+			ideology = populism
+			expire = "2045.1.1.1"
+			id = -1
+		}
+	}
+	SER_djuro_macut = {
+		name = SER_djuro_macut
+		country_leader = {
+			ideology = moderatism
+			expire = "2045.1.1.1"
+			id = -1
+		}
+	}
+	CRO_andrej_plenkovic = {
+		name = CRO_andrej_plenkovic
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/CRO/CRO_Andrej_Plenkovic.dds"
+			}
+		}
+		country_leader = {
+			ideology = conservatism
+			expire = "2045.1.1.1"
+			id = -1
+		}
+	}
+	SLO_robert_fico = {
+		name = SLO_robert_fico
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/SLO/Robert_Fico.dds"
+			}
+		}
+		country_leader = {
+			ideology = populism
+			expire = "2045.1.1.1"
+			id = -1
+		}
+	}
+	CZE_andrej_babis = {
+		name = CZE_andrej_babis
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/CZE/andrej_babis.dds"
+			}
+		}
+		country_leader = {
+			ideology = populism
+			expire = "2045.1.1.1"
+			id = -1
+		}
+	}
+	HUN_peter_magyar = {
+		name = HUN_peter_magyar
+		country_leader = {
+			ideology = conservatism
+			expire = "2045.1.1.1"
+			id = -1
+		}
+	}
+	ROM_nicusor_dan = {
+		name = ROM_nicusor_dan
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/ROM/nicusor_dan.dds"
+			}
+		}
+		country_leader = {
+			ideology = liberalism
+			expire = "2045.1.1.1"
+			id = -1
+		}
+	}
+	EST_kristen_michal = {
+		name = EST_kristen_michal
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/EST/kristen_michal.dds"
+			}
+		}
+		country_leader = {
+			ideology = liberalism
+			expire = "2045.1.1.1"
+			id = -1
+		}
+	}
+	LAT_andris_kulbergs = {
+		name = LAT_andris_kulbergs
+		country_leader = {
+			ideology = conservatism
+			expire = "2045.1.1.1"
+			id = -1
+		}
+	}
+	LIT_mindaugas_sinkevicius = {
+		name = LIT_mindaugas_sinkevicius
+		country_leader = {
+			ideology = socialism
+			expire = "2045.1.1.1"
+			id = -1
+		}
+	}
+	IRE_micheal_martin = {
+		name = IRE_micheal_martin
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/IRE/micheal_martin.dds"
+			}
+		}
+		country_leader = {
+			ideology = conservatism
+			expire = "2045.1.1.1"
+			id = -1
+		}
+	}
+	BLR_alexander_lukashenko = {
+		name = BLR_alexander_lukashenko
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/BLR/alexander_lukashenko.dds"
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			expire = "2045.1.1.1"
+			id = -1
+		}
+	}
+	KAZ_kassym_jomart_tokayev = {
+		name = KAZ_kassym_jomart_tokayev
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/KAZ/kasym_jomart_tokayev.dds"
+			}
+		}
+		country_leader = {
+			ideology = oligarchism
+			expire = "2045.1.1.1"
+			id = -1
+		}
+	}
+	UZB_shavkat_mirziyoyev = {
+		name = UZB_shavkat_mirziyoyev
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/UZB/shavkat_mirziyoyev.dds"
+			}
+		}
+		country_leader = {
+			ideology = oligarchism
+			expire = "2045.1.1.1"
+			id = -1
+		}
+	}
+	GEO_irakli_kobakhidze = {
+		name = GEO_irakli_kobakhidze
+		country_leader = {
+			ideology = moderatism
+			expire = "2045.1.1.1"
+			id = -1
+		}
+	}
+	ARM_nikol_pashinyan = {
+		name = ARM_nikol_pashinyan
+		country_leader = {
+			ideology = liberalism
+			expire = "2045.1.1.1"
+			id = -1
+		}
+	}
+	AZE_ilham_aliyev = {
+		name = AZE_ilham_aliyev
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/AZE/AZE_Ilham_Aliyev.dds"
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			expire = "2045.1.1.1"
+			id = -1
+		}
+	}
+	MLV_maia_sandu = {
+		name = MLV_maia_sandu
+		country_leader = {
+			ideology = liberalism
+			expire = "2045.1.1.1"
+			id = -1
+		}
+	}
+	SAU_mohammed_bin_salman = {
+		name = SAU_mohammed_bin_salman
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/SAU/Mohammad_bin_Salman_Al_Saud.dds"
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			expire = "2045.1.1.1"
+			id = -1
+		}
+	}
+	EGY_abdel_fattah_el_sisi = {
+		name = EGY_abdel_fattah_el_sisi
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/EGY/EGY_Abdel_Fattah_el-Sisi.dds"
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			expire = "2045.1.1.1"
+			id = -1
+		}
+	}
+	SYR_ahmed_al_sharaa = {
+		name = SYR_ahmed_al_sharaa
+		country_leader = {
+			ideology = despotism
+			expire = "2045.1.1.1"
+			id = -1
+		}
+	}
+	SAF_cyril_ramaphosa = {
+		name = SAF_cyril_ramaphosa
+		country_leader = {
+			ideology = socialism
+			expire = "2045.1.1.1"
+			id = -1
+		}
+	}
+	NIG_bola_tinubu = {
+		name = NIG_bola_tinubu
+		country_leader = {
+			ideology = conservatism
+			expire = "2045.1.1.1"
+			id = -1
+		}
+	}
+	KEN_william_ruto = {
+		name = KEN_william_ruto
+		country_leader = {
+			ideology = conservatism
+			expire = "2045.1.1.1"
+			id = -1
+		}
+	}
+	ETH_abiy_ahmed = {
+		name = ETH_abiy_ahmed
+		country_leader = {
+			ideology = moderatism
+			expire = "2045.1.1.1"
+			id = -1
+		}
+	}
+	ALG_abdelmadjid_tebboune = {
+		name = ALG_abdelmadjid_tebboune
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/ALG/tebboune.dds"
+			}
+		}
+		country_leader = {
+			ideology = moderatism
+			expire = "2045.1.1.1"
+			id = -1
+		}
+	}
+	MOR_mohammed_vi = {
+		name = MOR_mohammed_vi
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/MOR/Mohammed_VI.dds"
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			expire = "2045.1.1.1"
+			id = -1
+		}
+	}
+	THA_anutin_charnvirakul = {
+		name = THA_anutin_charnvirakul
+		country_leader = {
+			ideology = moderatism
+			expire = "2045.1.1.1"
+			id = -1
+		}
+	}
+	MAL_anwar_ibrahim = {
+		name = MAL_anwar_ibrahim
+		country_leader = {
+			ideology = liberalism
+			expire = "2045.1.1.1"
+			id = -1
+		}
+	}
+	SGP_lawrence_wong = {
+		name = SGP_lawrence_wong
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/SIN/Lawrence_Wong.dds"
+			}
+		}
+		country_leader = {
+			ideology = conservatism
+			expire = "2045.1.1.1"
+			id = -1
+		}
+	}
 }

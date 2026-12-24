@@ -19,8 +19,10 @@ set_politics = {
 }
 
 set_popularities = {
-	democratic = 70
-	neutrality = 20
+	democratic = 75
+	neutrality = 15
 	communism = 5
 	fascism = 5
 }
+
+recruit_character = JAP_sanae_takaichi
