@@ -128,7 +128,7 @@ focus_tree = {
 
 	focus = {
 		id = USA_norad_modernization
-		icon = GFX_goal_generic_air_defense
+		icon = GFX_goal_generic_defence
 		x = 10
 		y = 1
 		cost = 6
@@ -136,7 +136,7 @@ focus_tree = {
 		completion_reward = {
 			add_to_variable = { survival_bmd = 25 }
 			clamp_variable = { var = survival_bmd min = 0 max = 100 }
-			add_air_experience = 30
+			air_experience = 30
 		}
 	}
 

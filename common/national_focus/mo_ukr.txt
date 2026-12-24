@@ -156,7 +156,7 @@ focus_tree = {
 
 	focus = {
 		id = UKR_regional_bmd_belt_ukr
-		icon = GFX_goal_generic_air_defense
+		icon = GFX_goal_generic_defence
 		x = 7
 		y = 3
 		cost = 7
@@ -164,7 +164,7 @@ focus_tree = {
 		completion_reward = {
 			add_to_variable = { survival_bmd = 20 }
 			clamp_variable = { var = survival_bmd min = 0 max = 100 }
-			add_air_experience = 25
+			air_experience = 25
 		}
 	}
 
@@ -219,7 +219,7 @@ focus_tree = {
 		cost = 5
 		prerequisite = { focus = UKR_fiber_optic_fpv_corps focus = UKR_layered_fortification_lines }
 		completion_reward = {
-			add_air_experience = 30
+			air_experience = 30
 			add_stability = 0.04
 		}
 	}
