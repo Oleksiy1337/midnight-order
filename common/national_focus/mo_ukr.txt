@@ -1,0 +1,242 @@
+focus_tree = {
+	id = mo_ukr_focus
+	country = {
+		factor = 0
+		modifier = {
+			add = 10
+			tag = UKR
+		}
+	}
+	default = no
+	continuous_focus_position = { x = 50 y = 1200 }
+
+	# === ВЕТКА 1: ГОСУДАРСТВО, ВОЛЯ И ДИПЛОМАТИЯ (x = 2) ===
+	focus = {
+		id = UKR_doctrine_of_endurance
+		icon = GFX_goal_generic_demand_territory
+		x = 2
+		y = 0
+		cost = 3
+		completion_reward = {
+			add_political_power = 75
+			add_war_support = 0.05
+		}
+	}
+
+	focus = {
+		id = UKR_military_cabinet_audit
+		icon = GFX_goal_generic_intelligence_exchange
+		x = 1
+		y = 1
+		cost = 4
+		prerequisite = { focus = UKR_doctrine_of_endurance }
+		completion_reward = {
+			add_stability = 0.05
+			add_political_power = 50
+		}
+	}
+
+	focus = {
+		id = UKR_eu_nato_ammunition_bridge
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 3
+		y = 1
+		cost = 4
+		prerequisite = { focus = UKR_doctrine_of_endurance }
+		completion_reward = {
+			add_offsite_building = { type = arms_factory level = 1 }
+			add_equipment_to_stockpile = { type = infantry_equipment amount = 3000 producer = USA }
+		}
+	}
+
+	focus = {
+		id = UKR_negotiate_polish_hub
+		icon = GFX_goal_generic_construct_infrastructure
+		x = 3
+		y = 2
+		cost = 4
+		prerequisite = { focus = UKR_eu_nato_ammunition_bridge }
+		completion_reward = {
+			add_war_support = 0.05
+			add_to_variable = { global.ukraine_escalation = 3 }
+			mo_clamp_all_global_vars = yes
+			add_offsite_building = { type = industrial_complex level = 1 }
+		}
+	}
+
+	focus = {
+		id = UKR_information_shield
+		icon = GFX_goal_generic_propaganda
+		x = 1
+		y = 2
+		cost = 3
+		prerequisite = { focus = UKR_military_cabinet_audit }
+		completion_reward = {
+			add_stability = 0.06
+			add_war_support = 0.04
+		}
+	}
+
+	focus = {
+		id = UKR_bunker_state_directive
+		icon = GFX_goal_generic_defence
+		x = 2
+		y = 3
+		cost = 6
+		prerequisite = { focus = UKR_information_shield focus = UKR_negotiate_polish_hub }
+		completion_reward = {
+			add_to_variable = { survival_command = 20 }
+			clamp_variable = { var = survival_command min = 0 max = 100 }
+			add_stability = 0.05
+		}
+	}
+
+	# === ВЕТКА 2: ЭКОНОМИКА, ЭНЕРГЕТИКА И ПОДГОТОВКА К ПОЛУНОЧИ (x = 7) ===
+	focus = {
+		id = UKR_distributed_energy_grid
+		icon = GFX_goal_generic_construct_civ_factory
+		x = 7
+		y = 0
+		cost = 4
+		completion_reward = {
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
+			}
+			add_to_variable = { survival_industry = 10 }
+			clamp_variable = { var = survival_industry min = 0 max = 100 }
+		}
+	}
+
+	focus = {
+		id = UKR_underground_workshops
+		icon = GFX_goal_generic_construct_mil_factory
+		x = 6
+		y = 1
+		cost = 5
+		prerequisite = { focus = UKR_distributed_energy_grid }
+		completion_reward = {
+			remove_ideas = mo_ukr_grid_under_fire
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = { type = arms_factory level = 2 instant_build = yes }
+			}
+			add_to_variable = { survival_industry = 15 }
+			clamp_variable = { var = survival_industry min = 0 max = 100 }
+		}
+	}
+
+	focus = {
+		id = UKR_civil_defense_shelters_ukr
+		icon = GFX_goal_generic_defence
+		x = 8
+		y = 1
+		cost = 5
+		prerequisite = { focus = UKR_distributed_energy_grid }
+		completion_reward = {
+			add_to_variable = { survival_population = 20 }
+			clamp_variable = { var = survival_population min = 0 max = 100 }
+			add_stability = 0.04
+		}
+	}
+
+	focus = {
+		id = UKR_strategic_diesel_transformers
+		icon = GFX_goal_generic_oil_refinery
+		x = 7
+		y = 2
+		cost = 5
+		prerequisite = { focus = UKR_underground_workshops focus = UKR_civil_defense_shelters_ukr }
+		completion_reward = {
+			add_to_variable = { survival_stockpile = 20 }
+			clamp_variable = { var = survival_stockpile min = 0 max = 100 }
+			add_fuel = 15000
+		}
+	}
+
+	focus = {
+		id = UKR_regional_bmd_belt_ukr
+		icon = GFX_goal_generic_air_defense
+		x = 7
+		y = 3
+		cost = 7
+		prerequisite = { focus = UKR_strategic_diesel_transformers }
+		completion_reward = {
+			add_to_variable = { survival_bmd = 20 }
+			clamp_variable = { var = survival_bmd min = 0 max = 100 }
+			add_air_experience = 25
+		}
+	}
+
+	# === ВЕТКА 3: ВСУ И ПРЕОДОЛЕНИЕ ПОЗИЦИОННОЙ ВОЙНЫ (x = 12) ===
+	focus = {
+		id = UKR_unmanned_systems_corps
+		icon = GFX_goal_generic_build_airforce
+		x = 12
+		y = 0
+		cost = 4
+		completion_reward = {
+			army_experience = 35
+			add_to_variable = { global.ukraine_escalation = 2 }
+			mo_clamp_all_global_vars = yes
+		}
+	}
+
+	focus = {
+		id = UKR_fiber_optic_fpv_corps
+		icon = GFX_goal_generic_army_doctrines
+		x = 11
+		y = 1
+		cost = 5
+		prerequisite = { focus = UKR_unmanned_systems_corps }
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = mo_positional_war_spirit
+				add_idea = mo_positional_war_adapted
+			}
+			army_experience = 25
+		}
+	}
+
+	focus = {
+		id = UKR_layered_fortification_lines
+		icon = GFX_goal_generic_construct_military
+		x = 13
+		y = 1
+		cost = 4
+		prerequisite = { focus = UKR_unmanned_systems_corps }
+		completion_reward = {
+			add_war_support = 0.05
+			add_manpower = 25000
+		}
+	}
+
+	focus = {
+		id = UKR_mobile_air_defense_groups
+		icon = GFX_goal_generic_air_fighter
+		x = 12
+		y = 2
+		cost = 5
+		prerequisite = { focus = UKR_fiber_optic_fpv_corps focus = UKR_layered_fortification_lines }
+		completion_reward = {
+			add_air_experience = 30
+			add_stability = 0.04
+		}
+	}
+
+	focus = {
+		id = UKR_deep_strike_program
+		icon = GFX_goal_generic_army_artillery
+		x = 12
+		y = 3
+		cost = 6
+		prerequisite = { focus = UKR_mobile_air_defense_groups }
+		completion_reward = {
+			add_to_variable = { global.ukraine_escalation = 6 }
+			add_to_variable = { global.doomsday_clock = 2 }
+			mo_clamp_all_global_vars = yes
+			army_experience = 40
+			add_war_support = 0.06
+		}
+	}
+}

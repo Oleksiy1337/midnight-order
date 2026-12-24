@@ -1,0 +1,216 @@
+focus_tree = {
+	id = mo_usa_focus
+	country = {
+		factor = 0
+		modifier = {
+			add = 10
+			tag = USA
+		}
+	}
+	default = no
+	continuous_focus_position = { x = 50 y = 1200 }
+
+	# === ВЕТКА 1: БЕЛЫЙ ДОМ И ОРМУЗСКИЙ КРИЗИС (x = 3) ===
+	focus = {
+		id = USA_hormuz_crisis_taskforce
+		icon = GFX_goal_generic_navy_cruiser
+		x = 3
+		y = 0
+		cost = 2
+		completion_reward = {
+			add_political_power = 60
+			add_to_variable = { global.middle_east_tension = 5 }
+			mo_clamp_all_global_vars = yes
+		}
+	}
+
+	focus = {
+		id = USA_operation_iron_strait
+		icon = GFX_goal_generic_amphibious_assault
+		x = 3
+		y = 1
+		cost = 3
+		prerequisite = { focus = USA_hormuz_crisis_taskforce }
+		completion_reward = {
+			country_event = { id = mo_hormuz.2 days = 1 }
+			add_war_support = 0.06
+		}
+	}
+
+	focus = {
+		id = USA_priority_centcom
+		icon = GFX_goal_generic_air_bomber
+		x = 1
+		y = 2
+		cost = 4
+		prerequisite = { focus = USA_operation_iron_strait }
+		mutually_exclusive = { focus = USA_priority_indopacom focus = USA_priority_eucom }
+		completion_reward = {
+			add_ideas = mo_usa_priority_centcom
+			add_to_variable = { global.us_influence = 5 }
+			mo_clamp_all_global_vars = yes
+		}
+	}
+
+	focus = {
+		id = USA_priority_indopacom
+		icon = GFX_goal_generic_navy_battleship
+		x = 3
+		y = 2
+		cost = 4
+		prerequisite = { focus = USA_operation_iron_strait }
+		mutually_exclusive = { focus = USA_priority_centcom focus = USA_priority_eucom }
+		completion_reward = {
+			add_ideas = mo_usa_priority_indopacom
+			add_to_variable = { global.taiwan_tension = -5 }
+			mo_clamp_all_global_vars = yes
+		}
+	}
+
+	focus = {
+		id = USA_priority_eucom
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 5
+		y = 2
+		cost = 4
+		prerequisite = { focus = USA_operation_iron_strait }
+		mutually_exclusive = { focus = USA_priority_centcom focus = USA_priority_indopacom }
+		completion_reward = {
+			add_ideas = mo_usa_priority_eucom
+			add_to_variable = { global.ukraine_escalation = -5 }
+			mo_clamp_all_global_vars = yes
+		}
+	}
+
+	focus = {
+		id = USA_western_hemisphere_alert
+		icon = GFX_goal_generic_demand_territory
+		x = 3
+		y = 3
+		cost = 4
+		prerequisite = { focus = USA_priority_centcom focus = USA_priority_indopacom focus = USA_priority_eucom }
+		completion_reward = {
+			add_stability = 0.05
+			add_political_power = 50
+			add_war_support = 0.04
+		}
+	}
+
+	# === ВЕТКА 2: ЭКОНОМИКА И АРСЕНАЛ ДЕМОКРАТИИ (x = 9) ===
+	focus = {
+		id = USA_strategic_petroleum_release
+		icon = GFX_goal_generic_oil_refinery
+		x = 9
+		y = 0
+		cost = 3
+		completion_reward = {
+			add_fuel = 50000
+			add_to_variable = { survival_stockpile = 10 }
+			clamp_variable = { var = survival_stockpile min = 0 max = 100 }
+		}
+	}
+
+	focus = {
+		id = USA_defense_production_act
+		icon = GFX_goal_generic_construct_mil_factory
+		x = 8
+		y = 1
+		cost = 5
+		prerequisite = { focus = USA_strategic_petroleum_release }
+		completion_reward = {
+			remove_ideas = mo_usa_arsenal_backlog
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 3
+				add_building_construction = { type = arms_factory level = 3 instant_build = yes }
+			}
+		}
+	}
+
+	focus = {
+		id = USA_norad_modernization
+		icon = GFX_goal_generic_air_defense
+		x = 10
+		y = 1
+		cost = 6
+		prerequisite = { focus = USA_strategic_petroleum_release }
+		completion_reward = {
+			add_to_variable = { survival_bmd = 25 }
+			clamp_variable = { var = survival_bmd min = 0 max = 100 }
+			add_air_experience = 30
+		}
+	}
+
+	focus = {
+		id = USA_disperse_semiconductor_supply
+		icon = GFX_goal_generic_construct_civ_factory
+		x = 9
+		y = 2
+		cost = 6
+		prerequisite = { focus = USA_defense_production_act focus = USA_norad_modernization }
+		completion_reward = {
+			add_to_variable = { survival_industry = 20 }
+			clamp_variable = { var = survival_industry min = 0 max = 100 }
+			add_political_power = 40
+		}
+	}
+
+	focus = {
+		id = USA_cheyenne_command_readiness
+		icon = GFX_goal_generic_defence
+		x = 9
+		y = 3
+		cost = 6
+		prerequisite = { focus = USA_disperse_semiconductor_supply }
+		completion_reward = {
+			add_to_variable = { survival_command = 25 }
+			clamp_variable = { var = survival_command min = 0 max = 100 }
+			add_to_variable = { survival_population = 15 }
+			clamp_variable = { var = survival_population min = 0 max = 100 }
+		}
+	}
+
+	# === ВЕТКА 3: ПЕНТАГОН, ФЛОТ И СТРАТЕГИЧЕСКОЕ СДЕРЖИВАНИЕ (x = 14) ===
+	focus = {
+		id = USA_carrier_surge_program
+		icon = GFX_goal_generic_navy_carrier
+		x = 14
+		y = 0
+		cost = 5
+		completion_reward = {
+			navy_experience = 50
+			random_owned_controlled_state = {
+				limit = { is_coastal = yes }
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = { type = dockyard level = 2 instant_build = yes }
+			}
+		}
+	}
+
+	focus = {
+		id = USA_air_dominance_update
+		icon = GFX_goal_generic_air_fighter2
+		x = 14
+		y = 1
+		cost = 5
+		prerequisite = { focus = USA_carrier_surge_program }
+		completion_reward = {
+			air_experience = 50
+			army_experience = 25
+		}
+	}
+
+	focus = {
+		id = USA_triad_alert_protocol
+		icon = GFX_goal_generic_secret_weapon
+		x = 14
+		y = 2
+		cost = 6
+		prerequisite = { focus = USA_air_dominance_update }
+		completion_reward = {
+			add_to_variable = { global.doomsday_clock = 4 }
+			add_to_variable = { global.precedent_of_force = 5 }
+			mo_clamp_all_global_vars = yes
+			add_war_support = 0.08
+		}
+	}
+}

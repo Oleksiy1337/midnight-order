@@ -1,0 +1,109 @@
+add_namespace = mo_domino
+
+# Тайваньский пролив: окно возможностей для Пекина
+country_event = {
+	id = mo_domino.1
+	title = mo_domino.1.t
+	desc = mo_domino.1.d
+	picture = GFX_report_event_generic_navy
+
+	is_triggered_only = yes
+
+	option = {
+		name = mo_domino.1.a
+		add_to_variable = { global.taiwan_tension = 30 }
+		add_to_variable = { global.doomsday_clock = 8 }
+		add_to_variable = { global.precedent_of_force = 8 }
+		mo_clamp_all_global_vars = yes
+		CHI = {
+			add_war_support = 0.08
+		}
+		TAI = {
+			add_war_support = 0.10
+		}
+		JAP = {
+			add_war_support = 0.08
+		}
+		PHI = {
+			add_war_support = 0.06
+		}
+	}
+}
+
+# Корейский полуостров: артиллерийская тревога на 38-й параллели
+country_event = {
+	id = mo_domino.2
+	title = mo_domino.2.t
+	desc = mo_domino.2.d
+	picture = GFX_report_event_generic_army
+
+	is_triggered_only = yes
+
+	option = {
+		name = mo_domino.2.a
+		add_to_variable = { global.korea_tension = 25 }
+		add_to_variable = { global.doomsday_clock = 6 }
+		mo_clamp_all_global_vars = yes
+		NKO = { add_war_support = 0.08 }
+		KOR = { add_war_support = 0.08 }
+	}
+}
+
+# Южная Азия: пограничный кризис Пакистан–Талибан и тревога в Дели
+country_event = {
+	id = mo_domino.3
+	title = mo_domino.3.t
+	desc = mo_domino.3.d
+	picture = GFX_report_event_generic_army
+
+	is_triggered_only = yes
+
+	option = {
+		name = mo_domino.3.a
+		add_to_variable = { global.south_asia_tension = 25 }
+		add_to_variable = { global.doomsday_clock = 5 }
+		mo_clamp_all_global_vars = yes
+		TAL = { add_war_support = 0.06 }
+		PAK = { add_stability = -0.05 }
+		IND = { add_war_support = 0.05 }
+	}
+}
+
+# Карибский кризис 2.0: инцидент вокруг Кубы
+country_event = {
+	id = mo_domino.4
+	title = mo_domino.4.t
+	desc = mo_domino.4.d
+	picture = GFX_report_event_generic_navy
+
+	is_triggered_only = yes
+
+	option = {
+		name = mo_domino.4.a
+		add_to_variable = { global.doomsday_clock = 5 }
+		add_to_variable = { global.precedent_of_force = 5 }
+		mo_clamp_all_global_vars = yes
+		CUB = { add_war_support = 0.08 }
+		USA = { add_war_support = 0.05 }
+	}
+}
+
+# Инцидент на границе НАТО и РФ
+country_event = {
+	id = mo_domino.5
+	title = mo_domino.5.t
+	desc = mo_domino.5.d
+	picture = GFX_report_event_generic_read_write
+
+	is_triggered_only = yes
+
+	option = {
+		name = mo_domino.5.a
+		add_to_variable = { global.ukraine_escalation = 15 }
+		add_to_variable = { global.doomsday_clock = 7 }
+		mo_clamp_all_global_vars = yes
+		POL = { add_war_support = 0.08 }
+		FIN = { add_war_support = 0.08 }
+		RUS = { add_war_support = 0.05 }
+	}
+}

@@ -47,6 +47,26 @@ on_actions = {
 				set_variable = { survival_command = 0 }
 				set_variable = { survival_bmd = 0 }
 			}
+
+			# Стартовая война РФ и Украины + модификатор «Позиционная война» на территории Украины
+			if = {
+				limit = { NOT = { has_global_flag = mo_initial_war_set } }
+				set_global_flag = mo_initial_war_set
+				UKR = {
+					every_owned_state = {
+						add_dynamic_modifier = { modifier = mo_positional_war }
+					}
+				}
+				RUS = {
+					declare_war_on = {
+						target = UKR
+						type = annex_everything
+					}
+				}
+				USA = {
+					country_event = { id = mo_hormuz.1 days = 14 }
+				}
+			}
 		}
 	}
 

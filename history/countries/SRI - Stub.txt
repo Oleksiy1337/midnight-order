@@ -17,3 +17,9 @@ set_popularities = {
 	communism = 15
 	fascism = 10
 }
+
+add_ideas = {
+	civilian_economy
+	export_focus
+	volunteer_only
+}

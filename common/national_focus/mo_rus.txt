@@ -1,0 +1,228 @@
+focus_tree = {
+	id = mo_rus_focus
+	country = {
+		factor = 0
+		modifier = {
+			add = 10
+			tag = RUS
+		}
+	}
+	default = no
+	continuous_focus_position = { x = 50 y = 1200 }
+
+	# === ВЕТКА 1: КРЕМЛЬ, СОЮЗНОЕ ГОСУДАРСТВО И ПРОВОКАЦИИ НАТО (x = 2) ===
+	focus = {
+		id = RUS_long_war_strategy
+		icon = GFX_goal_generic_demand_territory
+		x = 2
+		y = 0
+		cost = 3
+		completion_reward = {
+			add_political_power = 75
+			add_war_support = 0.05
+		}
+	}
+
+	focus = {
+		id = RUS_union_state_hq
+		icon = GFX_goal_generic_alliance
+		x = 1
+		y = 1
+		cost = 5
+		prerequisite = { focus = RUS_long_war_strategy }
+		completion_reward = {
+			add_to_variable = { global.ukraine_escalation = 4 }
+			mo_clamp_all_global_vars = yes
+			army_experience = 20
+		}
+	}
+
+	focus = {
+		id = RUS_dniester_directive
+		icon = GFX_goal_generic_major_war
+		x = 3
+		y = 1
+		cost = 3
+		prerequisite = { focus = RUS_long_war_strategy }
+		completion_reward = {
+			add_to_variable = { global.ukraine_escalation = 5 }
+			add_to_variable = { global.precedent_of_force = 3 }
+			mo_clamp_all_global_vars = yes
+			add_war_support = 0.04
+		}
+	}
+
+	focus = {
+		id = RUS_baltic_gray_zone_pressure
+		icon = GFX_goal_generic_territory_or_war
+		x = 2
+		y = 2
+		cost = 5
+		prerequisite = { focus = RUS_union_state_hq focus = RUS_dniester_directive }
+		completion_reward = {
+			add_to_variable = { global.doomsday_clock = 3 }
+			add_to_variable = { global.precedent_of_force = 5 }
+			mo_clamp_all_global_vars = yes
+			add_political_power = 50
+		}
+	}
+
+	focus = {
+		id = RUS_yamantau_perimeter_contour
+		icon = GFX_goal_generic_secret_weapon
+		x = 2
+		y = 3
+		cost = 7
+		prerequisite = { focus = RUS_baltic_gray_zone_pressure }
+		completion_reward = {
+			add_to_variable = { survival_command = 20 }
+			clamp_variable = { var = survival_command min = 0 max = 100 }
+			add_to_variable = { global.doomsday_clock = 2 }
+			mo_clamp_all_global_vars = yes
+		}
+	}
+
+	# === ВЕТКА 2: ВОЕННАЯ ЭКОНОМИКА, ВПК И ГОСРЕЗЕРВ (x = 7) ===
+	focus = {
+		id = RUS_arsenal_audit
+		icon = GFX_goal_generic_production
+		x = 7
+		y = 0
+		cost = 2
+		completion_reward = {
+			add_equipment_to_stockpile = { type = infantry_equipment amount = 5000 producer = RUS }
+			add_to_variable = { survival_stockpile = -5 }
+			clamp_variable = { var = survival_stockpile min = 0 max = 100 }
+		}
+	}
+
+	focus = {
+		id = RUS_rostec_emergency_contracts
+		icon = GFX_goal_generic_construct_mil_factory
+		x = 6
+		y = 1
+		cost = 4
+		prerequisite = { focus = RUS_arsenal_audit }
+		completion_reward = {
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = { type = arms_factory level = 2 instant_build = yes }
+			}
+			add_stability = -0.02
+		}
+	}
+
+	focus = {
+		id = RUS_eastern_pipeline_pivot
+		icon = GFX_goal_generic_oil_refinery
+		x = 8
+		y = 1
+		cost = 5
+		prerequisite = { focus = RUS_arsenal_audit }
+		completion_reward = {
+			add_fuel = 30000
+			remove_ideas = mo_rus_sanctions_adaptation
+		}
+	}
+
+	focus = {
+		id = RUS_gosrezerv_2030
+		icon = GFX_goal_generic_construct_civ_factory
+		x = 7
+		y = 2
+		cost = 7
+		prerequisite = { focus = RUS_rostec_emergency_contracts focus = RUS_eastern_pipeline_pivot }
+		completion_reward = {
+			add_to_variable = { survival_stockpile = 20 }
+			clamp_variable = { var = survival_stockpile min = 0 max = 100 }
+			add_to_variable = { survival_population = 15 }
+			clamp_variable = { var = survival_population min = 0 max = 100 }
+		}
+	}
+
+	focus = {
+		id = RUS_ural_dispersal_program
+		icon = GFX_goal_generic_defence
+		x = 7
+		y = 3
+		cost = 10
+		prerequisite = { focus = RUS_gosrezerv_2030 }
+		completion_reward = {
+			add_to_variable = { survival_industry = 25 }
+			clamp_variable = { var = survival_industry min = 0 max = 100 }
+			add_to_variable = { survival_bmd = 15 }
+			clamp_variable = { var = survival_bmd min = 0 max = 100 }
+		}
+	}
+
+	# === ВЕТКА 3: АРМИЯ И ВЗЛОМ ПОЗИЦИОННОГО ТУПИКА (x = 12) ===
+	focus = {
+		id = RUS_positional_deadlock_review
+		icon = GFX_goal_generic_army_doctrines
+		x = 12
+		y = 0
+		cost = 2
+		completion_reward = {
+			army_experience = 35
+			add_political_power = 25
+		}
+	}
+
+	focus = {
+		id = RUS_fpv_drone_regiments
+		icon = GFX_goal_generic_build_airforce
+		x = 11
+		y = 1
+		cost = 4
+		prerequisite = { focus = RUS_positional_deadlock_review }
+		completion_reward = {
+			air_experience = 25
+			army_experience = 20
+		}
+	}
+
+	focus = {
+		id = RUS_fiber_optic_breakthrough
+		icon = GFX_goal_generic_army_artillery
+		x = 13
+		y = 1
+		cost = 5
+		prerequisite = { focus = RUS_positional_deadlock_review }
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = mo_positional_war_spirit
+				add_idea = mo_positional_war_adapted
+			}
+			army_experience = 25
+		}
+	}
+
+	focus = {
+		id = RUS_reserve_army_corps
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 12
+		y = 2
+		cost = 7
+		prerequisite = { focus = RUS_fpv_drone_regiments focus = RUS_fiber_optic_breakthrough }
+		completion_reward = {
+			add_manpower = 80000
+			add_war_support = -0.04
+			add_to_variable = { global.ukraine_escalation = 5 }
+			mo_clamp_all_global_vars = yes
+		}
+	}
+
+	focus = {
+		id = RUS_northern_wolfpacks
+		icon = GFX_goal_generic_navy_submarine
+		x = 12
+		y = 3
+		cost = 5
+		prerequisite = { focus = RUS_reserve_army_corps }
+		completion_reward = {
+			navy_experience = 40
+			add_to_variable = { global.doomsday_clock = 2 }
+			mo_clamp_all_global_vars = yes
+		}
+	}
+}

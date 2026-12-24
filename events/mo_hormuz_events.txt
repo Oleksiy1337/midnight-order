@@ -1,0 +1,87 @@
+add_namespace = mo_hormuz
+
+# Кризис в Ормузском проливе (Январь 2027)
+country_event = {
+	id = mo_hormuz.1
+	title = mo_hormuz.1.t
+	desc = mo_hormuz.1.d
+	picture = GFX_report_event_generic_navy
+
+	is_triggered_only = yes
+
+	option = {
+		name = mo_hormuz.1.a
+		set_global_flag = mo_hormuz_blocked
+		add_to_variable = { global.middle_east_tension = 15 }
+		add_to_variable = { global.doomsday_clock = 5 }
+		mo_clamp_all_global_vars = yes
+		add_ideas = mo_hormuz_crisis_spirit
+		CHI = { add_ideas = mo_hormuz_crisis_spirit }
+		JAP = { add_ideas = mo_hormuz_crisis_spirit }
+		KOR = { add_ideas = mo_hormuz_crisis_spirit }
+		IND = { add_ideas = mo_hormuz_crisis_spirit }
+		PER = {
+			add_war_support = 0.10
+		}
+		if = {
+			limit = { is_ai = yes }
+			country_event = { id = mo_hormuz.2 days = 20 }
+		}
+	}
+}
+
+# Операция «Железный пролив» — каноническая война США против Ирана
+country_event = {
+	id = mo_hormuz.2
+	title = mo_hormuz.2.t
+	desc = mo_hormuz.2.d
+	picture = GFX_report_event_generic_army
+
+	is_triggered_only = yes
+
+	option = {
+		name = mo_hormuz.2.a
+		if = {
+			limit = { NOT = { has_global_flag = mo_iran_war_ongoing } }
+			set_global_flag = mo_iran_war_ongoing
+			add_to_variable = { global.middle_east_tension = 25 }
+			add_to_variable = { global.precedent_of_force = 10 }
+			add_to_variable = { global.doomsday_clock = 6 }
+			mo_clamp_all_global_vars = yes
+			USA = {
+				declare_war_on = {
+					target = PER
+					type = annex_everything
+				}
+			}
+			USA = {
+				country_event = { id = mo_hormuz.3 days = 90 }
+			}
+		}
+	}
+}
+
+# Иранское болото: влияние США падает, мир понимает, что старых правил больше нет
+country_event = {
+	id = mo_hormuz.3
+	title = mo_hormuz.3.t
+	desc = mo_hormuz.3.d
+	picture = GFX_report_event_generic_read_write
+
+	is_triggered_only = yes
+
+	option = {
+		name = mo_hormuz.3.a
+		if = {
+			limit = { has_war_with = PER }
+			add_to_variable = { global.us_influence = -10 }
+			add_to_variable = { global.precedent_of_force = 12 }
+			add_to_variable = { global.doomsday_clock = 5 }
+			add_to_variable = { global.taiwan_tension = 15 }
+			add_to_variable = { global.korea_tension = 10 }
+			add_to_variable = { global.south_asia_tension = 10 }
+			mo_clamp_all_global_vars = yes
+			add_stability = -0.05
+		}
+	}
+}

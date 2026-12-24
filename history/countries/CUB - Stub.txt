@@ -1,19 +1,26 @@
 capital = 1121
 
-set_research_slots = 3
-set_stability = 0.50
-set_war_support = 0.50
+set_research_slots = 2
+set_stability = 0.48
+set_war_support = 0.40
+
+add_ideas = {
+	low_economic_mobilisation
+	limited_exports
+	limited_conscription
+	mo_cub_blockade_economy
+}
 
 set_politics = {
-	ruling_party = neutrality
+	ruling_party = communism
 	last_election = "2024.1.1"
 	election_frequency = 48
 	elections_allowed = no
 }
 
 set_popularities = {
-	democratic = 25
-	neutrality = 50
-	communism = 15
-	fascism = 10
+	democratic = 10
+	neutrality = 15
+	communism = 70
+	fascism = 5
 }

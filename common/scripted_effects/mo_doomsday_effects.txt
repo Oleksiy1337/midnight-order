@@ -60,6 +60,51 @@ mo_monthly_global_tick = {
 		add_to_variable = { global.doomsday_clock = 1 }
 	}
 
+	# Эффект домино (каждое событие срабатывает ровно один раз)
+	if = {
+		limit = {
+			NOT = { has_global_flag = mo_domino_taiwan_fired }
+			OR = {
+				check_variable = { global.us_influence < 66 }
+				check_variable = { global.precedent_of_force > 34 }
+			}
+		}
+		set_global_flag = mo_domino_taiwan_fired
+		USA = { country_event = { id = mo_domino.1 days = 2 } }
+	}
+	if = {
+		limit = {
+			NOT = { has_global_flag = mo_domino_korea_fired }
+			check_variable = { global.precedent_of_force > 42 }
+		}
+		set_global_flag = mo_domino_korea_fired
+		USA = { country_event = { id = mo_domino.2 days = 5 } }
+	}
+	if = {
+		limit = {
+			NOT = { has_global_flag = mo_domino_south_asia_fired }
+			check_variable = { global.us_influence < 60 }
+		}
+		set_global_flag = mo_domino_south_asia_fired
+		USA = { country_event = { id = mo_domino.3 days = 7 } }
+	}
+	if = {
+		limit = {
+			NOT = { has_global_flag = mo_domino_cuba_fired }
+			check_variable = { global.doomsday_clock > 45 }
+		}
+		set_global_flag = mo_domino_cuba_fired
+		USA = { country_event = { id = mo_domino.4 days = 3 } }
+	}
+	if = {
+		limit = {
+			NOT = { has_global_flag = mo_domino_nato_fired }
+			check_variable = { global.ukraine_escalation > 55 }
+		}
+		set_global_flag = mo_domino_nato_fired
+		USA = { country_event = { id = mo_domino.5 days = 4 } }
+	}
+
 	mo_clamp_all_global_vars = yes
 	mo_trigger_midnight_if_ready = yes
 }

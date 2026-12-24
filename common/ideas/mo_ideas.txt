@@ -1,0 +1,391 @@
+ideas = {
+	country = {
+		# Общий дух позиционной войны дронов (для усиления дебаффа территории Украины)
+		mo_positional_war_spirit = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_infantry_bonus
+			modifier = {
+				army_attack_factor = -0.15
+				breakthrough_factor = -0.20
+				army_defence_factor = 0.15
+				max_dig_in = 5
+				army_speed_factor = -0.15
+			}
+		}
+
+		# Ослабленная версия после адаптации к FPV/РЭБ
+		mo_positional_war_adapted = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_infantry_bonus
+			modifier = {
+				army_attack_factor = -0.05
+				breakthrough_factor = -0.08
+				army_defence_factor = 0.15
+				max_dig_in = 5
+			}
+		}
+
+		# Россия: цена долгой войны и перегрев ВПК
+		mo_rus_long_war_fatigue = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_production_bonus
+			modifier = {
+				stability_factor = -0.05
+				consumer_goods_expected_value = 0.03
+				industrial_capacity_factory = 0.05
+			}
+		}
+
+		# Украина: закалённое государство — быстрее защита и подготовка к Полуночи
+		mo_ukr_hardened_state = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_fortify_the_borders
+			modifier = {
+				army_core_defence_factor = 0.15
+				dig_in_speed_factor = 0.25
+				stability_factor = 0.05
+				surrender_limit = 0.15
+			}
+		}
+
+		# США: глобальный диспетчер и перегрузка на 4 океанах
+		mo_usa_global_overstretch = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_navy_bonus
+			modifier = {
+				supply_consumption_factor = 0.10
+				fuel_gain_factor = -0.10
+				political_power_factor = -0.05
+			}
+		}
+
+		# Иран: горная и асимметричная оборона (защита от быстрого падения)
+		mo_per_asymmetric_defense = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_wall_line
+			modifier = {
+				army_core_defence_factor = 0.25
+				attrition = 0.10
+				dig_in_speed_factor = 0.30
+				surrender_limit = 0.15
+			}
+		}
+
+		# Временный топливный шок из-за Ормузского пролива
+		mo_hormuz_crisis_spirit = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_local_self_management
+			modifier = {
+				fuel_gain_factor = -0.25
+				industrial_capacity_factory = -0.05
+				stability_factor = -0.05
+			}
+		}
+
+		# Бонус приоритета Пентагона
+		mo_usa_priority_centcom = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_air_bonus
+			modifier = {
+				air_attack_factor = 0.05
+				naval_strike_attack_factor = 0.10
+			}
+		}
+
+		mo_usa_priority_indopacom = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_navy_bonus
+			modifier = {
+				naval_coordination = 0.10
+				naval_hit_chance = 0.05
+			}
+		}
+
+		mo_usa_priority_eucom = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_supply_bonus
+			modifier = {
+				supply_consumption_factor = -0.05
+				production_speed_arms_factory_factor = 0.10
+			}
+		}
+
+		# === Стартовые национальные духи ключевых держав (2027) ===
+
+		# Украина
+		mo_ukr_drone_nation = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_air_bonus
+			modifier = {
+				recon_factor = 0.20
+				army_defence_factor = 0.10
+				air_cas_present_factor = 0.05
+			}
+		}
+
+		mo_ukr_grid_under_fire = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_production_bonus
+			modifier = {
+				industrial_capacity_factory = -0.08
+				production_speed_infrastructure_factor = -0.10
+				consumer_goods_expected_value = 0.03
+			}
+		}
+
+		# Россия
+		mo_rus_war_economy_overheat = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_goods_red_bonus
+			modifier = {
+				production_speed_arms_factory_factor = 0.15
+				production_speed_industrial_complex_factor = -0.15
+				consumer_goods_expected_value = 0.04
+			}
+		}
+
+		mo_rus_sanctions_adaptation = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_local_self_management
+			modifier = {
+				research_speed_factor = -0.05
+				trade_opinion_factor = -0.25
+				local_resources_factor = 0.10
+			}
+		}
+
+		# США
+		mo_usa_arsenal_backlog = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_production_bonus
+			modifier = {
+				production_factory_max_efficiency_factor = -0.08
+				production_speed_arms_factory_factor = -0.10
+				industrial_capacity_dockyard = -0.05
+			}
+		}
+
+		# Китай
+		mo_chi_pla_modernization = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_navy_bonus
+			modifier = {
+				production_speed_dockyard_factor = 0.15
+				naval_coordination = 0.05
+				research_speed_factor = 0.05
+			}
+		}
+
+		mo_chi_malacca_dilemma = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_local_self_management
+			modifier = {
+				fuel_gain_factor = -0.10
+				supply_consumption_factor = 0.05
+			}
+		}
+
+		# Иран
+		mo_per_sanctions_siege = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_goods_red_bonus
+			modifier = {
+				consumer_goods_expected_value = 0.05
+				industrial_capacity_factory = -0.10
+				research_speed_factor = -0.05
+			}
+		}
+
+		# Израиль
+		mo_isr_iron_shield = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_air_bonus
+			modifier = {
+				static_anti_air_hit_chance_factor = 0.25
+				army_core_defence_factor = 0.15
+				experience_gain_army_factor = 0.10
+			}
+		}
+
+		# Тайвань
+		mo_tai_porcupine_defense = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_fortify_the_borders
+			modifier = {
+				army_core_defence_factor = 0.20
+				dig_in_speed_factor = 0.25
+				surrender_limit = 0.15
+			}
+		}
+
+		# Япония
+		mo_jap_remilitarization = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_navy_bonus
+			modifier = {
+				war_support_factor = 0.05
+				production_speed_dockyard_factor = 0.10
+				navy_org_factor = 0.05
+			}
+		}
+
+		# КНДР
+		mo_nko_songun_doctrine = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_infantry_bonus
+			modifier = {
+				conscription = 0.03
+				army_artillery_attack_factor = 0.10
+				industrial_capacity_factory = -0.10
+			}
+		}
+
+		# Южная Корея
+		mo_kor_kdefense_industry = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_production_bonus
+			modifier = {
+				production_speed_arms_factory_factor = 0.10
+				industrial_capacity_factory = 0.08
+			}
+		}
+
+		# Польша
+		mo_pol_eastern_flank_shield = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_fortify_the_borders
+			modifier = {
+				army_core_defence_factor = 0.10
+				production_speed_arms_factory_factor = 0.10
+				training_time_factor = -0.05
+			}
+		}
+
+		# Финляндия
+		mo_fin_total_defense = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_wall_line
+			modifier = {
+				army_core_defence_factor = 0.15
+				max_dig_in = 5
+				winter_attrition_factor = -0.25
+			}
+		}
+
+		# Беларусь
+		mo_blr_union_state_front = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_supply_bonus
+			modifier = {
+				supply_consumption_factor = -0.05
+				stability_factor = -0.05
+			}
+		}
+
+		# Индия
+		mo_ind_strategic_autonomy = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_local_self_management
+			modifier = {
+				political_power_factor = 0.05
+				production_speed_industrial_complex_factor = 0.10
+			}
+		}
+
+		# Пакистан
+		mo_pak_two_front_pressure = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_goods_red_bonus
+			modifier = {
+				stability_factor = -0.08
+				supply_consumption_factor = 0.05
+			}
+		}
+
+		# Талибан (Афганистан)
+		mo_tal_mountain_insurgency = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_infantry_bonus
+			modifier = {
+				attrition = -0.20
+				army_core_defence_factor = 0.15
+				research_speed_factor = -0.15
+			}
+		}
+
+		# Турция
+		mo_tur_straits_gatekeeper = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_navy_bonus
+			modifier = {
+				trade_opinion_factor = 0.15
+				production_speed_dockyard_factor = 0.05
+			}
+		}
+
+		# Австралия
+		mo_ast_aukus_pillar = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_navy_bonus
+			modifier = {
+				navy_org_factor = 0.05
+				research_speed_factor = 0.05
+			}
+		}
+
+		# Филиппины
+		mo_phi_first_island_chain = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_fortify_the_borders
+			modifier = {
+				army_core_defence_factor = 0.10
+				naval_detection = 0.10
+			}
+		}
+
+		# Куба
+		mo_cub_blockade_economy = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_goods_red_bonus
+			modifier = {
+				consumer_goods_expected_value = 0.05
+				industrial_capacity_factory = -0.15
+				stability_factor = -0.05
+			}
+		}
+	}
+}
+

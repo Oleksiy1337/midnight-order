@@ -2,7 +2,15 @@ capital = 1039
 
 set_research_slots = 3
 set_stability = 0.50
-set_war_support = 0.50
+set_war_support = 0.70
+
+add_ideas = {
+	partial_economic_mobilisation
+	limited_exports
+	limited_conscription
+	mo_per_asymmetric_defense
+	mo_per_sanctions_siege
+}
 
 set_politics = {
 	ruling_party = neutrality
@@ -12,8 +20,8 @@ set_politics = {
 }
 
 set_popularities = {
-	democratic = 25
-	neutrality = 50
-	communism = 15
-	fascism = 10
+	democratic = 15
+	neutrality = 65
+	communism = 5
+	fascism = 15
 }
