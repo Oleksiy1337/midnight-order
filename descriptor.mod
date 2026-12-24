@@ -10,7 +10,6 @@ supported_version="1.20.*"
 picture="assets/midnight_order_icon.jpg"
 
 replace_path = "events"
-replace_path = "common/abilities"
 replace_path = "common/bookmarks"
 replace_path = "common/country_tags"
 replace_path = "common/country_tag_aliases"
