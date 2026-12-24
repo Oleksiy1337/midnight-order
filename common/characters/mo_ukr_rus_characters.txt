@@ -1,0 +1,49 @@
+# Украина и Россия: «Правила». Собрано из текстов замысла, см. docs/UKR_RUS_DESIGN.md
+characters = {
+	UKR_mo_lesya = {
+		name = UKR_mo_lesya
+		portraits = { civilian = { large = "gfx/leaders/leader_unknown_female.dds" } }
+		country_leader = { ideology = liberalism expire = "2065.1.1.1" id = -1 }
+	}
+	UKR_mo_veres = {
+		name = UKR_mo_veres
+		portraits = { civilian = { large = "gfx/leaders/leader_unknown.dds" } }
+		country_leader = { ideology = conservatism expire = "2065.1.1.1" id = -1 }
+	}
+	UKR_mo_gaidai = {
+		name = UKR_mo_gaidai
+		portraits = {
+			civilian = { large = "gfx/leaders/Europe/Portrait_Europe_Generic_1.dds" }
+		}
+		country_leader = { ideology = liberalism expire = "2065.1.1.1" id = -1 }
+	}
+	UKR_mo_lun = {
+		name = UKR_mo_lun
+		portraits = {
+			civilian = { large = "gfx/leaders/Europe/Portrait_Europe_Generic_2.dds" }
+		}
+		country_leader = { ideology = conservatism expire = "2065.1.1.1" id = -1 }
+	}
+	UKR_mo_stasiuk = {
+		name = UKR_mo_stasiuk
+		portraits = { civilian = { large = "gfx/leaders/leader_unknown_female.dds" } }
+		country_leader = { ideology = socialism expire = "2065.1.1.1" id = -1 }
+	}
+	RUS_mo_heir = {
+		name = RUS_mo_heir
+		portraits = {
+			civilian = { large = "gfx/leaders/Europe/Portrait_Europe_Generic_3.dds" }
+		}
+		country_leader = { ideology = oligarchism expire = "2065.1.1.1" id = -1 }
+	}
+	RUS_mo_council = {
+		name = RUS_mo_council
+		portraits = { civilian = { large = "gfx/leaders/leader_unknown.dds" } }
+		country_leader = { ideology = moderatism expire = "2065.1.1.1" id = -1 }
+	}
+	RUS_mo_committee = {
+		name = RUS_mo_committee
+		portraits = { civilian = { large = "gfx/leaders/leader_unknown.dds" } }
+		country_leader = { ideology = despotism expire = "2065.1.1.1" id = -1 }
+	}
+}

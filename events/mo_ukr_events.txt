@@ -1,0 +1,3097 @@
+# Украина и Россия: «Правила». Собрано из текстов замысла, см. docs/UKR_RUS_DESIGN.md
+
+add_namespace = mo_ukr
+
+# quiet_term
+country_event = {
+	id = mo_ukr.1
+	title = mo_quiet_term.t
+	desc = mo_quiet_term.d
+	picture = GFX_report_event_finnish_soldiers_snow
+	is_triggered_only = yes
+	option = {
+		name = mo_quiet_term.a
+		ai_chance = { base = 25 }
+		add_to_variable = { global.mo_fear_ukr = -2 tooltip = mo_tt_fearu }
+		hidden_effect = {
+			set_country_flag = mo_quiet_extended
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_quiet_term.b
+		ai_chance = { base = 45 }
+		army_experience = 10
+		add_war_support = 0.01
+		hidden_effect = {
+			set_country_flag = mo_quiet_shells
+		}
+	}
+	option = {
+		name = mo_quiet_term.c
+		ai_chance = { base = 30 }
+		add_to_variable = { global.mo_line_trust = -2 tooltip = mo_tt_trust }
+		hidden_effect = {
+			set_country_flag = mo_quiet_extended
+			set_country_flag = mo_quiet_shells
+			mo_ur_clamp = yes
+		}
+	}
+}
+# day_more
+country_event = {
+	id = mo_ukr.2
+	title = mo_day_more.t
+	desc = mo_day_more.d
+	picture = GFX_report_event_finnish_soldiers_snow
+	is_triggered_only = yes
+	immediate = { hidden_effect = { mo_quiet_result = yes } }
+	option = {
+		name = mo_day_more.a
+		ai_chance = { base = 60 }
+		add_to_variable = { global.mo_line_trust = 3 tooltip = mo_tt_trust }
+		add_to_variable = { global.mo_fear_rus = -1 tooltip = mo_tt_fearr }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_day_more.b
+		ai_chance = { base = 40 }
+		add_to_variable = { global.mo_line_trust = -4 tooltip = mo_tt_trust }
+		add_war_support = 0.02
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+}
+# calendar
+country_event = {
+	id = mo_ukr.3
+	title = mo_calendar.t
+	desc = mo_calendar.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = mo_calendar.a
+		ai_chance = { base = 20 }
+		add_to_variable = { global.mo_ukr_people = 6 tooltip = mo_tt_people }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_calendar.b
+		ai_chance = { base = 20 }
+		add_to_variable = { global.mo_ukr_money = 6 tooltip = mo_tt_money }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_calendar.c
+		ai_chance = { base = 35 }
+		add_to_variable = { global.mo_ukr_light = 6 tooltip = mo_tt_light }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_calendar.e
+		ai_chance = { base = 25 }
+		add_to_variable = { global.mo_ukr_accord = 6 tooltip = mo_tt_accord }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+}
+# schedule
+country_event = {
+	id = mo_ukr.4
+	title = mo_schedule.t
+	desc = mo_schedule.d
+	picture = GFX_report_event_generic_factory
+	is_triggered_only = yes
+	option = {
+		name = mo_schedule.a
+		ai_chance = { base = 30 }
+		add_equipment_to_stockpile = { type = mo_arty_1990 amount = 20 producer = UKR }
+		add_to_variable = { global.mo_ukr_accord = -3 tooltip = mo_tt_accord }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_schedule.b
+		ai_chance = { base = 45 }
+		add_to_variable = { global.mo_ukr_accord = 4 tooltip = mo_tt_accord }
+		add_to_variable = { global.mo_ukr_light = -2 tooltip = mo_tt_light }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_schedule.c
+		ai_chance = { base = 25 }
+		add_to_variable = { survival_population = 3 tooltip = mo_tt_pop }
+		add_to_variable = { global.mo_ukr_light = -2 tooltip = mo_tt_light }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+}
+# unpaid
+country_event = {
+	id = mo_ukr.5
+	title = mo_unpaid.t
+	desc = mo_unpaid.d
+	picture = GFX_report_event_generic_stock_traders
+	is_triggered_only = yes
+	option = {
+		name = mo_unpaid.a
+		ai_chance = { base = 55 }
+		add_to_variable = { global.mo_ukr_accord = 5 tooltip = mo_tt_accord }
+		add_to_variable = { global.mo_ukr_money = 4 tooltip = mo_tt_money }
+		add_political_power = -20
+		add_to_variable = { global.mo_ukr_exception = -3 tooltip = mo_tt_uexc }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_unpaid.b
+		ai_chance = { base = 45 }
+		add_political_power = 15
+		add_to_variable = { global.mo_ukr_accord = -3 tooltip = mo_tt_accord }
+		add_to_variable = { global.mo_ukr_debt = 2 tooltip = mo_tt_debt }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+}
+# marathon
+country_event = {
+	id = mo_ukr.6
+	title = mo_marathon.t
+	desc = {
+		text = mo_txt_mo_ukr_m_1
+		trigger = { check_variable = { global.mo_ukr_m_idx = 1 } }
+	}
+	desc = {
+		text = mo_txt_mo_ukr_m_2
+		trigger = { check_variable = { global.mo_ukr_m_idx = 2 } }
+	}
+	desc = {
+		text = mo_txt_mo_ukr_m_3
+		trigger = { check_variable = { global.mo_ukr_m_idx = 3 } }
+	}
+	desc = {
+		text = mo_txt_mo_ukr_m_4
+		trigger = { check_variable = { global.mo_ukr_m_idx = 4 } }
+	}
+	desc = {
+		text = mo_txt_mo_ukr_m_5
+		trigger = { check_variable = { global.mo_ukr_m_idx = 5 } }
+	}
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = mo_marathon.a
+		ai_chance = {
+			base = 15
+			modifier = { factor = 3 check_variable = { global.mo_ukr_accord < 40 } }
+			modifier = { factor = 2 has_country_flag = mo_ukr_road_republic }
+		}
+		custom_effect_tooltip = mo_ut_001
+		hidden_effect = {
+			mo_ukr_measure_cancel_idx = yes
+		}
+	}
+	option = {
+		name = mo_marathon.b
+		ai_chance = { base = 70 }
+		custom_effect_tooltip = mo_ut_002
+		hidden_effect = {
+			mo_ukr_measure_extend_idx = yes
+		}
+	}
+	option = {
+		name = mo_marathon.c
+		trigger = { check_variable = { global.mo_ukr_exception < 90 } }
+		ai_chance = {
+			base = 15
+			modifier = { factor = 3 has_country_flag = mo_ukr_road_fortress }
+		}
+		custom_effect_tooltip = mo_ut_003
+		hidden_effect = {
+			mo_ukr_measure_perm_idx = yes
+		}
+	}
+}
+# teachers
+country_event = {
+	id = mo_ukr.7
+	title = mo_teachers.t
+	desc = mo_teachers.d
+	picture = GFX_report_event_generic_bombers
+	is_triggered_only = yes
+	option = {
+		name = mo_teachers.a
+		ai_chance = { base = 55 }
+		add_to_variable = { global.mo_ukr_money = 6 tooltip = mo_tt_money }
+		add_to_variable = { global.mo_fear_ukr = 2 tooltip = mo_tt_fearu }
+		army_experience = 15
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_teachers.b
+		ai_chance = { base = 45 }
+		add_to_variable = { global.mo_ukr_shield = 8 tooltip = mo_tt_shield }
+		add_to_variable = { global.mo_ukr_accord = 3 tooltip = mo_tt_accord }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+}
+# font
+country_event = {
+	id = mo_ukr.8
+	title = mo_font.t
+	desc = mo_font.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = mo_font.a
+		ai_chance = { base = 35 }
+		add_war_support = 0.02
+		add_to_variable = { global.mo_ukr_accord = -3 tooltip = mo_tt_accord }
+		add_to_variable = { global.mo_frame_otpor = 2 tooltip = mo_tt_otpor }
+		add_to_variable = { global.mo_ukr_vets = 1 tooltip = mo_tt_vets }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_font.b
+		ai_chance = { base = 35 }
+		add_to_variable = { global.mo_ukr_accord = 3 tooltip = mo_tt_accord }
+		add_to_variable = { global.mo_ukr_vets = -1 tooltip = mo_tt_vets }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_font.c
+		ai_chance = { base = 30 }
+		add_to_variable = { global.mo_ukr_accord = 4 tooltip = mo_tt_accord }
+		add_political_power = -15
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+}
+# transformer
+country_event = {
+	id = mo_ukr.9
+	title = mo_transformer.t
+	desc = mo_transformer.d
+	picture = GFX_report_event_generic_train
+	is_triggered_only = yes
+	option = {
+		name = mo_transformer.a
+		ai_chance = { base = 45 }
+		add_to_variable = { global.mo_ukr_light = 7 tooltip = mo_tt_light }
+		add_to_variable = { global.mo_ukr_accord = 2 tooltip = mo_tt_accord }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_transformer.b
+		ai_chance = { base = 30 }
+		add_to_variable = { global.mo_ukr_light = 3 tooltip = mo_tt_light }
+		add_to_variable = { global.mo_ukr_money = 3 tooltip = mo_tt_money }
+		add_to_variable = { survival_industry = 3 tooltip = mo_tt_ind }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_transformer.c
+		ai_chance = { base = 25 }
+		add_to_variable = { global.mo_ukr_light = 3 tooltip = mo_tt_light }
+		add_to_variable = { survival_population = 4 tooltip = mo_tt_pop }
+		add_to_variable = { global.mo_ukr_accord = 2 tooltip = mo_tt_accord }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+}
+# vans
+country_event = {
+	id = mo_ukr.10
+	title = mo_vans.t
+	desc = mo_vans.d
+	picture = GFX_report_event_generic_truck
+	is_triggered_only = yes
+	option = {
+		name = mo_vans.a
+		ai_chance = { base = 50 }
+		add_to_variable = { global.mo_ukr_people = 4 tooltip = mo_tt_people }
+		add_to_variable = { global.mo_ukr_accord = 4 tooltip = mo_tt_accord }
+		add_political_power = -20
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_vans.b
+		ai_chance = { base = 25 }
+		add_to_variable = { global.mo_ukr_money = 4 tooltip = mo_tt_money }
+		add_to_variable = { global.mo_ukr_accord = -4 tooltip = mo_tt_accord }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_vans.c
+		ai_chance = { base = 25 }
+		add_to_variable = { survival_stockpile = -1 tooltip = mo_tt_stock }
+		add_to_variable = { global.mo_ukr_accord = 3 tooltip = mo_tt_accord }
+		army_experience = 10
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+}
+# number
+country_event = {
+	id = mo_ukr.11
+	title = mo_number.t
+	desc = mo_number.d
+	picture = GFX_report_event_generic_funeral
+	is_triggered_only = yes
+	option = {
+		name = mo_number.a
+		ai_chance = { base = 45 }
+		add_to_variable = { global.mo_ukr_debt = -15 tooltip = mo_tt_debt }
+		add_war_support = -0.06
+		add_to_variable = { global.mo_ukr_accord = 5 tooltip = mo_tt_accord }
+		add_to_variable = { global.mo_ukr_people = 3 tooltip = mo_tt_people }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_number.b
+		ai_chance = { base = 55 }
+		add_war_support = 0.03
+		add_to_variable = { global.mo_ukr_debt = 8 tooltip = mo_tt_debt }
+		add_to_variable = { global.mo_ukr_exception = 2 tooltip = mo_tt_uexc }
+		hidden_effect = {
+			set_country_flag = mo_ukr_number_hidden
+			mo_ur_clamp = yes
+		}
+	}
+}
+# queue
+country_event = {
+	id = mo_ukr.12
+	title = mo_queue.t
+	desc = mo_queue.d
+	picture = GFX_report_event_generic_strike
+	is_triggered_only = yes
+	option = {
+		name = mo_queue.a
+		ai_chance = { base = 45 }
+		add_to_variable = { global.mo_ukr_people = -3 tooltip = mo_tt_people }
+		add_to_variable = { global.mo_ukr_accord = 5 tooltip = mo_tt_accord }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_queue.b
+		ai_chance = { base = 35 }
+		add_to_variable = { global.mo_ukr_people = 5 tooltip = mo_tt_people }
+		add_to_variable = { global.mo_ukr_accord = -5 tooltip = mo_tt_accord }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_queue.c
+		ai_chance = { base = 20 }
+		add_to_variable = { global.mo_ukr_accord = 1 tooltip = mo_tt_accord }
+		add_political_power = -5
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+}
+# tram
+country_event = {
+	id = mo_ukr.13
+	title = mo_tram.t
+	desc = mo_tram.d
+	picture = GFX_report_event_generic_ruins
+	is_triggered_only = yes
+	option = {
+		name = mo_tram.a
+		ai_chance = { base = 30 }
+		add_to_variable = { survival_industry = 6 tooltip = mo_tt_ind }
+		add_to_variable = { global.mo_ukr_money = -4 tooltip = mo_tt_money }
+		add_timed_idea = { idea = mo_ukr_vault_move days = 120 }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_tram.b
+		ai_chance = { base = 35 }
+		add_to_variable = { global.mo_ukr_people = 3 tooltip = mo_tt_people }
+		add_to_variable = { global.mo_ukr_accord = 4 tooltip = mo_tt_accord }
+		add_to_variable = { survival_population = 5 tooltip = mo_tt_pop }
+		add_to_variable = { global.mo_ukr_money = -3 tooltip = mo_tt_money }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_tram.c
+		ai_chance = { base = 35 }
+		add_to_variable = { global.mo_ukr_money = 3 tooltip = mo_tt_money }
+		add_to_variable = { global.mo_ukr_debt = 3 tooltip = mo_tt_debt }
+		add_to_variable = { global.mo_ukr_next_line = 3 tooltip = mo_tt_line }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+}
+# picture
+country_event = {
+	id = mo_ukr.14
+	title = mo_picture.t
+	desc = mo_picture.d
+	picture = GFX_report_event_journalists_speech
+	is_triggered_only = yes
+	option = {
+		name = mo_picture.a
+		ai_chance = { base = 50 }
+		custom_effect_tooltip = mo_ut_004
+		add_to_variable = { global.mo_fear_rus = 4 tooltip = mo_tt_fearr }
+		army_experience = 10
+		custom_effect_tooltip = mo_ut_005
+		hidden_effect = {
+			mo_fuel_hit = yes
+			set_temp_variable = { mo_delta = 1 }
+			mo_add_doomsday_clock = yes
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_picture.b
+		ai_chance = { base = 50 }
+		add_war_support = 0.05
+		add_to_variable = { global.mo_frame_otpor = 3 tooltip = mo_tt_otpor }
+		add_to_variable = { global.mo_fear_rus = 3 tooltip = mo_tt_fearr }
+		hidden_effect = {
+			set_country_flag = mo_ukr_showed_picture
+			mo_ur_clamp = yes
+		}
+	}
+}
+# all_at_once
+country_event = {
+	id = mo_ukr.15
+	title = mo_all_at_once.t
+	desc = mo_all_at_once.d
+	picture = GFX_report_event_generic_conference
+	is_triggered_only = yes
+	immediate = {
+		hidden_effect = {
+			custom_effect_tooltip = mo_ut_006
+			mo_crisis_start = yes
+		}
+	}
+	option = {
+		name = mo_all_at_once.a
+		ai_chance = { base = 30 }
+		add_to_variable = { global.mo_ukr_people = 12 tooltip = mo_tt_people }
+		add_to_variable = { global.mo_ukr_light = 12 tooltip = mo_tt_light }
+		add_to_variable = { global.mo_ukr_money = -10 tooltip = mo_tt_money }
+		add_to_variable = { global.mo_ukr_accord = -10 tooltip = mo_tt_accord }
+		add_to_variable = { survival_command = -5 tooltip = mo_tt_cmd }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_all_at_once.b
+		ai_chance = { base = 20 }
+		add_to_variable = { global.mo_ukr_money = 12 tooltip = mo_tt_money }
+		add_to_variable = { global.mo_ukr_accord = 12 tooltip = mo_tt_accord }
+		add_to_variable = { global.mo_ukr_people = -10 tooltip = mo_tt_people }
+		add_to_variable = { global.mo_ukr_light = -10 tooltip = mo_tt_light }
+		add_to_variable = { survival_command = -5 tooltip = mo_tt_cmd }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_all_at_once.c
+		ai_chance = { base = 30 }
+		add_to_variable = { global.mo_ukr_light = 12 tooltip = mo_tt_light }
+		add_to_variable = { global.mo_ukr_accord = 12 tooltip = mo_tt_accord }
+		add_to_variable = { global.mo_ukr_people = -10 tooltip = mo_tt_people }
+		add_to_variable = { global.mo_ukr_money = -10 tooltip = mo_tt_money }
+		add_to_variable = { survival_command = -5 tooltip = mo_tt_cmd }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_all_at_once.e
+		ai_chance = { base = 20 }
+		add_to_variable = { global.mo_ukr_people = 12 tooltip = mo_tt_people }
+		add_to_variable = { global.mo_ukr_money = 12 tooltip = mo_tt_money }
+		add_to_variable = { global.mo_ukr_light = -10 tooltip = mo_tt_light }
+		add_to_variable = { global.mo_ukr_accord = -10 tooltip = mo_tt_accord }
+		add_to_variable = { survival_command = -5 tooltip = mo_tt_cmd }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+}
+# gov_falls
+country_event = {
+	id = mo_ukr.16
+	title = mo_gov_falls.t
+	desc = mo_gov_falls.d
+	picture = GFX_report_event_generic_parliament
+	is_triggered_only = yes
+	option = {
+		name = mo_gov_falls.a
+		ai_chance = { base = 60 }
+		add_to_variable = { global.mo_ukr_accord = 8 tooltip = mo_tt_accord }
+		add_to_variable = { global.mo_ukr_light = 6 tooltip = mo_tt_light }
+		add_political_power = -60
+		add_stability = -0.05
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_gov_falls.b
+		ai_chance = { base = 40 }
+		add_to_variable = { global.mo_ukr_people = 6 tooltip = mo_tt_people }
+		add_to_variable = { global.mo_ukr_exception = 6 tooltip = mo_tt_uexc }
+		add_political_power = -30
+		add_power_balance_value = { id = mo_ukr_identity value = -0.05 }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+}
+# foreign_terms
+country_event = {
+	id = mo_ukr.17
+	title = mo_foreign_terms.t
+	desc = mo_foreign_terms.d
+	picture = GFX_report_event_generic_sign_treaty2
+	is_triggered_only = yes
+	option = {
+		name = mo_foreign_terms.a
+		ai_chance = { base = 40 }
+		add_to_variable = { global.mo_ukr_debt = 10 tooltip = mo_tt_debt }
+		add_to_variable = { global.mo_frame_ustal = 8 tooltip = mo_tt_ustal }
+		add_to_variable = { global.mo_ukr_accord = 4 tooltip = mo_tt_accord }
+		add_to_variable = { global.mo_ukr_money = 8 tooltip = mo_tt_money }
+		hidden_effect = {
+			set_country_flag = mo_ukr_foreign_terms
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_foreign_terms.b
+		ai_chance = { base = 60 }
+		add_to_variable = { global.mo_ukr_accord = -6 tooltip = mo_tt_accord }
+		add_to_variable = { global.mo_frame_otpor = 5 tooltip = mo_tt_otpor }
+		add_war_support = 0.04
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+}
+# silence_shop
+country_event = {
+	id = mo_ukr.18
+	title = mo_silence_shop.t
+	desc = mo_silence_shop.d
+	picture = GFX_report_event_generic_calm_farmers
+	is_triggered_only = yes
+	option = {
+		name = mo_silence_shop.a
+		ai_chance = { base = 50 }
+		add_to_variable = { global.mo_ukr_accord = 5 tooltip = mo_tt_accord }
+		add_to_variable = { global.mo_ukr_money = -4 tooltip = mo_tt_money }
+		add_to_variable = { survival_population = 3 tooltip = mo_tt_pop }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_silence_shop.b
+		ai_chance = { base = 35 }
+		add_to_variable = { global.mo_ukr_accord = 4 tooltip = mo_tt_accord }
+		add_to_variable = { global.mo_ukr_people = 3 tooltip = mo_tt_people }
+		add_to_variable = { global.mo_ukr_money = -4 tooltip = mo_tt_money }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_silence_shop.c
+		ai_chance = { base = 15 }
+		add_to_variable = { global.mo_ukr_debt = 4 tooltip = mo_tt_debt }
+		add_to_variable = { global.mo_ukr_money = 2 tooltip = mo_tt_money }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+}
+# wargame
+country_event = {
+	id = mo_ukr.19
+	title = mo_wargame.t
+	desc = mo_wargame.d
+	picture = GFX_report_event_generic_conference
+	is_triggered_only = yes
+	option = {
+		name = mo_wargame.a
+		ai_chance = { base = 45 }
+		add_to_variable = { global.mo_ukr_gdisc = 15 tooltip = mo_tt_gdisc }
+		add_to_variable = { global.mo_fear_rus = 2 tooltip = mo_tt_fearr }
+		add_to_variable = { global.mo_line_trust = -1 tooltip = mo_tt_trust }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_wargame.b
+		ai_chance = { base = 55 }
+		add_to_variable = { survival_command = 4 tooltip = mo_tt_cmd }
+		hidden_effect = {
+			set_country_flag = mo_ukr_knows_answers
+			mo_ur_clamp = yes
+		}
+	}
+}
+# rus_point
+country_event = {
+	id = mo_ukr.20
+	title = mo_rus_point.t
+	desc = mo_rus_point.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = mo_rus_point.a
+		ai_chance = { base = 60 }
+		add_political_power = 15
+		custom_effect_tooltip = mo_ut_007
+		hidden_effect = {
+			set_country_flag = mo_ukr_ready_mission
+		}
+	}
+	option = {
+		name = mo_rus_point.b
+		ai_chance = { base = 40 }
+		add_political_power = 15
+		add_to_variable = { global.mo_ukr_light = 3 tooltip = mo_tt_light }
+		hidden_effect = {
+			set_country_flag = mo_ukr_ready_station
+			mo_ur_clamp = yes
+		}
+	}
+}
+# hunters_seen
+country_event = {
+	id = mo_ukr.21
+	title = mo_hunters_seen.t
+	desc = mo_hunters_seen.d
+	picture = GFX_report_event_generic_destroyed_vehicles
+	is_triggered_only = yes
+	option = {
+		name = mo_hunters_seen.a
+		ai_chance = { base = 55 }
+		add_to_variable = { global.mo_ukr_next_line = 4 tooltip = mo_tt_line }
+		add_to_variable = { global.mo_ukr_people = -2 tooltip = mo_tt_people }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_hunters_seen.b
+		ai_chance = { base = 45 }
+		add_to_variable = { global.mo_ukr_next_line = 7 tooltip = mo_tt_line }
+		add_to_variable = { global.mo_ukr_shield = -10 tooltip = mo_tt_shield }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+}
+# novelty
+country_event = {
+	id = mo_ukr.22
+	title = mo_novelty.t
+	desc = {
+		text = mo_txt_mo_ukr_novelty_1
+		trigger = { check_variable = { global.mo_ukr_novelty_n = 1 } }
+	}
+	desc = {
+		text = mo_txt_mo_ukr_novelty_2
+		trigger = { check_variable = { global.mo_ukr_novelty_n = 2 } }
+	}
+	desc = {
+		text = mo_txt_mo_ukr_novelty_3
+		trigger = { check_variable = { global.mo_ukr_novelty_n = 3 } }
+	}
+	desc = {
+		text = mo_txt_mo_ukr_novelty_4
+		trigger = { check_variable = { global.mo_ukr_novelty_n = 4 } }
+	}
+	picture = GFX_report_event_generic_research_lab
+	is_triggered_only = yes
+	option = {
+		name = mo_novelty.a
+		ai_chance = { base = 60 }
+		add_timed_idea = { idea = mo_ukr_first_of_its_kind days = 120 }
+		army_experience = 10
+	}
+	option = {
+		name = mo_novelty.b
+		ai_chance = { base = 40 }
+		add_timed_idea = { idea = mo_ukr_first_of_its_kind days = 75 }
+		add_to_variable = { global.mo_ukr_people = 2 tooltip = mo_tt_people }
+		add_equipment_to_stockpile = { type = mo_drone_fpv_2024 amount = 200 producer = UKR }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+}
+# naming
+country_event = {
+	id = mo_ukr.23
+	title = mo_naming.t
+	desc = mo_naming.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = mo_naming.a
+		ai_chance = { base = 40 }
+		add_to_variable = { global.mo_frame_ravn = 3 tooltip = mo_tt_ravn }
+		add_to_variable = { global.mo_line_trust = 2 tooltip = mo_tt_trust }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_naming.b
+		ai_chance = { base = 35 }
+		add_to_variable = { global.mo_frame_otpor = 3 tooltip = mo_tt_otpor }
+		add_war_support = 0.02
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_naming.c
+		ai_chance = { base = 25 }
+		add_to_variable = { global.mo_frame_ustal = 4 tooltip = mo_tt_ustal }
+		add_to_variable = { global.mo_ukr_accord = 2 tooltip = mo_tt_accord }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_naming.e
+		trigger = { check_variable = { global.mo_line_trust > 39 } }
+		ai_chance = { base = 5 }
+		add_to_variable = { global.mo_frame_sdelka = 3 tooltip = mo_tt_sdelka }
+		add_to_variable = { global.mo_line_trust = 4 tooltip = mo_tt_trust }
+		add_war_support = -0.04
+		add_to_variable = { global.mo_fear_rus = -3 tooltip = mo_tt_fearr }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+}
+# table1
+country_event = {
+	id = mo_ukr.24
+	title = mo_table1.t
+	desc = mo_table1.d
+	picture = GFX_report_event_generic_conference
+	is_triggered_only = yes
+	option = {
+		name = mo_table1.a
+		ai_chance = { base = 65 }
+		country_event = { id = mo_ukr.25 }
+		hidden_effect = {
+			set_country_flag = mo_point_mission
+		}
+	}
+	option = {
+		name = mo_table1.b
+		ai_chance = { base = 10 }
+		country_event = { id = mo_ukr.25 }
+		hidden_effect = {
+			set_country_flag = mo_point_station
+		}
+	}
+	option = {
+		name = mo_table1.c
+		ai_chance = { base = 10 }
+		country_event = { id = mo_ukr.25 }
+		hidden_effect = {
+			set_country_flag = mo_point_exchange
+		}
+	}
+	option = {
+		name = mo_table1.e
+		ai_chance = { base = 5 }
+		country_event = { id = mo_ukr.25 }
+		hidden_effect = {
+			set_country_flag = mo_point_sea
+		}
+	}
+	option = {
+		name = mo_table1.f
+		ai_chance = { base = 5 }
+		country_event = { id = mo_ukr.25 }
+		hidden_effect = {
+			set_country_flag = mo_point_dniester
+		}
+	}
+	option = {
+		name = mo_table1.g
+		ai_chance = { base = 5 }
+		country_event = { id = mo_ukr.25 }
+		hidden_effect = {
+			set_country_flag = mo_point_range
+		}
+	}
+}
+# table2
+country_event = {
+	id = mo_ukr.25
+	title = mo_table2.t
+	desc = mo_table2.d
+	picture = GFX_report_event_generic_conference
+	is_triggered_only = yes
+	option = {
+		name = mo_table2.a
+		trigger = { NOT = { has_country_flag = mo_point_mission } }
+		ai_chance = { base = 10 }
+		custom_effect_tooltip = mo_ut_016
+		hidden_effect = {
+			set_country_flag = mo_point_mission
+			mo_table_done = yes
+		}
+	}
+	option = {
+		name = mo_table2.b
+		trigger = { NOT = { has_country_flag = mo_point_station } }
+		ai_chance = { base = 35 }
+		custom_effect_tooltip = mo_ut_016
+		hidden_effect = {
+			set_country_flag = mo_point_station
+			mo_table_done = yes
+		}
+	}
+	option = {
+		name = mo_table2.c
+		trigger = { NOT = { has_country_flag = mo_point_exchange } }
+		ai_chance = { base = 25 }
+		custom_effect_tooltip = mo_ut_016
+		hidden_effect = {
+			set_country_flag = mo_point_exchange
+			mo_table_done = yes
+		}
+	}
+	option = {
+		name = mo_table2.e
+		trigger = { NOT = { has_country_flag = mo_point_sea } }
+		ai_chance = { base = 15 }
+		custom_effect_tooltip = mo_ut_016
+		hidden_effect = {
+			set_country_flag = mo_point_sea
+			mo_table_done = yes
+		}
+	}
+	option = {
+		name = mo_table2.f
+		trigger = { NOT = { has_country_flag = mo_point_dniester } }
+		ai_chance = { base = 5 }
+		custom_effect_tooltip = mo_ut_016
+		hidden_effect = {
+			set_country_flag = mo_point_dniester
+			mo_table_done = yes
+		}
+	}
+	option = {
+		name = mo_table2.g
+		trigger = { NOT = { has_country_flag = mo_point_range } }
+		ai_chance = { base = 10 }
+		custom_effect_tooltip = mo_ut_016
+		hidden_effect = {
+			set_country_flag = mo_point_range
+			mo_table_done = yes
+		}
+	}
+}
+# two_drafts
+country_event = {
+	id = mo_ukr.26
+	title = mo_two_drafts.t
+	desc = mo_two_drafts.d
+	picture = GFX_report_event_generic_sign_treaty2
+	is_triggered_only = yes
+	option = {
+		name = mo_two_drafts.a
+		ai_chance = { base = 75 }
+		add_to_variable = { global.mo_line_trust = -2 tooltip = mo_tt_trust }
+		add_to_variable = { global.mo_fear_ukr = 1 tooltip = mo_tt_fearu }
+		hidden_effect = {
+			set_country_flag = mo_two_drafts_known
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_two_drafts.b
+		ai_chance = { base = 25 }
+		add_to_variable = { global.mo_line_trust = 3 tooltip = mo_tt_trust }
+		add_political_power = -30
+		add_war_support = -0.02
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+}
+# sign
+country_event = {
+	id = mo_ukr.27
+	title = mo_sign.t
+	desc = mo_sign.d
+	picture = GFX_report_event_generic_sign_treaty3
+	is_triggered_only = yes
+	option = {
+		name = mo_sign.a
+		ai_chance = { base = 90 }
+		custom_effect_tooltip = mo_ut_017
+		hidden_effect = {
+			mo_sign_yes = yes
+		}
+	}
+	option = {
+		name = mo_sign.b
+		ai_chance = {
+			base = 10
+			modifier = { factor = 2 tag = UKR check_variable = { global.mo_ukr_debt > 60 } }
+			modifier = { factor = 2 tag = RUS check_variable = { global.mo_rus_hand > 80 } }
+		}
+		custom_effect_tooltip = mo_ut_018
+		hidden_effect = {
+			mo_sign_no = yes
+		}
+	}
+}
+# what_for
+country_event = {
+	id = mo_ukr.28
+	title = mo_what_for.t
+	desc = mo_what_for.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = mo_what_for.a
+		ai_chance = { base = 40 }
+		add_political_power = 10
+		add_to_variable = { global.mo_ukr_debt = 3 tooltip = mo_tt_debt }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_what_for.b
+		ai_chance = { base = 60 }
+		add_to_variable = { global.mo_ukr_debt = -6 tooltip = mo_tt_debt }
+		add_to_variable = { global.mo_ukr_accord = 4 tooltip = mo_tt_accord }
+		add_political_power = -10
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+}
+# stone
+country_event = {
+	id = mo_ukr.29
+	title = mo_stone.t
+	desc = mo_stone.d
+	picture = GFX_report_event_generic_funeral
+	is_triggered_only = yes
+	option = {
+		name = mo_stone.a
+		ai_chance = { base = 55 }
+		add_to_variable = { global.mo_ukr_debt = -10 tooltip = mo_tt_debt }
+		add_to_variable = { global.mo_ukr_people = 4 tooltip = mo_tt_people }
+		add_to_variable = { global.mo_ukr_accord = 3 tooltip = mo_tt_accord }
+		add_to_variable = { global.mo_ukr_vets = -1 tooltip = mo_tt_vets }
+		add_power_balance_value = { id = mo_ukr_identity value = 0.05 }
+		hidden_effect = {
+			set_country_flag = mo_ukr_wide_dead
+			set_country_flag = mo_ukr_stone
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_stone.b
+		ai_chance = { base = 45 }
+		add_war_support = 0.05
+		add_to_variable = { global.mo_ukr_vets = 1 tooltip = mo_tt_vets }
+		add_to_variable = { global.mo_ukr_debt = -4 tooltip = mo_tt_debt }
+		add_power_balance_value = { id = mo_ukr_identity value = -0.05 }
+		add_to_variable = { global.mo_ukr_accord = -2 tooltip = mo_tt_accord }
+		hidden_effect = {
+			set_country_flag = mo_ukr_stone
+			mo_ur_clamp = yes
+		}
+	}
+}
+# road_home
+country_event = {
+	id = mo_ukr.30
+	title = mo_road_home.t
+	desc = mo_road_home.d
+	picture = GFX_report_event_generic_train
+	is_triggered_only = yes
+	option = {
+		name = mo_road_home.a
+		ai_chance = { base = 40 }
+		add_to_variable = { global.mo_ukr_people = 6 tooltip = mo_tt_people }
+		add_to_variable = { global.mo_ukr_accord = -2 tooltip = mo_tt_accord }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_road_home.b
+		ai_chance = { base = 40 }
+		add_to_variable = { global.mo_ukr_people = 3 tooltip = mo_tt_people }
+		add_to_variable = { global.mo_ukr_accord = 4 tooltip = mo_tt_accord }
+		add_to_variable = { global.mo_ukr_light = 2 tooltip = mo_tt_light }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_road_home.c
+		ai_chance = { base = 20 }
+		add_to_variable = { global.mo_ukr_people = -2 tooltip = mo_tt_people }
+		add_to_variable = { global.mo_ukr_money = 4 tooltip = mo_tt_money }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+}
+# passport
+country_event = {
+	id = mo_ukr.31
+	title = mo_passport.t
+	desc = mo_passport.d
+	picture = GFX_report_event_usa_election_generic
+	is_triggered_only = yes
+	option = {
+		name = mo_passport.a
+		ai_chance = { base = 45 }
+		add_to_variable = { global.mo_ukr_people = 8 tooltip = mo_tt_people }
+		add_to_variable = { global.mo_ukr_accord = -2 tooltip = mo_tt_accord }
+		add_power_balance_value = { id = mo_ukr_identity value = 0.05 }
+		hidden_effect = {
+			set_country_flag = mo_ukr_wide_abroad
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_passport.b
+		ai_chance = { base = 25 }
+		add_to_variable = { global.mo_ukr_people = -6 tooltip = mo_tt_people }
+		add_war_support = 0.04
+		add_to_variable = { global.mo_ukr_money = 4 tooltip = mo_tt_money }
+		add_power_balance_value = { id = mo_ukr_identity value = -0.05 }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_passport.c
+		ai_chance = { base = 30 }
+		add_to_variable = { global.mo_ukr_money = 8 tooltip = mo_tt_money }
+		add_to_variable = { global.mo_ukr_people = -1 tooltip = mo_tt_people }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+}
+# bench
+country_event = {
+	id = mo_ukr.32
+	title = mo_bench.t
+	desc = mo_bench.d
+	picture = GFX_report_event_generic_calm_farmers
+	is_triggered_only = yes
+	option = {
+		name = mo_bench.a
+		ai_chance = { base = 35 }
+		add_to_variable = { global.mo_ukr_debt = -8 tooltip = mo_tt_debt }
+		add_to_variable = { global.mo_ukr_accord = -5 tooltip = mo_tt_accord }
+		add_to_variable = { global.mo_ukr_people = -3 tooltip = mo_tt_people }
+		add_power_balance_value = { id = mo_ukr_identity value = -0.05 }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_bench.b
+		ai_chance = { base = 40 }
+		add_to_variable = { global.mo_ukr_accord = 5 tooltip = mo_tt_accord }
+		add_to_variable = { global.mo_ukr_people = 6 tooltip = mo_tt_people }
+		add_to_variable = { global.mo_ukr_debt = 4 tooltip = mo_tt_debt }
+		add_to_variable = { global.mo_ukr_vets = -1 tooltip = mo_tt_vets }
+		add_to_variable = { global.mo_fear_rus = -3 tooltip = mo_tt_fearr }
+		add_power_balance_value = { id = mo_ukr_identity value = 0.05 }
+		hidden_effect = {
+			set_country_flag = mo_ukr_wide_stayed
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_bench.c
+		ai_chance = { base = 25 }
+		add_to_variable = { global.mo_ukr_accord = 1 tooltip = mo_tt_accord }
+		add_to_variable = { global.mo_frame_ustal = 2 tooltip = mo_tt_ustal }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+}
+# address
+country_event = {
+	id = mo_ukr.33
+	title = mo_address.t
+	desc = mo_address.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = mo_address.a
+		ai_chance = { base = 40 }
+		add_to_variable = { global.mo_frame_ravn = 3 tooltip = mo_tt_ravn }
+		add_to_variable = { global.mo_line_trust = 2 tooltip = mo_tt_trust }
+		add_political_power = 10
+		hidden_effect = {
+			set_country_flag = mo_ukr_sent_correction
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_address.b
+		ai_chance = { base = 35 }
+		add_to_variable = { global.mo_fear_ukr = 3 tooltip = mo_tt_fearu }
+		add_to_variable = { global.mo_ukr_gdisc = 10 tooltip = mo_tt_gdisc }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_address.c
+		ai_chance = { base = 25 }
+		add_to_variable = { global.mo_frame_otpor = 6 tooltip = mo_tt_otpor }
+		custom_effect_tooltip = mo_ut_005
+		add_war_support = 0.05
+		add_to_variable = { global.us_influence = -3 tooltip = mo_tt_usinf }
+		add_to_variable = { global.mo_europe_order = -3 tooltip = mo_tt_eorder }
+		hidden_effect = {
+			set_temp_variable = { mo_delta = 1 }
+			mo_add_doomsday_clock = yes
+			mo_ur_clamp = yes
+		}
+	}
+}
+# guarantee_first
+country_event = {
+	id = mo_ukr.34
+	title = mo_guarantee_first.t
+	desc = mo_guarantee_first.d
+	picture = GFX_report_event_generic_handshake
+	is_triggered_only = yes
+	option = {
+		name = mo_guarantee_first.a
+		ai_chance = { base = 50 }
+		custom_effect_tooltip = mo_ut_019
+		add_political_power = -10
+		hidden_effect = {
+			mo_g_raise_pol = yes
+		}
+	}
+	option = {
+		name = mo_guarantee_first.b
+		ai_chance = { base = 25 }
+		custom_effect_tooltip = mo_ut_020
+		add_political_power = -20
+		hidden_effect = {
+			mo_g_raise_usa = yes
+		}
+	}
+	option = {
+		name = mo_guarantee_first.c
+		ai_chance = { base = 25 }
+		custom_effect_tooltip = mo_ut_021
+		add_political_power = -10
+		hidden_effect = {
+			mo_g_raise_rom = yes
+		}
+	}
+}
+# essay
+country_event = {
+	id = mo_ukr.35
+	title = mo_essay.t
+	desc = mo_essay.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = mo_essay.a
+		ai_chance = { base = 20 }
+		add_to_variable = { global.mo_ukr_accord = 3 tooltip = mo_tt_accord }
+		hidden_effect = {
+			set_country_flag = mo_ukr_essay_republic
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_essay.b
+		ai_chance = { base = 25 }
+		add_war_support = 0.03
+		hidden_effect = {
+			set_country_flag = mo_ukr_essay_fortress
+		}
+	}
+	option = {
+		name = mo_essay.c
+		ai_chance = { base = 15 }
+		add_to_variable = { global.mo_ukr_money = 3 tooltip = mo_tt_money }
+		hidden_effect = {
+			set_country_flag = mo_ukr_essay_builder
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_essay.e
+		ai_chance = { base = 35 }
+		add_to_variable = { global.mo_ukr_gdisc = 5 tooltip = mo_tt_gdisc }
+		hidden_effect = {
+			set_country_flag = mo_ukr_essay_frontier
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_essay.f
+		ai_chance = { base = 5 }
+		add_to_variable = { global.mo_fear_rus = -2 tooltip = mo_tt_fearr }
+		hidden_effect = {
+			set_country_flag = mo_ukr_essay_bridge
+			mo_ur_clamp = yes
+		}
+	}
+}
+# rearm_seen
+country_event = {
+	id = mo_ukr.36
+	title = mo_rearm_seen.t
+	desc = mo_rearm_seen.d
+	picture = GFX_report_event_generic_factory
+	is_triggered_only = yes
+	option = {
+		name = mo_rearm_seen.a
+		ai_chance = { base = 60 }
+		add_to_variable = { global.mo_ukr_next_line = 6 tooltip = mo_tt_line }
+		add_to_variable = { global.mo_ukr_money = -4 tooltip = mo_tt_money }
+		add_to_variable = { global.mo_fear_rus = 3 tooltip = mo_tt_fearr }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_rearm_seen.b
+		ai_chance = { base = 40 }
+		add_to_variable = { global.mo_ukr_gdisc = 10 tooltip = mo_tt_gdisc }
+		add_to_variable = { global.mo_europe_order = -3 tooltip = mo_tt_eorder }
+		add_offsite_building = { type = arms_factory level = 1 }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+}
+# about_us
+country_event = {
+	id = mo_ukr.37
+	title = mo_about_us.t
+	desc = mo_about_us.d
+	picture = GFX_report_event_generic_naval_treaty
+	is_triggered_only = yes
+	option = {
+		name = mo_about_us.a
+		ai_chance = { base = 65 }
+		add_to_variable = { global.mo_ukr_gdisc = 20 tooltip = mo_tt_gdisc }
+		add_to_variable = { global.mo_europe_order = -2 tooltip = mo_tt_eorder }
+		add_to_variable = { global.mo_fear_ukr = 2 tooltip = mo_tt_fearu }
+		add_to_variable = { global.mo_frame_otpor = 4 tooltip = mo_tt_otpor }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_about_us.b
+		ai_chance = { base = 35 }
+		add_to_variable = { global.mo_frame_ravn = 4 tooltip = mo_tt_ravn }
+		add_political_power = 20
+		add_to_variable = { global.mo_fear_rus = 2 tooltip = mo_tt_fearr }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+}
+# meet
+country_event = {
+	id = mo_ukr.38
+	title = {
+		text = mo_meet_republic_siege_t
+		trigger = {
+			UKR = { has_country_flag = mo_ukr_road_republic }
+			RUS = { has_country_flag = mo_rus_road_siege }
+		}
+	}
+	desc = {
+		text = mo_meet_republic_siege_d
+		trigger = {
+			UKR = { has_country_flag = mo_ukr_road_republic }
+			RUS = { has_country_flag = mo_rus_road_siege }
+		}
+	}
+	title = {
+		text = mo_meet_republic_country_t
+		trigger = {
+			UKR = { has_country_flag = mo_ukr_road_republic }
+			RUS = { has_country_flag = mo_rus_road_country }
+		}
+	}
+	desc = {
+		text = mo_meet_republic_country_d
+		trigger = {
+			UKR = { has_country_flag = mo_ukr_road_republic }
+			RUS = { has_country_flag = mo_rus_road_country }
+		}
+	}
+	title = {
+		text = mo_meet_republic_republic_t
+		trigger = {
+			UKR = { has_country_flag = mo_ukr_road_republic }
+			RUS = { has_country_flag = mo_rus_road_republic }
+		}
+	}
+	desc = {
+		text = mo_meet_republic_republic_d
+		trigger = {
+			UKR = { has_country_flag = mo_ukr_road_republic }
+			RUS = { has_country_flag = mo_rus_road_republic }
+		}
+	}
+	title = {
+		text = mo_meet_republic_restrainer_t
+		trigger = {
+			UKR = { has_country_flag = mo_ukr_road_republic }
+			RUS = { has_country_flag = mo_rus_road_restrainer }
+		}
+	}
+	desc = {
+		text = mo_meet_republic_restrainer_d
+		trigger = {
+			UKR = { has_country_flag = mo_ukr_road_republic }
+			RUS = { has_country_flag = mo_rus_road_restrainer }
+		}
+	}
+	title = {
+		text = mo_meet_republic_gathering_t
+		trigger = {
+			UKR = { has_country_flag = mo_ukr_road_republic }
+			RUS = { has_country_flag = mo_rus_road_gathering }
+		}
+	}
+	desc = {
+		text = mo_meet_republic_gathering_d
+		trigger = {
+			UKR = { has_country_flag = mo_ukr_road_republic }
+			RUS = { has_country_flag = mo_rus_road_gathering }
+		}
+	}
+	title = {
+		text = mo_meet_fortress_siege_t
+		trigger = {
+			UKR = { has_country_flag = mo_ukr_road_fortress }
+			RUS = { has_country_flag = mo_rus_road_siege }
+		}
+	}
+	desc = {
+		text = mo_meet_fortress_siege_d
+		trigger = {
+			UKR = { has_country_flag = mo_ukr_road_fortress }
+			RUS = { has_country_flag = mo_rus_road_siege }
+		}
+	}
+	title = {
+		text = mo_meet_fortress_country_t
+		trigger = {
+			UKR = { has_country_flag = mo_ukr_road_fortress }
+			RUS = { has_country_flag = mo_rus_road_country }
+		}
+	}
+	desc = {
+		text = mo_meet_fortress_country_d
+		trigger = {
+			UKR = { has_country_flag = mo_ukr_road_fortress }
+			RUS = { has_country_flag = mo_rus_road_country }
+		}
+	}
+	title = {
+		text = mo_meet_fortress_republic_t
+		trigger = {
+			UKR = { has_country_flag = mo_ukr_road_fortress }
+			RUS = { has_country_flag = mo_rus_road_republic }
+		}
+	}
+	desc = {
+		text = mo_meet_fortress_republic_d
+		trigger = {
+			UKR = { has_country_flag = mo_ukr_road_fortress }
+			RUS = { has_country_flag = mo_rus_road_republic }
+		}
+	}
+	title = {
+		text = mo_meet_fortress_restrainer_t
+		trigger = {
+			UKR = { has_country_flag = mo_ukr_road_fortress }
+			RUS = { has_country_flag = mo_rus_road_restrainer }
+		}
+	}
+	desc = {
+		text = mo_meet_fortress_restrainer_d
+		trigger = {
+			UKR = { has_country_flag = mo_ukr_road_fortress }
+			RUS = { has_country_flag = mo_rus_road_restrainer }
+		}
+	}
+	title = {
+		text = mo_meet_fortress_gathering_t
+		trigger = {
+			UKR = { has_country_flag = mo_ukr_road_fortress }
+			RUS = { has_country_flag = mo_rus_road_gathering }
+		}
+	}
+	desc = {
+		text = mo_meet_fortress_gathering_d
+		trigger = {
+			UKR = { has_country_flag = mo_ukr_road_fortress }
+			RUS = { has_country_flag = mo_rus_road_gathering }
+		}
+	}
+	title = {
+		text = mo_meet_builder_siege_t
+		trigger = {
+			UKR = { has_country_flag = mo_ukr_road_builder }
+			RUS = { has_country_flag = mo_rus_road_siege }
+		}
+	}
+	desc = {
+		text = mo_meet_builder_siege_d
+		trigger = {
+			UKR = { has_country_flag = mo_ukr_road_builder }
+			RUS = { has_country_flag = mo_rus_road_siege }
+		}
+	}
+	title = {
+		text = mo_meet_builder_country_t
+		trigger = {
+			UKR = { has_country_flag = mo_ukr_road_builder }
+			RUS = { has_country_flag = mo_rus_road_country }
+		}
+	}
+	desc = {
+		text = mo_meet_builder_country_d
+		trigger = {
+			UKR = { has_country_flag = mo_ukr_road_builder }
+			RUS = { has_country_flag = mo_rus_road_country }
+		}
+	}
+	title = {
+		text = mo_meet_builder_republic_t
+		trigger = {
+			UKR = { has_country_flag = mo_ukr_road_builder }
+			RUS = { has_country_flag = mo_rus_road_republic }
+		}
+	}
+	desc = {
+		text = mo_meet_builder_republic_d
+		trigger = {
+			UKR = { has_country_flag = mo_ukr_road_builder }
+			RUS = { has_country_flag = mo_rus_road_republic }
+		}
+	}
+	title = {
+		text = mo_meet_builder_restrainer_t
+		trigger = {
+			UKR = { has_country_flag = mo_ukr_road_builder }
+			RUS = { has_country_flag = mo_rus_road_restrainer }
+		}
+	}
+	desc = {
+		text = mo_meet_builder_restrainer_d
+		trigger = {
+			UKR = { has_country_flag = mo_ukr_road_builder }
+			RUS = { has_country_flag = mo_rus_road_restrainer }
+		}
+	}
+	title = {
+		text = mo_meet_builder_gathering_t
+		trigger = {
+			UKR = { has_country_flag = mo_ukr_road_builder }
+			RUS = { has_country_flag = mo_rus_road_gathering }
+		}
+	}
+	desc = {
+		text = mo_meet_builder_gathering_d
+		trigger = {
+			UKR = { has_country_flag = mo_ukr_road_builder }
+			RUS = { has_country_flag = mo_rus_road_gathering }
+		}
+	}
+	title = {
+		text = mo_meet_frontier_siege_t
+		trigger = {
+			UKR = { has_country_flag = mo_ukr_road_frontier }
+			RUS = { has_country_flag = mo_rus_road_siege }
+		}
+	}
+	desc = {
+		text = mo_meet_frontier_siege_d
+		trigger = {
+			UKR = { has_country_flag = mo_ukr_road_frontier }
+			RUS = { has_country_flag = mo_rus_road_siege }
+		}
+	}
+	title = {
+		text = mo_meet_frontier_country_t
+		trigger = {
+			UKR = { has_country_flag = mo_ukr_road_frontier }
+			RUS = { has_country_flag = mo_rus_road_country }
+		}
+	}
+	desc = {
+		text = mo_meet_frontier_country_d
+		trigger = {
+			UKR = { has_country_flag = mo_ukr_road_frontier }
+			RUS = { has_country_flag = mo_rus_road_country }
+		}
+	}
+	title = {
+		text = mo_meet_frontier_republic_t
+		trigger = {
+			UKR = { has_country_flag = mo_ukr_road_frontier }
+			RUS = { has_country_flag = mo_rus_road_republic }
+		}
+	}
+	desc = {
+		text = mo_meet_frontier_republic_d
+		trigger = {
+			UKR = { has_country_flag = mo_ukr_road_frontier }
+			RUS = { has_country_flag = mo_rus_road_republic }
+		}
+	}
+	title = {
+		text = mo_meet_frontier_restrainer_t
+		trigger = {
+			UKR = { has_country_flag = mo_ukr_road_frontier }
+			RUS = { has_country_flag = mo_rus_road_restrainer }
+		}
+	}
+	desc = {
+		text = mo_meet_frontier_restrainer_d
+		trigger = {
+			UKR = { has_country_flag = mo_ukr_road_frontier }
+			RUS = { has_country_flag = mo_rus_road_restrainer }
+		}
+	}
+	title = {
+		text = mo_meet_frontier_gathering_t
+		trigger = {
+			UKR = { has_country_flag = mo_ukr_road_frontier }
+			RUS = { has_country_flag = mo_rus_road_gathering }
+		}
+	}
+	desc = {
+		text = mo_meet_frontier_gathering_d
+		trigger = {
+			UKR = { has_country_flag = mo_ukr_road_frontier }
+			RUS = { has_country_flag = mo_rus_road_gathering }
+		}
+	}
+	title = {
+		text = mo_meet_bridge_siege_t
+		trigger = {
+			UKR = { has_country_flag = mo_ukr_road_bridge }
+			RUS = { has_country_flag = mo_rus_road_siege }
+		}
+	}
+	desc = {
+		text = mo_meet_bridge_siege_d
+		trigger = {
+			UKR = { has_country_flag = mo_ukr_road_bridge }
+			RUS = { has_country_flag = mo_rus_road_siege }
+		}
+	}
+	title = {
+		text = mo_meet_bridge_country_t
+		trigger = {
+			UKR = { has_country_flag = mo_ukr_road_bridge }
+			RUS = { has_country_flag = mo_rus_road_country }
+		}
+	}
+	desc = {
+		text = mo_meet_bridge_country_d
+		trigger = {
+			UKR = { has_country_flag = mo_ukr_road_bridge }
+			RUS = { has_country_flag = mo_rus_road_country }
+		}
+	}
+	title = {
+		text = mo_meet_bridge_republic_t
+		trigger = {
+			UKR = { has_country_flag = mo_ukr_road_bridge }
+			RUS = { has_country_flag = mo_rus_road_republic }
+		}
+	}
+	desc = {
+		text = mo_meet_bridge_republic_d
+		trigger = {
+			UKR = { has_country_flag = mo_ukr_road_bridge }
+			RUS = { has_country_flag = mo_rus_road_republic }
+		}
+	}
+	title = {
+		text = mo_meet_bridge_restrainer_t
+		trigger = {
+			UKR = { has_country_flag = mo_ukr_road_bridge }
+			RUS = { has_country_flag = mo_rus_road_restrainer }
+		}
+	}
+	desc = {
+		text = mo_meet_bridge_restrainer_d
+		trigger = {
+			UKR = { has_country_flag = mo_ukr_road_bridge }
+			RUS = { has_country_flag = mo_rus_road_restrainer }
+		}
+	}
+	title = {
+		text = mo_meet_bridge_gathering_t
+		trigger = {
+			UKR = { has_country_flag = mo_ukr_road_bridge }
+			RUS = { has_country_flag = mo_rus_road_gathering }
+		}
+	}
+	desc = {
+		text = mo_meet_bridge_gathering_d
+		trigger = {
+			UKR = { has_country_flag = mo_ukr_road_bridge }
+			RUS = { has_country_flag = mo_rus_road_gathering }
+		}
+	}
+	picture = GFX_report_event_generic_conference
+	is_triggered_only = yes
+	option = {
+		name = mo_meet.a
+		ai_chance = { base = 1 }
+		custom_effect_tooltip = mo_ut_025
+		hidden_effect = {
+			mo_meet_effects = yes
+		}
+	}
+}
+# ballot
+country_event = {
+	id = mo_ukr.39
+	title = mo_ballot.t
+	desc = mo_ballot.d
+	picture = GFX_report_event_usa_election_generic
+	is_triggered_only = yes
+	option = {
+		name = mo_ballot.a
+		ai_chance = { base = 75 }
+		add_to_variable = { global.mo_ukr_accord = 5 tooltip = mo_tt_accord }
+		add_to_variable = { global.mo_ukr_exception = -5 tooltip = mo_tt_uexc }
+		add_to_variable = { global.mo_ukr_gdisc = 10 tooltip = mo_tt_gdisc }
+		custom_effect_tooltip = mo_ut_026
+		hidden_effect = {
+			mo_vote_honest = yes
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_ballot.b
+		trigger = { has_global_flag = mo_ukr_road_chosen }
+		ai_chance = {
+			base = 25
+			modifier = { factor = 2 check_variable = { global.mo_ukr_exception > 50 } }
+		}
+		add_to_variable = { global.mo_ukr_exception = 10 tooltip = mo_tt_uexc }
+		add_to_variable = { global.mo_ukr_accord = -8 tooltip = mo_tt_accord }
+		add_to_variable = { global.mo_ukr_gdisc = -15 tooltip = mo_tt_gdisc }
+		custom_effect_tooltip = mo_ut_027
+		hidden_effect = {
+			mo_vote_help = yes
+			mo_ur_clamp = yes
+		}
+	}
+}
+# ballot_result
+country_event = {
+	id = mo_ukr.40
+	title = mo_ballot_result.t
+	desc = {
+		text = mo_txt_mo_ukr_winner_1
+		trigger = { check_variable = { global.mo_ukr_president = 1 } }
+	}
+	desc = {
+		text = mo_txt_mo_ukr_winner_2
+		trigger = { check_variable = { global.mo_ukr_president = 2 } }
+	}
+	desc = {
+		text = mo_txt_mo_ukr_winner_3
+		trigger = { check_variable = { global.mo_ukr_president = 3 } }
+	}
+	desc = {
+		text = mo_txt_mo_ukr_winner_4
+		trigger = { check_variable = { global.mo_ukr_president = 4 } }
+	}
+	desc = {
+		text = mo_txt_mo_ukr_winner_5
+		trigger = { check_variable = { global.mo_ukr_president = 5 } }
+	}
+	picture = GFX_report_event_generic_rally
+	is_triggered_only = yes
+	option = {
+		name = mo_ballot_result.a
+		ai_chance = { base = 100 }
+		custom_effect_tooltip = mo_ut_028
+		country_event = { id = mo_ukr.77 days = 25 }
+		hidden_effect = {
+			mo_take_oath = yes
+		}
+	}
+}
+# change_road
+country_event = {
+	id = mo_ukr.41
+	title = mo_change_road.t
+	desc = mo_change_road.d
+	picture = GFX_report_event_generic_parliament
+	is_triggered_only = yes
+	option = {
+		name = mo_change_road.a
+		trigger = { has_political_power > 99 }
+		ai_chance = { base = 35 }
+		add_political_power = -100
+		custom_effect_tooltip = mo_ut_029
+		hidden_effect = {
+			mo_change_road = yes
+		}
+	}
+	option = {
+		name = mo_change_road.b
+		ai_chance = { base = 65 }
+		add_ideas = mo_ukr_foreign_president
+		add_to_variable = { global.mo_ukr_accord = 3 tooltip = mo_tt_accord }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+}
+# one_key
+country_event = {
+	id = mo_ukr.42
+	title = mo_one_key.t
+	desc = mo_one_key.d
+	picture = GFX_report_event_generic_calm_farmers
+	is_triggered_only = yes
+	option = {
+		name = mo_one_key.a
+		ai_chance = { base = 30 }
+		add_to_variable = { global.mo_ukr_accord = -5 tooltip = mo_tt_accord }
+		add_war_support = 0.02
+		add_to_variable = { global.mo_fear_rus = 1 tooltip = mo_tt_fearr }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_one_key.b
+		ai_chance = { base = 15 }
+		add_to_variable = { global.mo_ukr_accord = -2 tooltip = mo_tt_accord }
+		add_political_power = -10
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_one_key.c
+		ai_chance = { base = 55 }
+		add_to_variable = { global.mo_ukr_accord = 5 tooltip = mo_tt_accord }
+		add_to_variable = { global.mo_fear_rus = -3 tooltip = mo_tt_fearr }
+		add_to_variable = { global.mo_line_trust = 2 tooltip = mo_tt_trust }
+		hidden_effect = {
+			set_country_flag = mo_ukr_wide_faith
+			mo_ur_clamp = yes
+		}
+	}
+}
+# physicists
+country_event = {
+	id = mo_ukr.43
+	title = mo_physicists.t
+	desc = mo_physicists.d
+	picture = GFX_report_event_generic_research_lab
+	is_triggered_only = yes
+	option = {
+		name = mo_physicists.a
+		ai_chance = { base = 60 }
+		add_to_variable = { global.mo_line_trust = 2 tooltip = mo_tt_trust }
+		custom_effect_tooltip = mo_ut_023
+		hidden_effect = {
+			set_temp_variable = { mo_delta = -1 }
+			mo_add_doomsday_clock = yes
+			set_country_flag = mo_ukr_physicists_silent
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_physicists.b
+		ai_chance = { base = 30 }
+		add_to_variable = { global.mo_ukr_gdisc = 30 tooltip = mo_tt_gdisc }
+		custom_effect_tooltip = mo_ut_024
+		add_to_variable = { global.mo_fear_rus = 8 tooltip = mo_tt_fearr }
+		add_to_variable = { global.mo_europe_order = -3 tooltip = mo_tt_eorder }
+		hidden_effect = {
+			set_temp_variable = { mo_delta = 2 }
+			mo_add_doomsday_clock = yes
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_physicists.c
+		ai_chance = { base = 10 }
+		custom_effect_tooltip = mo_ut_022
+		add_to_variable = { global.mo_fear_rus = 12 tooltip = mo_tt_fearr }
+		add_to_variable = { global.mo_fear_ukr = -6 tooltip = mo_tt_fearu }
+		add_to_variable = { survival_industry = 3 tooltip = mo_tt_ind }
+		hidden_effect = {
+			set_temp_variable = { mo_delta = 3 }
+			mo_add_doomsday_clock = yes
+			set_country_flag = mo_ukr_physicists_work
+			mo_ur_clamp = yes
+		}
+	}
+}
+# battalion
+country_event = {
+	id = mo_ukr.44
+	title = mo_battalion.t
+	desc = mo_battalion.d
+	picture = GFX_report_event_generic_army
+	is_triggered_only = yes
+	option = {
+		name = mo_battalion.a
+		ai_chance = { base = 50 }
+		add_to_variable = { global.mo_ukr_debt = -5 tooltip = mo_tt_debt }
+		add_to_variable = { global.mo_ukr_vets = 1 tooltip = mo_tt_vets }
+		add_to_variable = { global.mo_ukr_money = -2 tooltip = mo_tt_money }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_battalion.b
+		ai_chance = { base = 25 }
+		add_to_variable = { global.mo_ukr_debt = 6 tooltip = mo_tt_debt }
+		add_to_variable = { global.mo_ukr_vets = -2 tooltip = mo_tt_vets }
+		add_to_variable = { global.mo_ukr_people = 3 tooltip = mo_tt_people }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_battalion.c
+		ai_chance = { base = 25 }
+		add_to_variable = { global.mo_ukr_vets = 1 tooltip = mo_tt_vets }
+		add_to_variable = { global.mo_ukr_exception = 4 tooltip = mo_tt_uexc }
+		add_political_power = 25
+		add_power_balance_value = { id = mo_ukr_identity value = -0.05 }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+}
+# common_tongue
+country_event = {
+	id = mo_ukr.45
+	title = mo_common_tongue.t
+	desc = mo_common_tongue.d
+	picture = GFX_report_event_chinese_japanese_handshake
+	is_triggered_only = yes
+	option = {
+		name = mo_common_tongue.a
+		ai_chance = { base = 45 }
+		add_to_variable = { global.mo_ukr_money = 5 tooltip = mo_tt_money }
+		add_to_variable = { global.mo_ukr_people = -1 tooltip = mo_tt_people }
+		add_to_variable = { global.us_influence = 1 tooltip = mo_tt_usinf }
+		add_timed_idea = { idea = mo_ukr_first_of_its_kind days = 90 }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_common_tongue.b
+		ai_chance = { base = 40 }
+		add_to_variable = { global.mo_ukr_money = 3 tooltip = mo_tt_money }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_common_tongue.c
+		ai_chance = { base = 15 }
+		add_to_variable = { global.mo_line_trust = 1 tooltip = mo_tt_trust }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+}
+# textbook
+country_event = {
+	id = mo_ukr.46
+	title = mo_textbook.t
+	desc = mo_textbook.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = mo_textbook.a
+		ai_chance = { base = 35 }
+		add_war_support = 0.04
+		add_to_variable = { global.mo_ukr_exception = 2 tooltip = mo_tt_uexc }
+		add_to_variable = { global.mo_ukr_accord = -1 tooltip = mo_tt_accord }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_textbook.b
+		ai_chance = { base = 65 }
+		add_to_variable = { global.mo_ukr_accord = 4 tooltip = mo_tt_accord }
+		add_to_variable = { global.mo_ukr_debt = -3 tooltip = mo_tt_debt }
+		hidden_effect = {
+			set_country_flag = mo_ukr_blank_page
+			mo_ur_clamp = yes
+		}
+	}
+}
+# barracks
+country_event = {
+	id = mo_ukr.47
+	title = mo_barracks.t
+	desc = mo_barracks.d
+	picture = GFX_report_event_generic_construction_site
+	is_triggered_only = yes
+	option = {
+		name = mo_barracks.a
+		ai_chance = { base = 70 }
+		custom_effect_tooltip = mo_ut_030
+		add_to_variable = { global.mo_fear_rus = 3 tooltip = mo_tt_fearr }
+		hidden_effect = {
+			mo_g_raise_eu = yes
+			set_country_flag = mo_ukr_one_barracks
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_barracks.b
+		ai_chance = { base = 30 }
+		add_political_power = -60
+		add_to_variable = { global.mo_fear_rus = 1 tooltip = mo_tt_fearr }
+		hidden_effect = {
+			set_country_flag = mo_ukr_dispersed
+			set_global_flag = mo_ukr_dispersed
+			mo_ur_clamp = yes
+		}
+	}
+}
+# founder
+country_event = {
+	id = mo_ukr.48
+	title = mo_founder.t
+	desc = mo_founder.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = mo_founder.a
+		ai_chance = { base = 45 }
+		add_to_variable = { global.mo_ukr_accord = 6 tooltip = mo_tt_accord }
+		add_to_variable = { global.mo_ukr_exception = -6 tooltip = mo_tt_uexc }
+		add_political_power = -25
+		hidden_effect = {
+			set_country_flag = mo_ukr_founder_date
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_founder.b
+		ai_chance = { base = 55 }
+		add_political_power = 40
+		add_to_variable = { global.mo_ukr_exception = 6 tooltip = mo_tt_uexc }
+		add_to_variable = { survival_industry = 3 tooltip = mo_tt_ind }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+}
+# masters
+country_event = {
+	id = mo_ukr.49
+	title = mo_masters.t
+	desc = mo_masters.d
+	picture = GFX_report_event_generic_strike
+	is_triggered_only = yes
+	option = {
+		name = mo_masters.a
+		ai_chance = { base = 55 }
+		add_to_variable = { global.mo_ukr_accord = 2 tooltip = mo_tt_accord }
+		add_political_power = -10
+		hidden_effect = {
+			set_country_flag = mo_ukr_masters_out
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_masters.b
+		ai_chance = { base = 45 }
+		add_to_variable = { global.mo_ukr_money = 7 tooltip = mo_tt_money }
+		add_to_variable = { global.mo_ukr_exception = -3 tooltip = mo_tt_uexc }
+		add_to_variable = { global.mo_ukr_accord = -3 tooltip = mo_tt_accord }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+}
+# edge
+country_event = {
+	id = mo_ukr.50
+	title = mo_edge.t
+	desc = mo_edge.d
+	picture = GFX_report_event_generic_train
+	is_triggered_only = yes
+	option = {
+		name = mo_edge.a
+		ai_chance = { base = 45 }
+		add_to_variable = { global.mo_ukr_money = -8 tooltip = mo_tt_money }
+		add_to_variable = { global.mo_ukr_people = 6 tooltip = mo_tt_people }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_edge.b
+		ai_chance = { base = 55 }
+		add_to_variable = { global.mo_ukr_people = -3 tooltip = mo_tt_people }
+		add_to_variable = { global.mo_ukr_accord = 5 tooltip = mo_tt_accord }
+		hidden_effect = {
+			set_country_flag = mo_ukr_wide_abroad
+			mo_ur_clamp = yes
+		}
+	}
+}
+# flags_u
+country_event = {
+	id = mo_ukr.51
+	title = mo_flags_u.t
+	desc = mo_flags_u.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = mo_flags_u.a
+		ai_chance = { base = 60 }
+		add_to_variable = { global.mo_frame_otpor = 5 tooltip = mo_tt_otpor }
+		add_to_variable = { global.mo_ukr_gdisc = 10 tooltip = mo_tt_gdisc }
+		add_to_variable = { global.mo_europe_order = -3 tooltip = mo_tt_eorder }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_flags_u.b
+		ai_chance = { base = 40 }
+		add_to_variable = { global.mo_frame_sdelka = 5 tooltip = mo_tt_sdelka }
+		add_to_variable = { global.mo_ukr_money = 6 tooltip = mo_tt_money }
+		add_to_variable = { global.mo_ukr_vets = -1 tooltip = mo_tt_vets }
+		add_to_variable = { global.mo_europe_order = 2 tooltip = mo_tt_eorder }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+}
+# new_year
+country_event = {
+	id = mo_ukr.52
+	title = mo_new_year.t
+	desc = mo_new_year.d
+	picture = GFX_report_event_journalists_speech
+	is_triggered_only = yes
+	option = {
+		name = mo_new_year.a
+		ai_chance = { base = 65 }
+		add_war_support = 0.02
+		add_to_variable = { global.mo_ukr_accord = 2 tooltip = mo_tt_accord }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_new_year.b
+		ai_chance = { base = 35 }
+		add_war_support = -0.02
+		add_to_variable = { global.mo_fear_rus = -4 tooltip = mo_tt_fearr }
+		add_to_variable = { global.mo_line_trust = 3 tooltip = mo_tt_trust }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+}
+# folder
+country_event = {
+	id = mo_ukr.53
+	title = mo_folder.t
+	desc = {
+		text = mo_txt_folder_1
+	}
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	immediate = { hidden_effect = { mo_roll_guarantees = yes } }
+	option = {
+		name = mo_folder.a
+		ai_chance = {
+			base = 60
+			modifier = { factor = 3 has_country_flag = mo_ukr_pres_veres }
+		}
+		add_war_support = 0.06
+		add_to_variable = { global.mo_frame_otpor = 4 tooltip = mo_tt_otpor }
+		custom_effect_tooltip = mo_ut_035
+		hidden_effect = {
+			mo_ladder_europe = yes
+			set_country_flag = mo_ukr_folder_opened
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_folder.b
+		trigger = { check_variable = { global.mo_fear_ukr < 80 } }
+		ai_chance = {
+			base = 25
+			modifier = { factor = 3 has_country_flag = mo_ukr_road_bridge }
+			modifier = { factor = 2 has_country_flag = mo_ukr_pres_stasiuk }
+		}
+		add_to_variable = { global.mo_ukr_debt = 10 tooltip = mo_tt_debt }
+		add_war_support = -0.06
+		add_to_variable = { global.mo_line_trust = 3 tooltip = mo_tt_trust }
+		custom_effect_tooltip = mo_ut_035
+		hidden_effect = {
+			mo_ladder_europe = yes
+			set_country_flag = mo_ukr_waited
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_folder.c
+		trigger = {
+			OR = { has_country_flag = mo_ukr_own_missile has_country_flag = mo_ukr_deep_strike }
+		}
+		ai_chance = {
+			base = 15
+			modifier = { factor = 2 has_country_flag = mo_ukr_road_fortress }
+		}
+		custom_effect_tooltip = mo_ut_022
+		add_to_variable = { global.mo_fear_rus = 10 tooltip = mo_tt_fearr }
+		custom_effect_tooltip = mo_ut_004
+		add_to_variable = { global.ukraine_escalation = 8 tooltip = mo_tt_esc }
+		custom_effect_tooltip = mo_ut_035
+		hidden_effect = {
+			set_temp_variable = { mo_delta = 3 }
+			mo_add_doomsday_clock = yes
+			mo_fuel_hit = yes
+			set_country_flag = mo_ukr_struck_first
+			mo_ladder_europe = yes
+			mo_ur_clamp = yes
+		}
+	}
+}
+# second_time
+country_event = {
+	id = mo_ukr.54
+	title = mo_second_time.t
+	desc = mo_second_time.d
+	picture = GFX_report_event_polish_army
+	is_triggered_only = yes
+	option = {
+		name = mo_second_time.a
+		ai_chance = { base = 60 }
+		add_manpower = 40000
+		add_to_variable = { global.mo_ukr_people = 4 tooltip = mo_tt_people }
+		custom_effect_tooltip = mo_ut_041
+		hidden_effect = {
+			mo_second_promise = yes
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_second_time.b
+		ai_chance = {
+			base = 40
+			modifier = { factor = 2 has_country_flag = mo_ukr_promised }
+		}
+		add_to_variable = { global.mo_ukr_people = -6 tooltip = mo_tt_people }
+		add_to_variable = { global.mo_ukr_accord = 8 tooltip = mo_tt_accord }
+		add_to_variable = { global.mo_ukr_debt = -5 tooltip = mo_tt_debt }
+		hidden_effect = {
+			set_country_flag = mo_ukr_kept_promise
+			mo_ur_clamp = yes
+		}
+	}
+}
+# exam
+country_event = {
+	id = mo_ukr.55
+	title = mo_exam.t
+	desc = {
+		text = mo_txt_exam_1
+		trigger = { has_country_flag = mo_ukr_road_republic }
+	}
+	desc = {
+		text = mo_txt_exam_2
+		trigger = { has_country_flag = mo_ukr_road_fortress }
+	}
+	desc = {
+		text = mo_txt_exam_3
+		trigger = { has_country_flag = mo_ukr_road_builder }
+	}
+	desc = {
+		text = mo_txt_exam_4
+		trigger = { has_country_flag = mo_ukr_road_frontier }
+	}
+	desc = {
+		text = mo_txt_exam_5
+		trigger = { has_country_flag = mo_ukr_road_bridge }
+	}
+	desc = {
+		text = mo_txt_exam_6
+	}
+	picture = GFX_report_event_generic_parliament
+	is_triggered_only = yes
+	option = {
+		name = mo_exam.a
+		ai_chance = { base = 70 }
+		add_war_support = 0.04
+		add_to_variable = { global.mo_ukr_accord = 4 tooltip = mo_tt_accord }
+		add_political_power = -20
+		hidden_effect = {
+			set_country_flag = mo_ukr_held_road
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_exam.b
+		ai_chance = { base = 30 }
+		add_political_power = 60
+		add_to_variable = { global.mo_ukr_accord = -6 tooltip = mo_tt_accord }
+		add_to_variable = { global.mo_ukr_debt = -4 tooltip = mo_tt_debt }
+		hidden_effect = {
+			set_country_flag = mo_ukr_left_road
+			mo_ur_clamp = yes
+		}
+	}
+}
+# names
+country_event = {
+	id = mo_ukr.56
+	title = mo_names.t
+	desc = {
+		text = mo_txt_names_1
+	}
+	picture = GFX_report_event_soviet_finnish_pact
+	is_triggered_only = yes
+	option = {
+		name = mo_names.a
+		ai_chance = {
+			base = 30
+			modifier = { factor = 2 check_variable = { global.mo_line_trust > 30 } }
+			modifier = { factor = 1.5 has_global_flag = mo_deal_phone }
+		}
+		custom_effect_tooltip = mo_ut_045
+		add_war_support = -0.02
+		hidden_effect = {
+			mo_station_silent = yes
+		}
+	}
+	option = {
+		name = mo_names.b
+		ai_chance = { base = 70 }
+		custom_effect_tooltip = mo_ut_046
+		add_to_variable = { global.mo_fear_rus = 1 tooltip = mo_tt_fearr }
+		hidden_effect = {
+			mo_station_wait = yes
+			mo_ur_clamp = yes
+		}
+	}
+}
+# station_result
+country_event = {
+	id = mo_ukr.57
+	title = mo_station_result.t
+	desc = mo_station_result.d
+	picture = GFX_report_event_generic_factory
+	is_triggered_only = yes
+	option = {
+		name = mo_station_result.a
+		ai_chance = { base = 60 }
+		add_to_variable = { global.mo_line_trust = 6 tooltip = mo_tt_trust }
+		add_to_variable = { global.mo_fear_rus = -3 tooltip = mo_tt_fearr }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_station_result.b
+		ai_chance = { base = 40 }
+		add_to_variable = { global.mo_line_trust = 10 tooltip = mo_tt_trust }
+		add_to_variable = { survival_stockpile = -2 tooltip = mo_tt_stock }
+		add_to_variable = { global.mo_fear_rus = -4 tooltip = mo_tt_fearr }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+}
+# dosimeter
+country_event = {
+	id = mo_ukr.58
+	title = mo_dosimeter.t
+	desc = mo_dosimeter.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = mo_dosimeter.a
+		ai_chance = { base = 55 }
+		add_to_variable = { global.mo_ukr_accord = 6 tooltip = mo_tt_accord }
+		add_to_variable = { global.mo_ukr_people = -4 tooltip = mo_tt_people }
+		add_to_variable = { survival_population = 4 tooltip = mo_tt_pop }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_dosimeter.b
+		ai_chance = { base = 45 }
+		add_to_variable = { global.mo_ukr_accord = -6 tooltip = mo_tt_accord }
+		add_to_variable = { global.mo_ukr_people = 2 tooltip = mo_tt_people }
+		add_to_variable = { global.mo_ukr_exception = 3 tooltip = mo_tt_uexc }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+}
+# twins
+country_event = {
+	id = mo_ukr.59
+	title = mo_twins.t
+	desc = mo_twins.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = mo_twins.a
+		ai_chance = { base = 25 }
+		custom_effect_tooltip = mo_ut_001
+		custom_effect_tooltip = mo_ut_047
+		hidden_effect = {
+			mo_ukr_measure_cancel_idx = yes
+			mo_twin_cancel = yes
+		}
+	}
+	option = {
+		name = mo_twins.b
+		ai_chance = { base = 75 }
+		add_to_variable = { global.mo_ukr_exception = 3 tooltip = mo_tt_uexc }
+		add_war_support = 0.02
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+}
+# flour
+country_event = {
+	id = mo_ukr.60
+	title = mo_flour.t
+	desc = mo_flour.d
+	picture = GFX_report_event_generic_calm_farmers
+	is_triggered_only = yes
+	option = {
+		name = mo_flour.a
+		ai_chance = {
+			base = 45
+			modifier = { factor = 2 check_variable = { global.mo_line_trust > 30 } }
+		}
+		add_to_variable = { global.mo_line_trust = 6 tooltip = mo_tt_trust }
+		add_to_variable = { global.mo_fear_rus = -6 tooltip = mo_tt_fearr }
+		add_to_variable = { global.mo_ukr_debt = 4 tooltip = mo_tt_debt }
+		add_to_variable = { survival_stockpile = -3 tooltip = mo_tt_stock }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_flour.b
+		ai_chance = { base = 55 }
+		add_to_variable = { global.mo_line_trust = -3 tooltip = mo_tt_trust }
+		add_war_support = 0.04
+		add_to_variable = { global.mo_ukr_vets = 1 tooltip = mo_tt_vets }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+}
+# lists
+country_event = {
+	id = mo_ukr.61
+	title = mo_lists.t
+	desc = mo_lists.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = mo_lists.a
+		ai_chance = { base = 30 }
+		add_to_variable = { survival_industry = 4 tooltip = mo_tt_ind }
+		add_to_variable = { survival_command = 4 tooltip = mo_tt_cmd }
+		add_to_variable = { global.mo_ukr_accord = -6 tooltip = mo_tt_accord }
+		add_to_variable = { global.mo_ukr_people = -2 tooltip = mo_tt_people }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_lists.b
+		ai_chance = { base = 35 }
+		add_to_variable = { global.mo_ukr_accord = 5 tooltip = mo_tt_accord }
+		add_to_variable = { survival_population = 3 tooltip = mo_tt_pop }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_lists.c
+		ai_chance = { base = 35 }
+		add_to_variable = { global.mo_ukr_people = 4 tooltip = mo_tt_people }
+		add_to_variable = { survival_population = 5 tooltip = mo_tt_pop }
+		add_to_variable = { survival_command = -4 tooltip = mo_tt_cmd }
+		add_to_variable = { global.mo_ukr_accord = 3 tooltip = mo_tt_accord }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+}
+# without_us
+country_event = {
+	id = mo_ukr.62
+	title = mo_without_us.t
+	desc = mo_without_us.d
+	picture = GFX_report_event_generic_naval_treaty
+	is_triggered_only = yes
+	option = {
+		name = mo_without_us.a
+		ai_chance = { base = 40 }
+		add_to_variable = { global.mo_frame_otpor = 6 tooltip = mo_tt_otpor }
+		add_to_variable = { global.mo_europe_order = -5 tooltip = mo_tt_eorder }
+		add_war_support = 0.05
+		add_political_power = -10
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_without_us.b
+		ai_chance = { base = 45 }
+		add_political_power = -30
+		add_to_variable = { global.mo_ukr_accord = 4 tooltip = mo_tt_accord }
+		hidden_effect = {
+			set_global_flag = mo_ukr_seat
+			set_country_flag = mo_ukr_seat
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_without_us.c
+		ai_chance = { base = 15 }
+		add_to_variable = { global.mo_ukr_debt = 8 tooltip = mo_tt_debt }
+		add_to_variable = { global.mo_ukr_money = 6 tooltip = mo_tt_money }
+		add_to_variable = { global.mo_frame_ustal = 4 tooltip = mo_tt_ustal }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+}
+# same_machine
+country_event = {
+	id = mo_ukr.63
+	title = mo_same_machine.t
+	desc = mo_same_machine.d
+	picture = GFX_report_event_generic_research_lab
+	is_triggered_only = yes
+	option = {
+		name = mo_same_machine.a
+		ai_chance = { base = 30 }
+		custom_effect_tooltip = mo_ut_049
+		add_to_variable = { global.mo_fear_ukr = -4 tooltip = mo_tt_fearu }
+		add_to_variable = { global.mo_line_trust = 3 tooltip = mo_tt_trust }
+		add_political_power = -20
+		hidden_effect = {
+			set_temp_variable = { mo_delta = -2 }
+			mo_add_doomsday_clock = yes
+			set_global_flag = mo_adviser_banned
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_same_machine.b
+		ai_chance = { base = 70 }
+		custom_effect_tooltip = mo_ut_005
+		add_to_variable = { global.mo_fear_ukr = 4 tooltip = mo_tt_fearu }
+		add_timed_idea = { idea = mo_asked_again days = 120 }
+		hidden_effect = {
+			set_temp_variable = { mo_delta = 1 }
+			mo_add_doomsday_clock = yes
+			mo_ur_clamp = yes
+		}
+	}
+}
+# seeds
+country_event = {
+	id = mo_ukr.64
+	title = mo_seeds.t
+	desc = mo_seeds.d
+	picture = GFX_report_event_generic_calm_farmers
+	is_triggered_only = yes
+	option = {
+		name = mo_seeds.a
+		ai_chance = { base = 65 }
+		add_to_variable = { survival_stockpile = 8 tooltip = mo_tt_stock }
+		add_to_variable = { global.mo_ukr_people = -1 tooltip = mo_tt_people }
+		hidden_effect = {
+			set_country_flag = mo_ukr_seeds_saved
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_seeds.b
+		ai_chance = { base = 35 }
+		add_to_variable = { survival_stockpile = 4 tooltip = mo_tt_stock }
+		add_to_variable = { global.mo_ukr_accord = 4 tooltip = mo_tt_accord }
+		add_to_variable = { survival_population = 4 tooltip = mo_tt_pop }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+}
+# right_or_alive
+country_event = {
+	id = mo_ukr.65
+	title = mo_right_or_alive.t
+	desc = mo_right_or_alive.d
+	picture = GFX_report_event_polish_betrayal
+	is_triggered_only = yes
+	option = {
+		name = mo_right_or_alive.a
+		ai_chance = { base = 45 }
+		add_to_variable = { global.mo_ukr_people = 5 tooltip = mo_tt_people }
+		add_to_variable = { global.mo_ukr_debt = 6 tooltip = mo_tt_debt }
+		add_to_variable = { global.mo_ukr_accord = 4 tooltip = mo_tt_accord }
+		add_to_variable = { global.mo_ukr_next_line = -3 tooltip = mo_tt_line }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_right_or_alive.b
+		ai_chance = { base = 30 }
+		add_to_variable = { global.mo_ukr_debt = 10 tooltip = mo_tt_debt }
+		add_war_support = 0.04
+		add_to_variable = { global.mo_ukr_people = -5 tooltip = mo_tt_people }
+		add_to_variable = { global.mo_ukr_next_line = 3 tooltip = mo_tt_line }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_right_or_alive.c
+		ai_chance = { base = 25 }
+		add_to_variable = { global.mo_ukr_accord = 6 tooltip = mo_tt_accord }
+		add_to_variable = { global.mo_ukr_debt = 3 tooltip = mo_tt_debt }
+		hidden_effect = {
+			set_country_flag = mo_ukr_left_it_to_them
+			mo_ur_clamp = yes
+		}
+	}
+}
+# last_schedule
+country_event = {
+	id = mo_ukr.66
+	title = mo_last_schedule.t
+	desc = mo_last_schedule.d
+	picture = GFX_report_event_generic_factory
+	is_triggered_only = yes
+	option = {
+		name = mo_last_schedule.a
+		ai_chance = { base = 50 }
+		add_to_variable = { global.mo_ukr_accord = 10 tooltip = mo_tt_accord }
+		add_to_variable = { global.mo_ukr_light = -5 tooltip = mo_tt_light }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_last_schedule.b
+		ai_chance = { base = 50 }
+		add_to_variable = { survival_command = 8 tooltip = mo_tt_cmd }
+		add_to_variable = { global.mo_line_trust = 4 tooltip = mo_tt_trust }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+}
+# founder_end
+country_event = {
+	id = mo_ukr.67
+	title = mo_founder_end.t
+	desc = {
+		text = mo_txt_founder_end_1
+		trigger = { has_country_flag = mo_ukr_founder_date }
+	}
+	desc = {
+		text = mo_txt_founder_end_2
+	}
+	picture = GFX_report_event_generic_construction_site
+	is_triggered_only = yes
+	option = {
+		name = mo_founder_end.a
+		ai_chance = { base = 60 }
+		add_to_variable = { global.mo_ukr_accord = 8 tooltip = mo_tt_accord }
+		add_to_variable = { global.mo_ukr_exception = -8 tooltip = mo_tt_uexc }
+		hidden_effect = {
+			set_country_flag = mo_ukr_founder_left
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_founder_end.b
+		ai_chance = { base = 40 }
+		add_to_variable = { survival_industry = 6 tooltip = mo_tt_ind }
+		add_to_variable = { global.mo_ukr_exception = 10 tooltip = mo_tt_uexc }
+		add_to_variable = { global.mo_ukr_accord = -4 tooltip = mo_tt_accord }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+}
+# salient
+country_event = {
+	id = mo_ukr.68
+	title = mo_salient.t
+	desc = mo_salient.d
+	picture = GFX_report_event_generic_soldiers_surrendering
+	is_triggered_only = yes
+	option = {
+		name = mo_salient.a
+		ai_chance = { base = 75 }
+		add_to_variable = { global.mo_ukr_debt = -6 tooltip = mo_tt_debt }
+		add_to_variable = { global.mo_ukr_accord = 3 tooltip = mo_tt_accord }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_salient.b
+		ai_chance = { base = 25 }
+		add_to_variable = { global.mo_ukr_debt = 5 tooltip = mo_tt_debt }
+		add_to_variable = { global.mo_frame_ustal = 2 tooltip = mo_tt_ustal }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+}
+# relieve
+country_event = {
+	id = mo_ukr.69
+	title = mo_relieve.t
+	desc = mo_relieve.d
+	picture = GFX_report_event_finnish_soldiers_snow
+	is_triggered_only = yes
+	option = {
+		name = mo_relieve.a
+		ai_chance = { base = 45 }
+		add_to_variable = { global.mo_ukr_people = 8 tooltip = mo_tt_people }
+		add_power_balance_value = { id = mo_ukr_identity value = 0.1 }
+		add_to_variable = { global.mo_ukr_accord = 5 tooltip = mo_tt_accord }
+		hidden_effect = {
+			set_country_flag = mo_ukr_opened_gates
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_relieve.b
+		ai_chance = { base = 55 }
+		add_war_support = 0.05
+		add_to_variable = { global.mo_ukr_debt = 5 tooltip = mo_tt_debt }
+		add_to_variable = { global.mo_ukr_next_line = 5 tooltip = mo_tt_line }
+		add_to_variable = { global.mo_ukr_people = -3 tooltip = mo_tt_people }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+}
+# quiet_table
+country_event = {
+	id = mo_ukr.70
+	title = mo_quiet_table.t
+	desc = mo_quiet_table.d
+	picture = GFX_report_event_generic_handshake
+	is_triggered_only = yes
+	option = {
+		name = mo_quiet_table.a
+		ai_chance = { base = 80 }
+		hidden_effect = {
+			RUS = { country_event = { id = mo_rus.76 days = 1 } }
+		}
+	}
+	option = {
+		name = mo_quiet_table.b
+		ai_chance = { base = 20 }
+		add_to_variable = { global.mo_line_trust = 4 tooltip = mo_tt_trust }
+		add_to_variable = { global.mo_ukr_debt = -5 tooltip = mo_tt_debt }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+}
+# offer_peace
+country_event = {
+	id = mo_ukr.71
+	title = mo_offer_peace.t
+	desc = mo_offer_peace.d
+	picture = GFX_report_event_generic_sign_treaty2
+	is_triggered_only = yes
+	option = {
+		name = mo_offer_peace.a
+		trigger = { check_variable = { global.mo_ukr_debt < 80 } }
+		ai_chance = {
+			base = 60
+			modifier = { factor = 2 check_variable = { global.mo_ukr_people < 35 } }
+			modifier = { factor = 0.5 check_variable = { global.mo_ukr_debt > 65 } }
+			modifier = { factor = 2 has_country_flag = mo_ukr_road_bridge }
+		}
+		custom_effect_tooltip = mo_ut_050
+		add_to_variable = { global.mo_ukr_debt = 10 tooltip = mo_tt_debt }
+		hidden_effect = {
+			mo_peace_yes_u = yes
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_offer_peace.b
+		ai_chance = { base = 40 }
+		add_war_support = 0.05
+		add_to_variable = { global.mo_ukr_debt = 3 tooltip = mo_tt_debt }
+		hidden_effect = {
+			set_country_flag = mo_ukr_refused_peace
+			mo_ur_clamp = yes
+		}
+	}
+}
+# hole
+country_event = {
+	id = mo_ukr.72
+	title = mo_hole.t
+	desc = {
+		text = mo_txt_hole_1
+		trigger = { check_variable = { global.mo_hole_n = 1 } }
+	}
+	desc = {
+		text = mo_txt_hole_2
+		trigger = { check_variable = { global.mo_hole_n = 2 } }
+	}
+	desc = {
+		text = mo_txt_hole_3
+		trigger = { check_variable = { global.mo_hole_n = 3 } }
+	}
+	desc = {
+		text = mo_txt_hole_4
+	}
+	picture = GFX_report_event_generic_defensive_preparations
+	is_triggered_only = yes
+	option = {
+		name = mo_hole.a
+		ai_chance = { base = 55 }
+		add_to_variable = { global.mo_line_trust = 2 tooltip = mo_tt_trust }
+		add_to_variable = { global.mo_frame_ustal = 1 tooltip = mo_tt_ustal }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_hole.b
+		trigger = { check_variable = { global.mo_line_trust > 24 } }
+		ai_chance = { base = 25 }
+		add_to_variable = { global.mo_line_trust = 4 tooltip = mo_tt_trust }
+		add_political_power = -20
+		add_to_variable = { global.mo_fear_ukr = -3 tooltip = mo_tt_fearu }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_hole.c
+		ai_chance = {
+			base = 20
+			modifier = { factor = 0.3 check_variable = { global.mo_line_trust > 40 } }
+			modifier = { factor = 1.5 has_global_flag = mo_break_likely }
+		}
+		add_to_variable = { global.mo_fear_rus = 6 tooltip = mo_tt_fearr }
+		custom_effect_tooltip = mo_ut_005
+		custom_effect_tooltip = mo_ut_052
+		hidden_effect = {
+			set_temp_variable = { mo_delta = 1 }
+			mo_add_doomsday_clock = yes
+			mo_hole_break = yes
+			mo_ur_clamp = yes
+		}
+	}
+}
+# final_treaty
+country_event = {
+	id = mo_ukr.73
+	title = mo_final_treaty.t
+	desc = mo_final_treaty.d
+	picture = GFX_report_event_generic_sign_treaty3
+	is_triggered_only = yes
+	option = {
+		name = mo_final_treaty.a
+		ai_chance = { base = 85 }
+		custom_effect_tooltip = mo_ut_053
+		hidden_effect = {
+			mo_treaty_sign = yes
+		}
+	}
+	option = {
+		name = mo_final_treaty.b
+		ai_chance = { base = 15 }
+		add_to_variable = { global.mo_line_trust = 2 tooltip = mo_tt_trust }
+		add_to_variable = { global.mo_ukr_debt = 2 tooltip = mo_tt_debt }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+}
+# energy_winter_u
+country_event = {
+	id = mo_ukr.74
+	title = mo_energy_winter_u.t
+	desc = mo_energy_winter_u.d
+	picture = GFX_report_event_generic_ruins
+	is_triggered_only = yes
+	option = {
+		name = mo_energy_winter_u.a
+		ai_chance = { base = 55 }
+		add_to_variable = { global.mo_ukr_light = 4 tooltip = mo_tt_light }
+		add_to_variable = { global.mo_ukr_people = -3 tooltip = mo_tt_people }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_energy_winter_u.b
+		ai_chance = { base = 45 }
+		add_to_variable = { global.mo_ukr_light = -3 tooltip = mo_tt_light }
+		add_to_variable = { global.mo_ukr_accord = -2 tooltip = mo_tt_accord }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+}
+# finale_u
+country_event = {
+	id = mo_ukr.75
+	title = mo_finale_u.t
+	desc = {
+		text = mo_txt_finale_u_1
+		trigger = {
+			AND = { has_global_flag = mo_station_saved has_global_flag = mo_war_ended }
+		}
+	}
+	desc = {
+		text = mo_txt_finale_u_2
+		trigger = {
+			AND = { has_country_flag = mo_ukr_road_bridge has_global_flag = mo_war_ended }
+		}
+	}
+	desc = {
+		text = mo_txt_finale_u_3
+		trigger = {
+			AND = {
+				has_global_flag = mo_war_ended
+				NOT = { has_global_flag = mo_ukr_seat }
+			}
+		}
+	}
+	desc = {
+		text = mo_txt_finale_u_4
+		trigger = { has_country_flag = mo_ukr_wave_third }
+	}
+	desc = {
+		text = mo_txt_finale_u_5
+		trigger = {
+			AND = {
+				check_variable = { global.mo_ukr_debt > 79 }
+				has_country_flag = mo_ukr_refused_peace
+			}
+		}
+	}
+	desc = {
+		text = mo_txt_finale_u_6
+		trigger = {
+			AND = { has_country_flag = mo_ukr_road_republic has_country_flag = mo_ukr_voted_under_fire }
+		}
+	}
+	desc = {
+		text = mo_txt_finale_u_7
+		trigger = {
+			AND = {
+				has_country_flag = mo_ukr_road_fortress
+				check_variable = { global.mo_ukr_debt > 59 }
+			}
+		}
+	}
+	desc = {
+		text = mo_txt_finale_u_8
+		trigger = { has_country_flag = mo_ukr_road_builder }
+	}
+	desc = {
+		text = mo_txt_finale_u_9
+		trigger = { has_country_flag = mo_ukr_road_frontier }
+	}
+	desc = {
+		text = mo_txt_finale_u_10
+	}
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = mo_finale_u.a
+		ai_chance = { base = 1 }
+	}
+}
+# deal_broken
+country_event = {
+	id = mo_ukr.76
+	title = mo_deal_broken.t
+	desc = {
+		text = mo_txt_dealbrk_1
+		trigger = { has_global_flag = mo_brk_exchange }
+	}
+	desc = {
+		text = mo_txt_dealbrk_2
+		trigger = { has_global_flag = mo_brk_ports }
+	}
+	desc = {
+		text = mo_txt_dealbrk_3
+		trigger = { has_global_flag = mo_brk_repair }
+	}
+	desc = {
+		text = mo_txt_dealbrk_4
+	}
+	picture = GFX_report_event_generic_ruins
+	is_triggered_only = yes
+	option = {
+		name = mo_deal_broken.a
+		ai_chance = { base = 35 }
+		add_war_support = 0.03
+		add_to_variable = { global.mo_fear_rus = 3 tooltip = mo_tt_fearr }
+		add_to_variable = { global.mo_line_trust = -4 tooltip = mo_tt_trust }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_deal_broken.b
+		trigger = { has_global_flag = mo_deal_phone }
+		ai_chance = { base = 25 }
+		add_to_variable = { global.mo_line_trust = 3 tooltip = mo_tt_trust }
+		add_to_variable = { global.mo_fear_ukr = -2 tooltip = mo_tt_fearu }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_deal_broken.c
+		ai_chance = { base = 40 }
+		add_to_variable = { global.mo_ukr_accord = -3 tooltip = mo_tt_accord }
+		add_to_variable = { global.mo_line_trust = 1 tooltip = mo_tt_trust }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+}
+# quiet_after
+country_event = {
+	id = mo_ukr.77
+	title = mo_quiet_after.t
+	desc = mo_quiet_after.d
+	picture = GFX_report_event_generic_rally
+	is_triggered_only = yes
+	option = {
+		name = mo_quiet_after.a
+		ai_chance = { base = 100 }
+		add_to_variable = { global.mo_ukr_accord = 3 tooltip = mo_tt_accord }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+}

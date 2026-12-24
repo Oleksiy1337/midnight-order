@@ -1,0 +1,552 @@
+# Украина и Россия: «Правила». Собрано из текстов замысла, см. docs/UKR_RUS_DESIGN.md
+mo_line_category = {
+	mo_deal_exchange_do = {
+		icon = generic_civil_support
+		cost = 25
+		days_re_enable = 90
+		visible = { has_global_flag = mo_deal_exchange }
+		complete_effect = {
+			if = {
+				limit = { tag = UKR }
+				add_to_variable = { global.mo_line_trust = 3 tooltip = mo_tt_trust }
+				add_manpower = 3000
+				add_to_variable = { global.mo_ukr_debt = -4 tooltip = mo_tt_debt }
+				add_to_variable = { global.mo_fear_rus = -1 tooltip = mo_tt_fearr }
+				hidden_effect = {
+					mo_ur_clamp = yes
+				}
+			}
+			if = {
+				limit = { tag = RUS }
+				add_to_variable = { global.mo_line_trust = 3 tooltip = mo_tt_trust }
+				add_manpower = 3000
+				add_to_variable = { global.mo_rus_normal = 1 tooltip = mo_tt_normal }
+				add_to_variable = { global.mo_fear_ukr = -1 tooltip = mo_tt_fearu }
+				hidden_effect = {
+					mo_ur_clamp = yes
+				}
+			}
+		}
+		ai_will_do = { base = 3 modifier = { factor = 0 NOT = { has_political_power > 50 } } }
+	}
+	mo_deal_exchange_hold = {
+		icon = generic_confiscation
+		cost = 0
+		days_re_enable = 180
+		visible = { has_global_flag = mo_deal_exchange }
+		available = {
+			check_variable = { global.mo_line_trust > 4 tooltip = mo_cv_line_trust_gt_4 }
+		}
+		complete_effect = {
+			if = {
+				limit = { tag = UKR }
+				add_political_power = 40
+				add_to_variable = { global.mo_line_trust = -8 tooltip = mo_tt_trust }
+				custom_effect_tooltip = mo_ut_065
+				add_to_variable = { global.mo_fear_rus = 2 tooltip = mo_tt_fearr }
+				add_to_variable = { global.mo_ukr_debt = 6 tooltip = mo_tt_debt }
+				hidden_effect = {
+					clr_global_flag = mo_brk_exchange
+					clr_global_flag = mo_brk_ports
+					clr_global_flag = mo_brk_repair
+					clr_global_flag = mo_brk_energy
+					clr_global_flag = mo_deal_exchange
+					set_global_flag = mo_brk_exchange
+					RUS = { country_event = { id = mo_rus.88 days = 2 } }
+					mo_ur_clamp = yes
+				}
+			}
+			if = {
+				limit = { tag = RUS }
+				add_political_power = 40
+				add_to_variable = { global.mo_line_trust = -8 tooltip = mo_tt_trust }
+				custom_effect_tooltip = mo_ut_065
+				add_to_variable = { global.mo_fear_ukr = 2 tooltip = mo_tt_fearu }
+				add_to_variable = { global.mo_rus_feedback = -3 tooltip = mo_tt_feed_down }
+				hidden_effect = {
+					clr_global_flag = mo_brk_exchange
+					clr_global_flag = mo_brk_ports
+					clr_global_flag = mo_brk_repair
+					clr_global_flag = mo_brk_energy
+					clr_global_flag = mo_deal_exchange
+					set_global_flag = mo_brk_exchange
+					UKR = { country_event = { id = mo_ukr.76 days = 2 } }
+					mo_ur_clamp = yes
+				}
+			}
+		}
+		ai_will_do = {
+			base = 0
+			modifier = {
+				add = 1
+				check_variable = { global.mo_fear_ukr > 78 }
+				check_variable = { global.mo_line_trust < 12 }
+			}
+		}
+	}
+	mo_deal_ports_do = {
+		icon = generic_naval
+		cost = 20
+		days_re_enable = 120
+		visible = { has_global_flag = mo_deal_ports }
+		complete_effect = {
+			if = {
+				limit = { tag = UKR }
+				add_to_variable = { global.mo_line_trust = 2 tooltip = mo_tt_trust }
+				add_to_variable = { survival_stockpile = 1 tooltip = mo_tt_stock }
+				add_to_variable = { global.mo_ukr_money = 4 tooltip = mo_tt_money }
+				hidden_effect = {
+					mo_ur_clamp = yes
+				}
+			}
+			if = {
+				limit = { tag = RUS }
+				add_to_variable = { global.mo_line_trust = 2 tooltip = mo_tt_trust }
+				add_to_variable = { survival_stockpile = 1 tooltip = mo_tt_stock }
+				add_political_power = 15
+				hidden_effect = {
+					mo_ur_clamp = yes
+				}
+			}
+		}
+		ai_will_do = { base = 3 modifier = { factor = 0 NOT = { has_political_power > 45 } } }
+	}
+	mo_deal_ports_break = {
+		icon = generic_scorched_earth
+		cost = 15
+		days_re_enable = 240
+		visible = { has_global_flag = mo_deal_ports }
+		available = { has_war = yes }
+		complete_effect = {
+			if = {
+				limit = { tag = UKR }
+				add_to_variable = { global.mo_line_trust = -8 tooltip = mo_tt_trust }
+				custom_effect_tooltip = mo_ut_066
+				add_to_variable = { global.mo_fear_rus = 4 tooltip = mo_tt_fearr }
+				add_to_variable = { global.mo_ukr_money = -3 tooltip = mo_tt_money }
+				custom_effect_tooltip = mo_ut_004
+				hidden_effect = {
+					clr_global_flag = mo_brk_exchange
+					clr_global_flag = mo_brk_ports
+					clr_global_flag = mo_brk_repair
+					clr_global_flag = mo_brk_energy
+					clr_global_flag = mo_deal_ports
+					set_global_flag = mo_brk_ports
+					RUS = { country_event = { id = mo_rus.88 days = 2 } }
+					if = {
+						limit = { has_global_flag = mo_deal_ports_firm }
+						add_to_variable = { global.mo_line_trust = -8 }
+					}
+					mo_fuel_hit = yes
+					mo_ur_clamp = yes
+				}
+			}
+			if = {
+				limit = { tag = RUS }
+				add_to_variable = { global.mo_line_trust = -8 tooltip = mo_tt_trust }
+				custom_effect_tooltip = mo_ut_066
+				add_to_variable = { global.mo_fear_ukr = 4 tooltip = mo_tt_fearu }
+				add_to_variable = { global.mo_ukr_money = -8 tooltip = mo_tt_money }
+				add_to_variable = { global.mo_europe_order = -2 tooltip = mo_tt_eorder }
+				hidden_effect = {
+					clr_global_flag = mo_brk_exchange
+					clr_global_flag = mo_brk_ports
+					clr_global_flag = mo_brk_repair
+					clr_global_flag = mo_brk_energy
+					clr_global_flag = mo_deal_ports
+					set_global_flag = mo_brk_ports
+					UKR = { country_event = { id = mo_ukr.76 days = 2 } }
+					if = {
+						limit = { has_global_flag = mo_deal_ports_firm }
+						add_to_variable = { global.mo_line_trust = -8 }
+					}
+					mo_ur_clamp = yes
+				}
+			}
+		}
+		ai_will_do = {
+			base = 0
+			modifier = {
+				add = 1
+				check_variable = { global.mo_fear_ukr > 78 }
+				check_variable = { global.mo_line_trust < 12 }
+			}
+		}
+	}
+	mo_deal_repair_do = {
+		icon = generic_electricity
+		cost = 20
+		days_re_enable = 120
+		visible = { has_global_flag = mo_deal_repair }
+		complete_effect = {
+			if = {
+				limit = { tag = UKR }
+				add_to_variable = { global.mo_line_trust = 3 tooltip = mo_tt_trust }
+				add_to_variable = { global.mo_fear_rus = -1 tooltip = mo_tt_fearr }
+				add_to_variable = { global.mo_ukr_light = 3 tooltip = mo_tt_light }
+				hidden_effect = {
+					mo_ur_clamp = yes
+				}
+			}
+			if = {
+				limit = { tag = RUS }
+				add_to_variable = { global.mo_line_trust = 3 tooltip = mo_tt_trust }
+				add_to_variable = { global.mo_fear_ukr = -1 tooltip = mo_tt_fearu }
+				add_to_variable = { global.mo_rus_wear = -1 tooltip = mo_tt_wear }
+				hidden_effect = {
+					mo_ur_clamp = yes
+				}
+			}
+		}
+		ai_will_do = { base = 3 modifier = { factor = 0 NOT = { has_political_power > 45 } } }
+	}
+	mo_deal_repair_break = {
+		icon = generic_military
+		cost = 10
+		days_re_enable = 240
+		visible = { has_global_flag = mo_deal_repair }
+		available = { has_war = yes }
+		complete_effect = {
+			if = {
+				limit = { tag = UKR }
+				add_to_variable = { global.mo_line_trust = -12 tooltip = mo_tt_trust }
+				custom_effect_tooltip = mo_ut_067
+				army_experience = 15
+				add_to_variable = { global.mo_fear_rus = 4 tooltip = mo_tt_fearr }
+				add_to_variable = { global.mo_ukr_next_line = 4 tooltip = mo_tt_line }
+				add_to_variable = { global.mo_ukr_light = -3 tooltip = mo_tt_light }
+				hidden_effect = {
+					clr_global_flag = mo_brk_exchange
+					clr_global_flag = mo_brk_ports
+					clr_global_flag = mo_brk_repair
+					clr_global_flag = mo_brk_energy
+					clr_global_flag = mo_deal_repair
+					set_global_flag = mo_brk_repair
+					RUS = { country_event = { id = mo_rus.88 days = 2 } }
+					mo_ur_clamp = yes
+				}
+			}
+			if = {
+				limit = { tag = RUS }
+				add_to_variable = { global.mo_line_trust = -12 tooltip = mo_tt_trust }
+				custom_effect_tooltip = mo_ut_067
+				army_experience = 15
+				add_to_variable = { global.mo_fear_ukr = 4 tooltip = mo_tt_fearu }
+				add_to_variable = { global.mo_ukr_next_line = -5 tooltip = mo_tt_line }
+				hidden_effect = {
+					clr_global_flag = mo_brk_exchange
+					clr_global_flag = mo_brk_ports
+					clr_global_flag = mo_brk_repair
+					clr_global_flag = mo_brk_energy
+					clr_global_flag = mo_deal_repair
+					set_global_flag = mo_brk_repair
+					UKR = { country_event = { id = mo_ukr.76 days = 2 } }
+					mo_ur_clamp = yes
+				}
+			}
+		}
+		ai_will_do = {
+			base = 0
+			modifier = {
+				add = 1
+				check_variable = { global.mo_fear_ukr > 78 }
+				check_variable = { global.mo_line_trust < 12 }
+			}
+		}
+	}
+	mo_deal_phone_start = {
+		icon = generic_political_discourse
+		cost = 30
+		days_re_enable = 90
+		visible = { NOT = { has_global_flag = mo_deal_phone } }
+		available = {
+			check_variable = { global.mo_line_trust > 24 tooltip = mo_cv_line_trust_gt_24 }
+		}
+		complete_effect = {
+			if = {
+				limit = { tag = UKR }
+				add_to_variable = { global.mo_line_trust = 2 tooltip = mo_tt_trust }
+				add_to_variable = { global.mo_fear_ukr = -3 tooltip = mo_tt_fearu }
+				add_to_variable = { global.mo_fear_rus = -3 tooltip = mo_tt_fearr }
+				hidden_effect = {
+					set_global_flag = mo_deal_phone
+					mo_ur_clamp = yes
+				}
+			}
+			if = {
+				limit = { tag = RUS }
+				add_to_variable = { global.mo_line_trust = 2 tooltip = mo_tt_trust }
+				add_to_variable = { global.mo_fear_rus = -3 tooltip = mo_tt_fearr }
+				add_to_variable = { global.mo_fear_ukr = -3 tooltip = mo_tt_fearu }
+				hidden_effect = {
+					set_global_flag = mo_deal_phone
+					mo_ur_clamp = yes
+				}
+			}
+		}
+		ai_will_do = { base = 4 modifier = { factor = 0 NOT = { has_political_power > 55 } } }
+	}
+	mo_deal_phone_ask = {
+		icon = generic_intelligence_operation
+		cost = 10
+		days_re_enable = 60
+		visible = { has_global_flag = mo_deal_phone }
+		complete_effect = {
+			if = {
+				limit = { tag = UKR }
+				add_to_variable = { global.mo_line_trust = 1 tooltip = mo_tt_trust }
+				add_to_variable = { global.mo_fear_ukr = -4 tooltip = mo_tt_fearu }
+				custom_effect_tooltip = mo_ut_023
+				hidden_effect = {
+					set_temp_variable = { mo_delta = -1 }
+					mo_add_doomsday_clock = yes
+					mo_ur_clamp = yes
+				}
+			}
+			if = {
+				limit = { tag = RUS }
+				add_to_variable = { global.mo_line_trust = 1 tooltip = mo_tt_trust }
+				add_to_variable = { global.mo_fear_rus = -4 tooltip = mo_tt_fearr }
+				custom_effect_tooltip = mo_ut_023
+				hidden_effect = {
+					set_temp_variable = { mo_delta = -1 }
+					mo_add_doomsday_clock = yes
+					mo_ur_clamp = yes
+				}
+			}
+		}
+		ai_will_do = { base = 4 modifier = { factor = 0 NOT = { has_political_power > 35 } } }
+	}
+	mo_deal_phone_silent = {
+		icon = generic_break_treaty
+		cost = 0
+		days_re_enable = 180
+		visible = { has_global_flag = mo_deal_phone }
+		available = { has_war = yes }
+		complete_effect = {
+			if = {
+				limit = { tag = UKR }
+				add_to_variable = { global.mo_line_trust = -5 tooltip = mo_tt_trust }
+				add_to_variable = { global.mo_fear_rus = 5 tooltip = mo_tt_fearr }
+				add_war_support = 0.01
+				hidden_effect = {
+					clr_global_flag = mo_deal_phone
+					mo_ur_clamp = yes
+				}
+			}
+			if = {
+				limit = { tag = RUS }
+				add_to_variable = { global.mo_line_trust = -5 tooltip = mo_tt_trust }
+				add_to_variable = { global.mo_fear_ukr = 5 tooltip = mo_tt_fearu }
+				add_war_support = 0.01
+				hidden_effect = {
+					clr_global_flag = mo_deal_phone
+					mo_ur_clamp = yes
+				}
+			}
+		}
+		ai_will_do = {
+			base = 0
+			modifier = {
+				add = 1
+				check_variable = { global.mo_fear_ukr > 78 }
+				check_variable = { global.mo_line_trust < 12 }
+			}
+		}
+	}
+	mo_deal_energy_start = {
+		icon = generic_electricity
+		cost = 40
+		days_re_enable = 120
+		visible = { NOT = { has_global_flag = mo_deal_energy } }
+		available = {
+			check_variable = { global.mo_line_trust > 34 tooltip = mo_cv_line_trust_gt_34 }
+		}
+		complete_effect = {
+			if = {
+				limit = { tag = UKR }
+				add_to_variable = { global.mo_line_trust = 3 tooltip = mo_tt_trust }
+				add_to_variable = { global.mo_ukr_light = 4 tooltip = mo_tt_light }
+				add_to_variable = { global.mo_fear_rus = -2 tooltip = mo_tt_fearr }
+				hidden_effect = {
+					set_global_flag = mo_deal_energy
+					mo_ur_clamp = yes
+				}
+			}
+			if = {
+				limit = { tag = RUS }
+				add_to_variable = { global.mo_line_trust = 3 tooltip = mo_tt_trust }
+				add_to_variable = { global.mo_rus_wear = -2 tooltip = mo_tt_wear }
+				add_to_variable = { global.mo_fear_ukr = -2 tooltip = mo_tt_fearu }
+				hidden_effect = {
+					set_global_flag = mo_deal_energy
+					mo_ur_clamp = yes
+				}
+			}
+		}
+		ai_will_do = { base = 4 modifier = { factor = 0 NOT = { has_political_power > 65 } } }
+	}
+	mo_deal_energy_break = {
+		icon = generic_scorched_earth
+		cost = 15
+		days_re_enable = 300
+		visible = { has_global_flag = mo_deal_energy }
+		available = { has_war = yes }
+		complete_effect = {
+			if = {
+				limit = { tag = UKR }
+				add_to_variable = { global.mo_line_trust = -15 tooltip = mo_tt_trust }
+				custom_effect_tooltip = mo_ut_063
+				add_to_variable = { global.mo_fear_rus = 6 tooltip = mo_tt_fearr }
+				custom_effect_tooltip = mo_ut_004
+				add_war_support = 0.02
+				add_to_variable = { global.mo_frame_otpor = 2 tooltip = mo_tt_otpor }
+				hidden_effect = {
+					clr_global_flag = mo_brk_exchange
+					clr_global_flag = mo_brk_ports
+					clr_global_flag = mo_brk_repair
+					clr_global_flag = mo_brk_energy
+					clr_global_flag = mo_deal_energy
+					set_global_flag = mo_brk_energy
+					RUS = { country_event = { id = mo_rus.88 days = 2 } }
+					mo_fuel_hit = yes
+					mo_ur_clamp = yes
+				}
+			}
+			if = {
+				limit = { tag = RUS }
+				add_to_variable = { global.mo_line_trust = -15 tooltip = mo_tt_trust }
+				custom_effect_tooltip = mo_ut_063
+				add_to_variable = { global.mo_fear_ukr = 6 tooltip = mo_tt_fearu }
+				add_to_variable = { global.mo_ukr_light = -12 tooltip = mo_tt_light }
+				add_to_variable = { global.mo_frame_otpor = 2 tooltip = mo_tt_otpor }
+				hidden_effect = {
+					clr_global_flag = mo_brk_exchange
+					clr_global_flag = mo_brk_ports
+					clr_global_flag = mo_brk_repair
+					clr_global_flag = mo_brk_energy
+					clr_global_flag = mo_deal_energy
+					set_global_flag = mo_brk_energy
+					UKR = { country_event = { id = mo_ukr.76 days = 2 } }
+					mo_ur_clamp = yes
+				}
+			}
+		}
+		ai_will_do = {
+			base = 0
+			modifier = {
+				add = 1
+				check_variable = { global.mo_fear_ukr > 78 }
+				check_variable = { global.mo_line_trust < 12 }
+			}
+		}
+	}
+	mo_deal_restore = {
+		icon = generic_civil_support
+		cost = 60
+		days_re_enable = 240
+		visible = {
+			OR = {
+				NOT = { has_global_flag = mo_deal_exchange }
+				NOT = { has_global_flag = mo_deal_ports }
+				NOT = { has_global_flag = mo_deal_repair }
+			}
+		}
+		available = {
+			check_variable = { global.mo_line_trust > 9 tooltip = mo_cv_line_trust_gt_9 }
+		}
+		complete_effect = {
+			if = {
+				limit = { tag = UKR }
+				custom_effect_tooltip = mo_ut_068
+				add_to_variable = { global.mo_line_trust = 2 tooltip = mo_tt_trust }
+				add_war_support = -0.01
+				hidden_effect = {
+					mo_restore_deal = yes
+					mo_ur_clamp = yes
+				}
+			}
+			if = {
+				limit = { tag = RUS }
+				custom_effect_tooltip = mo_ut_068
+				add_to_variable = { global.mo_line_trust = 2 tooltip = mo_tt_trust }
+				add_war_support = -0.01
+				hidden_effect = {
+					mo_restore_deal = yes
+					mo_ur_clamp = yes
+				}
+			}
+		}
+		ai_will_do = { base = 3 modifier = { factor = 0 NOT = { has_political_power > 85 } } }
+	}
+	mo_convoy_flour = {
+		icon = generic_consumer_goods
+		allowed = { tag = UKR }
+		cost = 10
+		days_re_enable = 90
+		visible = { has_country_flag = mo_ukr_sent_flour }
+		available = { NOT = { has_global_flag = mo_kaliningrad_fallen } }
+		complete_effect = {
+			add_to_variable = { survival_stockpile = -3 tooltip = mo_tt_stock }
+			add_to_variable = { global.mo_line_trust = 2 tooltip = mo_tt_trust }
+			add_to_variable = { global.mo_fear_rus = -3 tooltip = mo_tt_fearr }
+			add_to_variable = { global.mo_ukr_debt = 1 tooltip = mo_tt_debt }
+			hidden_effect = {
+				mo_ur_clamp = yes
+			}
+		}
+		ai_will_do = { base = 2 modifier = { factor = 0 NOT = { has_political_power > 35 } } }
+	}
+	mo_convoy_run = {
+		icon = generic_naval
+		allowed = { tag = RUS }
+		cost = 15
+		days_re_enable = 60
+		visible = { has_country_flag = mo_rus_horn }
+		available = { NOT = { has_global_flag = mo_kaliningrad_fallen } }
+		complete_effect = {
+			add_to_variable = { survival_stockpile = -3 tooltip = mo_tt_stock }
+			navy_experience = 10
+			add_to_variable = { global.mo_rus_normal = 1 tooltip = mo_tt_normal }
+			custom_effect_tooltip = mo_ut_069
+			hidden_effect = {
+				add_to_variable = { global.mo_kgd_hold = 1 }
+				mo_ur_clamp = yes
+			}
+		}
+		ai_will_do = { base = 3 modifier = { factor = 0 NOT = { has_political_power > 40 } } }
+	}
+	mo_station_quiet_first = {
+		icon = generic_political_address
+		cost = 20
+		fire_only_once = yes
+		visible = { has_global_flag = mo_station_crisis }
+		available = {
+			has_global_flag = mo_station_crisis
+			NOT = { has_global_flag = mo_station_resolved }
+		}
+		complete_effect = {
+			if = {
+				limit = { tag = UKR }
+				add_war_support = -0.02
+				add_to_variable = { global.mo_line_trust = 4 tooltip = mo_tt_trust }
+				custom_effect_tooltip = mo_ut_070
+				hidden_effect = {
+					set_country_flag = mo_station_order_quiet
+					mo_ur_clamp = yes
+				}
+			}
+			if = {
+				limit = { tag = RUS }
+				add_war_support = -0.02
+				add_to_variable = { global.mo_line_trust = 4 tooltip = mo_tt_trust }
+				custom_effect_tooltip = mo_ut_070
+				hidden_effect = {
+					set_country_flag = mo_station_order_quiet
+					mo_ur_clamp = yes
+				}
+			}
+		}
+		ai_will_do = { base = 2 modifier = { factor = 0 NOT = { has_political_power > 45 } } }
+	}
+}

@@ -1,0 +1,338 @@
+# Украина и Россия: «Правила». Собрано из текстов замысла, см. docs/UKR_RUS_DESIGN.md
+defined_text = {
+	name = GetMoLvlPol
+	text = {
+		trigger = {
+			check_variable = { global.mo_g_pol > 2 }
+			UKR = { has_country_flag = mo_ukr_wargame }
+		}
+		localization_key = mo_lvlk_3
+	}
+	text = {
+		trigger = {
+			check_variable = { global.mo_g_pol > 1 }
+			UKR = { has_country_flag = mo_ukr_wargame }
+		}
+		localization_key = mo_lvlk_2
+	}
+	text = {
+		trigger = {
+			check_variable = { global.mo_g_pol > 0 }
+			UKR = { has_country_flag = mo_ukr_wargame }
+		}
+		localization_key = mo_lvlk_1
+	}
+	text = {
+		trigger = { check_variable = { global.mo_g_pol > 2 } }
+		localization_key = mo_lvl_3
+	}
+	text = {
+		trigger = { check_variable = { global.mo_g_pol > 1 } }
+		localization_key = mo_lvl_2
+	}
+	text = {
+		trigger = { check_variable = { global.mo_g_pol > 0 } }
+		localization_key = mo_lvl_1
+	}
+	text = { trigger = { always = yes } localization_key = mo_lvl_0 }
+}
+defined_text = {
+	name = GetMoLvlFra
+	text = {
+		trigger = {
+			check_variable = { global.mo_g_fra > 2 }
+			UKR = { has_country_flag = mo_ukr_wargame }
+		}
+		localization_key = mo_lvlk_3
+	}
+	text = {
+		trigger = {
+			check_variable = { global.mo_g_fra > 1 }
+			UKR = { has_country_flag = mo_ukr_wargame }
+		}
+		localization_key = mo_lvlk_2
+	}
+	text = {
+		trigger = {
+			check_variable = { global.mo_g_fra > 0 }
+			UKR = { has_country_flag = mo_ukr_wargame }
+		}
+		localization_key = mo_lvlk_1
+	}
+	text = {
+		trigger = { check_variable = { global.mo_g_fra > 2 } }
+		localization_key = mo_lvl_3
+	}
+	text = {
+		trigger = { check_variable = { global.mo_g_fra > 1 } }
+		localization_key = mo_lvl_2
+	}
+	text = {
+		trigger = { check_variable = { global.mo_g_fra > 0 } }
+		localization_key = mo_lvl_1
+	}
+	text = { trigger = { always = yes } localization_key = mo_lvl_0 }
+}
+defined_text = {
+	name = GetMoLvlGer
+	text = {
+		trigger = {
+			check_variable = { global.mo_g_ger > 2 }
+			UKR = { has_country_flag = mo_ukr_wargame }
+		}
+		localization_key = mo_lvlk_3
+	}
+	text = {
+		trigger = {
+			check_variable = { global.mo_g_ger > 1 }
+			UKR = { has_country_flag = mo_ukr_wargame }
+		}
+		localization_key = mo_lvlk_2
+	}
+	text = {
+		trigger = {
+			check_variable = { global.mo_g_ger > 0 }
+			UKR = { has_country_flag = mo_ukr_wargame }
+		}
+		localization_key = mo_lvlk_1
+	}
+	text = {
+		trigger = { check_variable = { global.mo_g_ger > 2 } }
+		localization_key = mo_lvl_3
+	}
+	text = {
+		trigger = { check_variable = { global.mo_g_ger > 1 } }
+		localization_key = mo_lvl_2
+	}
+	text = {
+		trigger = { check_variable = { global.mo_g_ger > 0 } }
+		localization_key = mo_lvl_1
+	}
+	text = { trigger = { always = yes } localization_key = mo_lvl_0 }
+}
+defined_text = {
+	name = GetMoLvlRom
+	text = {
+		trigger = {
+			check_variable = { global.mo_g_rom > 2 }
+			UKR = { has_country_flag = mo_ukr_wargame }
+		}
+		localization_key = mo_lvlk_3
+	}
+	text = {
+		trigger = {
+			check_variable = { global.mo_g_rom > 1 }
+			UKR = { has_country_flag = mo_ukr_wargame }
+		}
+		localization_key = mo_lvlk_2
+	}
+	text = {
+		trigger = {
+			check_variable = { global.mo_g_rom > 0 }
+			UKR = { has_country_flag = mo_ukr_wargame }
+		}
+		localization_key = mo_lvlk_1
+	}
+	text = {
+		trigger = { check_variable = { global.mo_g_rom > 2 } }
+		localization_key = mo_lvl_3
+	}
+	text = {
+		trigger = { check_variable = { global.mo_g_rom > 1 } }
+		localization_key = mo_lvl_2
+	}
+	text = {
+		trigger = { check_variable = { global.mo_g_rom > 0 } }
+		localization_key = mo_lvl_1
+	}
+	text = { trigger = { always = yes } localization_key = mo_lvl_0 }
+}
+defined_text = {
+	name = GetMoLvlTur
+	text = {
+		trigger = {
+			check_variable = { global.mo_g_tur > 2 }
+			UKR = { has_country_flag = mo_ukr_wargame }
+		}
+		localization_key = mo_lvlk_3
+	}
+	text = {
+		trigger = {
+			check_variable = { global.mo_g_tur > 1 }
+			UKR = { has_country_flag = mo_ukr_wargame }
+		}
+		localization_key = mo_lvlk_2
+	}
+	text = {
+		trigger = {
+			check_variable = { global.mo_g_tur > 0 }
+			UKR = { has_country_flag = mo_ukr_wargame }
+		}
+		localization_key = mo_lvlk_1
+	}
+	text = {
+		trigger = { check_variable = { global.mo_g_tur > 2 } }
+		localization_key = mo_lvl_3
+	}
+	text = {
+		trigger = { check_variable = { global.mo_g_tur > 1 } }
+		localization_key = mo_lvl_2
+	}
+	text = {
+		trigger = { check_variable = { global.mo_g_tur > 0 } }
+		localization_key = mo_lvl_1
+	}
+	text = { trigger = { always = yes } localization_key = mo_lvl_0 }
+}
+defined_text = {
+	name = GetMoLvlUsa
+	text = {
+		trigger = {
+			check_variable = { global.mo_g_usa > 2 }
+			UKR = { has_country_flag = mo_ukr_wargame }
+		}
+		localization_key = mo_lvlk_3
+	}
+	text = {
+		trigger = {
+			check_variable = { global.mo_g_usa > 1 }
+			UKR = { has_country_flag = mo_ukr_wargame }
+		}
+		localization_key = mo_lvlk_2
+	}
+	text = {
+		trigger = {
+			check_variable = { global.mo_g_usa > 0 }
+			UKR = { has_country_flag = mo_ukr_wargame }
+		}
+		localization_key = mo_lvlk_1
+	}
+	text = {
+		trigger = { check_variable = { global.mo_g_usa > 2 } }
+		localization_key = mo_lvl_3
+	}
+	text = {
+		trigger = { check_variable = { global.mo_g_usa > 1 } }
+		localization_key = mo_lvl_2
+	}
+	text = {
+		trigger = { check_variable = { global.mo_g_usa > 0 } }
+		localization_key = mo_lvl_1
+	}
+	text = { trigger = { always = yes } localization_key = mo_lvl_0 }
+}
+defined_text = {
+	name = GetMoNormal
+	text = {
+		trigger = { RUS = { has_country_flag = mo_rus_asked_aloud } }
+		localization_key = mo_txt_normal_true
+	}
+	text = { trigger = { always = yes } localization_key = mo_txt_normal_polite }
+}
+defined_text = {
+	name = GetMoNormalPolite
+	text = {
+		trigger = { check_variable = { global.mo_rus_normal > 59 } }
+		localization_key = mo_txt_getmonormalpolite_0
+	}
+	text = {
+		trigger = { check_variable = { global.mo_rus_normal > 44 } }
+		localization_key = mo_txt_getmonormalpolite_1
+	}
+	text = {
+		trigger = { check_variable = { global.mo_rus_normal > 34 } }
+		localization_key = mo_txt_getmonormalpolite_2
+	}
+	text = {
+		trigger = { always = yes }
+		localization_key = mo_txt_getmonormalpolite_3
+	}
+}
+defined_text = {
+	name = GetMoFeedback
+	text = {
+		trigger = { check_variable = { global.mo_rus_feedback > 64 } }
+		localization_key = mo_txt_getmofeedback_0
+	}
+	text = {
+		trigger = { check_variable = { global.mo_rus_feedback > 44 } }
+		localization_key = mo_txt_getmofeedback_1
+	}
+	text = {
+		trigger = { check_variable = { global.mo_rus_feedback > 24 } }
+		localization_key = mo_txt_getmofeedback_2
+	}
+	text = { trigger = { always = yes } localization_key = mo_txt_getmofeedback_3 }
+}
+defined_text = {
+	name = GetMoFolderPol
+	text = {
+		trigger = { has_global_flag = mo_ans_pol_full }
+		localization_key = mo_folder_pol_0
+	}
+	text = {
+		trigger = { has_global_flag = mo_ans_pol_part }
+		localization_key = mo_folder_pol_1
+	}
+	text = { trigger = { always = yes } localization_key = mo_folder_pol_2 }
+}
+defined_text = {
+	name = GetMoFolderFra
+	text = {
+		trigger = { has_global_flag = mo_ans_fra_full }
+		localization_key = mo_folder_fra_0
+	}
+	text = {
+		trigger = { has_global_flag = mo_ans_fra_part }
+		localization_key = mo_folder_fra_1
+	}
+	text = { trigger = { always = yes } localization_key = mo_folder_fra_2 }
+}
+defined_text = {
+	name = GetMoFolderGer
+	text = {
+		trigger = { has_global_flag = mo_ans_ger_full }
+		localization_key = mo_folder_ger_0
+	}
+	text = {
+		trigger = { has_global_flag = mo_ans_ger_part }
+		localization_key = mo_folder_ger_1
+	}
+	text = { trigger = { always = yes } localization_key = mo_folder_ger_2 }
+}
+defined_text = {
+	name = GetMoFolderRom
+	text = {
+		trigger = { has_global_flag = mo_ans_rom_full }
+		localization_key = mo_folder_rom_0
+	}
+	text = {
+		trigger = { has_global_flag = mo_ans_rom_part }
+		localization_key = mo_folder_rom_1
+	}
+	text = { trigger = { always = yes } localization_key = mo_folder_rom_2 }
+}
+defined_text = {
+	name = GetMoFolderTur
+	text = {
+		trigger = { has_global_flag = mo_ans_tur_full }
+		localization_key = mo_folder_tur_0
+	}
+	text = {
+		trigger = { has_global_flag = mo_ans_tur_part }
+		localization_key = mo_folder_tur_1
+	}
+	text = { trigger = { always = yes } localization_key = mo_folder_tur_2 }
+}
+defined_text = {
+	name = GetMoFolderUsa
+	text = {
+		trigger = { has_global_flag = mo_ans_usa_full }
+		localization_key = mo_folder_usa_0
+	}
+	text = {
+		trigger = { has_global_flag = mo_ans_usa_part }
+		localization_key = mo_folder_usa_1
+	}
+	text = { trigger = { always = yes } localization_key = mo_folder_usa_2 }
+}

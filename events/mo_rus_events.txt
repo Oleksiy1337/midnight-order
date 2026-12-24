@@ -1,0 +1,3649 @@
+# Украина и Россия: «Правила». Собрано из текстов замысла, см. docs/UKR_RUS_DESIGN.md
+
+add_namespace = mo_rus
+
+# quiet_term
+country_event = {
+	id = mo_rus.1
+	title = mo_quiet_term.t
+	desc = mo_quiet_term.d
+	picture = GFX_report_event_finnish_soldiers_snow
+	is_triggered_only = yes
+	option = {
+		name = mo_quiet_term.a
+		ai_chance = { base = 25 }
+		add_to_variable = { global.mo_fear_rus = -2 tooltip = mo_tt_fearr }
+		hidden_effect = {
+			set_country_flag = mo_quiet_extended
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_quiet_term.b
+		ai_chance = { base = 45 }
+		army_experience = 10
+		add_war_support = 0.01
+		hidden_effect = {
+			set_country_flag = mo_quiet_shells
+		}
+	}
+	option = {
+		name = mo_quiet_term.c
+		ai_chance = { base = 30 }
+		add_to_variable = { global.mo_line_trust = -2 tooltip = mo_tt_trust }
+		hidden_effect = {
+			set_country_flag = mo_quiet_extended
+			set_country_flag = mo_quiet_shells
+			mo_ur_clamp = yes
+		}
+	}
+}
+# day_more
+country_event = {
+	id = mo_rus.2
+	title = mo_day_more.t
+	desc = mo_day_more.d
+	picture = GFX_report_event_finnish_soldiers_snow
+	is_triggered_only = yes
+	immediate = { hidden_effect = { mo_quiet_result = yes } }
+	option = {
+		name = mo_day_more.a
+		ai_chance = { base = 60 }
+		add_to_variable = { global.mo_line_trust = 3 tooltip = mo_tt_trust }
+		add_to_variable = { global.mo_fear_ukr = -1 tooltip = mo_tt_fearu }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_day_more.b
+		ai_chance = { base = 40 }
+		add_to_variable = { global.mo_line_trust = -4 tooltip = mo_tt_trust }
+		add_war_support = 0.02
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+}
+# gov_letter
+country_event = {
+	id = mo_rus.3
+	title = mo_gov_letter.t
+	desc = {
+		text = mo_txt_mo_rus_letter_1
+		trigger = { check_variable = { global.mo_rus_letter_n = 1 } }
+	}
+	desc = {
+		text = mo_txt_mo_rus_letter_2
+		trigger = { check_variable = { global.mo_rus_letter_n = 2 } }
+	}
+	desc = {
+		text = mo_txt_mo_rus_letter_3
+		trigger = { check_variable = { global.mo_rus_letter_n = 3 } }
+	}
+	desc = {
+		text = mo_txt_mo_rus_letter_4
+		trigger = { check_variable = { global.mo_rus_letter_n = 4 } }
+	}
+	desc = {
+		text = mo_txt_mo_rus_letter_5
+		trigger = { check_variable = { global.mo_rus_letter_n = 5 } }
+	}
+	desc = {
+		text = mo_txt_mo_rus_letter_6
+		trigger = { check_variable = { global.mo_rus_letter_n = 6 } }
+	}
+	desc = {
+		text = mo_txt_mo_rus_letter_7
+		trigger = { check_variable = { global.mo_rus_letter_n = 7 } }
+	}
+	desc = {
+		text = mo_txt_mo_rus_letter_8
+		trigger = { check_variable = { global.mo_rus_letter_n = 8 } }
+	}
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = mo_gov_letter.a
+		ai_chance = { base = 50 }
+		add_to_variable = { global.mo_rus_normal = 1 tooltip = mo_tt_normal }
+		add_to_variable = { global.mo_rus_hand = 2 tooltip = mo_tt_hand }
+		add_to_variable = { global.mo_rus_wear = 1 tooltip = mo_tt_wear }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_gov_letter.b
+		ai_chance = { base = 25 }
+		add_political_power = -25
+		add_to_variable = { global.mo_rus_hand = -2 tooltip = mo_tt_hand }
+		custom_effect_tooltip = mo_ut_008
+		hidden_effect = {
+			mo_letter_ministry = yes
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_gov_letter.c
+		ai_chance = { base = 25 }
+		add_to_variable = { global.mo_rus_normal = -2 tooltip = mo_tt_normal }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+}
+# correction
+country_event = {
+	id = mo_rus.4
+	title = mo_correction.t
+	desc = mo_correction.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = mo_correction.a
+		ai_chance = { base = 70 }
+		add_to_variable = { global.mo_rus_feedback = -6 tooltip = mo_tt_feed_down }
+		add_war_support = 0.04
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_correction.b
+		ai_chance = { base = 30 }
+		add_to_variable = { global.mo_rus_feedback = 6 tooltip = mo_tt_feed_up }
+		add_war_support = -0.03
+		army_experience = 5
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+}
+# reception
+country_event = {
+	id = mo_rus.5
+	title = mo_reception.t
+	desc = mo_reception.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = mo_reception.a
+		ai_chance = { base = 50 }
+		add_to_variable = { global.mo_rus_normal = 1 tooltip = mo_tt_normal }
+		add_to_variable = { global.mo_rus_hand = 2 tooltip = mo_tt_hand }
+		add_to_variable = { global.mo_rus_wear = 1 tooltip = mo_tt_wear }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_reception.b
+		ai_chance = { base = 25 }
+		add_political_power = -25
+		add_to_variable = { global.mo_rus_hand = -2 tooltip = mo_tt_hand }
+		custom_effect_tooltip = mo_ut_008
+		hidden_effect = {
+			mo_letter_ministry = yes
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_reception.c
+		ai_chance = { base = 25 }
+		add_to_variable = { global.mo_rus_normal = -2 tooltip = mo_tt_normal }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+}
+# quota
+country_event = {
+	id = mo_rus.6
+	title = mo_quota.t
+	desc = mo_quota.d
+	picture = GFX_report_event_soviet_soldiers
+	is_triggered_only = yes
+	option = {
+		name = mo_quota.a
+		ai_chance = { base = 60 }
+		add_to_variable = { global.mo_rus_feedback = -6 tooltip = mo_tt_feed_down }
+		add_manpower = 20000
+		add_to_variable = { global.mo_rus_normal = 1 tooltip = mo_tt_normal }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_quota.b
+		ai_chance = { base = 40 }
+		add_to_variable = { global.mo_rus_feedback = 6 tooltip = mo_tt_feed_up }
+		add_political_power = -15
+		add_manpower = 8000
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+}
+# white_list
+country_event = {
+	id = mo_rus.7
+	title = mo_white_list.t
+	desc = mo_white_list.d
+	picture = GFX_report_event_generic_calm_farmers
+	is_triggered_only = yes
+	option = {
+		name = mo_white_list.a
+		ai_chance = { base = 45 }
+		add_to_variable = { global.mo_rus_hand = 1 tooltip = mo_tt_hand }
+		add_to_variable = { global.mo_rus_normal = 2 tooltip = mo_tt_normal }
+		add_to_variable = { global.mo_rus_wear = 1 tooltip = mo_tt_wear }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_white_list.b
+		ai_chance = { base = 35 }
+		add_to_variable = { global.mo_rus_normal = -4 tooltip = mo_tt_normal }
+		add_to_variable = { global.mo_rus_exception = 2 tooltip = mo_tt_rexc }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_white_list.c
+		ai_chance = { base = 20 }
+		add_to_variable = { global.mo_rus_normal = 5 tooltip = mo_tt_normal }
+		add_political_power = -30
+		add_to_variable = { global.mo_rus_exception = -3 tooltip = mo_tt_rexc }
+		add_to_variable = { global.mo_fear_rus = 1 tooltip = mo_tt_fearr }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+}
+# arsenal
+country_event = {
+	id = mo_rus.8
+	title = mo_arsenal.t
+	desc = mo_arsenal.d
+	picture = GFX_report_event_soviet_tanks_snow
+	is_triggered_only = yes
+	option = {
+		name = mo_arsenal.a
+		ai_chance = { base = 65 }
+		add_to_variable = { global.mo_rus_feedback = -6 tooltip = mo_tt_feed_down }
+		add_equipment_to_stockpile = { type = mo_mbt_1980 amount = 60 producer = RUS }
+		add_war_support = 0.02
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_arsenal.b
+		ai_chance = { base = 35 }
+		add_to_variable = { global.mo_rus_feedback = 6 tooltip = mo_tt_feed_up }
+		add_equipment_to_stockpile = { type = mo_mbt_1980 amount = 25 producer = RUS }
+		add_to_variable = { survival_stockpile = 2 tooltip = mo_tt_stock }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+}
+# deadlock
+country_event = {
+	id = mo_rus.9
+	title = mo_deadlock.t
+	desc = mo_deadlock.d
+	picture = GFX_report_event_generic_battle
+	is_triggered_only = yes
+	option = {
+		name = mo_deadlock.a
+		ai_chance = { base = 45 }
+		add_to_variable = { global.mo_rus_hand = 3 tooltip = mo_tt_hand }
+		add_to_variable = { global.mo_rus_feedback = -6 tooltip = mo_tt_feed_down }
+		add_war_support = 0.03
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_deadlock.b
+		ai_chance = { base = 55 }
+		add_to_variable = { global.mo_rus_feedback = 6 tooltip = mo_tt_feed_up }
+		army_experience = 30
+		add_to_variable = { global.mo_rus_hand = -2 tooltip = mo_tt_hand }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+}
+# strait_money
+country_event = {
+	id = mo_rus.10
+	title = mo_strait_money.t
+	desc = mo_strait_money.d
+	picture = GFX_report_event_generic_stock_traders
+	is_triggered_only = yes
+	option = {
+		name = mo_strait_money.a
+		ai_chance = { base = 45 }
+		676 = {
+			if = {
+				limit = { is_controlled_by = RUS }
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = { type = arms_factory level = 1 instant_build = yes }
+			}
+		}
+		add_manpower = 20000
+		add_war_support = 0.02
+		add_to_variable = { global.mo_fear_ukr = 2 tooltip = mo_tt_fearu }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_strait_money.b
+		ai_chance = { base = 30 }
+		add_to_variable = { global.mo_rus_normal = 7 tooltip = mo_tt_normal }
+		649 = {
+			if = {
+				limit = { is_controlled_by = RUS }
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
+			}
+		}
+		add_to_variable = { global.mo_rus_wear = -4 tooltip = mo_tt_wear }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_strait_money.c
+		ai_chance = { base = 25 }
+		add_to_variable = { survival_stockpile = 8 tooltip = mo_tt_stock }
+		add_fuel = 20000
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+}
+# petitioner
+country_event = {
+	id = mo_rus.11
+	title = mo_petitioner.t
+	desc = mo_petitioner.d
+	picture = GFX_report_event_journalists_speech
+	is_triggered_only = yes
+	option = {
+		name = mo_petitioner.a
+		ai_chance = { base = 30 }
+		custom_effect_tooltip = mo_ut_009
+		hidden_effect = {
+			mo_petition_hear = yes
+		}
+	}
+	option = {
+		name = mo_petitioner.b
+		ai_chance = { base = 45 }
+		add_to_variable = { global.mo_rus_feedback = -3 tooltip = mo_tt_feed_down }
+		add_to_variable = { global.mo_rus_normal = 1 tooltip = mo_tt_normal }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_petitioner.c
+		ai_chance = { base = 25 }
+		add_stability = 0.03
+		add_to_variable = { global.mo_rus_feedback = -8 tooltip = mo_tt_feed_down }
+		add_to_variable = { global.mo_rus_exception = 2 tooltip = mo_tt_rexc }
+		hidden_effect = {
+			set_country_flag = mo_rus_closed_petitioner
+			mo_ur_clamp = yes
+		}
+	}
+}
+# petitioner_energy
+country_event = {
+	id = mo_rus.12
+	title = mo_petitioner_energy.t
+	desc = mo_petitioner_energy.d
+	picture = GFX_report_event_generic_construction_site
+	is_triggered_only = yes
+	option = {
+		name = mo_petitioner_energy.a
+		ai_chance = { base = 40 }
+		custom_effect_tooltip = mo_ut_009
+		add_to_variable = { global.mo_rus_wear = -3 tooltip = mo_tt_wear }
+		hidden_effect = {
+			mo_petition_hear = yes
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_petitioner_energy.b
+		ai_chance = { base = 45 }
+		add_to_variable = { global.mo_rus_normal = 2 tooltip = mo_tt_normal }
+		add_to_variable = { global.mo_rus_wear = 3 tooltip = mo_tt_wear }
+		add_to_variable = { global.mo_rus_feedback = -4 tooltip = mo_tt_feed_down }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_petitioner_energy.c
+		ai_chance = { base = 15 }
+		add_stability = 0.02
+		add_to_variable = { global.mo_rus_feedback = -6 tooltip = mo_tt_feed_down }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+}
+# signature
+country_event = {
+	id = mo_rus.13
+	title = mo_signature.t
+	desc = mo_signature.d
+	picture = GFX_report_event_soviet_soldiers
+	is_triggered_only = yes
+	option = {
+		name = mo_signature.a
+		ai_chance = { base = 55 }
+		add_manpower = 40000
+		add_political_power = -20
+		add_to_variable = { global.mo_rus_wear = 3 tooltip = mo_tt_wear }
+		add_to_variable = { global.mo_rus_normal = -2 tooltip = mo_tt_normal }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_signature.b
+		ai_chance = { base = 45 }
+		add_to_variable = { global.mo_rus_normal = 3 tooltip = mo_tt_normal }
+		add_war_support = -0.02
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+}
+# handwritten
+country_event = {
+	id = mo_rus.14
+	title = mo_handwritten.t
+	desc = mo_handwritten.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	option = {
+		name = mo_handwritten.a
+		ai_chance = { base = 70 }
+		add_political_power = 20
+		country_event = { id = mo_rus.15 }
+		hidden_effect = {
+			set_country_flag = mo_rus_note_silence_easy
+		}
+	}
+	option = {
+		name = mo_handwritten.b
+		ai_chance = { base = 30 }
+		add_to_variable = { global.mo_line_trust = 3 tooltip = mo_tt_trust }
+		add_to_variable = { global.mo_fear_ukr = -2 tooltip = mo_tt_fearu }
+		country_event = { id = mo_rus.15 }
+		hidden_effect = {
+			set_country_flag = mo_rus_note_silence_strict
+			mo_ur_clamp = yes
+		}
+	}
+}
+# handwritten2
+country_event = {
+	id = mo_rus.15
+	title = mo_handwritten2.t
+	desc = mo_handwritten2.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	option = {
+		name = mo_handwritten2.a
+		ai_chance = { base = 70 }
+		add_political_power = 20
+		country_event = { id = mo_rus.16 }
+		hidden_effect = {
+			set_country_flag = mo_rus_note_atom_easy
+		}
+	}
+	option = {
+		name = mo_handwritten2.b
+		ai_chance = { base = 30 }
+		add_to_variable = { global.mo_line_trust = 5 tooltip = mo_tt_trust }
+		custom_effect_tooltip = mo_ut_010
+		country_event = { id = mo_rus.16 }
+		hidden_effect = {
+			set_country_flag = mo_rus_note_atom_strict
+			mo_ur_clamp = yes
+		}
+	}
+}
+# handwritten3
+country_event = {
+	id = mo_rus.16
+	title = mo_handwritten3.t
+	desc = mo_handwritten3.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	option = {
+		name = mo_handwritten3.a
+		ai_chance = { base = 70 }
+		add_political_power = 20
+		hidden_effect = {
+			set_country_flag = mo_rus_note_eyes_easy
+		}
+	}
+	option = {
+		name = mo_handwritten3.b
+		ai_chance = { base = 30 }
+		add_to_variable = { global.mo_fear_ukr = -2 tooltip = mo_tt_fearu }
+		custom_effect_tooltip = mo_ut_011
+		hidden_effect = {
+			set_country_flag = mo_rus_note_eyes_strict
+			mo_ur_clamp = yes
+		}
+	}
+}
+# wrong_bill
+country_event = {
+	id = mo_rus.17
+	title = mo_wrong_bill.t
+	desc = {
+		text = mo_txt_mo_rus_bill_1
+		trigger = { check_variable = { global.mo_rus_bill_n = 1 } }
+	}
+	desc = {
+		text = mo_txt_mo_rus_bill_2
+		trigger = { check_variable = { global.mo_rus_bill_n = 2 } }
+	}
+	desc = {
+		text = mo_txt_mo_rus_bill_3
+		trigger = { check_variable = { global.mo_rus_bill_n = 3 } }
+	}
+	desc = {
+		text = mo_txt_mo_rus_bill_4
+		trigger = { check_variable = { global.mo_rus_bill_n = 4 } }
+	}
+	picture = GFX_report_event_generic_stock_traders
+	is_triggered_only = yes
+	option = {
+		name = mo_wrong_bill.a
+		ai_chance = { base = 40 }
+		add_political_power = -30
+		add_to_variable = { global.mo_rus_wear = -2 tooltip = mo_tt_wear }
+		custom_effect_tooltip = mo_ut_012
+		hidden_effect = {
+			mo_bill_paid = yes
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_wrong_bill.b
+		ai_chance = { base = 45 }
+		add_to_variable = { global.mo_rus_wear = 3 tooltip = mo_tt_wear }
+		custom_effect_tooltip = mo_ut_013
+		hidden_effect = {
+			mo_bill_passed = yes
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_wrong_bill.c
+		ai_chance = { base = 15 }
+		add_to_variable = { global.mo_rus_hand = -2 tooltip = mo_tt_hand }
+		add_to_variable = { global.mo_rus_normal = 3 tooltip = mo_tt_normal }
+		add_political_power = -15
+		custom_effect_tooltip = mo_ut_012
+		hidden_effect = {
+			mo_bill_paid = yes
+			mo_ur_clamp = yes
+		}
+	}
+}
+# border_school
+country_event = {
+	id = mo_rus.18
+	title = mo_border_school.t
+	desc = mo_border_school.d
+	picture = GFX_report_event_generic_ruins
+	is_triggered_only = yes
+	option = {
+		name = mo_border_school.a
+		ai_chance = { base = 35 }
+		add_to_variable = { global.mo_rus_normal = 4 tooltip = mo_tt_normal }
+		add_to_variable = { global.mo_rus_wear = 2 tooltip = mo_tt_wear }
+		add_political_power = -20
+		add_to_variable = { global.mo_rus_feedback = 4 tooltip = mo_tt_feed_up }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_border_school.b
+		ai_chance = { base = 35 }
+		add_to_variable = { survival_population = 5 tooltip = mo_tt_pop }
+		add_to_variable = { global.mo_rus_wear = 2 tooltip = mo_tt_wear }
+		add_political_power = -15
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_border_school.c
+		ai_chance = { base = 30 }
+		add_to_variable = { global.mo_rus_normal = -5 tooltip = mo_tt_normal }
+		add_war_support = 0.01
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+}
+# ukr_point
+country_event = {
+	id = mo_rus.19
+	title = mo_ukr_point.t
+	desc = mo_ukr_point.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = mo_ukr_point.a
+		ai_chance = { base = 60 }
+		add_to_variable = { global.mo_fear_rus = 1 tooltip = mo_tt_fearr }
+		add_political_power = 15
+		hidden_effect = {
+			set_country_flag = mo_rus_ready_mission
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_ukr_point.b
+		ai_chance = { base = 40 }
+		add_to_variable = { global.mo_fear_ukr = -3 tooltip = mo_tt_fearu }
+		add_political_power = 25
+		add_to_variable = { global.mo_line_trust = 2 tooltip = mo_tt_trust }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+}
+# fuel_raid
+country_event = {
+	id = mo_rus.20
+	title = mo_fuel_raid.t
+	desc = mo_fuel_raid.d
+	picture = GFX_report_event_generic_ruins
+	is_triggered_only = yes
+	option = {
+		name = mo_fuel_raid.a
+		ai_chance = { base = 60 }
+		add_to_variable = { global.mo_rus_wear = 2 tooltip = mo_tt_wear }
+		add_to_variable = { survival_stockpile = -2 tooltip = mo_tt_stock }
+		add_political_power = -15
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_fuel_raid.b
+		ai_chance = { base = 40 }
+		add_to_variable = { global.mo_rus_feedback = -5 tooltip = mo_tt_feed_down }
+		add_to_variable = { global.mo_rus_normal = 1 tooltip = mo_tt_normal }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+}
+# naming
+country_event = {
+	id = mo_rus.21
+	title = mo_naming.t
+	desc = mo_naming.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = mo_naming.a
+		ai_chance = { base = 40 }
+		add_to_variable = { global.mo_frame_ravn = 3 tooltip = mo_tt_ravn }
+		add_to_variable = { global.mo_line_trust = 2 tooltip = mo_tt_trust }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_naming.b
+		ai_chance = { base = 35 }
+		add_to_variable = { global.mo_frame_otpor = 3 tooltip = mo_tt_otpor }
+		add_war_support = 0.02
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_naming.c
+		ai_chance = { base = 25 }
+		add_to_variable = { global.mo_frame_ustal = 4 tooltip = mo_tt_ustal }
+		add_to_variable = { global.mo_rus_normal = 2 tooltip = mo_tt_normal }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_naming.e
+		trigger = { check_variable = { global.mo_line_trust > 39 } }
+		ai_chance = { base = 5 }
+		add_to_variable = { global.mo_frame_sdelka = 3 tooltip = mo_tt_sdelka }
+		add_to_variable = { global.mo_line_trust = 4 tooltip = mo_tt_trust }
+		add_war_support = -0.04
+		add_to_variable = { global.mo_fear_ukr = -3 tooltip = mo_tt_fearu }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+}
+# table1
+country_event = {
+	id = mo_rus.22
+	title = mo_table1.t
+	desc = mo_table1.d
+	picture = GFX_report_event_generic_conference
+	is_triggered_only = yes
+	option = {
+		name = mo_table1.a
+		ai_chance = { base = 65 }
+		country_event = { id = mo_rus.23 }
+		hidden_effect = {
+			set_country_flag = mo_point_mission
+		}
+	}
+	option = {
+		name = mo_table1.b
+		ai_chance = { base = 10 }
+		country_event = { id = mo_rus.23 }
+		hidden_effect = {
+			set_country_flag = mo_point_station
+		}
+	}
+	option = {
+		name = mo_table1.c
+		ai_chance = { base = 10 }
+		country_event = { id = mo_rus.23 }
+		hidden_effect = {
+			set_country_flag = mo_point_exchange
+		}
+	}
+	option = {
+		name = mo_table1.e
+		ai_chance = { base = 5 }
+		country_event = { id = mo_rus.23 }
+		hidden_effect = {
+			set_country_flag = mo_point_sea
+		}
+	}
+	option = {
+		name = mo_table1.f
+		ai_chance = { base = 5 }
+		country_event = { id = mo_rus.23 }
+		hidden_effect = {
+			set_country_flag = mo_point_dniester
+		}
+	}
+	option = {
+		name = mo_table1.g
+		ai_chance = { base = 5 }
+		country_event = { id = mo_rus.23 }
+		hidden_effect = {
+			set_country_flag = mo_point_range
+		}
+	}
+}
+# table2
+country_event = {
+	id = mo_rus.23
+	title = mo_table2.t
+	desc = mo_table2.d
+	picture = GFX_report_event_generic_conference
+	is_triggered_only = yes
+	option = {
+		name = mo_table2.a
+		trigger = { NOT = { has_country_flag = mo_point_mission } }
+		ai_chance = { base = 10 }
+		custom_effect_tooltip = mo_ut_016
+		hidden_effect = {
+			set_country_flag = mo_point_mission
+			mo_table_done = yes
+		}
+	}
+	option = {
+		name = mo_table2.b
+		trigger = { NOT = { has_country_flag = mo_point_station } }
+		ai_chance = { base = 35 }
+		custom_effect_tooltip = mo_ut_016
+		hidden_effect = {
+			set_country_flag = mo_point_station
+			mo_table_done = yes
+		}
+	}
+	option = {
+		name = mo_table2.c
+		trigger = { NOT = { has_country_flag = mo_point_exchange } }
+		ai_chance = { base = 25 }
+		custom_effect_tooltip = mo_ut_016
+		hidden_effect = {
+			set_country_flag = mo_point_exchange
+			mo_table_done = yes
+		}
+	}
+	option = {
+		name = mo_table2.e
+		trigger = { NOT = { has_country_flag = mo_point_sea } }
+		ai_chance = { base = 15 }
+		custom_effect_tooltip = mo_ut_016
+		hidden_effect = {
+			set_country_flag = mo_point_sea
+			mo_table_done = yes
+		}
+	}
+	option = {
+		name = mo_table2.f
+		trigger = { NOT = { has_country_flag = mo_point_dniester } }
+		ai_chance = { base = 5 }
+		custom_effect_tooltip = mo_ut_016
+		hidden_effect = {
+			set_country_flag = mo_point_dniester
+			mo_table_done = yes
+		}
+	}
+	option = {
+		name = mo_table2.g
+		trigger = { NOT = { has_country_flag = mo_point_range } }
+		ai_chance = { base = 10 }
+		custom_effect_tooltip = mo_ut_016
+		hidden_effect = {
+			set_country_flag = mo_point_range
+			mo_table_done = yes
+		}
+	}
+}
+# two_drafts
+country_event = {
+	id = mo_rus.24
+	title = mo_two_drafts.t
+	desc = mo_two_drafts.d
+	picture = GFX_report_event_generic_sign_treaty2
+	is_triggered_only = yes
+	option = {
+		name = mo_two_drafts.a
+		ai_chance = { base = 75 }
+		add_to_variable = { global.mo_line_trust = -2 tooltip = mo_tt_trust }
+		add_to_variable = { global.mo_fear_rus = 1 tooltip = mo_tt_fearr }
+		hidden_effect = {
+			set_country_flag = mo_two_drafts_known
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_two_drafts.b
+		ai_chance = { base = 25 }
+		add_to_variable = { global.mo_line_trust = 3 tooltip = mo_tt_trust }
+		add_political_power = -30
+		add_war_support = -0.02
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+}
+# sign
+country_event = {
+	id = mo_rus.25
+	title = mo_sign.t
+	desc = mo_sign.d
+	picture = GFX_report_event_generic_sign_treaty3
+	is_triggered_only = yes
+	option = {
+		name = mo_sign.a
+		ai_chance = { base = 90 }
+		custom_effect_tooltip = mo_ut_017
+		hidden_effect = {
+			mo_sign_yes = yes
+		}
+	}
+	option = {
+		name = mo_sign.b
+		ai_chance = {
+			base = 10
+			modifier = { factor = 2 tag = UKR check_variable = { global.mo_ukr_debt > 60 } }
+			modifier = { factor = 2 tag = RUS check_variable = { global.mo_rus_hand > 80 } }
+		}
+		custom_effect_tooltip = mo_ut_018
+		hidden_effect = {
+			mo_sign_no = yes
+		}
+	}
+}
+# result
+country_event = {
+	id = mo_rus.26
+	title = mo_result.t
+	desc = mo_result.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = mo_result.a
+		ai_chance = { base = 25 }
+		add_to_variable = { global.mo_rus_feedback = 5 tooltip = mo_tt_feed_up }
+		add_war_support = -0.03
+		add_to_variable = { global.mo_rus_normal = 2 tooltip = mo_tt_normal }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_result.b
+		ai_chance = { base = 55 }
+		add_war_support = 0.05
+		add_to_variable = { global.mo_rus_feedback = -8 tooltip = mo_tt_feed_down }
+		add_to_variable = { global.mo_rus_normal = 4 tooltip = mo_tt_normal }
+		add_to_variable = { global.mo_fear_ukr = 2 tooltip = mo_tt_fearu }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_result.c
+		ai_chance = { base = 20 }
+		add_to_variable = { global.mo_rus_normal = 3 tooltip = mo_tt_normal }
+		add_to_variable = { global.mo_frame_ustal = 3 tooltip = mo_tt_ustal }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+}
+# mail
+country_event = {
+	id = mo_rus.27
+	title = mo_mail.t
+	desc = mo_mail.d
+	picture = GFX_report_event_finnish_letter
+	is_triggered_only = yes
+	option = {
+		name = mo_mail.a
+		ai_chance = { base = 35 }
+		add_to_variable = { global.mo_rus_feedback = 8 tooltip = mo_tt_feed_up }
+		add_to_variable = { global.mo_rus_normal = -3 tooltip = mo_tt_normal }
+		add_to_variable = { global.mo_ukr_debt = -3 tooltip = mo_tt_debt }
+		add_to_variable = { global.mo_line_trust = 3 tooltip = mo_tt_trust }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_mail.b
+		ai_chance = { base = 65 }
+		add_stability = 0.03
+		add_to_variable = { global.mo_rus_feedback = -6 tooltip = mo_tt_feed_down }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+}
+# formula
+country_event = {
+	id = mo_rus.28
+	title = mo_formula.t
+	desc = mo_formula.d
+	picture = GFX_report_event_generic_conference
+	is_triggered_only = yes
+	option = {
+		name = mo_formula.a
+		ai_chance = { base = 35 }
+		add_stability = 0.02
+		hidden_effect = {
+			set_country_flag = mo_rus_formula_siege
+		}
+	}
+	option = {
+		name = mo_formula.b
+		ai_chance = { base = 20 }
+		add_to_variable = { global.mo_rus_normal = 3 tooltip = mo_tt_normal }
+		hidden_effect = {
+			set_country_flag = mo_rus_formula_country
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_formula.c
+		ai_chance = { base = 5 }
+		add_to_variable = { global.mo_rus_feedback = 3 tooltip = mo_tt_feed_up }
+		hidden_effect = {
+			set_country_flag = mo_rus_formula_republic
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_formula.e
+		ai_chance = { base = 20 }
+		add_war_support = 0.02
+		hidden_effect = {
+			set_country_flag = mo_rus_formula_restrainer
+		}
+	}
+	option = {
+		name = mo_formula.f
+		ai_chance = { base = 20 }
+		add_political_power = 15
+		hidden_effect = {
+			set_country_flag = mo_rus_formula_gathering
+		}
+	}
+}
+# inventory
+country_event = {
+	id = mo_rus.29
+	title = mo_inventory.t
+	desc = mo_inventory.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = mo_inventory.a
+		ai_chance = { base = 65 }
+		add_to_variable = { global.mo_rus_feedback = -6 tooltip = mo_tt_feed_down }
+		add_to_variable = { survival_stockpile = 2 tooltip = mo_tt_stock }
+		add_to_variable = { global.mo_rus_normal = 1 tooltip = mo_tt_normal }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_inventory.b
+		ai_chance = { base = 35 }
+		add_to_variable = { global.mo_rus_feedback = 8 tooltip = mo_tt_feed_up }
+		add_to_variable = { survival_stockpile = -3 tooltip = mo_tt_stock }
+		add_to_variable = { global.mo_rus_wear = 2 tooltip = mo_tt_wear }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+}
+# vacancy
+country_event = {
+	id = mo_rus.30
+	title = mo_vacancy.t
+	desc = mo_vacancy.d
+	picture = GFX_report_event_generic_factory
+	is_triggered_only = yes
+	option = {
+		name = mo_vacancy.a
+		ai_chance = { base = 45 }
+		add_to_variable = { global.mo_rus_normal = 3 tooltip = mo_tt_normal }
+		add_to_variable = { global.mo_rus_wear = 3 tooltip = mo_tt_wear }
+		add_political_power = -15
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_vacancy.b
+		ai_chance = { base = 30 }
+		add_to_variable = { global.mo_rus_wear = -3 tooltip = mo_tt_wear }
+		add_political_power = -35
+		add_to_variable = { global.mo_rus_normal = 3 tooltip = mo_tt_normal }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_vacancy.c
+		ai_chance = { base = 25 }
+		add_to_variable = { global.mo_rus_normal = -4 tooltip = mo_tt_normal }
+		add_to_variable = { global.mo_rus_feedback = -2 tooltip = mo_tt_feed_down }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+}
+# workshop
+country_event = {
+	id = mo_rus.31
+	title = mo_workshop.t
+	desc = mo_workshop.d
+	picture = GFX_report_event_generic_factory
+	is_triggered_only = yes
+	option = {
+		name = mo_workshop.a
+		ai_chance = { base = 25 }
+		add_to_variable = { global.mo_rus_normal = 5 tooltip = mo_tt_normal }
+		add_political_power = -30
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_workshop.b
+		ai_chance = { base = 25 }
+		add_political_power = 30
+		add_to_variable = { global.precedent_of_force = 2 tooltip = mo_tt_prec }
+		army_experience = 10
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_workshop.c
+		ai_chance = { base = 35 }
+		add_war_support = 0.03
+		custom_effect_tooltip = mo_ut_005
+		add_to_variable = { global.mo_fear_ukr = 4 tooltip = mo_tt_fearu }
+		add_to_variable = { global.mo_rus_wear = 3 tooltip = mo_tt_wear }
+		hidden_effect = {
+			set_temp_variable = { mo_delta = 1 }
+			mo_add_doomsday_clock = yes
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_workshop.e
+		ai_chance = { base = 15 }
+		add_to_variable = { global.mo_rus_normal = -8 tooltip = mo_tt_normal }
+		add_to_variable = { global.mo_rus_wear = -4 tooltip = mo_tt_wear }
+		add_political_power = 15
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+}
+# cheap_oil
+country_event = {
+	id = mo_rus.32
+	title = mo_cheap_oil.t
+	desc = mo_cheap_oil.d
+	picture = GFX_report_event_generic_stock_traders
+	is_triggered_only = yes
+	option = {
+		name = mo_cheap_oil.a
+		ai_chance = { base = 40 }
+		add_to_variable = { global.mo_rus_normal = -7 tooltip = mo_tt_normal }
+		add_to_variable = { global.mo_rus_wear = 3 tooltip = mo_tt_wear }
+		add_political_power = 15
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_cheap_oil.b
+		ai_chance = { base = 30 }
+		add_to_variable = { global.mo_rus_wear = -2 tooltip = mo_tt_wear }
+		add_to_variable = { global.mo_rus_normal = -3 tooltip = mo_tt_normal }
+		add_timed_idea = { idea = mo_rus_empty_shop days = 180 }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_cheap_oil.c
+		ai_chance = { base = 30 }
+		add_war_support = -0.04
+		add_to_variable = { global.mo_fear_ukr = -4 tooltip = mo_tt_fearu }
+		add_manpower = -20000
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+}
+# court
+country_event = {
+	id = mo_rus.33
+	title = mo_court.t
+	desc = mo_court.d
+	picture = GFX_report_event_soviet_purge_trial
+	is_triggered_only = yes
+	option = {
+		name = mo_court.a
+		ai_chance = { base = 30 }
+		add_to_variable = { global.mo_rus_feedback = 5 tooltip = mo_tt_feed_up }
+		add_to_variable = { global.mo_rus_hand = -4 tooltip = mo_tt_hand }
+		add_to_variable = { global.mo_rus_normal = 4 tooltip = mo_tt_normal }
+		add_political_power = -10
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_court.b
+		ai_chance = { base = 40 }
+		add_political_power = -5
+		add_to_variable = { global.mo_rus_normal = -2 tooltip = mo_tt_normal }
+		add_to_variable = { global.mo_rus_wear = 1 tooltip = mo_tt_wear }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_court.c
+		ai_chance = { base = 30 }
+		add_to_variable = { global.mo_rus_hand = 4 tooltip = mo_tt_hand }
+		add_to_variable = { global.mo_rus_feedback = -5 tooltip = mo_tt_feed_down }
+		add_to_variable = { global.mo_rus_exception = 3 tooltip = mo_tt_rexc }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+}
+# nineteen
+country_event = {
+	id = mo_rus.34
+	title = mo_nineteen.t
+	desc = mo_nineteen.d
+	picture = GFX_report_event_finnish_soldiers_snow
+	is_triggered_only = yes
+	option = {
+		name = mo_nineteen.a
+		ai_chance = { base = 55 }
+		custom_effect_tooltip = mo_ut_022
+		add_to_variable = { global.mo_fear_rus = -4 tooltip = mo_tt_fearr }
+		add_to_variable = { global.mo_fear_ukr = 8 tooltip = mo_tt_fearu }
+		add_war_support = 0.04
+		hidden_effect = {
+			set_temp_variable = { mo_delta = 3 }
+			mo_add_doomsday_clock = yes
+			set_global_flag = mo_rus_tested
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_nineteen.b
+		ai_chance = { base = 45 }
+		custom_effect_tooltip = mo_ut_023
+		add_to_variable = { global.mo_line_trust = 3 tooltip = mo_tt_trust }
+		add_to_variable = { global.mo_fear_ukr = -5 tooltip = mo_tt_fearu }
+		add_war_support = -0.04
+		add_to_variable = { global.mo_rus_normal = 2 tooltip = mo_tt_normal }
+		hidden_effect = {
+			set_temp_variable = { mo_delta = -1 }
+			mo_add_doomsday_clock = yes
+			mo_ur_clamp = yes
+		}
+	}
+}
+# blessing
+country_event = {
+	id = mo_rus.35
+	title = mo_blessing.t
+	desc = mo_blessing.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = mo_blessing.a
+		ai_chance = { base = 45 }
+		add_to_variable = { global.mo_rus_normal = 3 tooltip = mo_tt_normal }
+		add_to_variable = { global.mo_fear_ukr = -2 tooltip = mo_tt_fearu }
+		hidden_effect = {
+			set_country_flag = mo_rus_prayed_not
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_blessing.b
+		ai_chance = { base = 40 }
+		add_war_support = 0.04
+		add_to_variable = { survival_command = 3 tooltip = mo_tt_cmd }
+		hidden_effect = {
+			set_country_flag = mo_rus_prayed_if
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_blessing.c
+		ai_chance = { base = 15 }
+		add_to_variable = { global.mo_rus_feedback = -4 tooltip = mo_tt_feed_down }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+}
+# ostapchuk
+country_event = {
+	id = mo_rus.36
+	title = mo_ostapchuk.t
+	desc = mo_ostapchuk.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = mo_ostapchuk.a
+		ai_chance = { base = 40 }
+		add_political_power = -30
+		add_to_variable = { global.mo_rus_normal = 4 tooltip = mo_tt_normal }
+		add_to_variable = { global.mo_rus_feedback = 3 tooltip = mo_tt_feed_up }
+		hidden_effect = {
+			set_country_flag = mo_rus_donbas_papers
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_ostapchuk.b
+		ai_chance = { base = 40 }
+		add_to_variable = { global.mo_rus_hand = 3 tooltip = mo_tt_hand }
+		add_to_variable = { global.mo_rus_normal = 1 tooltip = mo_tt_normal }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_ostapchuk.c
+		ai_chance = { base = 20 }
+		add_to_variable = { global.mo_rus_normal = -3 tooltip = mo_tt_normal }
+		add_to_variable = { global.mo_rus_feedback = -3 tooltip = mo_tt_feed_down }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+}
+# poll
+country_event = {
+	id = mo_rus.37
+	title = mo_poll.t
+	desc = mo_poll.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = mo_poll.a
+		ai_chance = { base = 15 }
+		add_to_variable = { global.mo_rus_feedback = 10 tooltip = mo_tt_feed_up }
+		add_to_variable = { global.mo_rus_normal = -5 tooltip = mo_tt_normal }
+		add_to_variable = { global.mo_europe_order = 2 tooltip = mo_tt_eorder }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_poll.b
+		ai_chance = { base = 40 }
+		add_to_variable = { global.mo_rus_feedback = 6 tooltip = mo_tt_feed_up }
+		add_political_power = 10
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_poll.c
+		ai_chance = { base = 45 }
+		add_to_variable = { global.mo_rus_feedback = -6 tooltip = mo_tt_feed_down }
+		add_stability = 0.02
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+}
+# neighbour_note
+country_event = {
+	id = mo_rus.38
+	title = mo_neighbour_note.t
+	desc = mo_neighbour_note.d
+	picture = GFX_report_event_generic_naval_treaty
+	is_triggered_only = yes
+	option = {
+		name = mo_neighbour_note.a
+		ai_chance = { base = 45 }
+		add_to_variable = { global.mo_rus_circle = -1 tooltip = mo_tt_circle }
+		add_war_support = 0.02
+		add_power_balance_value = { id = mo_rus_shape value = 0.03 }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_neighbour_note.b
+		ai_chance = { base = 35 }
+		add_to_variable = { global.mo_rus_circle = 1 tooltip = mo_tt_circle }
+		add_political_power = -15
+		add_power_balance_value = { id = mo_rus_shape value = -0.03 }
+		add_to_variable = { global.mo_europe_order = 1 tooltip = mo_tt_eorder }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_neighbour_note.c
+		ai_chance = { base = 20 }
+		add_to_variable = { global.mo_rus_feedback = -2 tooltip = mo_tt_feed_down }
+		add_to_variable = { global.mo_rus_circle = -1 tooltip = mo_tt_circle }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+}
+# mission_dossier
+country_event = {
+	id = mo_rus.39
+	title = mo_mission_dossier.t
+	desc = mo_mission_dossier.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = mo_mission_dossier.a
+		ai_chance = { base = 40 }
+		add_to_variable = { global.mo_rus_feedback = 4 tooltip = mo_tt_feed_up }
+		add_political_power = -10
+		hidden_effect = {
+			set_country_flag = mo_rus_fresh_photo
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_mission_dossier.b
+		ai_chance = { base = 60 }
+		add_to_variable = { global.mo_rus_feedback = -3 tooltip = mo_tt_feed_down }
+		army_experience = 5
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+}
+# dniester
+country_event = {
+	id = mo_rus.40
+	title = mo_dniester.t
+	desc = mo_dniester.d
+	picture = GFX_report_event_soviet_soldiers
+	is_triggered_only = yes
+	option = {
+		name = mo_dniester.a
+		ai_chance = { base = 25 }
+		add_to_variable = { global.mo_fear_ukr = -6 tooltip = mo_tt_fearu }
+		add_to_variable = { global.mo_europe_order = 4 tooltip = mo_tt_eorder }
+		add_to_variable = { global.mo_line_trust = 4 tooltip = mo_tt_trust }
+		add_to_variable = { global.mo_rus_normal = 2 tooltip = mo_tt_normal }
+		hidden_effect = {
+			set_global_flag = mo_dniester_removed
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_dniester.b
+		ai_chance = { base = 40 }
+		add_to_variable = { global.ukraine_escalation = 4 tooltip = mo_tt_esc }
+		add_to_variable = { global.mo_fear_ukr = 6 tooltip = mo_tt_fearu }
+		add_to_variable = { global.mo_europe_order = -3 tooltip = mo_tt_eorder }
+		custom_effect_tooltip = mo_ut_005
+		hidden_effect = {
+			set_temp_variable = { mo_delta = 1 }
+			mo_add_doomsday_clock = yes
+			set_global_flag = mo_dniester_reinforced
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_dniester.c
+		ai_chance = { base = 35 }
+		add_political_power = 40
+		add_to_variable = { global.mo_frame_sdelka = 5 tooltip = mo_tt_sdelka }
+		add_to_variable = { global.mo_fear_ukr = -2 tooltip = mo_tt_fearu }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+}
+# brotherhood
+country_event = {
+	id = mo_rus.41
+	title = mo_brotherhood.t
+	desc = mo_brotherhood.d
+	picture = GFX_report_event_generic_stock_traders
+	is_triggered_only = yes
+	option = {
+		name = mo_brotherhood.a
+		ai_chance = { base = 45 }
+		add_political_power = -50
+		add_to_variable = { global.mo_rus_circle = 2 tooltip = mo_tt_circle }
+		add_to_variable = { global.mo_rus_wear = 3 tooltip = mo_tt_wear }
+		add_to_variable = { global.mo_rus_normal = -3 tooltip = mo_tt_normal }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_brotherhood.b
+		ai_chance = { base = 35 }
+		add_to_variable = { global.mo_rus_circle = -1 tooltip = mo_tt_circle }
+		add_political_power = 20
+		add_to_variable = { global.mo_rus_normal = 2 tooltip = mo_tt_normal }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_brotherhood.c
+		ai_chance = { base = 20 }
+		add_to_variable = { global.mo_rus_circle = 1 tooltip = mo_tt_circle }
+		add_to_variable = { global.mo_rus_normal = 2 tooltip = mo_tt_normal }
+		add_political_power = -10
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+}
+# own_missile_seen
+country_event = {
+	id = mo_rus.42
+	title = mo_own_missile_seen.t
+	desc = mo_own_missile_seen.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = mo_own_missile_seen.a
+		ai_chance = { base = 45 }
+		add_to_variable = { global.mo_rus_shield = 15 tooltip = mo_tt_rshield }
+		add_political_power = -25
+		add_to_variable = { global.mo_fear_rus = -2 tooltip = mo_tt_fearr }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_own_missile_seen.b
+		ai_chance = { base = 55 }
+		custom_effect_tooltip = mo_ut_024
+		add_to_variable = { global.mo_fear_ukr = 6 tooltip = mo_tt_fearu }
+		add_to_variable = { global.mo_fear_rus = -3 tooltip = mo_tt_fearr }
+		hidden_effect = {
+			set_temp_variable = { mo_delta = 2 }
+			mo_add_doomsday_clock = yes
+			mo_ur_clamp = yes
+		}
+	}
+}
+# meet_r
+country_event = {
+	id = mo_rus.43
+	title = {
+		text = mo_meet_republic_siege_t
+		trigger = {
+			UKR = { has_country_flag = mo_ukr_road_republic }
+			RUS = { has_country_flag = mo_rus_road_siege }
+		}
+	}
+	desc = {
+		text = mo_meet_republic_siege_d
+		trigger = {
+			UKR = { has_country_flag = mo_ukr_road_republic }
+			RUS = { has_country_flag = mo_rus_road_siege }
+		}
+	}
+	title = {
+		text = mo_meet_republic_country_t
+		trigger = {
+			UKR = { has_country_flag = mo_ukr_road_republic }
+			RUS = { has_country_flag = mo_rus_road_country }
+		}
+	}
+	desc = {
+		text = mo_meet_republic_country_d
+		trigger = {
+			UKR = { has_country_flag = mo_ukr_road_republic }
+			RUS = { has_country_flag = mo_rus_road_country }
+		}
+	}
+	title = {
+		text = mo_meet_republic_republic_t
+		trigger = {
+			UKR = { has_country_flag = mo_ukr_road_republic }
+			RUS = { has_country_flag = mo_rus_road_republic }
+		}
+	}
+	desc = {
+		text = mo_meet_republic_republic_d
+		trigger = {
+			UKR = { has_country_flag = mo_ukr_road_republic }
+			RUS = { has_country_flag = mo_rus_road_republic }
+		}
+	}
+	title = {
+		text = mo_meet_republic_restrainer_t
+		trigger = {
+			UKR = { has_country_flag = mo_ukr_road_republic }
+			RUS = { has_country_flag = mo_rus_road_restrainer }
+		}
+	}
+	desc = {
+		text = mo_meet_republic_restrainer_d
+		trigger = {
+			UKR = { has_country_flag = mo_ukr_road_republic }
+			RUS = { has_country_flag = mo_rus_road_restrainer }
+		}
+	}
+	title = {
+		text = mo_meet_republic_gathering_t
+		trigger = {
+			UKR = { has_country_flag = mo_ukr_road_republic }
+			RUS = { has_country_flag = mo_rus_road_gathering }
+		}
+	}
+	desc = {
+		text = mo_meet_republic_gathering_d
+		trigger = {
+			UKR = { has_country_flag = mo_ukr_road_republic }
+			RUS = { has_country_flag = mo_rus_road_gathering }
+		}
+	}
+	title = {
+		text = mo_meet_fortress_siege_t
+		trigger = {
+			UKR = { has_country_flag = mo_ukr_road_fortress }
+			RUS = { has_country_flag = mo_rus_road_siege }
+		}
+	}
+	desc = {
+		text = mo_meet_fortress_siege_d
+		trigger = {
+			UKR = { has_country_flag = mo_ukr_road_fortress }
+			RUS = { has_country_flag = mo_rus_road_siege }
+		}
+	}
+	title = {
+		text = mo_meet_fortress_country_t
+		trigger = {
+			UKR = { has_country_flag = mo_ukr_road_fortress }
+			RUS = { has_country_flag = mo_rus_road_country }
+		}
+	}
+	desc = {
+		text = mo_meet_fortress_country_d
+		trigger = {
+			UKR = { has_country_flag = mo_ukr_road_fortress }
+			RUS = { has_country_flag = mo_rus_road_country }
+		}
+	}
+	title = {
+		text = mo_meet_fortress_republic_t
+		trigger = {
+			UKR = { has_country_flag = mo_ukr_road_fortress }
+			RUS = { has_country_flag = mo_rus_road_republic }
+		}
+	}
+	desc = {
+		text = mo_meet_fortress_republic_d
+		trigger = {
+			UKR = { has_country_flag = mo_ukr_road_fortress }
+			RUS = { has_country_flag = mo_rus_road_republic }
+		}
+	}
+	title = {
+		text = mo_meet_fortress_restrainer_t
+		trigger = {
+			UKR = { has_country_flag = mo_ukr_road_fortress }
+			RUS = { has_country_flag = mo_rus_road_restrainer }
+		}
+	}
+	desc = {
+		text = mo_meet_fortress_restrainer_d
+		trigger = {
+			UKR = { has_country_flag = mo_ukr_road_fortress }
+			RUS = { has_country_flag = mo_rus_road_restrainer }
+		}
+	}
+	title = {
+		text = mo_meet_fortress_gathering_t
+		trigger = {
+			UKR = { has_country_flag = mo_ukr_road_fortress }
+			RUS = { has_country_flag = mo_rus_road_gathering }
+		}
+	}
+	desc = {
+		text = mo_meet_fortress_gathering_d
+		trigger = {
+			UKR = { has_country_flag = mo_ukr_road_fortress }
+			RUS = { has_country_flag = mo_rus_road_gathering }
+		}
+	}
+	title = {
+		text = mo_meet_builder_siege_t
+		trigger = {
+			UKR = { has_country_flag = mo_ukr_road_builder }
+			RUS = { has_country_flag = mo_rus_road_siege }
+		}
+	}
+	desc = {
+		text = mo_meet_builder_siege_d
+		trigger = {
+			UKR = { has_country_flag = mo_ukr_road_builder }
+			RUS = { has_country_flag = mo_rus_road_siege }
+		}
+	}
+	title = {
+		text = mo_meet_builder_country_t
+		trigger = {
+			UKR = { has_country_flag = mo_ukr_road_builder }
+			RUS = { has_country_flag = mo_rus_road_country }
+		}
+	}
+	desc = {
+		text = mo_meet_builder_country_d
+		trigger = {
+			UKR = { has_country_flag = mo_ukr_road_builder }
+			RUS = { has_country_flag = mo_rus_road_country }
+		}
+	}
+	title = {
+		text = mo_meet_builder_republic_t
+		trigger = {
+			UKR = { has_country_flag = mo_ukr_road_builder }
+			RUS = { has_country_flag = mo_rus_road_republic }
+		}
+	}
+	desc = {
+		text = mo_meet_builder_republic_d
+		trigger = {
+			UKR = { has_country_flag = mo_ukr_road_builder }
+			RUS = { has_country_flag = mo_rus_road_republic }
+		}
+	}
+	title = {
+		text = mo_meet_builder_restrainer_t
+		trigger = {
+			UKR = { has_country_flag = mo_ukr_road_builder }
+			RUS = { has_country_flag = mo_rus_road_restrainer }
+		}
+	}
+	desc = {
+		text = mo_meet_builder_restrainer_d
+		trigger = {
+			UKR = { has_country_flag = mo_ukr_road_builder }
+			RUS = { has_country_flag = mo_rus_road_restrainer }
+		}
+	}
+	title = {
+		text = mo_meet_builder_gathering_t
+		trigger = {
+			UKR = { has_country_flag = mo_ukr_road_builder }
+			RUS = { has_country_flag = mo_rus_road_gathering }
+		}
+	}
+	desc = {
+		text = mo_meet_builder_gathering_d
+		trigger = {
+			UKR = { has_country_flag = mo_ukr_road_builder }
+			RUS = { has_country_flag = mo_rus_road_gathering }
+		}
+	}
+	title = {
+		text = mo_meet_frontier_siege_t
+		trigger = {
+			UKR = { has_country_flag = mo_ukr_road_frontier }
+			RUS = { has_country_flag = mo_rus_road_siege }
+		}
+	}
+	desc = {
+		text = mo_meet_frontier_siege_d
+		trigger = {
+			UKR = { has_country_flag = mo_ukr_road_frontier }
+			RUS = { has_country_flag = mo_rus_road_siege }
+		}
+	}
+	title = {
+		text = mo_meet_frontier_country_t
+		trigger = {
+			UKR = { has_country_flag = mo_ukr_road_frontier }
+			RUS = { has_country_flag = mo_rus_road_country }
+		}
+	}
+	desc = {
+		text = mo_meet_frontier_country_d
+		trigger = {
+			UKR = { has_country_flag = mo_ukr_road_frontier }
+			RUS = { has_country_flag = mo_rus_road_country }
+		}
+	}
+	title = {
+		text = mo_meet_frontier_republic_t
+		trigger = {
+			UKR = { has_country_flag = mo_ukr_road_frontier }
+			RUS = { has_country_flag = mo_rus_road_republic }
+		}
+	}
+	desc = {
+		text = mo_meet_frontier_republic_d
+		trigger = {
+			UKR = { has_country_flag = mo_ukr_road_frontier }
+			RUS = { has_country_flag = mo_rus_road_republic }
+		}
+	}
+	title = {
+		text = mo_meet_frontier_restrainer_t
+		trigger = {
+			UKR = { has_country_flag = mo_ukr_road_frontier }
+			RUS = { has_country_flag = mo_rus_road_restrainer }
+		}
+	}
+	desc = {
+		text = mo_meet_frontier_restrainer_d
+		trigger = {
+			UKR = { has_country_flag = mo_ukr_road_frontier }
+			RUS = { has_country_flag = mo_rus_road_restrainer }
+		}
+	}
+	title = {
+		text = mo_meet_frontier_gathering_t
+		trigger = {
+			UKR = { has_country_flag = mo_ukr_road_frontier }
+			RUS = { has_country_flag = mo_rus_road_gathering }
+		}
+	}
+	desc = {
+		text = mo_meet_frontier_gathering_d
+		trigger = {
+			UKR = { has_country_flag = mo_ukr_road_frontier }
+			RUS = { has_country_flag = mo_rus_road_gathering }
+		}
+	}
+	title = {
+		text = mo_meet_bridge_siege_t
+		trigger = {
+			UKR = { has_country_flag = mo_ukr_road_bridge }
+			RUS = { has_country_flag = mo_rus_road_siege }
+		}
+	}
+	desc = {
+		text = mo_meet_bridge_siege_d
+		trigger = {
+			UKR = { has_country_flag = mo_ukr_road_bridge }
+			RUS = { has_country_flag = mo_rus_road_siege }
+		}
+	}
+	title = {
+		text = mo_meet_bridge_country_t
+		trigger = {
+			UKR = { has_country_flag = mo_ukr_road_bridge }
+			RUS = { has_country_flag = mo_rus_road_country }
+		}
+	}
+	desc = {
+		text = mo_meet_bridge_country_d
+		trigger = {
+			UKR = { has_country_flag = mo_ukr_road_bridge }
+			RUS = { has_country_flag = mo_rus_road_country }
+		}
+	}
+	title = {
+		text = mo_meet_bridge_republic_t
+		trigger = {
+			UKR = { has_country_flag = mo_ukr_road_bridge }
+			RUS = { has_country_flag = mo_rus_road_republic }
+		}
+	}
+	desc = {
+		text = mo_meet_bridge_republic_d
+		trigger = {
+			UKR = { has_country_flag = mo_ukr_road_bridge }
+			RUS = { has_country_flag = mo_rus_road_republic }
+		}
+	}
+	title = {
+		text = mo_meet_bridge_restrainer_t
+		trigger = {
+			UKR = { has_country_flag = mo_ukr_road_bridge }
+			RUS = { has_country_flag = mo_rus_road_restrainer }
+		}
+	}
+	desc = {
+		text = mo_meet_bridge_restrainer_d
+		trigger = {
+			UKR = { has_country_flag = mo_ukr_road_bridge }
+			RUS = { has_country_flag = mo_rus_road_restrainer }
+		}
+	}
+	title = {
+		text = mo_meet_bridge_gathering_t
+		trigger = {
+			UKR = { has_country_flag = mo_ukr_road_bridge }
+			RUS = { has_country_flag = mo_rus_road_gathering }
+		}
+	}
+	desc = {
+		text = mo_meet_bridge_gathering_d
+		trigger = {
+			UKR = { has_country_flag = mo_ukr_road_bridge }
+			RUS = { has_country_flag = mo_rus_road_gathering }
+		}
+	}
+	picture = GFX_report_event_generic_conference
+	is_triggered_only = yes
+	option = {
+		name = mo_meet_r.a
+		ai_chance = { base = 1 }
+	}
+}
+# forecast
+country_event = {
+	id = mo_rus.44
+	title = mo_forecast.t
+	desc = mo_forecast.d
+	picture = GFX_report_event_soviet_invasion_map
+	is_triggered_only = yes
+	option = {
+		name = mo_forecast.a
+		ai_chance = { base = 25 }
+		add_to_variable = { global.mo_europe_order = 4 tooltip = mo_tt_eorder }
+		add_to_variable = { global.mo_fear_rus = -2 tooltip = mo_tt_fearr }
+		add_war_support = -0.02
+		hidden_effect = {
+			set_country_flag = mo_rus_forecast_treaty
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_forecast.b
+		ai_chance = { base = 35 }
+		add_war_support = 0.03
+		add_to_variable = { global.mo_fear_ukr = 4 tooltip = mo_tt_fearu }
+		custom_effect_tooltip = mo_ut_005
+		hidden_effect = {
+			set_temp_variable = { mo_delta = 1 }
+			mo_add_doomsday_clock = yes
+			set_country_flag = mo_rus_forecast_war
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_forecast.c
+		ai_chance = { base = 40 }
+		add_to_variable = { global.mo_rus_feedback = -3 tooltip = mo_tt_feed_down }
+		add_to_variable = { global.mo_rus_normal = 2 tooltip = mo_tt_normal }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+}
+# who_after
+country_event = {
+	id = mo_rus.45
+	title = mo_who_after.t
+	desc = mo_who_after.d
+	picture = GFX_report_event_soviet_purge_politicians
+	is_triggered_only = yes
+	option = {
+		name = mo_who_after.a
+		ai_chance = { base = 60 }
+		add_to_variable = { global.mo_rus_hand = 2 tooltip = mo_tt_hand }
+		add_to_variable = { global.mo_rus_normal = 1 tooltip = mo_tt_normal }
+		hidden_effect = {
+			set_country_flag = mo_rus_hint_stay
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_who_after.b
+		ai_chance = { base = 25 }
+		add_to_variable = { global.mo_rus_hand = -1 tooltip = mo_tt_hand }
+		add_to_variable = { global.mo_rus_feedback = 1 tooltip = mo_tt_feed_up }
+		hidden_effect = {
+			set_country_flag = mo_rus_hint_heir
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_who_after.c
+		ai_chance = { base = 15 }
+		add_to_variable = { global.mo_rus_hand = -3 tooltip = mo_tt_hand }
+		add_political_power = -10
+		hidden_effect = {
+			set_country_flag = mo_rus_hint_council
+			mo_ur_clamp = yes
+		}
+	}
+}
+# new_broom
+country_event = {
+	id = mo_rus.46
+	title = mo_new_broom.t
+	desc = mo_new_broom.d
+	picture = GFX_report_event_soviet_purge_speech
+	is_triggered_only = yes
+	option = {
+		name = mo_new_broom.a
+		ai_chance = { base = 75 }
+		add_stability = 0.03
+		add_to_variable = { global.mo_rus_normal = 2 tooltip = mo_tt_normal }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_new_broom.b
+		trigger = { has_political_power > 99 }
+		ai_chance = { base = 25 }
+		add_political_power = -100
+		custom_effect_tooltip = mo_ut_031
+		add_to_variable = { global.mo_rus_normal = -4 tooltip = mo_tt_normal }
+		hidden_effect = {
+			mo_change_road_rus = yes
+			mo_ur_clamp = yes
+		}
+	}
+}
+# percent
+country_event = {
+	id = mo_rus.47
+	title = mo_percent.t
+	desc = mo_percent.d
+	picture = GFX_report_event_usa_election_generic
+	is_triggered_only = yes
+	option = {
+		name = mo_percent.a
+		ai_chance = { base = 60 }
+		add_to_variable = { global.mo_rus_feedback = -6 tooltip = mo_tt_feed_down }
+		add_war_support = 0.03
+		add_to_variable = { global.mo_rus_normal = -2 tooltip = mo_tt_normal }
+		add_political_power = 30
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_percent.b
+		ai_chance = { base = 25 }
+		add_to_variable = { global.mo_rus_feedback = 8 tooltip = mo_tt_feed_up }
+		add_to_variable = { global.mo_rus_normal = 3 tooltip = mo_tt_normal }
+		add_to_variable = { global.mo_rus_hand = -4 tooltip = mo_tt_hand }
+		add_political_power = -20
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_percent.c
+		ai_chance = { base = 15 }
+		add_to_variable = { global.mo_rus_exception = 3 tooltip = mo_tt_rexc }
+		add_to_variable = { global.mo_rus_normal = -3 tooltip = mo_tt_normal }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+}
+# flags
+country_event = {
+	id = mo_rus.48
+	title = mo_flags.t
+	desc = mo_flags.d
+	picture = GFX_report_event_generic_handshake
+	is_triggered_only = yes
+	option = {
+		name = mo_flags.a
+		ai_chance = { base = 50 }
+		add_to_variable = { global.mo_europe_order = 8 tooltip = mo_tt_eorder }
+		1189 = {
+			if = {
+				limit = { is_controlled_by = RUS }
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
+			}
+		}
+		add_to_variable = { global.mo_rus_feedback = 3 tooltip = mo_tt_feed_up }
+		hidden_effect = {
+			UKR = { country_event = { id = mo_ukr.51 days = 3 } }
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_flags.b
+		ai_chance = { base = 30 }
+		add_to_variable = { global.mo_europe_order = 3 tooltip = mo_tt_eorder }
+		add_political_power = 25
+		add_to_variable = { global.mo_fear_ukr = 2 tooltip = mo_tt_fearu }
+		hidden_effect = {
+			UKR = { country_event = { id = mo_ukr.51 days = 3 } }
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_flags.c
+		ai_chance = { base = 20 }
+		add_to_variable = { global.mo_rus_normal = 3 tooltip = mo_tt_normal }
+		add_to_variable = { global.mo_europe_order = -4 tooltip = mo_tt_eorder }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+}
+# new_year
+country_event = {
+	id = mo_rus.49
+	title = mo_new_year.t
+	desc = mo_new_year.d
+	picture = GFX_report_event_journalists_speech
+	is_triggered_only = yes
+	option = {
+		name = mo_new_year.a
+		ai_chance = { base = 65 }
+		add_war_support = 0.02
+		add_to_variable = { global.mo_rus_normal = 2 tooltip = mo_tt_normal }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_new_year.b
+		ai_chance = { base = 35 }
+		add_war_support = -0.02
+		add_to_variable = { global.mo_fear_ukr = -4 tooltip = mo_tt_fearu }
+		add_to_variable = { global.mo_line_trust = 3 tooltip = mo_tt_trust }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+}
+# footnote
+country_event = {
+	id = mo_rus.50
+	title = mo_footnote.t
+	desc = {
+		text = mo_txt_footnote_1
+		trigger = { check_variable = { global.mo_rus_feedback > 49 } }
+	}
+	desc = {
+		text = mo_txt_footnote_2
+	}
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = mo_footnote.a
+		ai_chance = {
+			base = 80
+			modifier = { factor = 0.5 check_variable = { global.mo_line_trust > 35 } }
+			modifier = { factor = 0.5 has_country_flag = mo_rus_road_country }
+			modifier = { factor = 1.5 has_country_flag = mo_rus_road_siege }
+			modifier = { factor = 1.5 has_global_flag = mo_break_likely }
+		}
+		custom_effect_tooltip = mo_ut_032
+		hidden_effect = {
+			mo_ladder_strike = yes
+		}
+	}
+	option = {
+		name = mo_footnote.b
+		trigger = {
+			check_variable = { global.mo_rus_feedback > 49 }
+			check_variable = { global.mo_fear_rus < 80 }
+		}
+		ai_chance = { base = 20 }
+		custom_effect_tooltip = mo_ut_033
+		add_to_variable = { global.mo_rus_feedback = 4 tooltip = mo_tt_feed_up }
+		add_war_support = -0.03
+		hidden_effect = {
+			mo_ladder_cancel = yes
+			mo_ur_clamp = yes
+		}
+	}
+}
+# admit
+country_event = {
+	id = mo_rus.51
+	title = mo_admit.t
+	desc = mo_admit.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = mo_admit.a
+		trigger = { check_variable = { global.mo_fear_rus < 80 } }
+		ai_chance = {
+			base = 15
+			modifier = { factor = 3 check_variable = { global.mo_rus_feedback > 55 } }
+			modifier = { factor = 3 has_country_flag = mo_rus_road_country }
+			modifier = { factor = 3 has_country_flag = mo_rus_road_republic }
+		}
+		add_stability = -0.12
+		add_to_variable = { global.mo_rus_hand = -5 tooltip = mo_tt_hand }
+		add_to_variable = { global.mo_rus_feedback = 8 tooltip = mo_tt_feed_up }
+		add_to_variable = { global.mo_fear_ukr = -6 tooltip = mo_tt_fearu }
+		custom_effect_tooltip = mo_ut_034
+		hidden_effect = {
+			set_country_flag = mo_rus_admitted
+			set_global_flag = mo_rus_admitted
+			mo_ladder_folder = yes
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_admit.b
+		ai_chance = { base = 55 }
+		add_war_support = 0.04
+		add_to_variable = { global.mo_rus_feedback = -6 tooltip = mo_tt_feed_down }
+		add_to_variable = { global.mo_fear_ukr = 6 tooltip = mo_tt_fearu }
+		custom_effect_tooltip = mo_ut_034
+		hidden_effect = {
+			mo_ladder_folder = yes
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_admit.c
+		ai_chance = { base = 30 }
+		add_to_variable = { global.mo_rus_feedback = -3 tooltip = mo_tt_feed_down }
+		add_to_variable = { global.mo_fear_ukr = 3 tooltip = mo_tt_fearu }
+		custom_effect_tooltip = mo_ut_034
+		hidden_effect = {
+			mo_ladder_folder = yes
+			mo_ur_clamp = yes
+		}
+	}
+}
+# bases
+country_event = {
+	id = mo_rus.52
+	title = mo_bases.t
+	desc = mo_bases.d
+	picture = GFX_report_event_soviet_invasion_map
+	is_triggered_only = yes
+	option = {
+		name = mo_bases.a
+		ai_chance = {
+			base = 60
+			modifier = { factor = 0.4 has_country_flag = mo_rus_road_country }
+			modifier = { factor = 1.8 check_variable = { global.mo_fear_rus > 75 } }
+		}
+		custom_effect_tooltip = mo_ut_037
+		add_to_variable = { global.mo_fear_ukr = 15 tooltip = mo_tt_fearu }
+		add_to_variable = { global.mo_europe_order = -15 tooltip = mo_tt_eorder }
+		custom_effect_tooltip = mo_ut_038
+		hidden_effect = {
+			set_temp_variable = { mo_delta = 5 }
+			mo_add_doomsday_clock = yes
+			set_global_flag = mo_bases_hit
+			mo_ladder_break = yes
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_bases.b
+		ai_chance = {
+			base = 25
+			modifier = { factor = 2 check_variable = { global.mo_rus_feedback > 50 } }
+		}
+		custom_effect_tooltip = mo_ut_024
+		add_to_variable = { global.mo_fear_ukr = 8 tooltip = mo_tt_fearu }
+		add_to_variable = { global.mo_europe_order = -8 tooltip = mo_tt_eorder }
+		custom_effect_tooltip = mo_ut_038
+		hidden_effect = {
+			set_temp_variable = { mo_delta = 2 }
+			mo_add_doomsday_clock = yes
+			mo_ladder_break = yes
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_bases.c
+		trigger = {
+			check_variable = { global.mo_fear_rus < 80 }
+			NOT = { has_country_flag = mo_rus_while_not_late }
+		}
+		ai_chance = {
+			base = 15
+			modifier = { factor = 4 has_country_flag = mo_rus_road_republic }
+			modifier = { factor = 2 has_global_flag = mo_europe_investigators }
+		}
+		add_stability = -0.05
+		add_war_support = -0.06
+		add_to_variable = { global.mo_rus_hand = -3 tooltip = mo_tt_hand }
+		add_to_variable = { global.mo_rus_feedback = 4 tooltip = mo_tt_feed_up }
+		add_to_variable = { global.mo_line_trust = 5 tooltip = mo_tt_trust }
+		custom_effect_tooltip = mo_ut_039
+		hidden_effect = {
+			mo_ladder_hold = yes
+			mo_ur_clamp = yes
+		}
+	}
+}
+# may_number
+country_event = {
+	id = mo_rus.53
+	title = mo_may_number.t
+	desc = mo_may_number.d
+	picture = GFX_report_event_generic_funeral
+	is_triggered_only = yes
+	option = {
+		name = mo_may_number.a
+		ai_chance = { base = 30 }
+		add_to_variable = { global.mo_rus_feedback = 8 tooltip = mo_tt_feed_up }
+		add_stability = -0.04
+		add_to_variable = { global.mo_line_trust = 3 tooltip = mo_tt_trust }
+		add_to_variable = { global.mo_ukr_debt = -2 tooltip = mo_tt_debt }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_may_number.b
+		ai_chance = { base = 70 }
+		add_to_variable = { global.mo_rus_feedback = -8 tooltip = mo_tt_feed_down }
+		add_war_support = 0.02
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+}
+# second_wave_doors
+country_event = {
+	id = mo_rus.54
+	title = mo_second_wave_doors.t
+	desc = mo_second_wave_doors.d
+	picture = GFX_report_event_soviet_soldiers
+	is_triggered_only = yes
+	option = {
+		name = mo_second_wave_doors.a
+		ai_chance = { base = 60 }
+		add_to_variable = { global.mo_rus_normal = -3 tooltip = mo_tt_normal }
+		add_manpower = 20000
+		add_to_variable = { global.mo_rus_wear = 2 tooltip = mo_tt_wear }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_second_wave_doors.b
+		ai_chance = { base = 40 }
+		add_to_variable = { global.mo_rus_normal = 3 tooltip = mo_tt_normal }
+		add_political_power = -40
+		add_manpower = 10000
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+}
+# belt
+country_event = {
+	id = mo_rus.55
+	title = mo_belt.t
+	desc = mo_belt.d
+	picture = GFX_report_event_generic_ruins
+	is_triggered_only = yes
+	option = {
+		name = mo_belt.a
+		ai_chance = { base = 45 }
+		add_to_variable = { global.mo_rus_normal = 5 tooltip = mo_tt_normal }
+		add_to_variable = { survival_population = 5 tooltip = mo_tt_pop }
+		add_political_power = -30
+		add_to_variable = { global.mo_rus_wear = 3 tooltip = mo_tt_wear }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_belt.b
+		ai_chance = { base = 35 }
+		add_to_variable = { global.mo_rus_normal = -6 tooltip = mo_tt_normal }
+		add_to_variable = { global.mo_rus_feedback = -3 tooltip = mo_tt_feed_down }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_belt.c
+		ai_chance = { base = 20 }
+		add_political_power = -20
+		add_manpower = 15000
+		add_to_variable = { global.mo_rus_normal = 2 tooltip = mo_tt_normal }
+		add_to_variable = { global.mo_rus_exception = 3 tooltip = mo_tt_rexc }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+}
+# whose_son
+country_event = {
+	id = mo_rus.56
+	title = mo_whose_son.t
+	desc = mo_whose_son.d
+	picture = GFX_report_event_generic_factory
+	is_triggered_only = yes
+	option = {
+		name = mo_whose_son.a
+		ai_chance = { base = 45 }
+		add_to_variable = { global.mo_rus_feedback = 5 tooltip = mo_tt_feed_up }
+		add_to_variable = { global.mo_rus_normal = 4 tooltip = mo_tt_normal }
+		add_manpower = 5000
+		add_political_power = -15
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_whose_son.b
+		ai_chance = { base = 55 }
+		add_to_variable = { global.mo_rus_normal = -4 tooltip = mo_tt_normal }
+		add_to_variable = { global.mo_rus_feedback = -4 tooltip = mo_tt_feed_down }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+}
+# first_run
+country_event = {
+	id = mo_rus.57
+	title = mo_first_run.t
+	desc = mo_first_run.d
+	picture = GFX_report_event_usa_destroyers
+	is_triggered_only = yes
+	option = {
+		name = mo_first_run.a
+		ai_chance = { base = 60 }
+		custom_effect_tooltip = mo_ut_005
+		add_to_variable = { global.mo_fear_rus = -3 tooltip = mo_tt_fearr }
+		add_to_variable = { global.mo_fear_ukr = 5 tooltip = mo_tt_fearu }
+		hidden_effect = {
+			set_temp_variable = { mo_delta = 1 }
+			mo_add_doomsday_clock = yes
+			set_global_flag = mo_kgd_box
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_first_run.b
+		ai_chance = { base = 40 }
+		add_to_variable = { global.mo_rus_normal = 3 tooltip = mo_tt_normal }
+		add_to_variable = { global.mo_line_trust = 3 tooltip = mo_tt_trust }
+		add_to_variable = { global.mo_fear_ukr = -4 tooltip = mo_tt_fearu }
+		add_to_variable = { global.mo_rus_feedback = 3 tooltip = mo_tt_feed_up }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+}
+# horn_sounds
+country_event = {
+	id = mo_rus.58
+	title = mo_horn_sounds.t
+	desc = mo_horn_sounds.d
+	picture = GFX_report_event_usa_british_sailors_destroyers
+	is_triggered_only = yes
+	option = {
+		name = mo_horn_sounds.a
+		ai_chance = { base = 55 }
+		add_to_variable = { global.mo_line_trust = 4 tooltip = mo_tt_trust }
+		add_to_variable = { global.mo_fear_ukr = -2 tooltip = mo_tt_fearu }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_horn_sounds.b
+		ai_chance = { base = 45 }
+		add_to_variable = { global.mo_line_trust = -3 tooltip = mo_tt_trust }
+		add_war_support = 0.02
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+}
+# vacation
+country_event = {
+	id = mo_rus.59
+	title = mo_vacation.t
+	desc = mo_vacation.d
+	picture = GFX_report_event_generic_train
+	is_triggered_only = yes
+	option = {
+		name = mo_vacation.a
+		ai_chance = { base = 45 }
+		add_to_variable = { global.mo_rus_wear = -6 tooltip = mo_tt_wear }
+		add_political_power = -15
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_vacation.b
+		ai_chance = { base = 55 }
+		add_to_variable = { global.mo_rus_wear = 5 tooltip = mo_tt_wear }
+		add_to_variable = { global.mo_rus_normal = -2 tooltip = mo_tt_normal }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+}
+# exam_rus
+country_event = {
+	id = mo_rus.60
+	title = mo_exam_rus.t
+	desc = {
+		text = mo_txt_examr_1
+		trigger = { has_country_flag = mo_rus_road_siege }
+	}
+	desc = {
+		text = mo_txt_examr_2
+		trigger = { has_country_flag = mo_rus_road_country }
+	}
+	desc = {
+		text = mo_txt_examr_3
+		trigger = { has_country_flag = mo_rus_road_republic }
+	}
+	desc = {
+		text = mo_txt_examr_4
+		trigger = { has_country_flag = mo_rus_road_restrainer }
+	}
+	desc = {
+		text = mo_txt_examr_5
+		trigger = { has_country_flag = mo_rus_road_gathering }
+	}
+	desc = {
+		text = mo_txt_examr_6
+	}
+	picture = GFX_report_event_soviet_purge_speech
+	is_triggered_only = yes
+	option = {
+		name = mo_exam_rus.a
+		ai_chance = { base = 70 }
+		add_war_support = 0.04
+		add_to_variable = { global.mo_rus_normal = 3 tooltip = mo_tt_normal }
+		add_political_power = -20
+		hidden_effect = {
+			set_country_flag = mo_rus_held_road
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_exam_rus.b
+		ai_chance = { base = 30 }
+		add_political_power = 60
+		add_to_variable = { global.mo_rus_feedback = -4 tooltip = mo_tt_feed_down }
+		add_to_variable = { global.mo_rus_exception = 4 tooltip = mo_tt_rexc }
+		hidden_effect = {
+			set_country_flag = mo_rus_left_road
+			mo_ur_clamp = yes
+		}
+	}
+}
+# real_report_read
+country_event = {
+	id = mo_rus.61
+	title = mo_real_report_read.t
+	desc = mo_real_report_read.d
+	picture = GFX_report_event_generic_conference
+	is_triggered_only = yes
+	option = {
+		name = mo_real_report_read.a
+		ai_chance = { base = 55 }
+		add_to_variable = { global.mo_rus_wear = -6 tooltip = mo_tt_wear }
+		add_to_variable = { global.mo_rus_hand = -3 tooltip = mo_tt_hand }
+		add_to_variable = { global.mo_rus_feedback = 3 tooltip = mo_tt_feed_up }
+		add_political_power = -20
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_real_report_read.b
+		ai_chance = { base = 45 }
+		add_to_variable = { global.mo_rus_feedback = -10 tooltip = mo_tt_feed_down }
+		add_stability = 0.06
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+}
+# cards
+country_event = {
+	id = mo_rus.62
+	title = mo_cards.t
+	desc = mo_cards.d
+	picture = GFX_report_event_generic_strike
+	is_triggered_only = yes
+	option = {
+		name = mo_cards.a
+		ai_chance = { base = 50 }
+		add_to_variable = { survival_stockpile = -6 tooltip = mo_tt_stock }
+		add_to_variable = { global.mo_rus_normal = 6 tooltip = mo_tt_normal }
+		add_to_variable = { global.mo_rus_feedback = 4 tooltip = mo_tt_feed_up }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_cards.b
+		ai_chance = { base = 30 }
+		add_to_variable = { global.mo_rus_feedback = -4 tooltip = mo_tt_feed_down }
+		add_to_variable = { global.mo_rus_hand = 3 tooltip = mo_tt_hand }
+		add_to_variable = { global.mo_rus_normal = -3 tooltip = mo_tt_normal }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_cards.c
+		ai_chance = { base = 20 }
+		add_to_variable = { global.mo_rus_normal = -6 tooltip = mo_tt_normal }
+		add_to_variable = { global.mo_rus_wear = -2 tooltip = mo_tt_wear }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+}
+# not_normal
+country_event = {
+	id = mo_rus.63
+	title = mo_not_normal.t
+	desc = mo_not_normal.d
+	picture = GFX_report_event_generic_rally
+	is_triggered_only = yes
+	immediate = { hidden_effect = { mo_crisis_start_rus = yes } }
+	option = {
+		name = mo_not_normal.a
+		ai_chance = { base = 45 }
+		add_to_variable = { global.mo_rus_hand = 10 tooltip = mo_tt_hand }
+		custom_effect_tooltip = mo_ut_043
+		hidden_effect = {
+			mo_crisis_self = yes
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_not_normal.b
+		trigger = { check_variable = { global.mo_rus_hand < 60 } }
+		ai_chance = { base = 30 }
+		add_to_variable = { global.mo_rus_hand = -10 tooltip = mo_tt_hand }
+		add_to_variable = { global.mo_rus_normal = 10 tooltip = mo_tt_normal }
+		add_to_variable = { global.mo_rus_feedback = 4 tooltip = mo_tt_feed_up }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_not_normal.c
+		ai_chance = { base = 25 }
+		custom_effect_tooltip = mo_ut_044
+		add_to_variable = { global.mo_rus_normal = 4 tooltip = mo_tt_normal }
+		add_to_variable = { global.mo_rus_exception = 6 tooltip = mo_tt_rexc }
+		hidden_effect = {
+			mo_rus_measure_add = yes
+			set_country_flag = mo_rus_city_closed
+			mo_ur_clamp = yes
+		}
+	}
+}
+# committee
+country_event = {
+	id = mo_rus.64
+	title = mo_committee.t
+	desc = mo_committee.d
+	picture = GFX_report_event_soviet_purge_officers_01
+	is_triggered_only = yes
+	option = {
+		name = mo_committee.a
+		ai_chance = { base = 55 }
+		add_war_support = 0.08
+		custom_effect_tooltip = mo_ut_022
+		add_to_variable = { global.mo_fear_ukr = 8 tooltip = mo_tt_fearu }
+		add_stability = 0.05
+		hidden_effect = {
+			set_temp_variable = { mo_delta = 3 }
+			mo_add_doomsday_clock = yes
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_committee.b
+		ai_chance = {
+			base = 45
+			modifier = { factor = 2 has_country_flag = mo_rus_road_country }
+			modifier = { factor = 2 has_country_flag = mo_rus_road_republic }
+		}
+		add_to_variable = { global.mo_rus_normal = 12 tooltip = mo_tt_normal }
+		add_to_variable = { global.mo_fear_ukr = -8 tooltip = mo_tt_fearu }
+		add_to_variable = { global.mo_line_trust = 5 tooltip = mo_tt_trust }
+		custom_effect_tooltip = mo_ut_023
+		hidden_effect = {
+			set_temp_variable = { mo_delta = -1 }
+			mo_add_doomsday_clock = yes
+			set_country_flag = mo_rus_committee_peace
+			mo_ur_clamp = yes
+		}
+	}
+}
+# names
+country_event = {
+	id = mo_rus.65
+	title = mo_names.t
+	desc = {
+		text = mo_txt_names_1
+	}
+	picture = GFX_report_event_soviet_finnish_pact
+	is_triggered_only = yes
+	option = {
+		name = mo_names.a
+		ai_chance = {
+			base = 30
+			modifier = { factor = 2 check_variable = { global.mo_line_trust > 30 } }
+			modifier = { factor = 1.5 has_global_flag = mo_deal_phone }
+		}
+		custom_effect_tooltip = mo_ut_045
+		add_war_support = -0.02
+		hidden_effect = {
+			mo_station_silent = yes
+		}
+	}
+	option = {
+		name = mo_names.b
+		ai_chance = { base = 70 }
+		custom_effect_tooltip = mo_ut_046
+		add_to_variable = { global.mo_fear_ukr = 1 tooltip = mo_tt_fearu }
+		hidden_effect = {
+			mo_station_wait = yes
+			mo_ur_clamp = yes
+		}
+	}
+}
+# station_result
+country_event = {
+	id = mo_rus.66
+	title = mo_station_result.t
+	desc = mo_station_result.d
+	picture = GFX_report_event_generic_factory
+	is_triggered_only = yes
+	option = {
+		name = mo_station_result.a
+		ai_chance = { base = 60 }
+		add_to_variable = { global.mo_line_trust = 6 tooltip = mo_tt_trust }
+		add_to_variable = { global.mo_fear_ukr = -3 tooltip = mo_tt_fearu }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_station_result.b
+		ai_chance = { base = 40 }
+		add_to_variable = { global.mo_line_trust = 10 tooltip = mo_tt_trust }
+		add_to_variable = { survival_stockpile = -2 tooltip = mo_tt_stock }
+		add_to_variable = { global.mo_fear_ukr = -4 tooltip = mo_tt_fearu }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+}
+# twins
+country_event = {
+	id = mo_rus.67
+	title = mo_twins.t
+	desc = mo_twins.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = mo_twins.a
+		ai_chance = { base = 25 }
+		custom_effect_tooltip = mo_ut_001
+		custom_effect_tooltip = mo_ut_047
+		hidden_effect = {
+			mo_rus_measure_cancel_idx = yes
+			mo_twin_cancel = yes
+		}
+	}
+	option = {
+		name = mo_twins.b
+		ai_chance = { base = 75 }
+		add_to_variable = { global.mo_rus_exception = 3 tooltip = mo_tt_rexc }
+		add_war_support = 0.02
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+}
+# meeting
+country_event = {
+	id = mo_rus.68
+	title = mo_meeting.t
+	desc = mo_meeting.d
+	picture = GFX_report_event_generic_soldiers_surrendering
+	is_triggered_only = yes
+	option = {
+		name = mo_meeting.a
+		ai_chance = { base = 45 }
+		add_to_variable = { global.mo_rus_normal = -8 tooltip = mo_tt_normal }
+		add_war_support = 0.02
+		add_to_variable = { global.mo_fear_ukr = 3 tooltip = mo_tt_fearu }
+		custom_effect_tooltip = mo_ut_048
+		hidden_effect = {
+			mo_kgd_falls = yes
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_meeting.b
+		ai_chance = {
+			base = 55
+			modifier = { factor = 1.5 has_country_flag = mo_rus_road_country }
+		}
+		add_to_variable = { global.mo_rus_normal = 4 tooltip = mo_tt_normal }
+		add_war_support = -0.06
+		add_to_variable = { global.mo_fear_ukr = -5 tooltip = mo_tt_fearu }
+		add_to_variable = { global.mo_line_trust = 5 tooltip = mo_tt_trust }
+		add_to_variable = { survival_population = 3 tooltip = mo_tt_pop }
+		custom_effect_tooltip = mo_ut_048
+		hidden_effect = {
+			mo_kgd_falls = yes
+			mo_ur_clamp = yes
+		}
+	}
+}
+# hundred_seven
+country_event = {
+	id = mo_rus.69
+	title = mo_hundred_seven.t
+	desc = mo_hundred_seven.d
+	picture = GFX_report_event_destroyers
+	is_triggered_only = yes
+	option = {
+		name = mo_hundred_seven.a
+		ai_chance = { base = 35 }
+		add_to_variable = { global.mo_rus_feedback = 8 tooltip = mo_tt_feed_up }
+		add_to_variable = { global.mo_rus_normal = -6 tooltip = mo_tt_normal }
+		add_war_support = -0.03
+		add_to_variable = { global.mo_line_trust = 2 tooltip = mo_tt_trust }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_hundred_seven.b
+		ai_chance = { base = 65 }
+		add_to_variable = { global.mo_rus_feedback = -6 tooltip = mo_tt_feed_down }
+		add_to_variable = { global.mo_rus_normal = -2 tooltip = mo_tt_normal }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+}
+# oracle
+country_event = {
+	id = mo_rus.70
+	title = mo_oracle.t
+	desc = mo_oracle.d
+	picture = GFX_report_event_generic_calm_farmers
+	is_triggered_only = yes
+	option = {
+		name = mo_oracle.a
+		ai_chance = { base = 35 }
+		add_to_variable = { global.mo_rus_feedback = 4 tooltip = mo_tt_feed_up }
+		add_political_power = -10
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_oracle.b
+		ai_chance = { base = 45 }
+		add_to_variable = { global.mo_rus_feedback = -5 tooltip = mo_tt_feed_down }
+		add_to_variable = { global.mo_rus_normal = 1 tooltip = mo_tt_normal }
+		add_political_power = 15
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_oracle.c
+		ai_chance = { base = 20 }
+		add_to_variable = { global.mo_rus_normal = -2 tooltip = mo_tt_normal }
+		add_to_variable = { global.mo_fear_ukr = -3 tooltip = mo_tt_fearu }
+		custom_effect_tooltip = mo_ut_023
+		hidden_effect = {
+			set_temp_variable = { mo_delta = -1 }
+			mo_add_doomsday_clock = yes
+			set_country_flag = mo_rus_asked_oracle
+			mo_ur_clamp = yes
+		}
+	}
+}
+# same_machine
+country_event = {
+	id = mo_rus.71
+	title = mo_same_machine.t
+	desc = mo_same_machine.d
+	picture = GFX_report_event_generic_research_lab
+	is_triggered_only = yes
+	option = {
+		name = mo_same_machine.a
+		ai_chance = { base = 30 }
+		custom_effect_tooltip = mo_ut_049
+		add_to_variable = { global.mo_fear_rus = -4 tooltip = mo_tt_fearr }
+		add_to_variable = { global.mo_line_trust = 3 tooltip = mo_tt_trust }
+		add_political_power = -20
+		hidden_effect = {
+			set_temp_variable = { mo_delta = -2 }
+			mo_add_doomsday_clock = yes
+			set_global_flag = mo_adviser_banned
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_same_machine.b
+		ai_chance = { base = 70 }
+		custom_effect_tooltip = mo_ut_005
+		add_to_variable = { global.mo_fear_rus = 4 tooltip = mo_tt_fearr }
+		add_timed_idea = { idea = mo_asked_again days = 120 }
+		hidden_effect = {
+			set_temp_variable = { mo_delta = 1 }
+			mo_add_doomsday_clock = yes
+			mo_ur_clamp = yes
+		}
+	}
+}
+# last_key
+country_event = {
+	id = mo_rus.72
+	title = mo_last_key.t
+	desc = mo_last_key.d
+	picture = GFX_report_event_soviet_german_soldier_handshake
+	is_triggered_only = yes
+	option = {
+		name = mo_last_key.a
+		ai_chance = { base = 25 }
+		add_to_variable = { global.mo_fear_ukr = -6 tooltip = mo_tt_fearu }
+		custom_effect_tooltip = mo_ut_023
+		add_to_variable = { global.mo_line_trust = 3 tooltip = mo_tt_trust }
+		hidden_effect = {
+			set_temp_variable = { mo_delta = -1 }
+			mo_add_doomsday_clock = yes
+			set_country_flag = mo_rus_awarded_refusal
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_last_key.b
+		ai_chance = { base = 45 }
+		custom_effect_tooltip = mo_ut_005
+		add_to_variable = { survival_command = 3 tooltip = mo_tt_cmd }
+		add_to_variable = { global.mo_fear_ukr = 3 tooltip = mo_tt_fearu }
+		hidden_effect = {
+			set_temp_variable = { mo_delta = 1 }
+			mo_add_doomsday_clock = yes
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_last_key.c
+		ai_chance = { base = 30 }
+		add_to_variable = { global.mo_rus_feedback = 2 tooltip = mo_tt_feed_up }
+		add_to_variable = { global.mo_rus_normal = 1 tooltip = mo_tt_normal }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+}
+# no_signature
+country_event = {
+	id = mo_rus.73
+	title = mo_no_signature.t
+	desc = mo_no_signature.d
+	picture = GFX_report_event_soviet_purge_officers_02
+	is_triggered_only = yes
+	option = {
+		name = mo_no_signature.a
+		ai_chance = {
+			base = 45
+			modifier = { factor = 2 check_variable = { global.mo_line_trust > 30 } }
+		}
+		custom_effect_tooltip = mo_ut_023
+		add_to_variable = { global.mo_rus_feedback = 4 tooltip = mo_tt_feed_up }
+		add_to_variable = { global.mo_rus_hand = -3 tooltip = mo_tt_hand }
+		hidden_effect = {
+			set_global_flag = mo_rus_two_signatures
+			set_temp_variable = { mo_delta = -1 }
+			mo_add_doomsday_clock = yes
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_no_signature.b
+		ai_chance = { base = 55 }
+		custom_effect_tooltip = mo_ut_024
+		add_to_variable = { global.mo_rus_feedback = -5 tooltip = mo_tt_feed_down }
+		hidden_effect = {
+			set_temp_variable = { mo_delta = 2 }
+			mo_add_doomsday_clock = yes
+			mo_ur_clamp = yes
+		}
+	}
+}
+# ladder
+country_event = {
+	id = mo_rus.74
+	title = mo_ladder.t
+	desc = {
+		text = mo_txt_ladder_1
+		trigger = { has_global_flag = mo_rus_line_saved }
+	}
+	desc = {
+		text = mo_txt_ladder_2
+	}
+	picture = GFX_report_event_soviet_finnish_pact
+	is_triggered_only = yes
+	option = {
+		name = mo_ladder.a
+		trigger = { has_global_flag = mo_rus_line_saved }
+		ai_chance = { base = 50 }
+		add_to_variable = { global.mo_line_trust = 5 tooltip = mo_tt_trust }
+		hidden_effect = {
+			set_country_flag = mo_rus_shift_done
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_ladder.b
+		trigger = { NOT = { has_global_flag = mo_rus_line_saved } }
+		ai_chance = { base = 50 }
+		add_to_variable = { survival_command = 3 tooltip = mo_tt_cmd }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+}
+# push_answer
+country_event = {
+	id = mo_rus.75
+	title = mo_push_answer.t
+	desc = mo_push_answer.d
+	picture = GFX_report_event_generic_panzer_attack
+	is_triggered_only = yes
+	option = {
+		name = mo_push_answer.a
+		ai_chance = { base = 65 }
+		add_manpower = -30000
+		add_timed_idea = { idea = mo_rus_answer_wave days = 180 }
+	}
+	option = {
+		name = mo_push_answer.b
+		ai_chance = { base = 35 }
+		add_to_variable = { global.mo_line_trust = 6 tooltip = mo_tt_trust }
+		add_to_variable = { global.mo_fear_ukr = -3 tooltip = mo_tt_fearu }
+		add_war_support = -0.03
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+}
+# offer_peace_r
+country_event = {
+	id = mo_rus.76
+	title = mo_offer_peace_r.t
+	desc = mo_offer_peace_r.d
+	picture = GFX_report_event_generic_sign_treaty2
+	is_triggered_only = yes
+	option = {
+		name = mo_offer_peace_r.a
+		ai_chance = {
+			base = 55
+			modifier = { factor = 2 check_variable = { global.mo_rus_normal_true < 40 } }
+			modifier = { factor = 2 has_country_flag = mo_rus_road_country }
+			modifier = { factor = 0.5 has_country_flag = mo_rus_road_siege }
+		}
+		custom_effect_tooltip = mo_ut_051
+		add_to_variable = { global.mo_rus_normal = 8 tooltip = mo_tt_normal }
+		add_stability = -0.04
+		hidden_effect = {
+			mo_peace_yes_r = yes
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_offer_peace_r.b
+		ai_chance = { base = 45 }
+		add_war_support = 0.04
+		add_to_variable = { global.mo_rus_normal = -6 tooltip = mo_tt_normal }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+}
+# city_for_line
+country_event = {
+	id = mo_rus.77
+	title = mo_city_for_line.t
+	desc = mo_city_for_line.d
+	picture = GFX_report_event_generic_conference
+	is_triggered_only = yes
+	option = {
+		name = mo_city_for_line.a
+		ai_chance = { base = 80 }
+		add_to_variable = { global.mo_fear_ukr = -5 tooltip = mo_tt_fearu }
+		hidden_effect = {
+			UKR = { country_event = { id = mo_ukr.71 days = 3 } }
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_city_for_line.b
+		ai_chance = { base = 20 }
+		add_to_variable = { global.mo_rus_normal = 5 tooltip = mo_tt_normal }
+		add_to_variable = { global.mo_line_trust = 4 tooltip = mo_tt_trust }
+		add_war_support = -0.04
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+}
+# government_falls
+country_event = {
+	id = mo_rus.78
+	title = mo_government_falls.t
+	desc = mo_government_falls.d
+	picture = GFX_report_event_generic_parliament
+	is_triggered_only = yes
+	option = {
+		name = mo_government_falls.a
+		ai_chance = { base = 65 }
+		add_to_variable = { global.mo_fear_ukr = -6 tooltip = mo_tt_fearu }
+		add_to_variable = { global.mo_europe_order = 4 tooltip = mo_tt_eorder }
+		hidden_effect = {
+			UKR = { country_event = { id = mo_ukr.71 days = 7 } }
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_government_falls.b
+		ai_chance = { base = 35 }
+		add_to_variable = { global.mo_rus_normal = 6 tooltip = mo_tt_normal }
+		add_to_variable = { survival_stockpile = 3 tooltip = mo_tt_stock }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+}
+# allies_choose
+country_event = {
+	id = mo_rus.79
+	title = mo_allies_choose.t
+	desc = mo_allies_choose.d
+	picture = GFX_report_event_generic_naval_treaty
+	is_triggered_only = yes
+	option = {
+		name = mo_allies_choose.a
+		ai_chance = { base = 45 }
+		add_to_variable = { global.mo_rus_circle = -1 tooltip = mo_tt_circle }
+		add_to_variable = { global.mo_rus_normal = 3 tooltip = mo_tt_normal }
+		add_to_variable = { global.mo_rus_feedback = 3 tooltip = mo_tt_feed_up }
+		add_to_variable = { global.mo_line_trust = 3 tooltip = mo_tt_trust }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_allies_choose.b
+		ai_chance = { base = 30 }
+		add_political_power = -50
+		add_to_variable = { global.mo_rus_circle = 1 tooltip = mo_tt_circle }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_allies_choose.c
+		ai_chance = { base = 25 }
+		add_to_variable = { global.mo_rus_circle = -2 tooltip = mo_tt_circle }
+		add_war_support = 0.04
+		add_to_variable = { global.mo_fear_ukr = 2 tooltip = mo_tt_fearu }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+}
+# map_of_two
+country_event = {
+	id = mo_rus.80
+	title = mo_map_of_two.t
+	desc = mo_map_of_two.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = mo_map_of_two.a
+		ai_chance = { base = 85 }
+		add_to_variable = { global.mo_line_trust = 8 tooltip = mo_tt_trust }
+		add_to_variable = { global.mo_fear_ukr = -4 tooltip = mo_tt_fearu }
+		add_to_variable = { global.mo_fear_rus = -4 tooltip = mo_tt_fearr }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_map_of_two.b
+		ai_chance = { base = 15 }
+		add_to_variable = { global.mo_line_trust = -2 tooltip = mo_tt_trust }
+		army_experience = 5
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+}
+# hole
+country_event = {
+	id = mo_rus.81
+	title = mo_hole.t
+	desc = {
+		text = mo_txt_hole_1
+		trigger = { check_variable = { global.mo_hole_n = 1 } }
+	}
+	desc = {
+		text = mo_txt_hole_2
+		trigger = { check_variable = { global.mo_hole_n = 2 } }
+	}
+	desc = {
+		text = mo_txt_hole_3
+		trigger = { check_variable = { global.mo_hole_n = 3 } }
+	}
+	desc = {
+		text = mo_txt_hole_4
+	}
+	picture = GFX_report_event_generic_defensive_preparations
+	is_triggered_only = yes
+	option = {
+		name = mo_hole.a
+		ai_chance = { base = 55 }
+		add_to_variable = { global.mo_line_trust = 2 tooltip = mo_tt_trust }
+		add_to_variable = { global.mo_frame_ustal = 1 tooltip = mo_tt_ustal }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_hole.b
+		trigger = { check_variable = { global.mo_line_trust > 24 } }
+		ai_chance = { base = 25 }
+		add_to_variable = { global.mo_line_trust = 4 tooltip = mo_tt_trust }
+		add_political_power = -20
+		add_to_variable = { global.mo_fear_rus = -3 tooltip = mo_tt_fearr }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_hole.c
+		ai_chance = {
+			base = 20
+			modifier = { factor = 0.3 check_variable = { global.mo_line_trust > 40 } }
+			modifier = { factor = 1.5 has_global_flag = mo_break_likely }
+		}
+		add_to_variable = { global.mo_fear_ukr = 6 tooltip = mo_tt_fearu }
+		custom_effect_tooltip = mo_ut_005
+		custom_effect_tooltip = mo_ut_052
+		hidden_effect = {
+			set_temp_variable = { mo_delta = 1 }
+			mo_add_doomsday_clock = yes
+			mo_hole_break = yes
+			mo_ur_clamp = yes
+		}
+	}
+}
+# final_treaty
+country_event = {
+	id = mo_rus.82
+	title = mo_final_treaty.t
+	desc = mo_final_treaty.d
+	picture = GFX_report_event_generic_sign_treaty3
+	is_triggered_only = yes
+	option = {
+		name = mo_final_treaty.a
+		ai_chance = { base = 85 }
+		custom_effect_tooltip = mo_ut_053
+		hidden_effect = {
+			mo_treaty_sign = yes
+		}
+	}
+	option = {
+		name = mo_final_treaty.b
+		ai_chance = { base = 15 }
+		add_to_variable = { global.mo_line_trust = 2 tooltip = mo_tt_trust }
+		add_to_variable = { global.mo_ukr_debt = 2 tooltip = mo_tt_debt }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+}
+# after
+country_event = {
+	id = mo_rus.83
+	title = mo_after.t
+	desc = mo_after.d
+	picture = GFX_report_event_generic_rally
+	is_triggered_only = yes
+	option = {
+		name = mo_after.a
+		ai_chance = { base = 100 }
+		add_to_variable = { global.mo_rus_normal = 6 tooltip = mo_tt_normal }
+		add_stability = 0.03
+		add_to_variable = { global.mo_europe_order = 5 tooltip = mo_tt_eorder }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+}
+# finale_r
+country_event = {
+	id = mo_rus.84
+	title = mo_finale_r.t
+	desc = {
+		text = mo_txt_finale_r_1
+		trigger = {
+			AND = { has_global_flag = mo_station_saved has_global_flag = mo_rus_line_saved }
+		}
+	}
+	desc = {
+		text = mo_txt_finale_r_2
+		trigger = {
+			AND = { has_country_flag = mo_rus_city_for_line has_global_flag = mo_war_ended }
+		}
+	}
+	desc = {
+		text = mo_txt_finale_r_3
+		trigger = { has_country_flag = mo_rus_committee_sits }
+	}
+	desc = {
+		text = mo_txt_finale_r_4
+		trigger = { has_country_flag = mo_rus_normal_third }
+	}
+	desc = {
+		text = mo_txt_finale_r_5
+		trigger = {
+			AND = { has_country_flag = mo_rus_road_restrainer has_country_flag = mo_rus_refusal }
+		}
+	}
+	desc = {
+		text = mo_txt_finale_r_6
+		trigger = {
+			AND = { has_country_flag = mo_rus_road_restrainer has_country_flag = mo_rus_last_argument }
+		}
+	}
+	desc = {
+		text = mo_txt_finale_r_7
+		trigger = {
+			AND = {
+				has_country_flag = mo_rus_road_republic
+				has_country_flag = mo_rus_term
+				has_country_flag = mo_rus_donbas_papers
+			}
+		}
+	}
+	desc = {
+		text = mo_txt_finale_r_8
+		trigger = {
+			AND = {
+				has_country_flag = mo_rus_road_country
+				check_variable = { RUS.survival_population > 39 }
+			}
+		}
+	}
+	desc = {
+		text = mo_txt_finale_r_9
+		trigger = {
+			AND = {
+				has_country_flag = mo_rus_road_gathering
+				check_variable = { global.mo_rus_circle > 2 }
+			}
+		}
+	}
+	desc = {
+		text = mo_txt_finale_r_10
+		trigger = { has_country_flag = mo_rus_road_siege }
+	}
+	desc = {
+		text = mo_txt_finale_r_11
+	}
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = mo_finale_r.a
+		ai_chance = { base = 1 }
+	}
+}
+# campaign
+country_event = {
+	id = mo_rus.85
+	title = mo_campaign.t
+	desc = {
+		text = mo_txt_campaign_1
+		trigger = { AND = { has_country_flag = mo_rus_camp_taken } }
+	}
+	desc = {
+		text = mo_txt_campaign_2
+		trigger = { check_variable = { global.mo_rus_camp = 1 } }
+	}
+	desc = {
+		text = mo_txt_campaign_3
+		trigger = { check_variable = { global.mo_rus_camp = 2 } }
+	}
+	desc = {
+		text = mo_txt_campaign_4
+		trigger = { check_variable = { global.mo_rus_camp = 3 } }
+	}
+	desc = {
+		text = mo_txt_campaign_5
+		trigger = { check_variable = { global.mo_rus_camp = 4 } }
+	}
+	desc = {
+		text = mo_txt_campaign_6
+	}
+	picture = GFX_report_event_generic_battle
+	is_triggered_only = yes
+	immediate = { hidden_effect = { mo_campaign_check = yes } }
+	option = {
+		name = mo_campaign.a
+		trigger = { has_country_flag = mo_rus_camp_taken }
+		ai_chance = { base = 100 }
+		add_war_support = 0.06
+		add_political_power = 25
+		add_to_variable = { global.mo_rus_normal = 1 tooltip = mo_tt_normal }
+		add_to_variable = { global.mo_fear_ukr = 3 tooltip = mo_tt_fearu }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_campaign.b
+		trigger = { NOT = { has_country_flag = mo_rus_camp_taken } }
+		ai_chance = { base = 60 }
+		add_to_variable = { global.mo_rus_feedback = -10 tooltip = mo_tt_feed_down }
+		add_war_support = 0.02
+		hidden_effect = {
+			set_country_flag = mo_rus_false_report
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_campaign.c
+		trigger = { NOT = { has_country_flag = mo_rus_camp_taken } }
+		ai_chance = { base = 40 }
+		add_war_support = -0.05
+		add_to_variable = { global.mo_rus_feedback = 5 tooltip = mo_tt_feed_up }
+		army_experience = 10
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+}
+# petitioner_result
+country_event = {
+	id = mo_rus.86
+	title = mo_petitioner_result.t
+	desc = {
+		text = mo_txt_petition_1
+		trigger = { check_variable = { global.mo_rus_pet_trait = 1 } }
+	}
+	desc = {
+		text = mo_txt_petition_2
+		trigger = { check_variable = { global.mo_rus_pet_trait = 2 } }
+	}
+	desc = {
+		text = mo_txt_petition_3
+	}
+	picture = GFX_report_event_journalists_speech
+	is_triggered_only = yes
+	option = {
+		name = mo_petitioner_result.a
+		ai_chance = { base = 1 }
+		hidden_effect = {
+			mo_petition_apply = yes
+		}
+	}
+}
+# letter_result
+country_event = {
+	id = mo_rus.87
+	title = mo_letter_result.t
+	desc = {
+		text = mo_txt_letterres_1
+		trigger = { has_country_flag = mo_rus_letter_ok }
+	}
+	desc = {
+		text = mo_txt_letterres_2
+	}
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = mo_letter_result.a
+		ai_chance = { base = 1 }
+		hidden_effect = {
+			mo_letter_apply = yes
+		}
+	}
+}
+# deal_broken
+country_event = {
+	id = mo_rus.88
+	title = mo_deal_broken.t
+	desc = {
+		text = mo_txt_dealbrk_1
+		trigger = { has_global_flag = mo_brk_exchange }
+	}
+	desc = {
+		text = mo_txt_dealbrk_2
+		trigger = { has_global_flag = mo_brk_ports }
+	}
+	desc = {
+		text = mo_txt_dealbrk_3
+		trigger = { has_global_flag = mo_brk_repair }
+	}
+	desc = {
+		text = mo_txt_dealbrk_4
+	}
+	picture = GFX_report_event_generic_ruins
+	is_triggered_only = yes
+	option = {
+		name = mo_deal_broken.a
+		ai_chance = { base = 35 }
+		add_war_support = 0.03
+		add_to_variable = { global.mo_fear_ukr = 3 tooltip = mo_tt_fearu }
+		add_to_variable = { global.mo_line_trust = -4 tooltip = mo_tt_trust }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_deal_broken.b
+		trigger = { has_global_flag = mo_deal_phone }
+		ai_chance = { base = 25 }
+		add_to_variable = { global.mo_line_trust = 3 tooltip = mo_tt_trust }
+		add_to_variable = { global.mo_fear_rus = -2 tooltip = mo_tt_fearr }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_deal_broken.c
+		ai_chance = { base = 40 }
+		add_to_variable = { global.mo_rus_normal = -3 tooltip = mo_tt_normal }
+		add_to_variable = { global.mo_line_trust = 1 tooltip = mo_tt_trust }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+}
+# guarantee_seen
+country_event = {
+	id = mo_rus.89
+	title = mo_guarantee_seen.t
+	desc = mo_guarantee_seen.d
+	picture = GFX_report_event_polish_army
+	is_triggered_only = yes
+	option = {
+		name = mo_guarantee_seen.a
+		ai_chance = { base = 70 }
+		add_to_variable = { global.mo_fear_rus = 2 tooltip = mo_tt_fearr }
+		add_war_support = 0.02
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+	option = {
+		name = mo_guarantee_seen.b
+		ai_chance = { base = 30 }
+		add_to_variable = { global.mo_rus_feedback = 3 tooltip = mo_tt_feed_up }
+		hidden_effect = {
+			mo_ur_clamp = yes
+		}
+	}
+}
+# marathon
+country_event = {
+	id = mo_rus.90
+	title = mo_marathon.t
+	desc = {
+		text = mo_txt_mo_rus_m_1
+		trigger = { check_variable = { global.mo_rus_m_idx = 1 } }
+	}
+	desc = {
+		text = mo_txt_mo_rus_m_2
+		trigger = { check_variable = { global.mo_rus_m_idx = 2 } }
+	}
+	desc = {
+		text = mo_txt_mo_rus_m_3
+		trigger = { check_variable = { global.mo_rus_m_idx = 3 } }
+	}
+	desc = {
+		text = mo_txt_mo_rus_m_4
+		trigger = { check_variable = { global.mo_rus_m_idx = 4 } }
+	}
+	desc = {
+		text = mo_txt_mo_rus_m_5
+		trigger = { check_variable = { global.mo_rus_m_idx = 5 } }
+	}
+	desc = {
+		text = mo_txt_mo_rus_m_6
+		trigger = { check_variable = { global.mo_rus_m_idx = 6 } }
+	}
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = mo_marathon.a
+		trigger = { NOT = { has_country_flag = mo_rus_guards_veto } }
+		ai_chance = {
+			base = 15
+			modifier = { factor = 3 check_variable = { global.mo_rus_normal_true < 40 } }
+			modifier = { factor = 2 has_country_flag = mo_rus_road_republic }
+		}
+		custom_effect_tooltip = mo_ut_001
+		hidden_effect = {
+			mo_rus_measure_cancel_idx = yes
+		}
+	}
+	option = {
+		name = mo_marathon.b
+		ai_chance = { base = 70 }
+		custom_effect_tooltip = mo_ut_002
+		hidden_effect = {
+			mo_rus_measure_extend_idx = yes
+		}
+	}
+	option = {
+		name = mo_marathon.c
+		trigger = { check_variable = { global.mo_ukr_exception < 90 } }
+		ai_chance = {
+			base = 15
+			modifier = { factor = 3 has_country_flag = mo_rus_road_siege }
+		}
+		custom_effect_tooltip = mo_ut_003
+		hidden_effect = {
+			mo_rus_measure_perm_idx = yes
+		}
+	}
+}

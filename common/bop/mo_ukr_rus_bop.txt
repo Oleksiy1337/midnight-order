@@ -1,0 +1,97 @@
+# Украина и Россия: «Правила». Собрано из текстов замысла, см. docs/UKR_RUS_DESIGN.md
+mo_ukr_identity = {
+	initial_value = -0.2
+	left_side = mo_ukr_fortress_side
+	right_side = mo_ukr_home_side
+	decision_category = mo_ukr_dispatch_category
+	range = {
+		id = mo_ukr_middle
+		min = -0.1
+		max = 0.1
+		modifier = { stability_factor = 0.02 }
+	}
+	side = {
+		id = mo_ukr_fortress_side
+		icon = GFX_bop_ETH_centralisation_side
+		range = {
+			id = mo_ukr_fortress_low
+			min = -0.6
+			max = -0.1
+			modifier = { war_support_factor = 0.03 army_defence_factor = 0.03 }
+		}
+		range = {
+			id = mo_ukr_fortress_edge
+			min = -1
+			max = -0.6
+			modifier = { war_support_factor = 0.06 army_defence_factor = 0.05 political_power_factor = -0.05 }
+		}
+	}
+	side = {
+		id = mo_ukr_home_side
+		icon = GFX_bop_DEN_welfare_side
+		range = {
+			id = mo_ukr_home_low
+			min = 0.1
+			max = 0.6
+			modifier = { stability_factor = 0.04 production_speed_buildings_factor = 0.05 }
+		}
+		range = {
+			id = mo_ukr_home_edge
+			min = 0.6
+			max = 1
+			modifier = {
+				stability_factor = 0.06
+				production_speed_buildings_factor = 0.10
+				conscription_factor = -0.08
+			}
+		}
+	}
+}
+mo_rus_shape = {
+	initial_value = 0.2
+	left_side = mo_rus_country_side
+	right_side = mo_rus_heritage_side
+	decision_category = mo_rus_kremlin_category
+	range = {
+		id = mo_rus_middle
+		min = -0.1
+		max = 0.1
+		modifier = { political_power_factor = 0.03 }
+	}
+	side = {
+		id = mo_rus_country_side
+		icon = GFX_bop_ETH_decentralisation_side
+		range = {
+			id = mo_rus_country_low
+			min = -0.6
+			max = -0.1
+			modifier = { stability_factor = 0.03 production_speed_buildings_factor = 0.05 }
+		}
+		range = {
+			id = mo_rus_country_edge
+			min = -1
+			max = -0.6
+			modifier = {
+				stability_factor = 0.05
+				production_speed_buildings_factor = 0.10
+				war_support_factor = -0.05
+			}
+		}
+	}
+	side = {
+		id = mo_rus_heritage_side
+		icon = GFX_bop_DEN_warfare_side
+		range = {
+			id = mo_rus_heritage_low
+			min = 0.1
+			max = 0.6
+			modifier = { war_support_factor = 0.04 army_attack_factor = 0.02 }
+		}
+		range = {
+			id = mo_rus_heritage_edge
+			min = 0.6
+			max = 1
+			modifier = { war_support_factor = 0.07 army_attack_factor = 0.04 consumer_goods_factor = 0.02 }
+		}
+	}
+}

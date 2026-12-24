@@ -1,242 +1,638 @@
+# Украина и Россия: «Правила». Собрано из текстов замысла, см. docs/UKR_RUS_DESIGN.md
 focus_tree = {
 	id = mo_ukr_focus
-	country = {
-		factor = 0
-		modifier = {
-			add = 10
-			tag = UKR
-		}
-	}
+	country = { factor = 0 modifier = { add = 10 tag = UKR } }
 	default = no
-	continuous_focus_position = { x = 50 y = 1200 }
-
-	# === ВЕТКА 1: ГОСУДАРСТВО, ВОЛЯ И ДИПЛОМАТИЯ (x = 2) ===
+	continuous_focus_position = { x = 50 y = 900 }
+	initial_show_position = { focus = UKR_doctrine_of_endurance }
+	shortcut = {
+		name = UKR_doctrine_of_endurance_shortcut
+		target = UKR_doctrine_of_endurance
+		scroll_wheel_factor = 0.65
+	}
+	shortcut = {
+		name = UKR_distributed_energy_grid_shortcut
+		target = UKR_distributed_energy_grid
+		scroll_wheel_factor = 0.65
+	}
+	shortcut = { name = UKR_four_supports_shortcut target = UKR_four_supports scroll_wheel_factor = 0.65 }
+	shortcut = {
+		name = UKR_unmanned_systems_corps_shortcut
+		target = UKR_unmanned_systems_corps
+		scroll_wheel_factor = 0.65
+	}
 	focus = {
 		id = UKR_doctrine_of_endurance
-		icon = GFX_goal_generic_demand_territory
-		x = 2
+		icon = GFX_goal_generic_national_unity
+		x = 10
 		y = 0
 		cost = 3
+		search_filters = { FOCUS_FILTER_POLITICAL FOCUS_FILTER_WAR_SUPPORT }
+		ai_will_do = { base = 100 }
 		completion_reward = {
-			add_political_power = 75
+			add_political_power = 50
 			add_war_support = 0.05
+			unlock_decision_category_tooltip = mo_ukr_dispatch_category
+			hidden_effect = {
+				set_country_flag = mo_ukr_dispatch_open
+			}
 		}
 	}
-
+	focus = {
+		id = UKR_four_supports
+		icon = GFX_focus_generic_central_planning
+		x = 19
+		y = 1
+		cost = 3
+		prerequisite = { focus = UKR_doctrine_of_endurance }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		ai_will_do = { base = 90 }
+		completion_reward = {
+			add_to_variable = { global.mo_ukr_accord = 3 tooltip = mo_tt_accord }
+			custom_effect_tooltip = mo_ut_071
+			country_event = { id = mo_ukr.3 days = 2 }
+			hidden_effect = {
+				set_country_flag = mo_ukr_wave_open
+				mo_ur_clamp = yes
+			}
+		}
+	}
 	focus = {
 		id = UKR_military_cabinet_audit
-		icon = GFX_goal_generic_intelligence_exchange
-		x = 1
+		icon = GFX_focus_generic_improve_the_administration
+		x = 8
 		y = 1
 		cost = 4
 		prerequisite = { focus = UKR_doctrine_of_endurance }
+		search_filters = { FOCUS_FILTER_POLITICAL FOCUS_FILTER_INDUSTRY }
+		ai_will_do = { base = 60 }
 		completion_reward = {
-			add_stability = 0.05
-			add_political_power = 50
+			add_political_power = -30
+			add_to_variable = { global.mo_ukr_money = 8 tooltip = mo_tt_money }
+			country_event = { id = mo_ukr.5 days = 3 }
+			hidden_effect = {
+				mo_ur_clamp = yes
+			}
 		}
 	}
-
 	focus = {
-		id = UKR_eu_nato_ammunition_bridge
-		icon = GFX_goal_generic_allies_build_infantry
-		x = 3
-		y = 1
-		cost = 4
-		prerequisite = { focus = UKR_doctrine_of_endurance }
-		completion_reward = {
-			add_offsite_building = { type = arms_factory level = 1 }
-			add_equipment_to_stockpile = { type = infantry_equipment amount = 3000 producer = USA }
-		}
-	}
-
-	focus = {
-		id = UKR_negotiate_polish_hub
-		icon = GFX_goal_generic_construct_infrastructure
-		x = 3
-		y = 2
-		cost = 4
-		prerequisite = { focus = UKR_eu_nato_ammunition_bridge }
-		completion_reward = {
-			add_war_support = 0.05
-			add_to_variable = { global.ukraine_escalation = 3 }
-			mo_clamp_all_global_vars = yes
-			add_offsite_building = { type = industrial_complex level = 1 }
-		}
-	}
-
-	focus = {
-		id = UKR_information_shield
-		icon = GFX_goal_generic_propaganda
-		x = 1
+		id = UKR_folder_temporary
+		icon = GFX_focus_generic_printing_press
+		x = 12
 		y = 2
 		cost = 3
 		prerequisite = { focus = UKR_military_cabinet_audit }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		ai_will_do = { base = 55 }
 		completion_reward = {
-			add_stability = 0.06
-			add_war_support = 0.04
+			unlock_decision_category_tooltip = mo_ukr_folder_category
+			custom_effect_tooltip = mo_ut_072
+			country_event = { id = mo_ukr.6 days = 4 }
+			hidden_effect = {
+				set_country_flag = mo_ukr_folder_open
+			}
 		}
 	}
-
+	focus = {
+		id = UKR_service_term
+		icon = GFX_focus_generic_manpower
+		x = 6
+		y = 2
+		cost = 5
+		prerequisite = { focus = UKR_military_cabinet_audit }
+		mutually_exclusive = { focus = UKR_everyone_in_turn focus = UKR_machines_first }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		ai_will_do = { base = 45 }
+		completion_reward = {
+			add_to_variable = { global.mo_ukr_accord = 12 tooltip = mo_tt_accord }
+			add_ideas = mo_ukr_service_term
+			add_to_variable = { global.mo_fear_ukr = 1 tooltip = mo_tt_fearu }
+			hidden_effect = {
+				set_country_flag = mo_ukr_promised
+				mo_ur_clamp = yes
+			}
+		}
+	}
+	focus = {
+		id = UKR_everyone_in_turn
+		icon = GFX_focus_generic_full_social_mobilization
+		x = 8
+		y = 2
+		cost = 5
+		prerequisite = { focus = UKR_military_cabinet_audit }
+		mutually_exclusive = { focus = UKR_service_term focus = UKR_machines_first }
+		search_filters = { FOCUS_FILTER_POLITICAL FOCUS_FILTER_MANPOWER }
+		ai_will_do = { base = 25 }
+		completion_reward = {
+			add_to_variable = { global.mo_ukr_people = 15 tooltip = mo_tt_people }
+			add_to_variable = { global.mo_ukr_accord = -8 tooltip = mo_tt_accord }
+			add_manpower = 60000
+			add_ideas = mo_ukr_everyone_in_turn
+			hidden_effect = {
+				mo_ur_clamp = yes
+			}
+		}
+	}
+	focus = {
+		id = UKR_machines_first
+		icon = GFX_goal_generic_build_airforce
+		x = 10
+		y = 2
+		cost = 5
+		prerequisite = { focus = UKR_military_cabinet_audit }
+		mutually_exclusive = { focus = UKR_service_term focus = UKR_everyone_in_turn }
+		search_filters = { FOCUS_FILTER_MANPOWER FOCUS_FILTER_INDUSTRY FOCUS_FILTER_RESEARCH }
+		ai_will_do = { base = 30 }
+		completion_reward = {
+			add_to_variable = { global.mo_ukr_people = 6 tooltip = mo_tt_people }
+			add_to_variable = { global.mo_ukr_light = -5 tooltip = mo_tt_light }
+			add_ideas = mo_ukr_machines_first
+			add_equipment_to_stockpile = { type = mo_drone_fpv_2024 amount = 1200 producer = UKR }
+			add_tech_bonus = { name = mo_ukr_machines_tech bonus = 0.5 uses = 2 category = mo_drones }
+			hidden_effect = {
+				mo_ur_clamp = yes
+			}
+		}
+	}
+	focus = {
+		id = UKR_name_the_debt
+		icon = GFX_focus_generic_whispers
+		x = 10
+		y = 3
+		cost = 4
+		prerequisite = { focus = UKR_folder_temporary }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		ai_will_do = { base = 45 }
+		completion_reward = {
+			country_event = { id = mo_ukr.11 days = 1 }
+			hidden_effect = {
+				set_country_flag = mo_done_UKR_name_the_debt
+			}
+		}
+	}
+	focus = {
+		id = UKR_volunteers
+		icon = GFX_focus_generic_truck
+		x = 12
+		y = 3
+		cost = 4
+		prerequisite = { focus = UKR_folder_temporary }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		ai_will_do = { base = 45 }
+		completion_reward = {
+			country_event = { id = mo_ukr.10 days = 1 }
+			hidden_effect = {
+				set_country_flag = mo_done_UKR_volunteers
+			}
+		}
+	}
 	focus = {
 		id = UKR_bunker_state_directive
-		icon = GFX_goal_generic_defence
-		x = 2
-		y = 3
+		icon = GFX_goal_generic_fortify_city
+		x = 4
+		y = 2
 		cost = 6
-		prerequisite = { focus = UKR_information_shield focus = UKR_negotiate_polish_hub }
+		prerequisite = { focus = UKR_military_cabinet_audit }
+		search_filters = { FOCUS_FILTER_STABILITY }
+		ai_will_do = { base = 50 }
 		completion_reward = {
-			add_to_variable = { survival_command = 20 }
-			clamp_variable = { var = survival_command min = 0 max = 100 }
 			add_stability = 0.05
+			add_to_variable = { survival_command = 15 tooltip = mo_tt_cmd }
+			add_to_variable = { global.mo_line_trust = -2 tooltip = mo_tt_trust }
+			add_to_variable = { global.mo_fear_ukr = -3 tooltip = mo_tt_fearu }
+			add_to_variable = { global.mo_fear_rus = 2 tooltip = mo_tt_fearr }
+			if = {
+				limit = { has_idea = mo_ukr_hardened_state }
+				swap_ideas = { remove_idea = mo_ukr_hardened_state add_idea = mo_ukr_state_in_bunker }
+			}
+			else = { add_ideas = mo_ukr_state_in_bunker }
+			hidden_effect = {
+				mo_ur_clamp = yes
+			}
+			hidden_effect = {
+				set_country_flag = mo_done_UKR_bunker_state_directive
+			}
 		}
 	}
-
-	# === ВЕТКА 2: ЭКОНОМИКА, ЭНЕРГЕТИКА И ПОДГОТОВКА К ПОЛУНОЧИ (x = 7) ===
 	focus = {
 		id = UKR_distributed_energy_grid
-		icon = GFX_goal_generic_construct_civ_factory
-		x = 7
-		y = 0
+		icon = GFX_focus_generic_electrification
+		x = 1
+		y = 1
 		cost = 4
+		prerequisite = { focus = UKR_doctrine_of_endurance }
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		ai_will_do = { base = 80 }
 		completion_reward = {
-			random_owned_controlled_state = {
-				add_extra_state_shared_building_slots = 1
-				add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
+			add_to_variable = { global.mo_ukr_light = 10 tooltip = mo_tt_light }
+			add_to_variable = { survival_industry = 5 tooltip = mo_tt_ind }
+			add_timed_idea = { idea = mo_ukr_grid_crews days = 180 }
+			hidden_effect = {
+				mo_ur_clamp = yes
 			}
-			add_to_variable = { survival_industry = 10 }
-			clamp_variable = { var = survival_industry min = 0 max = 100 }
 		}
 	}
-
+	focus = {
+		id = UKR_transformer_hunt
+		icon = GFX_focus_generic_energy
+		x = 0
+		y = 2
+		cost = 4
+		prerequisite = { focus = UKR_distributed_energy_grid }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		ai_will_do = { base = 70 }
+		completion_reward = {
+			add_to_variable = { global.mo_ukr_shield = 10 tooltip = mo_tt_shield }
+			country_event = { id = mo_ukr.9 days = 2 }
+			hidden_effect = {
+				mo_ur_clamp = yes
+			}
+		}
+	}
 	focus = {
 		id = UKR_underground_workshops
-		icon = GFX_goal_generic_construct_mil_factory
-		x = 6
-		y = 1
-		cost = 5
-		prerequisite = { focus = UKR_distributed_energy_grid }
-		completion_reward = {
-			remove_ideas = mo_ukr_grid_under_fire
-			random_owned_controlled_state = {
-				add_extra_state_shared_building_slots = 2
-				add_building_construction = { type = arms_factory level = 2 instant_build = yes }
-			}
-			add_to_variable = { survival_industry = 15 }
-			clamp_variable = { var = survival_industry min = 0 max = 100 }
-		}
-	}
-
-	focus = {
-		id = UKR_civil_defense_shelters_ukr
-		icon = GFX_goal_generic_defence
-		x = 8
-		y = 1
-		cost = 5
-		prerequisite = { focus = UKR_distributed_energy_grid }
-		completion_reward = {
-			add_to_variable = { survival_population = 20 }
-			clamp_variable = { var = survival_population min = 0 max = 100 }
-			add_stability = 0.04
-		}
-	}
-
-	focus = {
-		id = UKR_strategic_diesel_transformers
-		icon = GFX_goal_generic_oil_refinery
-		x = 7
+		icon = GFX_focus_generic_military_industry
+		x = 2
 		y = 2
 		cost = 5
-		prerequisite = { focus = UKR_underground_workshops focus = UKR_civil_defense_shelters_ukr }
+		prerequisite = { focus = UKR_distributed_energy_grid }
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		ai_will_do = { base = 65 }
 		completion_reward = {
-			add_to_variable = { survival_stockpile = 20 }
-			clamp_variable = { var = survival_stockpile min = 0 max = 100 }
-			add_fuel = 15000
-		}
-	}
-
-	focus = {
-		id = UKR_regional_bmd_belt_ukr
-		icon = GFX_goal_generic_defence
-		x = 7
-		y = 3
-		cost = 7
-		prerequisite = { focus = UKR_strategic_diesel_transformers }
-		completion_reward = {
-			add_to_variable = { survival_bmd = 20 }
-			clamp_variable = { var = survival_bmd min = 0 max = 100 }
-			air_experience = 25
-		}
-	}
-
-	# === ВЕТКА 3: ВСУ И ПРЕОДОЛЕНИЕ ПОЗИЦИОННОЙ ВОЙНЫ (x = 12) ===
-	focus = {
-		id = UKR_unmanned_systems_corps
-		icon = GFX_goal_generic_build_airforce
-		x = 12
-		y = 0
-		cost = 4
-		completion_reward = {
-			army_experience = 35
-			add_to_variable = { global.ukraine_escalation = 2 }
-			mo_clamp_all_global_vars = yes
-		}
-	}
-
-	focus = {
-		id = UKR_fiber_optic_fpv_corps
-		icon = GFX_goal_generic_army_doctrines
-		x = 11
-		y = 1
-		cost = 5
-		prerequisite = { focus = UKR_unmanned_systems_corps }
-		completion_reward = {
-			swap_ideas = {
-				remove_idea = mo_positional_war_spirit
-				add_idea = mo_positional_war_adapted
+			700 = {
+				if = {
+					limit = { is_controlled_by = UKR }
+					add_extra_state_shared_building_slots = 1
+					add_building_construction = { type = arms_factory level = 1 instant_build = yes }
+				}
 			}
-			army_experience = 25
+			1250 = {
+				if = {
+					limit = { is_controlled_by = UKR }
+					add_extra_state_shared_building_slots = 1
+					add_building_construction = { type = arms_factory level = 1 instant_build = yes }
+				}
+			}
+			add_to_variable = { global.mo_ukr_light = -5 tooltip = mo_tt_light }
+			add_to_variable = { survival_industry = 10 tooltip = mo_tt_ind }
+			add_to_variable = { global.ukraine_escalation = 1 tooltip = mo_tt_esc }
+			hidden_effect = {
+				mo_ur_clamp = yes
+			}
 		}
 	}
-
-	focus = {
-		id = UKR_layered_fortification_lines
-		icon = GFX_goal_generic_construct_military
-		x = 13
-		y = 1
-		cost = 4
-		prerequisite = { focus = UKR_unmanned_systems_corps }
-		completion_reward = {
-			add_war_support = 0.05
-			add_manpower = 25000
-		}
-	}
-
 	focus = {
 		id = UKR_mobile_air_defense_groups
-		icon = GFX_goal_generic_air_fighter
-		x = 12
-		y = 2
+		icon = GFX_focus_generic_air_defense
+		x = 0
+		y = 3
 		cost = 5
-		prerequisite = { focus = UKR_fiber_optic_fpv_corps focus = UKR_layered_fortification_lines }
+		prerequisite = { focus = UKR_transformer_hunt }
+		search_filters = { FOCUS_FILTER_INDUSTRY FOCUS_FILTER_AIR_XP }
+		ai_will_do = { base = 65 }
 		completion_reward = {
-			air_experience = 30
-			add_stability = 0.04
+			add_to_variable = { global.mo_ukr_shield = 25 tooltip = mo_tt_shield }
+			air_experience = 25
+			add_equipment_to_stockpile = { type = mo_sam_2000 amount = 60 producer = UKR }
+			698 = {
+				if = {
+					limit = { is_controlled_by = UKR }
+					add_building_construction = { type = anti_air_building level = 1 instant_build = yes }
+				}
+			}
+			1087 = {
+				if = {
+					limit = { is_controlled_by = UKR }
+					add_building_construction = { type = anti_air_building level = 1 instant_build = yes }
+				}
+			}
+			add_to_variable = { global.mo_fear_ukr = -3 tooltip = mo_tt_fearu }
+			hidden_effect = {
+				mo_ur_clamp = yes
+			}
 		}
 	}
-
+	focus = {
+		id = UKR_eu_nato_ammunition_bridge
+		icon = GFX_goal_generic_major_alliance
+		x = 19
+		y = 2
+		cost = 4
+		prerequisite = { focus = UKR_four_supports }
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		ai_will_do = { base = 75 }
+		completion_reward = {
+			add_offsite_building = { type = arms_factory level = 1 }
+			add_to_variable = { global.mo_ukr_money = 5 tooltip = mo_tt_money }
+			add_to_variable = { global.mo_fear_rus = 3 tooltip = mo_tt_fearr }
+			add_equipment_to_stockpile = { type = mo_arty_1990 amount = 60 producer = UKR }
+			hidden_effect = {
+				mo_ur_clamp = yes
+			}
+		}
+	}
+	focus = {
+		id = UKR_negotiate_polish_hub
+		icon = GFX_focus_generic_befriend_poland
+		x = 17
+		y = 3
+		cost = 4
+		prerequisite = { focus = UKR_eu_nato_ammunition_bridge }
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		ai_will_do = { base = 60 }
+		completion_reward = {
+			add_offsite_building = { type = industrial_complex level = 1 }
+			700 = {
+				if = {
+					limit = { is_controlled_by = UKR }
+					add_building_construction = { type = infrastructure level = 1 instant_build = yes }
+				}
+			}
+			hidden_effect = {
+				if = {
+					limit = { check_variable = { global.mo_g_pol < 1 } }
+					set_variable = { global.mo_g_pol = 1 }
+				}
+				set_country_flag = mo_ukr_polish_hub
+			}
+		}
+	}
+	focus = {
+		id = UKR_autumn_budgets
+		icon = GFX_focus_generic_the_council_of_europe
+		x = 19
+		y = 3
+		cost = 4
+		prerequisite = { focus = UKR_eu_nato_ammunition_bridge }
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		ai_will_do = { base = 45 }
+		completion_reward = {
+			add_to_variable = { global.mo_ukr_money = 2 tooltip = mo_tt_money }
+			custom_effect_tooltip = mo_ut_073
+			hidden_effect = {
+				set_country_flag = mo_ukr_autumn_budgets
+				mo_ur_clamp = yes
+			}
+		}
+	}
+	focus = {
+		id = UKR_drone_diplomacy
+		icon = GFX_focus_generic_flight_instructors
+		x = 21
+		y = 3
+		cost = 5
+		prerequisite = { focus = UKR_eu_nato_ammunition_bridge }
+		prerequisite = { focus = UKR_unmanned_systems_corps }
+		available = { has_global_flag = mo_iran_war_ongoing }
+		search_filters = { FOCUS_FILTER_INDUSTRY FOCUS_FILTER_ARMY_XP }
+		ai_will_do = { base = 40 }
+		completion_reward = {
+			add_to_variable = { global.mo_ukr_money = 8 tooltip = mo_tt_money }
+			army_experience = -15
+			add_to_variable = { global.mo_ukr_shield = 5 tooltip = mo_tt_shield }
+			country_event = { id = mo_ukr.7 days = 7 }
+			hidden_effect = {
+				set_country_flag = mo_ukr_teachers
+				mo_ur_clamp = yes
+			}
+		}
+	}
+	focus = {
+		id = UKR_unmanned_systems_corps
+		icon = GFX_goal_generic_air_doctrine
+		x = 26
+		y = 0
+		cost = 4
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		ai_will_do = { base = 85 }
+		completion_reward = {
+			army_experience = 35
+			add_timed_idea = { idea = mo_ukr_first_of_its_kind days = 180 }
+			custom_effect_tooltip = mo_ut_074
+			hidden_effect = {
+				set_country_flag = mo_ukr_techrace
+			}
+		}
+	}
+	focus = {
+		id = UKR_hundred_workshops
+		icon = GFX_focus_generic_industral_devlopment_bucket
+		x = 23
+		y = 1
+		cost = 4
+		prerequisite = { focus = UKR_unmanned_systems_corps }
+		search_filters = { FOCUS_FILTER_INDUSTRY FOCUS_FILTER_RESEARCH }
+		ai_will_do = { base = 55 }
+		completion_reward = {
+			1249 = {
+				if = {
+					limit = { is_controlled_by = UKR }
+					add_extra_state_shared_building_slots = 1
+					add_building_construction = { type = arms_factory level = 1 instant_build = yes }
+				}
+			}
+			add_tech_bonus = { name = mo_ukr_workshops_tech bonus = 0.75 uses = 1 category = mo_ew }
+			custom_effect_tooltip = mo_ut_075
+			hidden_effect = {
+				set_country_flag = mo_ukr_hundred_workshops
+			}
+		}
+	}
+	focus = {
+		id = UKR_fiber_optic_fpv_corps
+		icon = GFX_focus_generic_radio_communication
+		x = 25
+		y = 1
+		cost = 5
+		prerequisite = { focus = UKR_unmanned_systems_corps }
+		search_filters = { FOCUS_FILTER_INDUSTRY FOCUS_FILTER_ARMY_XP }
+		ai_will_do = { base = 60 }
+		completion_reward = {
+			army_experience = 25
+			add_to_variable = { global.mo_fear_rus = 2 tooltip = mo_tt_fearr }
+			add_equipment_to_stockpile = { type = mo_drone_fiber_2027 amount = 400 producer = UKR }
+			add_ideas = mo_ukr_fiber_corps
+			custom_effect_tooltip = mo_ut_076
+			hidden_effect = {
+				mo_ur_clamp = yes
+			}
+		}
+	}
+	focus = {
+		id = UKR_layered_fortification_lines
+		icon = GFX_goal_fortify_the_westwall
+		x = 29
+		y = 1
+		cost = 4
+		prerequisite = { focus = UKR_unmanned_systems_corps }
+		search_filters = { FOCUS_FILTER_MANPOWER }
+		ai_will_do = { base = 80 }
+		completion_reward = {
+			add_to_variable = { global.mo_ukr_next_line = 15 tooltip = mo_tt_line }
+			add_to_variable = { global.mo_ukr_people = -4 tooltip = mo_tt_people }
+			696 = {
+				if = {
+					limit = { is_controlled_by = UKR }
+					add_building_construction = {
+						type = bunker
+						level = 1
+						instant_build = yes
+						province = { all_provinces = yes limit_to_border = yes }
+					}
+				}
+			}
+			1087 = {
+				if = {
+					limit = { is_controlled_by = UKR }
+					add_building_construction = {
+						type = bunker
+						level = 1
+						instant_build = yes
+						province = { all_provinces = yes limit_to_border = yes }
+					}
+				}
+			}
+			add_to_variable = { global.mo_fear_ukr = -4 tooltip = mo_tt_fearu }
+			hidden_effect = {
+				mo_ur_clamp = yes
+			}
+		}
+	}
+	focus = {
+		id = UKR_next_line
+		icon = GFX_goal_generic_construct_military
+		x = 27
+		y = 2
+		cost = 5
+		prerequisite = { focus = UKR_layered_fortification_lines }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		ai_will_do = { base = 60 }
+		completion_reward = {
+			add_to_variable = { global.mo_ukr_next_line = 5 tooltip = mo_tt_line }
+			add_timed_idea = { idea = mo_ukr_line_builders_cost days = 360 }
+			add_to_variable = { global.mo_fear_ukr = -4 tooltip = mo_tt_fearu }
+			custom_effect_tooltip = mo_ut_077
+			hidden_effect = {
+				set_country_flag = mo_ukr_line_builders
+				mo_ur_clamp = yes
+			}
+		}
+	}
+	focus = {
+		id = UKR_city_on_the_line
+		icon = GFX_focus_generic_urban_training
+		x = 29
+		y = 2
+		cost = 5
+		prerequisite = { focus = UKR_layered_fortification_lines }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		ai_will_do = { base = 55 }
+		completion_reward = {
+			country_event = { id = mo_ukr.13 days = 2 }
+		}
+	}
+	focus = {
+		id = UKR_black_sea_corridor
+		icon = GFX_focus_generic_black_sea_focus
+		x = 31
+		y = 2
+		cost = 4
+		prerequisite = { focus = UKR_layered_fortification_lines }
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		ai_will_do = { base = 55 }
+		completion_reward = {
+			add_to_variable = { global.mo_ukr_money = 6 tooltip = mo_tt_money }
+			add_to_variable = { survival_stockpile = 5 tooltip = mo_tt_stock }
+			add_to_variable = { global.mo_line_trust = 2 tooltip = mo_tt_trust }
+			695 = {
+				if = {
+					limit = { is_controlled_by = UKR }
+					add_extra_state_shared_building_slots = 1
+					add_building_construction = { type = dockyard level = 1 instant_build = yes }
+				}
+			}
+			custom_effect_tooltip = mo_ut_078
+			hidden_effect = {
+				set_global_flag = mo_deal_ports_firm
+				mo_ur_clamp = yes
+			}
+		}
+	}
 	focus = {
 		id = UKR_deep_strike_program
-		icon = GFX_goal_generic_army_artillery
-		x = 12
-		y = 3
+		icon = GFX_focus_generic_long_range_aircraft
+		x = 25
+		y = 2
 		cost = 6
-		prerequisite = { focus = UKR_mobile_air_defense_groups }
+		prerequisite = { focus = UKR_fiber_optic_fpv_corps }
+		search_filters = { FOCUS_FILTER_WAR_SUPPORT }
+		ai_will_do = { base = 50 }
 		completion_reward = {
-			add_to_variable = { global.ukraine_escalation = 6 }
-			add_to_variable = { global.doomsday_clock = 2 }
-			mo_clamp_all_global_vars = yes
-			army_experience = 40
-			add_war_support = 0.06
+			custom_effect_tooltip = mo_ut_005
+			add_to_variable = { global.ukraine_escalation = 6 tooltip = mo_tt_esc }
+			add_war_support = 0.03
+			add_to_variable = { global.mo_fear_ukr = -2 tooltip = mo_tt_fearu }
+			add_to_variable = { global.mo_fear_rus = 8 tooltip = mo_tt_fearr }
+			unlock_decision_category_tooltip = mo_ukr_strike_category
+			country_event = { id = mo_ukr.14 days = 30 }
+			hidden_effect = {
+				set_temp_variable = { mo_delta = 1 }
+				mo_add_doomsday_clock = yes
+				set_country_flag = mo_ukr_deep_strike
+				mo_ur_clamp = yes
+			}
+		}
+	}
+	focus = {
+		id = UKR_information_shield
+		icon = GFX_focus_generic_cryptologic_bomb
+		x = 14
+		y = 3
+		cost = 4
+		prerequisite = { focus = UKR_folder_temporary }
+		search_filters = { FOCUS_FILTER_WAR_SUPPORT }
+		ai_will_do = { base = 50 }
+		completion_reward = {
+			add_war_support = 0.04
+			add_ideas = mo_ukr_information_shield
+			hidden_effect = {
+				set_country_flag = mo_ukr_info_shield
+			}
+		}
+	}
+	focus = {
+		id = UKR_own_words
+		icon = GFX_goal_generic_propaganda
+		x = 14
+		y = 4
+		cost = 4
+		prerequisite = { focus = UKR_information_shield }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		ai_will_do = { base = 45 }
+		completion_reward = {
+			add_to_variable = { global.mo_frame_otpor = 10 tooltip = mo_tt_otpor }
+			custom_effect_tooltip = mo_ut_079
+			hidden_effect = {
+				set_country_flag = mo_ukr_words_open
+				mo_ur_clamp = yes
+			}
+		}
+	}
+	focus = {
+		id = UKR_two_points
+		icon = GFX_focus_generic_secret_service_agency
+		x = 14
+		y = 5
+		cost = 4
+		prerequisite = { focus = UKR_own_words }
+		available = { date > 2027.12.1 }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		ai_will_do = { base = 40 }
+		completion_reward = {
+			country_event = { id = mo_ukr.20 days = 1 }
+			hidden_effect = {
+				set_country_flag = mo_ukr_knows_points
+			}
 		}
 	}
 }

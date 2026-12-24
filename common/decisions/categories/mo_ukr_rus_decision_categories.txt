@@ -1,0 +1,85 @@
+# Украина и Россия: «Правила». Собрано из текстов замысла, см. docs/UKR_RUS_DESIGN.md
+mo_ukr_dispatch_category = {
+	icon = generic_industry
+	priority = 90
+	allowed = { tag = UKR }
+	visible = { has_country_flag = mo_ukr_dispatch_open }
+}
+mo_ukr_cities_category = {
+	icon = generic_industry
+	priority = 80
+	allowed = { tag = UKR }
+	visible = { has_country_flag = mo_ukr_dispatch_open }
+}
+mo_ukr_folder_category = {
+	icon = generic_political_actions
+	priority = 70
+	allowed = { tag = UKR }
+	visible = { has_country_flag = mo_ukr_folder_open }
+}
+mo_ukr_strike_category = {
+	icon = generic_crisis
+	priority = 85
+	allowed = { tag = UKR }
+	visible = { has_country_flag = mo_ukr_deep_strike }
+}
+mo_ukr_guarantee_category = {
+	icon = generic_foreign_policy
+	priority = 88
+	allowed = { tag = UKR }
+	visible = { has_country_flag = mo_ukr_guarantees_open }
+}
+mo_ukr_circle_category = {
+	icon = generic_democracy
+	priority = 75
+	allowed = { tag = UKR }
+	visible = { has_country_flag = mo_ukr_circle_open }
+}
+mo_ukr_road_category = {
+	icon = generic_political_actions
+	priority = 92
+	allowed = { tag = UKR }
+	visible = { has_global_flag = mo_ukr_road_chosen }
+}
+mo_line_category = {
+	icon = generic_foreign_policy
+	priority = 60
+	allowed = { OR = { tag = UKR tag = RUS } }
+	visible = { always = yes }
+}
+mo_rus_kremlin_category = {
+	icon = generic_political_actions
+	priority = 90
+	allowed = { tag = RUS }
+	visible = { has_country_flag = mo_rus_kremlin_open }
+}
+mo_rus_front_category = {
+	icon = generic_crisis
+	priority = 88
+	allowed = { tag = RUS }
+	visible = { has_country_flag = mo_rus_kremlin_open }
+}
+mo_rus_folder_category = {
+	icon = generic_political_actions
+	priority = 70
+	allowed = { tag = RUS }
+	visible = { has_country_flag = mo_rus_folder_open }
+}
+mo_rus_lands_category = {
+	icon = generic_industry
+	priority = 80
+	allowed = { tag = RUS }
+	visible = { has_country_flag = mo_rus_kremlin_open }
+}
+mo_rus_circle_category = {
+	icon = generic_foreign_policy
+	priority = 75
+	allowed = { tag = RUS }
+	visible = { has_country_flag = mo_rus_circle_open }
+}
+mo_rus_road_category = {
+	icon = generic_political_actions
+	priority = 92
+	allowed = { tag = RUS }
+	visible = { has_global_flag = mo_rus_road_chosen }
+}

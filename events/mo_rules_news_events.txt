@@ -1,0 +1,88 @@
+# Украина и Россия: «Правила». Собрано из текстов замысла, см. docs/UKR_RUS_DESIGN.md
+
+add_namespace = mo_rules_news
+
+# news_armistice
+news_event = {
+	id = mo_rules_news.1
+	title = mo_news_armistice.t
+	desc = mo_news_armistice.d
+	picture = GFX_news_event_generic_sign_treaty1
+	is_triggered_only = yes
+	major = yes
+	option = {
+		name = mo_news_armistice.a
+		ai_chance = { base = 1 }
+	}
+}
+# news_63
+news_event = {
+	id = mo_rules_news.2
+	title = mo_news_63.t
+	desc = {
+		text = mo_txt_news63_1
+		trigger = { has_global_flag = mo_ukr_dispersed }
+	}
+	desc = {
+		text = mo_txt_news63_2
+	}
+	picture = GFX_news_event_generic_ruins
+	is_triggered_only = yes
+	major = yes
+	option = {
+		name = mo_news_63.a
+		ai_chance = { base = 1 }
+	}
+}
+# news_break
+news_event = {
+	id = mo_rules_news.3
+	title = mo_news_break.t
+	desc = mo_news_break.d
+	picture = GFX_news_event_generic_panzer_attack
+	is_triggered_only = yes
+	major = yes
+	option = {
+		name = mo_news_break.a
+		ai_chance = { base = 1 }
+	}
+}
+# news_article5
+news_event = {
+	id = mo_rules_news.4
+	title = mo_news_article5.t
+	desc = mo_news_article5.d
+	picture = GFX_news_event_generic_parliament
+	is_triggered_only = yes
+	major = yes
+	option = {
+		name = mo_news_article5.a
+		ai_chance = { base = 1 }
+	}
+}
+# news_station_lit
+news_event = {
+	id = mo_rules_news.5
+	title = mo_news_station_lit.t
+	desc = mo_news_station_lit.d
+	picture = GFX_news_event_generic_factory
+	is_triggered_only = yes
+	major = yes
+	option = {
+		name = mo_news_station_lit.a
+		ai_chance = { base = 1 }
+	}
+}
+# news_station_dark
+news_event = {
+	id = mo_rules_news.6
+	title = mo_news_station_dark.t
+	desc = mo_news_station_dark.d
+	picture = GFX_news_event_generic_ruins
+	is_triggered_only = yes
+	major = yes
+	option = {
+		name = mo_news_station_dark.a
+		ai_chance = { base = 1 }
+	}
+}

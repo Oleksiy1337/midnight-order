@@ -1,0 +1,79 @@
+# Украина и Россия: «Правила». Собрано из текстов замысла, см. docs/UKR_RUS_DESIGN.md
+
+add_namespace = mo_hidden
+
+country_event = {
+	id = mo_hidden.1
+	hidden = yes
+	is_triggered_only = yes
+	immediate = {
+		clr_country_flag = mo_rus_answer_coming
+		add_timed_idea = { idea = mo_rus_answer_wave days = 120 }
+	}
+	option = {
+		name = mo_hidden_ok
+	}
+}
+country_event = {
+	id = mo_hidden.2
+	hidden = yes
+	is_triggered_only = yes
+	immediate = { mo_zhytomyr_hit = yes }
+	option = {
+		name = mo_hidden_ok
+	}
+}
+country_event = {
+	id = mo_hidden.3
+	hidden = yes
+	is_triggered_only = yes
+	immediate = { mo_station_resolve = yes }
+	option = {
+		name = mo_hidden_ok
+	}
+}
+country_event = {
+	id = mo_hidden.100
+	hidden = yes
+	is_triggered_only = yes
+	immediate = { add_to_variable = { global.mo_ukr_light = -6 } mo_ur_clamp = yes }
+	option = {
+		name = mo_hidden_ok
+	}
+}
+country_event = {
+	id = mo_hidden.101
+	hidden = yes
+	is_triggered_only = yes
+	immediate = { add_to_variable = { global.mo_ukr_money = -6 } mo_ur_clamp = yes }
+	option = {
+		name = mo_hidden_ok
+	}
+}
+country_event = {
+	id = mo_hidden.102
+	hidden = yes
+	is_triggered_only = yes
+	immediate = { add_to_variable = { global.mo_ukr_accord = -6 } mo_ur_clamp = yes }
+	option = {
+		name = mo_hidden_ok
+	}
+}
+country_event = {
+	id = mo_hidden.103
+	hidden = yes
+	is_triggered_only = yes
+	immediate = { add_to_variable = { global.mo_ukr_people = 4 } mo_ur_clamp = yes }
+	option = {
+		name = mo_hidden_ok
+	}
+}
+country_event = {
+	id = mo_hidden.104
+	hidden = yes
+	is_triggered_only = yes
+	immediate = { add_to_variable = { global.mo_rus_normal = 10 } mo_ur_clamp = yes }
+	option = {
+		name = mo_hidden_ok
+	}
+}

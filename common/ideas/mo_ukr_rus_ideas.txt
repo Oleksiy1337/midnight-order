@@ -1,0 +1,770 @@
+# Украина и Россия: «Правила». Собрано из текстов замысла, см. docs/UKR_RUS_DESIGN.md
+ideas = {
+	country = {
+		mo_ukr_state_in_bunker = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_fortify_the_borders
+			modifier = {
+				army_core_defence_factor = 0.12
+				dig_in_speed_factor = 0.20
+				surrender_limit = 0.25
+				political_power_factor = -0.05
+			}
+		}
+		mo_ukr_republic_spirit = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_constitutional_guarantees
+			modifier = {
+				army_core_defence_factor = 0.10
+				surrender_limit = 0.15
+				stability_factor = 0.08
+				political_power_factor = -0.05
+				research_speed_factor = 0.05
+			}
+		}
+		mo_ukr_fortress_spirit = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_wall_line
+			modifier = {
+				army_core_defence_factor = 0.20
+				dig_in_speed_factor = 0.25
+				surrender_limit = 0.30
+				conscription_factor = 0.10
+				consumer_goods_expected_value = 0.04
+			}
+		}
+		mo_ukr_builder_spirit = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_improved_industries
+			modifier = {
+				army_core_defence_factor = 0.10
+				surrender_limit = 0.15
+				production_speed_buildings_factor = 0.12
+				industry_repair_factor = 0.20
+				stability_factor = -0.03
+			}
+		}
+		mo_ukr_frontier_spirit = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_foreign_capital
+			modifier = {
+				army_core_defence_factor = 0.15
+				army_defence_factor = 0.05
+				surrender_limit = 0.20
+				experience_gain_army_factor = 0.15
+				political_power_factor = -0.08
+			}
+		}
+		mo_ukr_bridge_spirit = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_flexible_foreign_policy
+			modifier = {
+				army_core_defence_factor = 0.10
+				surrender_limit = 0.15
+				trade_opinion_factor = 0.20
+				consumer_goods_expected_value = -0.03
+				war_support_factor = -0.08
+			}
+		}
+		mo_ukr_service_term = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_reserve_divisions
+			modifier = { conscription_factor = -0.10 stability_factor = 0.05 army_org_factor = 0.03 }
+		}
+		mo_ukr_everyone_in_turn = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_manpower_bonus
+			modifier = { conscription_factor = 0.10 stability_factor = -0.04 }
+		}
+		mo_ukr_machines_first = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_air_research
+			modifier = {
+				army_attack_factor = 0.03
+				army_defence_factor = 0.04
+				conscription_factor = -0.03
+				recon_factor = 0.10
+			}
+		}
+		mo_ukr_fiber_corps = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_radio_concern
+			modifier = { army_attack_factor = 0.05 breakthrough_factor = 0.05 }
+		}
+		mo_ukr_information_shield = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_spy_intel
+			modifier = { foreign_subversive_activites = -0.30 war_support_factor = 0.02 }
+		}
+		mo_ukr_veterans_law = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_political_support
+			modifier = { stability_factor = 0.03 weekly_manpower = 300 }
+		}
+		mo_ukr_peace_army = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_army_war_college
+			modifier = { training_time_factor = -0.10 army_org_factor = 0.05 consumer_goods_expected_value = -0.02 }
+		}
+		mo_ukr_reserve_by_address = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_reserve_divisions
+			modifier = { mobilization_speed = 0.30 conscription_factor = 0.05 }
+		}
+		mo_ukr_western_wings = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_air_fighter
+			modifier = { air_superiority_bonus_in_combat = 0.05 experience_gain_air_factor = 0.10 }
+		}
+		mo_ukr_arguing_rada = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_democratic_drift_bonus
+			modifier = { stability_factor = 0.05 political_power_factor = -0.05 }
+		}
+		mo_ukr_every_house = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_women_in_the_army
+			modifier = { conscription = 0.01 mobilization_speed = 0.20 consumer_goods_expected_value = 0.02 }
+		}
+		mo_ukr_brothers_cabinet = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_communist_army
+			modifier = { political_power_factor = 0.10 war_support_factor = 0.05 stability_factor = -0.05 }
+		}
+		mo_ukr_creditors = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_devalue_currency
+			modifier = { production_speed_industrial_complex_factor = 0.15 political_power_factor = -0.05 }
+		}
+		mo_ukr_army_of_europe = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_infantry_bonus
+			modifier = {
+				training_time_factor = -0.15
+				army_org_factor = 0.05
+				production_factory_max_efficiency_factor = 0.05
+			}
+		}
+		mo_ukr_joint_staff = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_army_war_college
+			modifier = { planning_speed = 0.15 max_planning_factor = 0.10 land_reinforce_rate = 0.02 }
+		}
+		mo_ukr_hold_the_line = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_wall_line
+			modifier = { army_core_defence_factor = 0.08 army_attack_factor = -0.05 max_dig_in = 5 }
+		}
+		mo_ukr_night_railway = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_railroads
+			modifier = { supply_consumption_factor = -0.08 production_speed_infrastructure_factor = 0.15 }
+		}
+		mo_ukr_cheap_war = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_production_bonus
+			modifier = { industrial_capacity_factory = 0.15 army_attack_factor = -0.05 army_defence_factor = -0.03 }
+		}
+		mo_ukr_state_without_capital = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_disjointed_gov
+			modifier = { surrender_limit = 0.20 political_power_factor = -0.08 }
+		}
+		mo_ukr_last_schedule = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_energy_concern
+			modifier = { industrial_capacity_factory = -0.05 stability_factor = 0.05 }
+		}
+		mo_ukr_witnesses = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_political_support
+			modifier = { stability_factor = 0.05 surrender_limit = 0.10 }
+		}
+		mo_ukr_nation_in_arms = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_manpower_bonus
+			modifier = { conscription = 0.02 army_core_defence_factor = 0.08 stability_factor = -0.05 }
+		}
+		mo_ukr_state_of_engineers = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_improved_industries
+			modifier = {
+				industry_repair_factor = 0.40
+				production_speed_infrastructure_factor = 0.20
+				political_power_factor = 0.05
+			}
+		}
+		mo_ukr_eastern_command = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_war_preparation
+			modifier = {
+				army_org_factor = 0.05
+				planning_speed = 0.15
+				army_attack_factor = 0.05
+				political_power_factor = -0.05
+			}
+		}
+		mo_ukr_ordinary_country = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_economic_recovery
+			modifier = {
+				stability_factor = 0.10
+				consumer_goods_expected_value = -0.05
+				production_speed_buildings_factor = 0.10
+			}
+		}
+		mo_ukr_first_of_its_kind = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_air_research
+			modifier = { army_attack_factor = 0.06 recon_factor = 0.15 }
+		}
+		mo_ukr_grid_crews = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_energy_concern
+			modifier = { industry_repair_factor = 0.30 production_speed_infrastructure_factor = 0.15 }
+		}
+		mo_ukr_line_builders_cost = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_build_infrastructure
+			modifier = { production_speed_bunker_factor = 0.25 production_speed_industrial_complex_factor = -0.15 }
+		}
+		mo_ukr_vault_move = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_railroads
+			modifier = { industrial_capacity_factory = -0.08 }
+		}
+		mo_ukr_shelter_works = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_build_infrastructure
+			modifier = { production_speed_buildings_factor = -0.08 }
+		}
+		mo_ukr_third_of_budget = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_goods_red_bonus
+			modifier = { production_speed_arms_factory_factor = 0.20 consumer_goods_expected_value = 0.06 }
+		}
+		mo_ukr_southern_push = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_attack_soviet_union
+			modifier = {
+				army_attack_factor = 0.12
+				breakthrough_factor = 0.12
+				army_core_attack_factor = 0.05
+				supply_consumption_factor = 0.10
+			}
+		}
+		mo_ukr_empty_benches = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_army_problems
+			modifier = { industrial_capacity_factory = -0.08 }
+		}
+		mo_ukr_m_elections = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_democracy_banned
+			modifier = { political_power_factor = 0.10 }
+		}
+		mo_ukr_m_elections_perm = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_democracy_banned
+			modifier = { political_power_factor = 0.2 }
+		}
+		mo_ukr_m_voice = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_radio_concern
+			modifier = { war_support_factor = 0.04 }
+		}
+		mo_ukr_m_voice_perm = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_radio_concern
+			modifier = { war_support_factor = 0.08 }
+		}
+		mo_ukr_m_exit = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_wall_line
+			modifier = { conscription_factor = 0.03 }
+		}
+		mo_ukr_m_exit_perm = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_wall_line
+			modifier = { conscription_factor = 0.06 }
+		}
+		mo_ukr_m_tenders = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_nationalization
+			modifier = { production_speed_arms_factory_factor = 0.10 }
+		}
+		mo_ukr_m_tenders_perm = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_nationalization
+			modifier = { production_speed_arms_factory_factor = 0.2 }
+		}
+		mo_ukr_m_appointed = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_central_management
+			modifier = { production_speed_bunker_factor = 0.10 }
+		}
+		mo_ukr_m_appointed_perm = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_central_management
+			modifier = { production_speed_bunker_factor = 0.2 }
+		}
+		mo_rus_m_elections = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_democracy_banned
+			modifier = { political_power_factor = 0.10 }
+		}
+		mo_rus_m_elections_perm = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_democracy_banned
+			modifier = { political_power_factor = 0.2 }
+		}
+		mo_rus_m_voice = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_radio_concern
+			modifier = { war_support_factor = 0.04 }
+		}
+		mo_rus_m_voice_perm = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_radio_concern
+			modifier = { war_support_factor = 0.08 }
+		}
+		mo_rus_m_exit = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_wall_line
+			modifier = { conscription_factor = 0.03 }
+		}
+		mo_rus_m_exit_perm = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_wall_line
+			modifier = { conscription_factor = 0.06 }
+		}
+		mo_rus_m_tenders = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_nationalization
+			modifier = { production_speed_arms_factory_factor = 0.10 }
+		}
+		mo_rus_m_tenders_perm = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_nationalization
+			modifier = { production_speed_arms_factory_factor = 0.2 }
+		}
+		mo_rus_m_stat = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_secret_police
+			modifier = { stability_factor = 0.03 }
+		}
+		mo_rus_m_stat_perm = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_secret_police
+			modifier = { stability_factor = 0.06 }
+		}
+		mo_rus_m_assembly = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_oppression
+		}
+		mo_rus_m_assembly_perm = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_oppression
+		}
+		mo_rus_siege_spirit = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_wall_line
+			modifier = {
+				army_core_defence_factor = 0.10
+				stability_factor = 0.08
+				foreign_subversive_activites = -0.30
+				research_speed_factor = -0.05
+				industrial_capacity_factory = 0.05
+			}
+		}
+		mo_rus_country_spirit = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_agrarian_society
+			modifier = {
+				production_speed_buildings_factor = 0.12
+				stability_factor = 0.05
+				monthly_population = 0.10
+				army_attack_factor = -0.05
+			}
+		}
+		mo_rus_republic_spirit = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_constitutional_guarantees
+			modifier = {
+				stability_factor = 0.03
+				political_power_factor = -0.10
+				research_speed_factor = 0.08
+				trade_opinion_factor = 0.15
+			}
+		}
+		mo_rus_restrainer_spirit = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_king_handled
+			modifier = {
+				stability_factor = 0.08
+				war_support_factor = 0.05
+				army_org_factor = 0.05
+				consumer_goods_expected_value = 0.03
+			}
+		}
+		mo_rus_gathering_spirit = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_conference
+			modifier = {
+				trade_opinion_factor = 0.20
+				justify_war_goal_time = -0.15
+				army_attack_factor = 0.05
+				consumer_goods_expected_value = 0.04
+			}
+		}
+		mo_rus_sanctions_halved = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_stockpile_preparation
+			modifier = { research_speed_factor = -0.03 trade_opinion_factor = -0.12 local_resources_factor = 0.12 }
+		}
+		mo_rus_price_of_signature = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_manpower_bonus
+			modifier = { conscription_factor = 0.12 consumer_goods_expected_value = 0.04 }
+		}
+		mo_rus_quiet_signal = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_radio_concern
+			modifier = {
+				foreign_subversive_activites = -0.20
+				research_speed_factor = -0.04
+				production_speed_buildings_factor = -0.04
+			}
+		}
+		mo_rus_emergency_contracts = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_production_bonus
+			modifier = { industrial_capacity_factory = 0.08 production_factory_max_efficiency_factor = -0.05 }
+		}
+		mo_rus_fiber_lines = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_radio_concern
+			modifier = { army_attack_factor = 0.05 breakthrough_factor = 0.05 }
+		}
+		mo_rus_glide_bombs = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_bomber_production_diverted
+			modifier = { air_cas_present_factor = 0.10 army_attack_factor = 0.04 }
+		}
+		mo_rus_union_supply = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_supply_lines
+			modifier = { supply_consumption_factor = -0.05 planning_speed = 0.05 }
+		}
+		mo_rus_returned_law = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_political_support
+			modifier = { stability_factor = 0.03 weekly_manpower = 500 }
+		}
+		mo_rus_vets_in_office = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_communist_army
+			modifier = { political_power_factor = 0.05 army_org_factor = 0.03 stability_factor = -0.02 }
+		}
+		mo_rus_engineers_home = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_research_bonus
+			modifier = { research_speed_factor = 0.06 }
+		}
+		mo_rus_second_track = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_railroads
+			modifier = { trade_opinion_factor = 0.10 supply_consumption_factor = -0.05 }
+		}
+		mo_rus_state_council = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_commission
+			modifier = { political_power_factor = -0.10 stability_factor = 0.06 surrender_limit = 0.10 }
+		}
+		mo_rus_sealed_network = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_secret_police
+			modifier = { foreign_subversive_activites = -0.35 research_speed_factor = -0.06 }
+		}
+		mo_rus_siege_economy = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_nationalization
+			modifier = {
+				production_speed_arms_factory_factor = 0.15
+				local_resources_factor = 0.10
+				consumer_goods_expected_value = 0.05
+			}
+		}
+		mo_rus_third_room = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_economic_increase
+			modifier = { monthly_population = 0.10 stability_factor = 0.03 }
+		}
+		mo_rus_minister_loses = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_constitutional_guarantees
+			modifier = { stability_factor = 0.04 political_power_factor = -0.03 }
+		}
+		mo_rus_own_language = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_morale_bonus
+			modifier = { war_support_factor = 0.05 research_speed_factor = 0.03 }
+		}
+		mo_rus_sword_spirit = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_rocket_bonus
+			modifier = { army_attack_factor = 0.05 war_support_factor = 0.05 stability_factor = -0.03 }
+		}
+		mo_rus_wolfpacks = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_navy_submarines
+			modifier = { navy_submarine_attack_factor = 0.15 convoy_raiding_efficiency_factor = 0.20 }
+		}
+		mo_rus_bastion = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_coastal_navy
+			modifier = { navy_submarine_defence_factor = 0.20 convoy_raiding_efficiency_factor = -0.20 }
+		}
+		mo_rus_spare_parts = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_production_bonus
+			modifier = { industrial_capacity_factory = 0.15 army_attack_factor = -0.05 army_defence_factor = -0.03 }
+		}
+		mo_rus_exemption = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_improved_industries
+			modifier = { production_factory_max_efficiency_factor = 0.05 conscription_factor = -0.05 }
+		}
+		mo_rus_machine_adviser = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_research_bonus
+			modifier = { max_planning_factor = 0.10 planning_speed = 0.10 }
+		}
+		mo_rus_empty_chairs = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_purge
+			modifier = { political_power_factor = -0.20 planning_speed = -0.10 }
+		}
+		mo_rus_home_first = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_agrarian_reform
+			modifier = { army_attack_factor = -0.08 army_core_defence_factor = 0.15 stability_factor = 0.05 }
+		}
+		mo_rus_cabinet_answers = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_democratic_drift_bonus
+			modifier = { planning_speed = -0.05 stability_factor = 0.06 }
+		}
+		mo_rus_vigil = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_king_handled
+			modifier = { industrial_capacity_factory = -0.05 army_org_regain = 0.05 stability_factor = 0.05 }
+		}
+		mo_rus_answer_wave = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_army_problems
+			modifier = { army_attack_factor = 0.06 army_defence_factor = 0.03 }
+		}
+		mo_rus_build_first_cost = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_research_bonus
+			modifier = { political_power_factor = -0.05 research_speed_factor = 0.04 }
+		}
+		mo_rus_empty_shop = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_army_problems
+			modifier = { industrial_capacity_factory = -0.06 }
+		}
+		mo_rus_half_strength = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_disjointed_gov
+			modifier = { political_power_factor = -0.30 planning_speed = -0.10 }
+		}
+		mo_rus_shelter_works = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_build_infrastructure
+			modifier = { production_speed_buildings_factor = -0.08 }
+		}
+		mo_rus_two_names = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_disjointed_gov
+			modifier = { political_power_factor = -0.10 stability_factor = -0.03 }
+		}
+		mo_rus_ural_move = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_railroads
+			modifier = { industrial_capacity_factory = -0.10 }
+		}
+		mo_rus_while_not_late = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_war_preparation
+			modifier = {
+				planning_speed = 0.20
+				max_planning_factor = 0.15
+				army_attack_factor = 0.05
+				consumer_goods_expected_value = 0.03
+			}
+		}
+		mo_asked_again = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_research_bonus
+			modifier = { political_power_factor = 0.05 stability_factor = -0.02 }
+		}
+		mo_rus_airfields_burned = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_air_bonus
+			modifier = { air_attack_factor = -0.10 air_mission_efficiency = -0.05 }
+		}
+		mo_rus_fleet_in_harbour = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_navy_bonus
+			modifier = { naval_speed_factor = -0.05 navy_max_range_factor = -0.15 }
+		}
+		mo_rus_refineries_burning = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_production_bonus
+			modifier = { fuel_gain_factor = -0.08 consumer_goods_factor = 0.01 }
+		}
+		mo_rus_checked_scientists = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_secret_police
+			modifier = { research_speed_factor = -0.08 }
+		}
+		mo_ukr_city_of_doctors = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_manpower_bonus
+			modifier = { experience_loss_factor = -0.05 conscription_factor = 0.02 }
+		}
+		mo_ukr_foreign_president = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_democracy_banned
+			modifier = { political_power_factor = -0.08 stability_factor = 0.03 }
+		}
+		mo_ukr_front_shaken = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_infantry_bonus
+			modifier = { army_org_factor = -0.10 }
+		}
+		mo_quiet_planning = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_infantry_bonus
+			modifier = { planning_speed = 0.10 }
+		}
+		mo_ukr_worst_winter = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_production_bonus
+			modifier = { production_factory_max_efficiency_factor = -0.05 stability_factor = -0.03 }
+		}
+	}
+}

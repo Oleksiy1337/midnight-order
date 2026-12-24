@@ -1,0 +1,23 @@
+# Украина и Россия: «Правила». Собрано из текстов замысла, см. docs/UKR_RUS_DESIGN.md
+mo_ukr_supports = {
+	icon = GFX_idea_generic_production_bonus
+	enable = { has_global_flag = mo_ur_initialised }
+	conscription_factor = mo_dm_cons
+	industrial_capacity_factory = mo_dm_prod
+	stability_factor = mo_dm_stab
+	political_power_factor = mo_dm_pp
+	war_support_factor = mo_dm_ws
+	planning_speed = mo_dm_plan
+	consumer_goods_factor = mo_dm_cg
+}
+mo_rus_machine = {
+	icon = GFX_idea_generic_central_management
+	enable = { has_global_flag = mo_ur_initialised }
+	industrial_capacity_factory = mo_dm_prod
+	stability_factor = mo_dm_stab
+	political_power_factor = mo_dm_pp
+	army_attack_factor = mo_dm_att
+	planning_speed = mo_dm_plan
+	consumer_goods_factor = mo_dm_cg
+	production_speed_buildings_factor = mo_dm_build
+}

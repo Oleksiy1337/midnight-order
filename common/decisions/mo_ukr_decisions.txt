@@ -1,0 +1,1349 @@
+# Украина и Россия: «Правила». Собрано из текстов замысла, см. docs/UKR_RUS_DESIGN.md
+mo_ukr_dispatch_category = {
+	mo_ukr_leave_by_turns = {
+		icon = generic_civil_support
+		cost = 40
+		days_re_enable = 120
+		visible = { has_country_flag = mo_ukr_wave_open }
+		available = { NOT = { has_country_flag = mo_ukr_propping } }
+		complete_effect = {
+			add_to_variable = { global.mo_ukr_people = 8 tooltip = mo_tt_people }
+			add_war_support = 0.01
+			add_to_variable = { survival_command = -1 tooltip = mo_tt_cmd }
+			hidden_effect = {
+				mo_ur_clamp = yes
+			}
+			hidden_effect = {
+				set_country_flag = { flag = mo_ukr_propping value = 1 days = 60 }
+			}
+		}
+		ai_will_do = {
+			base = 0
+			modifier = { add = 3 check_variable = { global.mo_ukr_people < 46 } }
+			modifier = { add = 5 check_variable = { global.mo_ukr_people < 38 } }
+		}
+	}
+	mo_ukr_letter_to_treasuries = {
+		icon = generic_fundraising
+		cost = 40
+		days_re_enable = 120
+		visible = { has_country_flag = mo_ukr_wave_open }
+		available = { NOT = { has_country_flag = mo_ukr_propping } }
+		complete_effect = {
+			add_to_variable = { global.mo_ukr_money = 8 tooltip = mo_tt_money }
+			add_to_variable = { global.us_influence = -1 tooltip = mo_tt_usinf }
+			hidden_effect = {
+				mo_ur_clamp = yes
+			}
+			hidden_effect = {
+				set_country_flag = { flag = mo_ukr_propping value = 1 days = 60 }
+			}
+		}
+		ai_will_do = {
+			base = 0
+			modifier = { add = 3 check_variable = { global.mo_ukr_money < 46 } }
+			modifier = { add = 5 check_variable = { global.mo_ukr_money < 38 } }
+		}
+	}
+	mo_ukr_week_of_repairs = {
+		icon = generic_electricity
+		cost = 40
+		days_re_enable = 120
+		visible = { has_country_flag = mo_ukr_wave_open }
+		available = { NOT = { has_country_flag = mo_ukr_propping } }
+		complete_effect = {
+			add_to_variable = { global.mo_ukr_light = 8 tooltip = mo_tt_light }
+			add_to_variable = { survival_stockpile = -1 tooltip = mo_tt_stock }
+			hidden_effect = {
+				mo_ur_clamp = yes
+			}
+			hidden_effect = {
+				set_country_flag = { flag = mo_ukr_propping value = 1 days = 60 }
+			}
+		}
+		ai_will_do = {
+			base = 0
+			modifier = { add = 3 check_variable = { global.mo_ukr_light < 46 } }
+			modifier = { add = 5 check_variable = { global.mo_ukr_light < 38 } }
+		}
+	}
+	mo_ukr_talk_without_cameras = {
+		icon = generic_political_discourse
+		cost = 40
+		days_re_enable = 120
+		visible = { has_country_flag = mo_ukr_wave_open }
+		available = { NOT = { has_country_flag = mo_ukr_propping } }
+		complete_effect = {
+			add_to_variable = { global.mo_ukr_accord = 8 tooltip = mo_tt_accord }
+			add_war_support = -0.01
+			hidden_effect = {
+				mo_ur_clamp = yes
+			}
+			hidden_effect = {
+				set_country_flag = { flag = mo_ukr_propping value = 1 days = 60 }
+			}
+		}
+		ai_will_do = {
+			base = 0
+			modifier = { add = 3 check_variable = { global.mo_ukr_accord < 46 } }
+			modifier = { add = 5 check_variable = { global.mo_ukr_accord < 38 } }
+		}
+	}
+	mo_ukr_borrow_from_spring = {
+		icon = generic_consumer_goods
+		cost = 15
+		days_re_enable = 180
+		visible = { has_country_flag = mo_ukr_wave_open }
+		available = {
+			OR = {
+				check_variable = { global.mo_ukr_light < 40 tooltip = mo_cv_ukr_light_lt_40 }
+				check_variable = { global.mo_ukr_money < 40 tooltip = mo_cv_ukr_money_lt_40 }
+			}
+		}
+		complete_effect = {
+			add_to_variable = { global.mo_ukr_light = 6 tooltip = mo_tt_light }
+			add_to_variable = { global.mo_ukr_money = 6 tooltip = mo_tt_money }
+			custom_effect_tooltip = mo_ut_054
+			custom_effect_tooltip = mo_ut_055
+			hidden_effect = {
+				country_event = { id = mo_hidden.100 days = 180 }
+				country_event = { id = mo_hidden.101 days = 181 }
+				mo_ur_clamp = yes
+			}
+		}
+		ai_will_do = { base = 1 modifier = { factor = 0 NOT = { has_political_power > 40 } } }
+	}
+	mo_ukr_light_factories = {
+		icon = generic_factory
+		cost = 15
+		days_re_enable = 60
+		days_remove = 90
+		visible = { has_country_flag = mo_ukr_dispatch_open }
+		available = {
+			check_variable = { global.mo_ukr_light > 25 tooltip = mo_cv_ukr_light_gt_25 }
+			NOT = { has_country_flag = mo_ukr_schedule_set }
+		}
+		complete_effect = {
+			add_to_variable = { global.mo_ukr_accord = -3 tooltip = mo_tt_accord }
+			hidden_effect = {
+				mo_ur_clamp = yes
+			}
+			hidden_effect = {
+				set_country_flag = { flag = mo_ukr_schedule_set value = 1 days = 90 }
+			}
+		}
+		modifier = { industrial_capacity_factory = 0.10 }
+		ai_will_do = { base = 1 modifier = { factor = 0 NOT = { has_political_power > 40 } } }
+	}
+	mo_ukr_light_homes = {
+		icon = generic_welfare
+		cost = 15
+		days_re_enable = 60
+		days_remove = 90
+		visible = { has_country_flag = mo_ukr_dispatch_open }
+		available = {
+			check_variable = { global.mo_ukr_light > 25 tooltip = mo_cv_ukr_light_gt_25 }
+			NOT = { has_country_flag = mo_ukr_schedule_set }
+		}
+		complete_effect = {
+			add_to_variable = { global.mo_ukr_accord = 4 tooltip = mo_tt_accord }
+			hidden_effect = {
+				mo_ur_clamp = yes
+			}
+			hidden_effect = {
+				set_country_flag = { flag = mo_ukr_schedule_set value = 1 days = 90 }
+			}
+		}
+		modifier = { industrial_capacity_factory = -0.05 }
+		ai_will_do = { base = 1 modifier = { factor = 0 NOT = { has_political_power > 40 } } }
+	}
+	mo_ukr_light_hospitals = {
+		icon = generic_protection
+		cost = 15
+		days_re_enable = 60
+		days_remove = 90
+		visible = { has_country_flag = mo_ukr_dispatch_open }
+		available = {
+			check_variable = { global.mo_ukr_light > 25 tooltip = mo_cv_ukr_light_gt_25 }
+			NOT = { has_country_flag = mo_ukr_schedule_set }
+		}
+		complete_effect = {
+			add_to_variable = { survival_population = 3 tooltip = mo_tt_pop }
+			hidden_effect = {
+				mo_ur_clamp = yes
+			}
+			hidden_effect = {
+				set_country_flag = { flag = mo_ukr_schedule_set value = 1 days = 90 }
+			}
+		}
+		remove_effect = {
+			add_to_variable = { survival_population = 2 tooltip = mo_tt_pop }
+			hidden_effect = {
+				mo_ur_clamp = yes
+			}
+		}
+		modifier = { stability_factor = -0.02 }
+		ai_will_do = { base = 2 modifier = { factor = 0 NOT = { has_political_power > 40 } } }
+	}
+	mo_ukr_autumn_delegation = {
+		icon = generic_political_address
+		cost = 35
+		days_re_enable = 360
+		visible = { has_country_flag = mo_ukr_autumn_budgets }
+		available = {
+			NOT = { has_global_flag = mo_truce_active }
+			check_variable = { global.mo_europe_order > 9 tooltip = mo_cv_europe_order_gt_9 }
+		}
+		complete_effect = {
+			add_to_variable = { global.mo_ukr_money = 10 tooltip = mo_tt_money }
+			add_to_variable = { global.mo_europe_order = 1 tooltip = mo_tt_eorder }
+			add_to_variable = { global.mo_ukr_gdisc = 3 tooltip = mo_tt_gdisc }
+			hidden_effect = {
+				mo_ur_clamp = yes
+			}
+		}
+		ai_will_do = { base = 3 modifier = { factor = 0 NOT = { has_political_power > 60 } } }
+	}
+	mo_ukr_buy_grid_night = {
+		icon = generic_electricity
+		cost = 20
+		days_re_enable = 90
+		visible = { has_country_flag = mo_ukr_fifty_hertz }
+		available = {
+			check_variable = { global.mo_ukr_money > 20 tooltip = mo_cv_ukr_money_gt_20 }
+		}
+		complete_effect = {
+			add_to_variable = { global.mo_ukr_light = 7 tooltip = mo_tt_light }
+			add_to_variable = { global.mo_ukr_money = -5 tooltip = mo_tt_money }
+			add_to_variable = { global.mo_europe_order = 1 tooltip = mo_tt_eorder }
+			hidden_effect = {
+				mo_ur_clamp = yes
+			}
+		}
+		ai_will_do = { base = 2 modifier = { factor = 0 NOT = { has_political_power > 45 } } }
+	}
+	mo_ukr_islands_switch = {
+		icon = generic_break_treaty
+		cost = 20
+		days_re_enable = 90
+		visible = { has_country_flag = mo_ukr_power_islands }
+		available = {
+			check_variable = { global.mo_ukr_light < 50 tooltip = mo_cv_ukr_light_lt_50 }
+		}
+		complete_effect = {
+			add_to_variable = { global.mo_ukr_light = 5 tooltip = mo_tt_light }
+			add_to_variable = { survival_industry = 2 tooltip = mo_tt_ind }
+			add_to_variable = { global.mo_ukr_accord = -1 tooltip = mo_tt_accord }
+			hidden_effect = {
+				mo_ur_clamp = yes
+			}
+		}
+		ai_will_do = { base = 2 modifier = { factor = 0 NOT = { has_political_power > 45 } } }
+	}
+	mo_ukr_vans_convoy = {
+		icon = generic_trucks
+		cost = 20
+		days_re_enable = 120
+		visible = { has_country_flag = mo_done_UKR_volunteers }
+		available = { has_war = yes }
+		complete_effect = {
+			add_to_variable = { global.mo_ukr_people = 3 tooltip = mo_tt_people }
+			add_equipment_to_stockpile = { type = mo_drone_fpv_2024 amount = 300 producer = UKR }
+			army_experience = 5
+			add_to_variable = { global.mo_ukr_money = -2 tooltip = mo_tt_money }
+			hidden_effect = {
+				mo_ur_clamp = yes
+			}
+		}
+		ai_will_do = { base = 2 modifier = { factor = 0 NOT = { has_political_power > 45 } } }
+	}
+	mo_ukr_exchange_supports = {
+		icon = generic_military
+		cost = 25
+		days_re_enable = 120
+		visible = { has_country_flag = mo_ukr_wave_open }
+		available = {
+			check_variable = { global.mo_ukr_people < 50 tooltip = mo_cv_ukr_people_lt_50 }
+			check_variable = { global.mo_ukr_light > 40 tooltip = mo_cv_ukr_light_gt_40 }
+		}
+		complete_effect = {
+			add_to_variable = { global.mo_ukr_people = 7 tooltip = mo_tt_people }
+			add_to_variable = { global.mo_ukr_light = -10 tooltip = mo_tt_light }
+			hidden_effect = {
+				mo_ur_clamp = yes
+			}
+		}
+		ai_will_do = { base = 0 modifier = { add = 1 has_political_power > 220 } }
+	}
+	mo_ukr_retreat_to_line = {
+		icon = generic_fortification
+		cost = 20
+		days_re_enable = 120
+		visible = { has_country_flag = mo_ukr_line_builders }
+		available = {
+			has_war_with = RUS
+			check_variable = { global.mo_ukr_next_line > 30 tooltip = mo_cv_ukr_next_line_gt_30 }
+		}
+		complete_effect = {
+			add_to_variable = { global.mo_ukr_people = 6 tooltip = mo_tt_people }
+			add_to_variable = { global.mo_ukr_debt = 5 tooltip = mo_tt_debt }
+			add_to_variable = { global.mo_ukr_next_line = 5 tooltip = mo_tt_line }
+			add_to_variable = { global.mo_frame_otpor = -2 tooltip = mo_tt_otpor }
+			army_experience = 10
+			hidden_effect = {
+				mo_ur_clamp = yes
+			}
+		}
+		ai_will_do = { base = 1 modifier = { factor = 0 NOT = { has_political_power > 45 } } }
+	}
+	mo_ukr_honest_number = {
+		icon = generic_speech
+		cost = 25
+		days_re_enable = 360
+		visible = {
+			has_country_flag = mo_done_UKR_name_the_debt
+			NOT = { has_country_flag = mo_ukr_number_hidden }
+		}
+		available = {
+			check_variable = { global.mo_ukr_debt > 20 tooltip = mo_cv_ukr_debt_gt_20 }
+		}
+		complete_effect = {
+			add_to_variable = { global.mo_ukr_debt = -6 tooltip = mo_tt_debt }
+			add_war_support = -0.03
+			add_to_variable = { global.mo_ukr_accord = 3 tooltip = mo_tt_accord }
+			hidden_effect = {
+				mo_ur_clamp = yes
+			}
+		}
+		ai_will_do = { base = 2 modifier = { factor = 0 NOT = { has_political_power > 50 } } }
+	}
+	mo_ukr_search_groups = {
+		icon = generic_civil_support
+		cost = 25
+		days_re_enable = 180
+		visible = { has_country_flag = mo_ukr_registry }
+		available = { has_global_flag = mo_truce_active }
+		complete_effect = {
+			add_to_variable = { global.mo_ukr_debt = -6 tooltip = mo_tt_debt }
+			add_to_variable = { global.mo_line_trust = 2 tooltip = mo_tt_trust }
+			add_to_variable = { global.mo_ukr_money = -3 tooltip = mo_tt_money }
+			hidden_effect = {
+				mo_ur_clamp = yes
+			}
+		}
+		ai_will_do = { base = 3 modifier = { factor = 0 NOT = { has_political_power > 50 } } }
+	}
+	mo_ukr_vets_brigade = {
+		icon = generic_industry
+		cost = 25
+		days_re_enable = 180
+		visible = { has_country_flag = mo_ukr_vets_work }
+		available = { has_global_flag = mo_truce_active }
+		complete_effect = {
+			add_to_variable = { global.mo_ukr_people = 4 tooltip = mo_tt_people }
+			add_to_variable = { survival_industry = 3 tooltip = mo_tt_ind }
+			add_to_variable = { global.mo_ukr_vets = 1 tooltip = mo_tt_vets }
+			add_to_variable = { global.mo_ukr_accord = 2 tooltip = mo_tt_accord }
+			hidden_effect = {
+				mo_ur_clamp = yes
+			}
+		}
+		ai_will_do = { base = 2 modifier = { factor = 0 NOT = { has_political_power > 50 } } }
+	}
+	mo_ukr_call_home = {
+		icon = generic_political_address
+		cost = 20
+		days_re_enable = 180
+		visible = {
+			has_country_flag = mo_done_UKR_road_home
+			NOT = { has_global_flag = mo_truce_broken }
+		}
+		available = {
+			has_global_flag = mo_truce_active
+			check_variable = { global.mo_ukr_light > 50 tooltip = mo_cv_ukr_light_gt_50 }
+		}
+		complete_effect = {
+			add_to_variable = { global.mo_ukr_people = 5 tooltip = mo_tt_people }
+			add_to_variable = { global.mo_ukr_money = -5 tooltip = mo_tt_money }
+			add_power_balance_value = { id = mo_ukr_identity value = 0.03 }
+			hidden_effect = {
+				mo_ur_clamp = yes
+			}
+		}
+		ai_will_do = { base = 3 modifier = { factor = 0 NOT = { has_political_power > 45 } } }
+	}
+}
+mo_ukr_cities_category = {
+	mo_ukr_city_kharkiv = {
+		icon = generic_construction
+		cost = 35
+		fire_only_once = yes
+		available = { 696 = { is_controlled_by = UKR } }
+		complete_effect = {
+			add_to_variable = { survival_population = 5 tooltip = mo_tt_pop }
+			add_to_variable = { global.mo_ukr_money = -5 tooltip = mo_tt_money }
+			add_to_variable = { global.mo_ukr_accord = 3 tooltip = mo_tt_accord }
+			696 = {
+				if = {
+					limit = { is_controlled_by = UKR }
+					add_extra_state_shared_building_slots = 1
+					add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
+				}
+			}
+			hidden_effect = {
+				mo_ur_clamp = yes
+			}
+		}
+		ai_will_do = { base = 3 modifier = { factor = 0 NOT = { has_political_power > 60 } } }
+	}
+	mo_ukr_city_zp_furnaces = {
+		icon = generic_train
+		cost = 30
+		fire_only_once = yes
+		visible = { NOT = { has_country_flag = mo_ukr_zp_done } }
+		available = { 694 = { is_controlled_by = UKR } }
+		complete_effect = {
+			add_to_variable = { survival_industry = 6 tooltip = mo_tt_ind }
+			add_to_variable = { global.mo_ukr_money = -4 tooltip = mo_tt_money }
+			add_to_variable = { global.mo_ukr_accord = -3 tooltip = mo_tt_accord }
+			add_timed_idea = { idea = mo_ukr_vault_move days = 120 }
+			hidden_effect = {
+				set_country_flag = mo_ukr_zp_done
+				mo_ur_clamp = yes
+			}
+		}
+		ai_will_do = { base = 2 modifier = { factor = 0 NOT = { has_political_power > 55 } } }
+	}
+	mo_ukr_city_zp_families = {
+		icon = generic_civil_support
+		cost = 30
+		fire_only_once = yes
+		visible = { NOT = { has_country_flag = mo_ukr_zp_done } }
+		available = { 694 = { is_controlled_by = UKR } }
+		complete_effect = {
+			add_to_variable = { survival_population = 6 tooltip = mo_tt_pop }
+			add_to_variable = { global.mo_ukr_accord = 4 tooltip = mo_tt_accord }
+			add_to_variable = { global.mo_ukr_money = -4 tooltip = mo_tt_money }
+			hidden_effect = {
+				set_country_flag = mo_ukr_zp_done
+				mo_ur_clamp = yes
+			}
+		}
+		ai_will_do = { base = 2 modifier = { factor = 0 NOT = { has_political_power > 55 } } }
+	}
+	mo_ukr_city_zp_stay = {
+		icon = generic_factory
+		cost = 15
+		fire_only_once = yes
+		visible = { NOT = { has_country_flag = mo_ukr_zp_done } }
+		available = { 694 = { is_controlled_by = UKR } }
+		complete_effect = {
+			694 = {
+				if = {
+					limit = { is_controlled_by = UKR }
+					add_extra_state_shared_building_slots = 1
+					add_building_construction = { type = arms_factory level = 1 instant_build = yes }
+				}
+			}
+			add_to_variable = { global.mo_ukr_debt = 4 tooltip = mo_tt_debt }
+			add_to_variable = { global.mo_ukr_next_line = 4 tooltip = mo_tt_line }
+			add_war_support = 0.02
+			hidden_effect = {
+				set_country_flag = mo_ukr_zp_done
+				mo_ur_clamp = yes
+			}
+		}
+		ai_will_do = { base = 1 modifier = { factor = 0 NOT = { has_political_power > 40 } } }
+	}
+	mo_ukr_city_odesa = {
+		icon = generic_naval
+		cost = 40
+		fire_only_once = yes
+		visible = { has_country_flag = mo_ukr_corridor }
+		available = { 695 = { is_controlled_by = UKR } has_global_flag = mo_deal_ports }
+		complete_effect = {
+			add_to_variable = { global.mo_ukr_money = 8 tooltip = mo_tt_money }
+			add_to_variable = { global.mo_ukr_vets = -1 tooltip = mo_tt_vets }
+			695 = {
+				if = {
+					limit = { is_controlled_by = UKR }
+					add_extra_state_shared_building_slots = 1
+					add_building_construction = { type = dockyard level = 1 instant_build = yes }
+				}
+			}
+			add_to_variable = { global.mo_ukr_accord = -1 tooltip = mo_tt_accord }
+			hidden_effect = {
+				mo_ur_clamp = yes
+			}
+		}
+		ai_will_do = { base = 2 modifier = { factor = 0 NOT = { has_political_power > 65 } } }
+	}
+	mo_ukr_city_dnipro = {
+		icon = generic_protection
+		cost = 35
+		fire_only_once = yes
+		available = { 1087 = { is_controlled_by = UKR } }
+		complete_effect = {
+			add_to_variable = { global.mo_ukr_people = 4 tooltip = mo_tt_people }
+			add_to_variable = { survival_population = 4 tooltip = mo_tt_pop }
+			add_ideas = mo_ukr_city_of_doctors
+			hidden_effect = {
+				mo_ur_clamp = yes
+			}
+		}
+		ai_will_do = { base = 3 modifier = { factor = 0 NOT = { has_political_power > 60 } } }
+	}
+	mo_ukr_city_lviv = {
+		icon = generic_political_discourse
+		cost = 40
+		fire_only_once = yes
+		visible = { has_country_flag = mo_done_UKR_bunker_state_directive }
+		available = { 700 = { is_controlled_by = UKR } }
+		complete_effect = {
+			add_to_variable = { survival_command = 6 tooltip = mo_tt_cmd }
+			add_to_variable = { global.mo_ukr_accord = -4 tooltip = mo_tt_accord }
+			700 = {
+				if = {
+					limit = { is_controlled_by = UKR }
+					add_building_construction = { type = infrastructure level = 1 instant_build = yes }
+				}
+			}
+			hidden_effect = {
+				mo_ur_clamp = yes
+			}
+		}
+		ai_will_do = { base = 2 modifier = { factor = 0 NOT = { has_political_power > 65 } } }
+	}
+	mo_ukr_city_kyiv = {
+		icon = generic_political_rally
+		cost = 30
+		fire_only_once = yes
+		visible = { has_global_flag = mo_truce_broken }
+		available = { 698 = { is_controlled_by = UKR } }
+		complete_effect = {
+			add_to_variable = { global.mo_frame_otpor = 5 tooltip = mo_tt_otpor }
+			add_war_support = 0.06
+			add_to_variable = { survival_command = -3 tooltip = mo_tt_cmd }
+			add_to_variable = { global.mo_ukr_accord = 4 tooltip = mo_tt_accord }
+			hidden_effect = {
+				mo_ur_clamp = yes
+			}
+		}
+		ai_will_do = { base = 3 modifier = { factor = 0 NOT = { has_political_power > 55 } } }
+	}
+	mo_ukr_city_sumy = {
+		icon = generic_trucks
+		cost = 20
+		days_re_enable = 180
+		available = { has_war_with = RUS 1088 = { is_controlled_by = UKR } }
+		complete_effect = {
+			add_to_variable = { survival_population = 3 tooltip = mo_tt_pop }
+			add_to_variable = { global.mo_ukr_people = 2 tooltip = mo_tt_people }
+			add_to_variable = { global.mo_ukr_money = -2 tooltip = mo_tt_money }
+			hidden_effect = {
+				mo_ur_clamp = yes
+			}
+		}
+		ai_will_do = { base = 2 modifier = { factor = 0 NOT = { has_political_power > 45 } } }
+	}
+	mo_ukr_city_mykolaiv = {
+		icon = generic_construction
+		cost = 30
+		fire_only_once = yes
+		available = { 1086 = { is_controlled_by = UKR } }
+		complete_effect = {
+			add_to_variable = { global.mo_ukr_accord = 5 tooltip = mo_tt_accord }
+			add_to_variable = { survival_population = 3 tooltip = mo_tt_pop }
+			add_to_variable = { global.mo_ukr_money = -3 tooltip = mo_tt_money }
+			1086 = {
+				if = {
+					limit = { is_controlled_by = UKR }
+					add_building_construction = { type = infrastructure level = 1 instant_build = yes }
+				}
+			}
+			hidden_effect = {
+				mo_ur_clamp = yes
+			}
+		}
+		ai_will_do = { base = 2 modifier = { factor = 0 NOT = { has_political_power > 55 } } }
+	}
+	mo_ukr_city_kherson = {
+		icon = generic_protection
+		cost = 30
+		fire_only_once = yes
+		available = { 1085 = { is_controlled_by = UKR } }
+		complete_effect = {
+			add_to_variable = { survival_population = 3 tooltip = mo_tt_pop }
+			add_to_variable = { global.mo_ukr_shield = 3 tooltip = mo_tt_shield }
+			add_to_variable = { global.mo_ukr_people = 2 tooltip = mo_tt_people }
+			add_to_variable = { global.mo_ukr_money = -2 tooltip = mo_tt_money }
+			hidden_effect = {
+				mo_ur_clamp = yes
+			}
+		}
+		ai_will_do = { base = 2 modifier = { factor = 0 NOT = { has_political_power > 55 } } }
+	}
+	mo_ukr_city_occupied = {
+		icon = generic_political_address
+		cost = 15
+		days_re_enable = 360
+		visible = { has_country_flag = mo_ukr_wide_stayed }
+		available = { has_global_flag = mo_truce_active }
+		complete_effect = {
+			add_to_variable = { global.mo_ukr_debt = -4 tooltip = mo_tt_debt }
+			add_to_variable = { global.mo_fear_rus = -3 tooltip = mo_tt_fearr }
+			add_to_variable = { global.mo_ukr_accord = 2 tooltip = mo_tt_accord }
+			add_to_variable = { global.mo_line_trust = 1 tooltip = mo_tt_trust }
+			hidden_effect = {
+				mo_ur_clamp = yes
+			}
+		}
+		ai_will_do = { base = 2 modifier = { factor = 0 NOT = { has_political_power > 40 } } }
+	}
+}
+mo_ukr_strike_category = {
+	mo_ukr_strike_result = {
+		icon = generic_operation
+		cost = 25
+		days_re_enable = 120
+		visible = { has_country_flag = mo_ukr_deep_strike }
+		available = { has_war_with = RUS NOT = { has_country_flag = mo_ukr_strike_veto } }
+		complete_effect = {
+			add_equipment_to_stockpile = { type = mo_drone_mass_2035 amount = -60 producer = UKR }
+			custom_effect_tooltip = mo_ut_004
+			add_to_variable = { global.mo_fear_rus = 3 tooltip = mo_tt_fearr }
+			add_to_variable = { global.ukraine_escalation = 1 tooltip = mo_tt_esc }
+			hidden_effect = {
+				mo_fuel_hit = yes
+				mo_ur_clamp = yes
+			}
+		}
+		ai_will_do = { base = 3 modifier = { factor = 0 NOT = { has_political_power > 50 } } }
+	}
+	mo_ukr_strike_picture = {
+		icon = generic_scorched_earth
+		cost = 15
+		days_re_enable = 120
+		visible = { has_country_flag = mo_ukr_deep_strike }
+		available = {
+			has_war_with = RUS
+			NOT = { has_country_flag = mo_ukr_strike_veto }
+			check_variable = { global.mo_ukr_pictures < 3 tooltip = mo_cv_ukr_pictures_lt_3 }
+		}
+		complete_effect = {
+			add_equipment_to_stockpile = { type = mo_drone_mass_2035 amount = -30 producer = UKR }
+			add_war_support = 0.05
+			add_to_variable = { global.mo_frame_otpor = 3 tooltip = mo_tt_otpor }
+			add_to_variable = { global.mo_fear_rus = 2 tooltip = mo_tt_fearr }
+			add_to_variable = { global.mo_rus_normal = -2 tooltip = mo_tt_normal }
+			hidden_effect = {
+				add_to_variable = { global.mo_ukr_pictures = 1 }
+				mo_ur_clamp = yes
+			}
+		}
+		ai_will_do = { base = 2 modifier = { factor = 0 NOT = { has_political_power > 40 } } }
+	}
+	mo_ukr_strike_airfields = {
+		icon = generic_air
+		cost = 35
+		days_re_enable = 240
+		visible = { has_country_flag = mo_ukr_deep_strike }
+		available = {
+			has_war_with = RUS
+			NOT = { has_country_flag = mo_ukr_strike_veto }
+			has_idea = mo_ukr_first_of_its_kind
+		}
+		complete_effect = {
+			add_equipment_to_stockpile = { type = mo_drone_mass_2035 amount = -90 producer = UKR }
+			air_experience = 20
+			add_to_variable = { global.mo_fear_rus = 6 tooltip = mo_tt_fearr }
+			custom_effect_tooltip = mo_ut_005
+			army_experience = 10
+			RUS = { add_timed_idea = { idea = mo_rus_airfields_burned days = 120 } }
+			hidden_effect = {
+				set_temp_variable = { mo_delta = 1 }
+				mo_add_doomsday_clock = yes
+				mo_ur_clamp = yes
+			}
+		}
+		ai_will_do = { base = 2 modifier = { factor = 0 NOT = { has_political_power > 60 } } }
+	}
+	mo_ukr_strike_own_missile = {
+		icon = generic_operation
+		cost = 50
+		days_re_enable = 240
+		visible = { has_country_flag = mo_ukr_own_missile }
+		available = { has_war_with = RUS }
+		complete_effect = {
+			add_to_variable = { global.mo_fear_rus = 8 tooltip = mo_tt_fearr }
+			custom_effect_tooltip = mo_ut_024
+			custom_effect_tooltip = mo_ut_004
+			add_war_support = 0.04
+			add_to_variable = { global.mo_frame_otpor = 3 tooltip = mo_tt_otpor }
+			add_to_variable = { global.ukraine_escalation = 3 tooltip = mo_tt_esc }
+			hidden_effect = {
+				set_temp_variable = { mo_delta = 2 }
+				mo_add_doomsday_clock = yes
+				mo_fuel_hit = yes
+				mo_ur_clamp = yes
+			}
+		}
+		ai_will_do = { base = 2 modifier = { factor = 0 NOT = { has_political_power > 75 } } }
+	}
+	mo_ukr_sea_drones_raid = {
+		icon = generic_naval
+		cost = 30
+		days_re_enable = 180
+		visible = { has_global_flag = mo_ukr_sea_drones }
+		available = { has_war_with = RUS }
+		complete_effect = {
+			navy_experience = 15
+			add_to_variable = { global.mo_fear_rus = 3 tooltip = mo_tt_fearr }
+			RUS = { add_timed_idea = { idea = mo_rus_fleet_in_harbour days = 150 } }
+			add_to_variable = { global.mo_ukr_money = 2 tooltip = mo_tt_money }
+			hidden_effect = {
+				mo_ur_clamp = yes
+			}
+		}
+		ai_will_do = { base = 2 modifier = { factor = 0 NOT = { has_political_power > 55 } } }
+	}
+	mo_ukr_repair_window = {
+		icon = generic_political_discourse
+		cost = 20
+		days_re_enable = 180
+		visible = { has_country_flag = mo_ukr_strike_veto }
+		available = { has_war_with = RUS }
+		complete_effect = {
+			add_to_variable = { global.mo_ukr_gdisc = 4 tooltip = mo_tt_gdisc }
+			custom_effect_tooltip = mo_ut_004
+			add_to_variable = { global.mo_europe_order = 1 tooltip = mo_tt_eorder }
+			hidden_effect = {
+				mo_fuel_hit = yes
+				mo_ur_clamp = yes
+			}
+		}
+		ai_will_do = { base = 3 modifier = { factor = 0 NOT = { has_political_power > 45 } } }
+	}
+}
+mo_ukr_guarantee_category = {
+	mo_ukr_g_pol = {
+		icon = generic_army_support
+		cost = mo_g_cost_pol
+		days_re_enable = 60
+		days_remove = 90
+		visible = { NOT = { check_variable = { global.mo_g_pol > 2 } } }
+		available = {
+			has_global_flag = mo_truce_active
+			NOT = {
+				AND = {
+					check_variable = { global.mo_g_pol = 2 tooltip = mo_cv_g_pol_eq_2 }
+					has_country_flag = mo_ukr_neutral
+				}
+			}
+		}
+		complete_effect = {
+		}
+		remove_effect = {
+			custom_effect_tooltip = mo_ut_019
+			hidden_effect = {
+				mo_g_raise_pol = yes
+			}
+		}
+		ai_will_do = { base = 4 }
+	}
+	mo_ukr_g_fra = {
+		icon = generic_army_support
+		cost = mo_g_cost_eu
+		days_re_enable = 60
+		days_remove = 90
+		visible = { NOT = { check_variable = { global.mo_g_fra > 2 } } }
+		available = {
+			OR = {
+				check_variable = { global.mo_g_fra < 2 tooltip = mo_cv_g_fra_lt_2 }
+				has_global_flag = mo_fra_umbrella_europe
+				has_global_flag = mo_eng_army
+			}
+			has_global_flag = mo_truce_active
+			NOT = {
+				AND = {
+					check_variable = { global.mo_g_fra = 2 tooltip = mo_cv_g_fra_eq_2 }
+					has_country_flag = mo_ukr_neutral
+				}
+			}
+		}
+		complete_effect = {
+		}
+		remove_effect = {
+			custom_effect_tooltip = mo_ut_056
+			hidden_effect = {
+				mo_g_raise_fra = yes
+			}
+		}
+		ai_will_do = { base = 4 }
+	}
+	mo_ukr_g_ger = {
+		icon = generic_industry
+		cost = mo_g_cost_eu
+		days_re_enable = 60
+		days_remove = 90
+		visible = { NOT = { check_variable = { global.mo_g_ger > 1 } } }
+		available = { has_global_flag = mo_truce_active }
+		complete_effect = {
+		}
+		remove_effect = {
+			custom_effect_tooltip = mo_ut_057
+			hidden_effect = {
+				mo_g_raise_ger = yes
+			}
+		}
+		ai_will_do = { base = 3 }
+	}
+	mo_ukr_g_rom = {
+		icon = generic_army_support
+		cost = mo_g_cost_eu
+		days_re_enable = 60
+		days_remove = 90
+		visible = { NOT = { check_variable = { global.mo_g_rom > 2 } } }
+		available = {
+			has_global_flag = mo_truce_active
+			NOT = {
+				AND = {
+					check_variable = { global.mo_g_rom = 2 tooltip = mo_cv_g_rom_eq_2 }
+					has_country_flag = mo_ukr_neutral
+				}
+			}
+		}
+		complete_effect = {
+		}
+		remove_effect = {
+			custom_effect_tooltip = mo_ut_021
+			hidden_effect = {
+				mo_g_raise_rom = yes
+			}
+		}
+		ai_will_do = { base = 2 }
+	}
+	mo_ukr_g_tur = {
+		icon = generic_naval
+		cost = mo_g_cost
+		days_re_enable = 60
+		days_remove = 90
+		visible = { NOT = { check_variable = { global.mo_g_tur > 1 } } }
+		available = { has_global_flag = mo_truce_active }
+		complete_effect = {
+		}
+		remove_effect = {
+			custom_effect_tooltip = mo_ut_058
+			hidden_effect = {
+				mo_g_raise_tur = yes
+			}
+		}
+		ai_will_do = { base = 1 }
+	}
+	mo_ukr_g_usa = {
+		icon = generic_political_address
+		cost = mo_g_cost
+		days_re_enable = 60
+		days_remove = 90
+		visible = { NOT = { check_variable = { global.mo_g_usa > 1 } } }
+		available = {
+			has_global_flag = mo_truce_active
+			check_variable = { global.us_influence > 30 tooltip = mo_cv_us_influence_gt_30 }
+		}
+		complete_effect = {
+		}
+		remove_effect = {
+			custom_effect_tooltip = mo_ut_020
+			hidden_effect = {
+				mo_g_raise_usa = yes
+			}
+		}
+		ai_will_do = { base = 2 }
+	}
+	mo_ukr_disperse_mission = {
+		icon = generic_protection
+		cost = 60
+		fire_only_once = yes
+		visible = {
+			has_country_flag = mo_done_UKR_guarantee_folder
+			NOT = { has_global_flag = mo_truce_broken }
+		}
+		available = {
+			has_global_flag = mo_truce_active
+			NOT = { has_global_flag = mo_ukr_dispersed }
+			check_variable = { mo_ukr_people_guarantees > 0 tooltip = mo_cv_ukr_people_guarantees_gt_0 }
+			date > 2029.6.1
+		}
+		complete_effect = {
+			add_to_variable = { global.mo_ukr_money = -3 tooltip = mo_tt_money }
+			add_to_variable = { global.mo_ukr_gdisc = -3 tooltip = mo_tt_gdisc }
+			custom_effect_tooltip = mo_ut_059
+			hidden_effect = {
+				set_country_flag = mo_ukr_dispersed
+				set_global_flag = mo_ukr_dispersed
+				mo_ur_clamp = yes
+			}
+		}
+		ai_will_do = {
+			base = 0
+			modifier = {
+				add = 1
+				has_country_flag = mo_ukr_road_fortress
+				check_variable = { global.mo_ukr_debt > 50 }
+			}
+		}
+	}
+	mo_ukr_mission_language = {
+		icon = generic_civil_support
+		cost = 20
+		days_re_enable = 360
+		visible = { has_country_flag = mo_done_UKR_guarantee_folder }
+		available = {
+			has_global_flag = mo_truce_active
+			check_variable = { mo_ukr_people_guarantees > 0 tooltip = mo_cv_ukr_people_guarantees_gt_0 }
+		}
+		complete_effect = {
+			add_to_variable = { global.mo_ukr_gdisc = 6 tooltip = mo_tt_gdisc }
+			add_to_variable = { global.mo_ukr_accord = 2 tooltip = mo_tt_accord }
+			add_to_variable = { global.mo_fear_rus = 1 tooltip = mo_tt_fearr }
+			hidden_effect = {
+				mo_ur_clamp = yes
+			}
+		}
+		ai_will_do = { base = 2 modifier = { factor = 0 NOT = { has_political_power > 45 } } }
+	}
+}
+mo_ukr_folder_category = {
+	mo_ukr_undo_elections = {
+		icon = generic_decision
+		cost = 25
+		days_re_enable = 90
+		visible = { has_idea = mo_ukr_m_elections }
+		available = { has_global_flag = mo_truce_active }
+		complete_effect = {
+			custom_effect_tooltip = mo_ut_060
+			hidden_effect = {
+				mo_ukr_measure_cancel_elections = yes
+			}
+		}
+		ai_will_do = {
+			base = 0
+			modifier = {
+				add = 1
+				check_variable = { global.mo_ukr_accord < 42 }
+				has_political_power > 80
+			}
+		}
+	}
+	mo_ukr_undo_voice = {
+		icon = generic_decision
+		cost = 25
+		days_re_enable = 90
+		visible = { has_idea = mo_ukr_m_voice }
+		available = { always = yes }
+		complete_effect = {
+			custom_effect_tooltip = mo_ut_060
+			hidden_effect = {
+				mo_ukr_measure_cancel_voice = yes
+			}
+		}
+		ai_will_do = {
+			base = 0
+			modifier = {
+				add = 1
+				check_variable = { global.mo_ukr_accord < 42 }
+				has_political_power > 80
+			}
+		}
+	}
+	mo_ukr_undo_exit = {
+		icon = generic_decision
+		cost = 25
+		days_re_enable = 90
+		visible = { has_idea = mo_ukr_m_exit }
+		available = { always = yes }
+		complete_effect = {
+			custom_effect_tooltip = mo_ut_060
+			hidden_effect = {
+				mo_ukr_measure_cancel_exit = yes
+			}
+		}
+		ai_will_do = {
+			base = 0
+			modifier = {
+				add = 1
+				check_variable = { global.mo_ukr_accord < 42 }
+				has_political_power > 80
+			}
+		}
+	}
+	mo_ukr_undo_tenders = {
+		icon = generic_decision
+		cost = 25
+		days_re_enable = 90
+		visible = { has_idea = mo_ukr_m_tenders }
+		available = { always = yes }
+		complete_effect = {
+			custom_effect_tooltip = mo_ut_060
+			hidden_effect = {
+				mo_ukr_measure_cancel_tenders = yes
+			}
+		}
+		ai_will_do = {
+			base = 0
+			modifier = {
+				add = 1
+				check_variable = { global.mo_ukr_accord < 42 }
+				has_political_power > 80
+			}
+		}
+	}
+	mo_ukr_undo_appointed = {
+		icon = generic_decision
+		cost = 25
+		days_re_enable = 90
+		visible = { has_idea = mo_ukr_m_appointed }
+		available = { always = yes }
+		complete_effect = {
+			custom_effect_tooltip = mo_ut_060
+			hidden_effect = {
+				mo_ukr_measure_cancel_appointed = yes
+			}
+		}
+		ai_will_do = {
+			base = 0
+			modifier = {
+				add = 1
+				check_variable = { global.mo_ukr_accord < 42 }
+				has_political_power > 80
+			}
+		}
+	}
+	mo_ukr_measures_read_aloud = {
+		icon = generic_speech
+		cost = 20
+		days_re_enable = 360
+		complete_effect = {
+			add_to_variable = { global.mo_ukr_exception = -5 tooltip = mo_tt_uexc }
+			add_to_variable = { global.mo_ukr_accord = 2 tooltip = mo_tt_accord }
+			add_war_support = -0.01
+			hidden_effect = {
+				mo_ur_clamp = yes
+			}
+		}
+		ai_will_do = { base = 2 modifier = { factor = 0 NOT = { has_political_power > 45 } } }
+	}
+}
+mo_ukr_circle_category = {
+	mo_ukr_lang_two_doors = {
+		icon = generic_political_discourse
+		cost = 25
+		fire_only_once = yes
+		visible = { NOT = { has_country_flag = mo_ukr_lang_done } }
+		available = { has_global_flag = mo_truce_active }
+		complete_effect = {
+			add_to_variable = { global.mo_ukr_people = 5 tooltip = mo_tt_people }
+			add_to_variable = { global.mo_ukr_vets = -1 tooltip = mo_tt_vets }
+			add_power_balance_value = { id = mo_ukr_identity value = 0.05 }
+			add_to_variable = { global.mo_fear_rus = -2 tooltip = mo_tt_fearr }
+			hidden_effect = {
+				set_country_flag = mo_ukr_lang_done
+				set_country_flag = mo_ukr_wide_language
+				mo_ur_clamp = yes
+			}
+		}
+		ai_will_do = { base = 3 modifier = { factor = 0 NOT = { has_political_power > 50 } } }
+	}
+	mo_ukr_lang_one_door = {
+		icon = generic_nationalism
+		cost = 25
+		fire_only_once = yes
+		visible = { NOT = { has_country_flag = mo_ukr_lang_done } }
+		available = { has_global_flag = mo_truce_active }
+		complete_effect = {
+			add_to_variable = { global.mo_ukr_accord = 5 tooltip = mo_tt_accord }
+			add_war_support = 0.03
+			add_to_variable = { global.mo_ukr_vets = 1 tooltip = mo_tt_vets }
+			add_power_balance_value = { id = mo_ukr_identity value = -0.05 }
+			add_to_variable = { global.mo_ukr_people = -4 tooltip = mo_tt_people }
+			custom_effect_tooltip = mo_ut_061
+			hidden_effect = {
+				country_event = { id = mo_hidden.102 days = 365 }
+				set_country_flag = mo_ukr_lang_done
+				mo_ur_clamp = yes
+			}
+		}
+		ai_will_do = { base = 2 modifier = { factor = 0 NOT = { has_political_power > 50 } } }
+	}
+	mo_ukr_amnesty_teachers = {
+		icon = generic_civil_support
+		cost = 30
+		fire_only_once = yes
+		visible = { has_country_flag = mo_ukr_wide_stayed }
+		available = { has_global_flag = mo_truce_active }
+		complete_effect = {
+			add_to_variable = { global.mo_ukr_people = 4 tooltip = mo_tt_people }
+			add_to_variable = { global.mo_ukr_debt = 3 tooltip = mo_tt_debt }
+			add_to_variable = { global.mo_fear_rus = -3 tooltip = mo_tt_fearr }
+			add_to_variable = { global.mo_line_trust = 2 tooltip = mo_tt_trust }
+			add_power_balance_value = { id = mo_ukr_identity value = 0.03 }
+			hidden_effect = {
+				mo_ur_clamp = yes
+			}
+		}
+		ai_will_do = { base = 2 modifier = { factor = 0 NOT = { has_political_power > 55 } } }
+	}
+	mo_ukr_consulate_vote = {
+		icon = generic_train
+		cost = 25
+		fire_only_once = yes
+		visible = { has_country_flag = mo_ukr_wide_abroad }
+		available = { has_global_flag = mo_truce_active }
+		complete_effect = {
+			add_to_variable = { global.mo_ukr_people = 5 tooltip = mo_tt_people }
+			add_to_variable = { global.mo_ukr_money = 3 tooltip = mo_tt_money }
+			add_power_balance_value = { id = mo_ukr_identity value = 0.03 }
+			add_to_variable = { global.mo_ukr_accord = 1 tooltip = mo_tt_accord }
+			hidden_effect = {
+				mo_ur_clamp = yes
+			}
+		}
+		ai_will_do = { base = 2 modifier = { factor = 0 NOT = { has_political_power > 50 } } }
+	}
+	mo_ukr_shared_schedule = {
+		icon = generic_welfare
+		cost = 20
+		fire_only_once = yes
+		visible = { has_country_flag = mo_ukr_wide_faith }
+		available = { has_global_flag = mo_truce_active }
+		complete_effect = {
+			add_to_variable = { global.mo_ukr_accord = 4 tooltip = mo_tt_accord }
+			add_to_variable = { global.mo_fear_rus = -2 tooltip = mo_tt_fearr }
+			add_to_variable = { global.mo_line_trust = 1 tooltip = mo_tt_trust }
+			hidden_effect = {
+				mo_ur_clamp = yes
+			}
+		}
+		ai_will_do = { base = 2 modifier = { factor = 0 NOT = { has_political_power > 45 } } }
+	}
+	mo_ukr_names_only = {
+		icon = generic_speech
+		cost = 20
+		fire_only_once = yes
+		visible = { has_country_flag = mo_ukr_stone }
+		available = { has_global_flag = mo_truce_active }
+		complete_effect = {
+			add_to_variable = { global.mo_ukr_debt = -7 tooltip = mo_tt_debt }
+			add_to_variable = { global.mo_ukr_accord = 2 tooltip = mo_tt_accord }
+			add_to_variable = { global.mo_line_trust = 1 tooltip = mo_tt_trust }
+			hidden_effect = {
+				mo_ur_clamp = yes
+			}
+		}
+		ai_will_do = { base = 2 modifier = { factor = 0 NOT = { has_political_power > 45 } } }
+	}
+}
+mo_ukr_road_category = {
+	mo_ukr_rd_republic_1 = {
+		icon = generic_political_discourse
+		cost = 25
+		days_re_enable = 180
+		visible = { has_country_flag = mo_ukr_road_republic }
+		complete_effect = {
+			add_to_variable = { global.mo_ukr_accord = 4 tooltip = mo_tt_accord }
+			add_to_variable = { global.mo_ukr_exception = -3 tooltip = mo_tt_uexc }
+			add_war_support = -0.01
+			add_to_variable = { global.mo_ukr_gdisc = 3 tooltip = mo_tt_gdisc }
+			hidden_effect = {
+				mo_ur_clamp = yes
+			}
+		}
+		ai_will_do = { base = 2 modifier = { factor = 0 NOT = { has_political_power > 50 } } }
+	}
+	mo_ukr_rd_republic_2 = {
+		icon = generic_political_rally
+		cost = 0
+		days_re_enable = 360
+		visible = { has_country_flag = mo_ukr_rada }
+		available = {
+			check_variable = { global.mo_ukr_accord < 70 tooltip = mo_cv_ukr_accord_lt_70 }
+		}
+		complete_effect = {
+			add_political_power = -40
+			add_to_variable = { global.mo_ukr_accord = 8 tooltip = mo_tt_accord }
+			add_to_variable = { global.mo_ukr_exception = -5 tooltip = mo_tt_uexc }
+			add_to_variable = { global.mo_europe_order = 2 tooltip = mo_tt_eorder }
+			hidden_effect = {
+				mo_ur_clamp = yes
+			}
+		}
+		ai_will_do = { base = 2 }
+	}
+	mo_ukr_rd_fortress_1 = {
+		icon = generic_military
+		cost = 20
+		days_re_enable = 180
+		visible = { has_country_flag = mo_ukr_road_fortress }
+		complete_effect = {
+			add_to_variable = { global.mo_ukr_next_line = 4 tooltip = mo_tt_line }
+			army_experience = 15
+			add_to_variable = { global.mo_ukr_accord = -2 tooltip = mo_tt_accord }
+			add_to_variable = { global.mo_fear_rus = 2 tooltip = mo_tt_fearr }
+			add_to_variable = { survival_population = 2 tooltip = mo_tt_pop }
+			hidden_effect = {
+				mo_ur_clamp = yes
+			}
+		}
+		ai_will_do = { base = 2 modifier = { factor = 0 NOT = { has_political_power > 45 } } }
+	}
+	mo_ukr_rd_fortress_2 = {
+		icon = generic_nationalism
+		cost = 25
+		days_re_enable = 360
+		visible = { has_country_flag = mo_ukr_memory_law }
+		complete_effect = {
+			add_manpower = 20000
+			add_war_support = 0.04
+			add_to_variable = { global.mo_ukr_people = -3 tooltip = mo_tt_people }
+			add_power_balance_value = { id = mo_ukr_identity value = -0.03 }
+			hidden_effect = {
+				mo_ur_clamp = yes
+			}
+		}
+		ai_will_do = { base = 2 modifier = { factor = 0 NOT = { has_political_power > 50 } } }
+	}
+	mo_ukr_rd_builder_1 = {
+		icon = generic_construction
+		cost = 30
+		days_re_enable = 240
+		visible = { has_country_flag = mo_ukr_road_builder }
+		available = {
+			check_variable = { global.mo_ukr_money > 25 tooltip = mo_cv_ukr_money_gt_25 }
+		}
+		complete_effect = {
+			1249 = {
+				if = {
+					limit = { is_controlled_by = UKR }
+					add_extra_state_shared_building_slots = 1
+					add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
+				}
+			}
+			1249 = {
+				if = {
+					limit = { is_controlled_by = UKR }
+					add_building_construction = { type = infrastructure level = 1 instant_build = yes }
+				}
+			}
+			add_to_variable = { global.mo_ukr_money = -5 tooltip = mo_tt_money }
+			add_to_variable = { global.mo_ukr_accord = 3 tooltip = mo_tt_accord }
+			add_to_variable = { global.mo_ukr_people = 2 tooltip = mo_tt_people }
+			hidden_effect = {
+				mo_ur_clamp = yes
+			}
+		}
+		ai_will_do = { base = 3 modifier = { factor = 0 NOT = { has_political_power > 55 } } }
+	}
+	mo_ukr_rd_builder_2 = {
+		icon = generic_factory
+		cost = 15
+		days_re_enable = 180
+		visible = { has_country_flag = mo_ukr_bank }
+		available = {
+			check_variable = { global.mo_ukr_exception < 80 tooltip = mo_cv_ukr_exception_lt_80 }
+		}
+		complete_effect = {
+			add_to_variable = { survival_industry = 4 tooltip = mo_tt_ind }
+			1087 = {
+				if = {
+					limit = { is_controlled_by = UKR }
+					add_extra_state_shared_building_slots = 1
+					add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
+				}
+			}
+			add_to_variable = { global.mo_ukr_exception = 4 tooltip = mo_tt_uexc }
+			add_to_variable = { global.mo_ukr_accord = -2 tooltip = mo_tt_accord }
+			hidden_effect = {
+				mo_ur_clamp = yes
+			}
+		}
+		ai_will_do = { base = 2 modifier = { factor = 0 NOT = { has_political_power > 40 } } }
+	}
+	mo_ukr_rd_frontier_1 = {
+		icon = generic_army_support
+		cost = 25
+		days_re_enable = 360
+		visible = { has_country_flag = mo_ukr_road_frontier }
+		available = {
+			check_variable = { global.mo_europe_order > 9 tooltip = mo_cv_europe_order_gt_9 }
+		}
+		complete_effect = {
+			add_to_variable = { global.mo_ukr_gdisc = 8 tooltip = mo_tt_gdisc }
+			add_to_variable = { global.mo_europe_order = 2 tooltip = mo_tt_eorder }
+			add_to_variable = { global.mo_fear_rus = 3 tooltip = mo_tt_fearr }
+			add_to_variable = { global.mo_ukr_accord = -1 tooltip = mo_tt_accord }
+			army_experience = 10
+			hidden_effect = {
+				mo_ur_clamp = yes
+			}
+		}
+		ai_will_do = { base = 3 modifier = { factor = 0 NOT = { has_political_power > 50 } } }
+	}
+	mo_ukr_rd_frontier_2 = {
+		icon = generic_military
+		cost = 20
+		days_re_enable = 240
+		visible = { has_country_flag = mo_ukr_army_europe }
+		available = {
+			check_variable = { global.mo_ukr_people > 30 tooltip = mo_cv_ukr_people_gt_30 }
+		}
+		complete_effect = {
+			add_to_variable = { global.mo_ukr_money = 8 tooltip = mo_tt_money }
+			add_to_variable = { global.mo_ukr_people = -3 tooltip = mo_tt_people }
+			add_to_variable = { global.mo_europe_order = 3 tooltip = mo_tt_eorder }
+			add_to_variable = { global.mo_fear_rus = 2 tooltip = mo_tt_fearr }
+			hidden_effect = {
+				mo_ur_clamp = yes
+			}
+		}
+		ai_will_do = { base = 2 modifier = { factor = 0 NOT = { has_political_power > 45 } } }
+	}
+	mo_ukr_rd_bridge_1 = {
+		icon = generic_consumer_goods
+		cost = 20
+		days_re_enable = 240
+		visible = { has_country_flag = mo_ukr_road_bridge }
+		available = {
+			has_global_flag = mo_truce_active
+			check_variable = { global.mo_line_trust > 14 tooltip = mo_cv_line_trust_gt_14 }
+		}
+		complete_effect = {
+			add_to_variable = { global.mo_ukr_money = 4 tooltip = mo_tt_money }
+			add_to_variable = { global.mo_line_trust = 4 tooltip = mo_tt_trust }
+			add_to_variable = { global.mo_fear_rus = -4 tooltip = mo_tt_fearr }
+			add_to_variable = { global.mo_fear_ukr = -2 tooltip = mo_tt_fearu }
+			add_to_variable = { global.mo_ukr_debt = 3 tooltip = mo_tt_debt }
+			hidden_effect = {
+				mo_ur_clamp = yes
+			}
+		}
+		ai_will_do = { base = 2 modifier = { factor = 0 NOT = { has_political_power > 45 } } }
+	}
+	mo_ukr_rd_bridge_2 = {
+		icon = generic_political_discourse
+		cost = 30
+		days_re_enable = 360
+		visible = { has_country_flag = mo_ukr_trade_both }
+		available = { has_global_flag = mo_truce_active }
+		complete_effect = {
+			add_to_variable = { global.mo_frame_ravn = 4 tooltip = mo_tt_ravn }
+			add_to_variable = { global.mo_line_trust = 3 tooltip = mo_tt_trust }
+			add_to_variable = { global.mo_fear_rus = -4 tooltip = mo_tt_fearr }
+			add_to_variable = { global.us_influence = -1 tooltip = mo_tt_usinf }
+			add_to_variable = { global.mo_ukr_vets = -1 tooltip = mo_tt_vets }
+			hidden_effect = {
+				mo_ur_clamp = yes
+			}
+		}
+		ai_will_do = { base = 2 modifier = { factor = 0 NOT = { has_political_power > 55 } } }
+	}
+}

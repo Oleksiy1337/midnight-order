@@ -1,0 +1,4346 @@
+# Украина и Россия: «Правила». Собрано из текстов замысла, см. docs/UKR_RUS_DESIGN.md
+# === ОБЩЕЕ ===
+mo_ur_init = {
+	if = {
+		limit = { NOT = { has_global_flag = mo_ur_initialised } }
+		set_global_flag = mo_ur_initialised
+		set_variable = { global.mo_fear_ukr = 70 }
+		set_variable = { global.mo_fear_rus = 55 }
+		set_variable = { global.mo_line_trust = 20 }
+		set_variable = { global.mo_europe_order = 20 }
+		set_variable = { global.mo_pendulum = 1 }
+		set_variable = { global.mo_month = 1 }
+		set_variable = { global.mo_frame_otpor = 40 }
+		set_variable = { global.mo_frame_ravn = 20 }
+		set_variable = { global.mo_frame_sdelka = 25 }
+		set_variable = { global.mo_frame_ustal = 15 }
+		set_global_flag = mo_deal_exchange
+		set_global_flag = mo_deal_ports
+		set_global_flag = mo_deal_repair
+		set_variable = { global.mo_ukr_people = 50 }
+		set_variable = { global.mo_ukr_money = 55 }
+		set_variable = { global.mo_ukr_light = 50 }
+		set_variable = { global.mo_ukr_accord = 60 }
+		set_variable = { global.mo_ukr_debt = 30 }
+		set_variable = { global.mo_ukr_next_line = 45 }
+		set_variable = { global.mo_ukr_exception = 30 }
+		set_variable = { global.mo_ukr_shield = 0 }
+		set_variable = { global.mo_ukr_vets = 0 }
+		set_variable = { global.mo_ukr_gdisc = 0 }
+		set_variable = { global.mo_ukr_pictures = 0 }
+		set_variable = { global.mo_ukr_m_idx = 0 }
+		set_variable = { global.mo_ukr_novelty_n = 0 }
+		set_variable = { global.mo_ukr_president = 0 }
+		set_variable = { global.mo_g_pol = 1 }
+		set_variable = { global.mo_g_fra = 0 }
+		set_variable = { global.mo_g_ger = 0 }
+		set_variable = { global.mo_g_rom = 0 }
+		set_variable = { global.mo_g_tur = 0 }
+		set_variable = { global.mo_g_usa = 0 }
+		set_variable = { global.mo_rus_hand = 70 }
+		set_variable = { global.mo_rus_normal = 60 }
+		set_variable = { global.mo_rus_wear = 40 }
+		set_variable = { global.mo_rus_feedback = 55 }
+		set_variable = { global.mo_rus_exception = 35 }
+		set_variable = { global.mo_rus_beijing = 2 }
+		set_variable = { global.mo_rus_shield = 0 }
+		set_variable = { global.mo_rus_circle = 2 }
+		set_variable = { global.mo_rus_m_idx = 0 }
+		set_variable = { global.mo_rus_letter_n = 0 }
+		set_variable = { global.mo_rus_bill_n = 0 }
+		set_variable = { global.mo_rus_bill_debt = 0 }
+		set_variable = { global.mo_rus_camp = 0 }
+		set_variable = { global.mo_rus_pet_trait = 1 }
+		set_variable = { global.mo_rus_self_visits = 0 }
+		set_variable = { global.mo_hole_n = 0 }
+		set_variable = { global.mo_kgd_hold = 0 }
+		set_variable = { global.mo_station_tries = 0 }
+		UKR = {
+			add_ideas = { mo_ukr_m_elections mo_ukr_m_voice mo_ukr_m_exit mo_ukr_m_tenders mo_ukr_m_appointed }
+			set_power_balance = {
+				id = mo_ukr_identity
+				left_side = mo_ukr_fortress_side
+				right_side = mo_ukr_home_side
+				set_value = -0.2
+			}
+			set_variable = { mo_ukr_people_guarantees = 0 }
+			set_variable = { mo_ukr_iron_guarantees = 0 }
+			mo_ukr_state_refresh = yes
+			mo_ukr_guarantee_cost = yes
+			add_dynamic_modifier = { modifier = mo_ukr_supports }
+			country_event = { id = mo_ukr.1 days = 4 }
+		}
+		RUS = {
+			add_ideas = {
+				mo_rus_m_elections
+				mo_rus_m_voice
+				mo_rus_m_exit
+				mo_rus_m_tenders
+				mo_rus_m_stat
+				mo_rus_m_assembly
+			}
+			set_power_balance = {
+				id = mo_rus_shape
+				left_side = mo_rus_country_side
+				right_side = mo_rus_heritage_side
+				set_value = 0.2
+			}
+			mo_rus_state_refresh = yes
+			add_dynamic_modifier = { modifier = mo_rus_machine }
+			country_event = { id = mo_rus.1 days = 4 }
+		}
+	}
+}
+mo_ur_clamp = {
+	clamp_variable = { var = global.mo_ukr_people min = 0 max = 100 }
+	clamp_variable = { var = global.mo_ukr_money min = 0 max = 100 }
+	clamp_variable = { var = global.mo_ukr_light min = 0 max = 100 }
+	clamp_variable = { var = global.mo_ukr_accord min = 0 max = 100 }
+	clamp_variable = { var = global.mo_ukr_debt min = 0 max = 100 }
+	clamp_variable = { var = global.mo_ukr_next_line min = 0 max = 100 }
+	clamp_variable = { var = global.mo_ukr_exception min = 0 max = 100 }
+	clamp_variable = { var = global.mo_ukr_shield min = 0 max = 100 }
+	clamp_variable = { var = global.mo_ukr_vets min = 0 max = 100 }
+	clamp_variable = { var = global.mo_ukr_gdisc min = 0 max = 60 }
+	clamp_variable = { var = global.mo_rus_hand min = 0 max = 100 }
+	clamp_variable = { var = global.mo_rus_normal min = 0 max = 100 }
+	clamp_variable = { var = global.mo_rus_wear min = 0 max = 100 }
+	clamp_variable = { var = global.mo_rus_feedback min = 0 max = 100 }
+	clamp_variable = { var = global.mo_rus_exception min = 0 max = 100 }
+	clamp_variable = { var = global.mo_rus_beijing min = 0 max = 5 }
+	clamp_variable = { var = global.mo_rus_shield min = 0 max = 100 }
+	clamp_variable = { var = global.mo_rus_circle min = 0 max = 6 }
+	clamp_variable = { var = global.mo_frame_otpor min = 0 max = 100 }
+	clamp_variable = { var = global.mo_frame_ravn min = 0 max = 100 }
+	clamp_variable = { var = global.mo_frame_sdelka min = 0 max = 100 }
+	clamp_variable = { var = global.mo_frame_ustal min = 0 max = 100 }
+	clamp_variable = { var = global.mo_fear_ukr min = 0 max = 100 }
+	clamp_variable = { var = global.mo_fear_rus min = 0 max = 100 }
+	clamp_variable = { var = global.mo_line_trust min = 0 max = 100 }
+	clamp_variable = { var = global.mo_europe_order min = 0 max = 100 }
+	clamp_variable = { var = global.mo_pendulum min = 0 max = 20 }
+	if = {
+		limit = { UKR = { has_country_flag = mo_ukr_power_islands } }
+		clamp_variable = { var = global.mo_ukr_light min = 30 max = 100 }
+	}
+	if = {
+		limit = { UKR = { has_country_flag = mo_ukr_others_money } }
+		clamp_variable = { var = global.mo_ukr_money min = 40 max = 100 }
+	}
+	if = {
+		limit = { UKR = { has_country_flag = mo_ukr_deep_fortress } }
+		clamp_variable = { var = global.mo_ukr_next_line min = 40 max = 100 }
+	}
+	UKR = { mo_ukr_state_refresh = yes }
+	RUS = { mo_rus_state_refresh = yes }
+	mo_clamp_all_global_vars = yes
+}
+mo_quiet_result = {
+	if = {
+		limit = { NOT = { has_global_flag = mo_quiet_done } }
+		set_global_flag = mo_quiet_done
+		if = {
+			limit = {
+				UKR = { has_country_flag = mo_quiet_extended }
+				RUS = { has_country_flag = mo_quiet_extended }
+			}
+			add_to_variable = { global.mo_line_trust = 15 }
+			add_to_variable = { global.mo_fear_ukr = -5 }
+			add_to_variable = { global.mo_fear_rus = -5 }
+			mo_ur_clamp = yes
+		}
+		else_if = {
+			limit = { UKR = { has_country_flag = mo_quiet_extended } }
+			RUS = { add_timed_idea = { idea = mo_quiet_planning days = 30 } }
+			add_to_variable = { global.mo_fear_ukr = 2 }
+			mo_ur_clamp = yes
+		}
+		else_if = {
+			limit = { RUS = { has_country_flag = mo_quiet_extended } }
+			UKR = { add_timed_idea = { idea = mo_quiet_planning days = 30 } }
+			add_to_variable = { global.mo_fear_rus = 2 }
+			mo_ur_clamp = yes
+		}
+	}
+}
+mo_restore_deal = {
+	if = {
+		limit = { NOT = { has_global_flag = mo_deal_exchange } }
+		set_global_flag = mo_deal_exchange
+	}
+	else_if = {
+		limit = { NOT = { has_global_flag = mo_deal_repair } }
+		set_global_flag = mo_deal_repair
+	}
+	else_if = {
+		limit = { NOT = { has_global_flag = mo_deal_ports } }
+		set_global_flag = mo_deal_ports
+	}
+}
+# === УКРАИНА: СОСТОЯНИЕ ===
+mo_ukr_state_refresh = {
+	set_variable = { mo_dm_cons = 0 }
+	set_variable = { mo_dm_prod = 0 }
+	set_variable = { mo_dm_stab = 0 }
+	set_variable = { mo_dm_pp = 0 }
+	set_variable = { mo_dm_ws = 0 }
+	set_variable = { mo_dm_plan = 0 }
+	set_variable = { mo_dm_cg = 0 }
+	if = {
+		limit = { check_variable = { global.mo_ukr_people > 60 } }
+		add_to_variable = { mo_dm_cons = 0.10 }
+	}
+	if = {
+		limit = { check_variable = { global.mo_ukr_people < 35 } }
+		add_to_variable = { mo_dm_cons = -0.25 }
+	}
+	if = {
+		limit = { check_variable = { global.mo_ukr_money > 60 } }
+		add_to_variable = { mo_dm_prod = 0.05 }
+	}
+	if = {
+		limit = { check_variable = { global.mo_ukr_money < 35 } }
+		add_to_variable = { mo_dm_prod = -0.10 }
+	}
+	if = {
+		limit = { check_variable = { global.mo_ukr_light > 60 } }
+		add_to_variable = { mo_dm_prod = 0.05 }
+	}
+	if = {
+		limit = { check_variable = { global.mo_ukr_light < 35 } }
+		add_to_variable = { mo_dm_prod = -0.10 }
+		add_to_variable = { mo_dm_stab = -0.04 }
+	}
+	if = {
+		limit = { check_variable = { global.mo_ukr_accord > 60 } }
+		add_to_variable = { mo_dm_stab = 0.05 }
+	}
+	if = {
+		limit = { check_variable = { global.mo_ukr_accord < 35 } }
+		add_to_variable = { mo_dm_pp = -0.20 }
+	}
+	if = {
+		limit = { check_variable = { global.mo_ukr_debt > 79 } }
+		add_to_variable = { mo_dm_ws = 0.15 }
+	}
+	else_if = {
+		limit = { check_variable = { global.mo_ukr_debt > 59 } }
+		add_to_variable = { mo_dm_ws = 0.10 }
+	}
+	else_if = {
+		limit = { check_variable = { global.mo_ukr_debt > 29 } }
+		add_to_variable = { mo_dm_ws = 0.05 }
+	}
+	if = {
+		limit = { check_variable = { global.mo_fear_ukr > 59 } }
+		add_to_variable = { mo_dm_plan = 0.05 }
+	}
+	if = {
+		limit = { has_global_flag = mo_deal_ports }
+		add_to_variable = { mo_dm_cg = -0.02 }
+	}
+}
+mo_ukr_guarantee_cost = {
+	# mo_g_cost: Анкара и Вашингтон, mo_g_cost_eu: Европа, mo_g_cost_pol: Варшава
+	set_variable = { mo_g_cost = 70 }
+	set_temp_variable = { mo_t = global.mo_ukr_gdisc }
+	multiply_temp_variable = { mo_t = 0.7 }
+	subtract_from_variable = { mo_g_cost = mo_t }
+	if = {
+		limit = { has_country_flag = mo_ukr_neutral }
+		multiply_variable = { mo_g_cost = 0.5 }
+	}
+	set_variable = { mo_g_cost_eu = mo_g_cost }
+	if = {
+		limit = { has_country_flag = mo_ukr_courts }
+		multiply_variable = { mo_g_cost_eu = 0.67 }
+	}
+	set_variable = { mo_g_cost_pol = mo_g_cost_eu }
+	if = {
+		limit = { has_global_flag = mo_pol_grain_closed }
+		add_to_variable = { mo_g_cost_pol = 20 }
+	}
+	round_variable = mo_g_cost
+	clamp_variable = { var = mo_g_cost min = 15 max = 110 }
+	round_variable = mo_g_cost_eu
+	clamp_variable = { var = mo_g_cost_eu min = 15 max = 110 }
+	round_variable = mo_g_cost_pol
+	clamp_variable = { var = mo_g_cost_pol min = 15 max = 110 }
+}
+mo_ukr_recount_guarantees = {
+	set_variable = { mo_ukr_people_guarantees = 0 }
+	set_variable = { mo_ukr_iron_guarantees = 0 }
+	if = {
+		limit = { check_variable = { global.mo_g_pol > 2 } }
+		add_to_variable = { mo_ukr_people_guarantees = 1 }
+	}
+	if = {
+		limit = { check_variable = { global.mo_g_pol > 1 } }
+		add_to_variable = { mo_ukr_iron_guarantees = 1 }
+	}
+	if = {
+		limit = { check_variable = { global.mo_g_fra > 2 } }
+		add_to_variable = { mo_ukr_people_guarantees = 1 }
+	}
+	if = {
+		limit = { check_variable = { global.mo_g_fra > 1 } }
+		add_to_variable = { mo_ukr_iron_guarantees = 1 }
+	}
+	if = {
+		limit = { check_variable = { global.mo_g_ger > 2 } }
+		add_to_variable = { mo_ukr_people_guarantees = 1 }
+	}
+	if = {
+		limit = { check_variable = { global.mo_g_ger > 1 } }
+		add_to_variable = { mo_ukr_iron_guarantees = 1 }
+	}
+	if = {
+		limit = { check_variable = { global.mo_g_rom > 2 } }
+		add_to_variable = { mo_ukr_people_guarantees = 1 }
+	}
+	if = {
+		limit = { check_variable = { global.mo_g_rom > 1 } }
+		add_to_variable = { mo_ukr_iron_guarantees = 1 }
+	}
+	if = {
+		limit = { check_variable = { global.mo_g_tur > 2 } }
+		add_to_variable = { mo_ukr_people_guarantees = 1 }
+	}
+	if = {
+		limit = { check_variable = { global.mo_g_tur > 1 } }
+		add_to_variable = { mo_ukr_iron_guarantees = 1 }
+	}
+	if = {
+		limit = { check_variable = { global.mo_g_usa > 2 } }
+		add_to_variable = { mo_ukr_people_guarantees = 1 }
+	}
+	if = {
+		limit = { check_variable = { global.mo_g_usa > 1 } }
+		add_to_variable = { mo_ukr_iron_guarantees = 1 }
+	}
+}
+mo_g_after_raise = {
+	mo_ukr_recount_guarantees = yes
+	mo_ukr_guarantee_cost = yes
+	add_to_variable = { global.mo_fear_ukr = -2 }
+	mo_ur_clamp = yes
+	if = {
+		limit = {
+			check_variable = { mo_ukr_people_guarantees > 0 }
+			NOT = { has_global_flag = mo_mission_seen }
+		}
+		set_global_flag = mo_mission_seen
+		RUS = { country_event = { id = mo_rus.89 days = 20 } }
+	}
+}
+mo_g_raise_pol = {
+	if = {
+		limit = { check_variable = { global.mo_g_pol < 3 } }
+		add_to_variable = { global.mo_g_pol = 1 }
+		if = {
+			limit = { check_variable = { global.mo_g_pol = 2 } }
+			add_to_variable = { global.mo_fear_rus = 2 }
+			mo_ur_clamp = yes
+		}
+		if = {
+			limit = { check_variable = { global.mo_g_pol = 3 } }
+			add_to_variable = { global.mo_fear_rus = 5 }
+			mo_ur_clamp = yes
+		}
+	}
+	UKR = { mo_g_after_raise = yes }
+}
+mo_g_raise_fra = {
+	if = {
+		limit = { check_variable = { global.mo_g_fra < 3 } }
+		add_to_variable = { global.mo_g_fra = 1 }
+		if = {
+			limit = { check_variable = { global.mo_g_fra = 2 } }
+			add_to_variable = { global.mo_fear_rus = 2 }
+			mo_ur_clamp = yes
+		}
+		if = {
+			limit = { check_variable = { global.mo_g_fra = 3 } }
+			add_to_variable = { global.mo_fear_rus = 5 }
+			mo_ur_clamp = yes
+		}
+	}
+	UKR = { mo_g_after_raise = yes }
+}
+mo_g_raise_ger = {
+	if = {
+		limit = { check_variable = { global.mo_g_ger < 2 } }
+		add_to_variable = { global.mo_g_ger = 1 }
+		if = {
+			limit = { check_variable = { global.mo_g_ger = 2 } }
+			add_to_variable = { global.mo_fear_rus = 2 }
+			mo_ur_clamp = yes
+		}
+		if = {
+			limit = { check_variable = { global.mo_g_ger = 3 } }
+			add_to_variable = { global.mo_fear_rus = 5 }
+			mo_ur_clamp = yes
+		}
+	}
+	UKR = { mo_g_after_raise = yes }
+}
+mo_g_raise_rom = {
+	if = {
+		limit = { check_variable = { global.mo_g_rom < 3 } }
+		add_to_variable = { global.mo_g_rom = 1 }
+		if = {
+			limit = { check_variable = { global.mo_g_rom = 2 } }
+			add_to_variable = { global.mo_fear_rus = 2 }
+			mo_ur_clamp = yes
+		}
+		if = {
+			limit = { check_variable = { global.mo_g_rom = 3 } }
+			add_to_variable = { global.mo_fear_rus = 5 }
+			mo_ur_clamp = yes
+		}
+	}
+	UKR = { mo_g_after_raise = yes }
+}
+mo_g_raise_tur = {
+	if = {
+		limit = { check_variable = { global.mo_g_tur < 2 } }
+		add_to_variable = { global.mo_g_tur = 1 }
+		if = {
+			limit = { check_variable = { global.mo_g_tur = 2 } }
+			add_to_variable = { global.mo_fear_rus = 2 }
+			mo_ur_clamp = yes
+		}
+		if = {
+			limit = { check_variable = { global.mo_g_tur = 3 } }
+			add_to_variable = { global.mo_fear_rus = 5 }
+			mo_ur_clamp = yes
+		}
+	}
+	UKR = { mo_g_after_raise = yes }
+}
+mo_g_raise_usa = {
+	if = {
+		limit = { check_variable = { global.mo_g_usa < 2 } }
+		add_to_variable = { global.mo_g_usa = 1 }
+		if = {
+			limit = { check_variable = { global.mo_g_usa = 2 } }
+			add_to_variable = { global.mo_fear_rus = 2 }
+			mo_ur_clamp = yes
+		}
+		if = {
+			limit = { check_variable = { global.mo_g_usa = 3 } }
+			add_to_variable = { global.mo_fear_rus = 5 }
+			mo_ur_clamp = yes
+		}
+	}
+	UKR = { mo_g_after_raise = yes }
+}
+mo_g_raise_eu = {
+	if = {
+		limit = { check_variable = { global.mo_g_fra < 2 } }
+		mo_g_raise_fra = yes
+	}
+	else_if = {
+		limit = { check_variable = { global.mo_g_pol < 2 } }
+		mo_g_raise_pol = yes
+	}
+	else_if = {
+		limit = { check_variable = { global.mo_g_ger < 2 } }
+		mo_g_raise_ger = yes
+	}
+	else_if = {
+		limit = { check_variable = { global.mo_g_rom < 2 } }
+		mo_g_raise_rom = yes
+	}
+	else_if = {
+		limit = {
+			check_variable = { global.mo_g_fra < 3 }
+			NOT = { has_country_flag = mo_ukr_neutral }
+		}
+		mo_g_raise_fra = yes
+	}
+	else_if = {
+		limit = {
+			check_variable = { global.mo_g_pol < 3 }
+			NOT = { has_country_flag = mo_ukr_neutral }
+		}
+		mo_g_raise_pol = yes
+	}
+	else = { add_political_power = 30 }
+}
+mo_ukr_change = {
+	if = {
+		limit = { has_war_with = RUS }
+		add_to_variable = { global.mo_ukr_people = -2 }
+		add_to_variable = { global.mo_ukr_money = -1.5 }
+		add_to_variable = { global.mo_ukr_light = -2 }
+		add_to_variable = { global.mo_ukr_accord = -1.3 }
+		add_to_variable = { global.mo_ukr_next_line = -2 }
+		mo_ur_clamp = yes
+		if = {
+			limit = { has_country_flag = mo_ukr_line_builders }
+			add_to_variable = { global.mo_ukr_next_line = 3 }
+			mo_ur_clamp = yes
+		}
+		if = {
+			limit = { has_global_flag = mo_rus_line_hunters }
+			add_to_variable = { global.mo_ukr_next_line = -2 }
+			mo_ur_clamp = yes
+		}
+	}
+	else = {
+		add_to_variable = { global.mo_ukr_people = 0.5 }
+		add_to_variable = { global.mo_ukr_money = -0.5 }
+		add_to_variable = { global.mo_ukr_light = 0.5 }
+		add_to_variable = { global.mo_ukr_accord = -0.4 }
+		mo_ur_clamp = yes
+	}
+	if = {
+		limit = { has_country_flag = mo_ukr_folder_sealed has_war_with = RUS }
+		add_to_variable = { global.mo_ukr_money = 1 }
+		mo_ur_clamp = yes
+	}
+	# Просадки по календарю: опора проседает на сезон и потом возвращается
+	set_temp_variable = { mo_k = 1 }
+	if = {
+		limit = { has_global_flag = mo_truce_active }
+		set_temp_variable = { mo_k = 0.6 }
+	}
+	if = {
+		limit = {
+			date > 2027.8.1
+			NOT = { has_variable = mo_dip_people }
+			OR = {
+				check_variable = { global.mo_month > 10 }
+				check_variable = { global.mo_month < 2 }
+			}
+		}
+		set_variable = { mo_dip_people = 8 }
+		multiply_variable = { mo_dip_people = mo_k }
+		subtract_from_variable = { global.mo_ukr_people = mo_dip_people }
+	}
+	else_if = {
+		limit = {
+			has_variable = mo_dip_people
+			NOT = { check_variable = { global.mo_month > 10 } }
+			NOT = { check_variable = { global.mo_month < 2 } }
+		}
+		add_to_variable = { global.mo_ukr_people = mo_dip_people }
+		clear_variable = mo_dip_people
+	}
+	if = {
+		limit = {
+			date > 2027.8.1
+			NOT = { has_variable = mo_dip_money }
+			check_variable = { global.mo_month > 9 }
+		}
+		set_variable = { mo_dip_money = 12 }
+		multiply_variable = { mo_dip_money = mo_k }
+		if = {
+			limit = { has_country_flag = mo_ukr_autumn_budgets }
+			multiply_variable = { mo_dip_money = 0.5 }
+		}
+		subtract_from_variable = { global.mo_ukr_money = mo_dip_money }
+	}
+	else_if = {
+		limit = {
+			has_variable = mo_dip_money
+			NOT = { check_variable = { global.mo_month > 9 } }
+		}
+		add_to_variable = { global.mo_ukr_money = mo_dip_money }
+		clear_variable = mo_dip_money
+	}
+	if = {
+		limit = {
+			date > 2027.8.1
+			NOT = { has_variable = mo_dip_light }
+			OR = {
+				check_variable = { global.mo_month > 11 }
+				check_variable = { global.mo_month < 3 }
+			}
+		}
+		set_variable = { mo_dip_light = 15 }
+		multiply_variable = { mo_dip_light = mo_k }
+		subtract_from_variable = { global.mo_ukr_light = mo_dip_light }
+	}
+	else_if = {
+		limit = {
+			has_variable = mo_dip_light
+			NOT = { check_variable = { global.mo_month > 11 } }
+			NOT = { check_variable = { global.mo_month < 3 } }
+		}
+		add_to_variable = { global.mo_ukr_light = mo_dip_light }
+		clear_variable = mo_dip_light
+	}
+	if = {
+		limit = {
+			date > 2027.8.1
+			NOT = { has_variable = mo_dip_accord }
+			OR = {
+				check_variable = { global.mo_month > 11 }
+				check_variable = { global.mo_month < 4 }
+			}
+		}
+		set_variable = { mo_dip_accord = 6 }
+		multiply_variable = { mo_dip_accord = mo_k }
+		subtract_from_variable = { global.mo_ukr_accord = mo_dip_accord }
+	}
+	else_if = {
+		limit = {
+			has_variable = mo_dip_accord
+			NOT = { check_variable = { global.mo_month > 11 } }
+			NOT = { check_variable = { global.mo_month < 4 } }
+		}
+		add_to_variable = { global.mo_ukr_accord = mo_dip_accord }
+		clear_variable = mo_dip_accord
+	}
+	# Крепость и Дом
+	if = {
+		limit = {
+			is_power_balance_in_range = { id = mo_ukr_identity range = mo_ukr_fortress_edge }
+		}
+		add_to_variable = { global.mo_ukr_people = -1 }
+		mo_ur_clamp = yes
+	}
+	if = {
+		limit = {
+			is_power_balance_in_range = { id = mo_ukr_identity range = mo_ukr_home_edge }
+		}
+		add_to_variable = { global.mo_ukr_accord = 1 }
+		mo_ur_clamp = yes
+	}
+	if = {
+		limit = { has_country_flag = mo_ukr_pres_gaidai }
+		add_to_variable = { global.mo_ukr_light = 1 }
+		mo_ur_clamp = yes
+	}
+	mo_ur_clamp = yes
+}
+mo_ukr_quarter = {
+	if = {
+		limit = { has_global_flag = mo_truce_active }
+		add_to_variable = { global.mo_fear_ukr = -2 }
+		add_to_variable = { global.mo_fear_rus = -2 }
+		mo_ur_clamp = yes
+		if = {
+			limit = {
+				has_country_flag = mo_ukr_calls_home
+				check_variable = { global.mo_ukr_light > 50 }
+			}
+			add_to_variable = { global.mo_ukr_people = 2 }
+			mo_ur_clamp = yes
+		}
+	}
+	if = {
+		limit = {
+			is_power_balance_in_range = { id = mo_ukr_identity range = mo_ukr_middle }
+		}
+		add_to_variable = { global.mo_ukr_accord = 1 }
+		mo_ur_clamp = yes
+	}
+	if = {
+		limit = {
+			is_power_balance_in_range = { id = mo_ukr_identity range = mo_ukr_home_low }
+		}
+		add_to_variable = { global.mo_ukr_people = 1 }
+		mo_ur_clamp = yes
+	}
+	if = {
+		limit = { date > 2029.1.1 NOT = { has_global_flag = mo_ukr_road_chosen } }
+		add_power_balance_value = { id = mo_ukr_identity value = -0.03 }
+	}
+	if = {
+		limit = {
+			has_country_flag = mo_ukr_folder_open
+			check_variable = { global.mo_ukr_exception < 75 }
+		}
+		mo_ukr_measure_pick = yes
+		if = {
+			limit = { check_variable = { global.mo_ukr_m_idx > 0 } }
+			country_event = { id = mo_ukr.6 days = 9 }
+		}
+	}
+}
+mo_ukr_wave_check = {
+	set_temp_variable = { mo_low = 0 }
+	if = {
+		limit = { check_variable = { global.mo_ukr_people < 35 } }
+		add_to_temp_variable = { mo_low = 1 }
+	}
+	if = {
+		limit = { check_variable = { global.mo_ukr_money < 35 } }
+		add_to_temp_variable = { mo_low = 1 }
+	}
+	if = {
+		limit = { check_variable = { global.mo_ukr_light < 35 } }
+		add_to_temp_variable = { mo_low = 1 }
+	}
+	if = {
+		limit = { check_variable = { global.mo_ukr_accord < 35 } }
+		add_to_temp_variable = { mo_low = 1 }
+	}
+	if = {
+		limit = {
+			check_variable = { mo_low > 2 }
+			NOT = { has_country_flag = mo_ukr_wave_recent }
+		}
+		set_country_flag = { flag = mo_ukr_wave_recent value = 1 days = 200 }
+		country_event = { id = mo_ukr.15 days = 3 }
+	}
+}
+mo_crisis_start = {
+	add_timed_idea = { idea = mo_ukr_front_shaken days = 30 }
+	if = {
+		limit = { has_country_flag = mo_ukr_wave_second }
+		set_country_flag = mo_ukr_wave_third
+		country_event = { id = mo_ukr.17 days = 12 }
+	}
+	else_if = {
+		limit = { has_country_flag = mo_ukr_wave_first }
+		set_country_flag = mo_ukr_wave_second
+		country_event = { id = mo_ukr.16 days = 12 }
+	}
+	else = { set_country_flag = { flag = mo_ukr_wave_first value = 1 days = 730 } }
+}
+mo_novelty = {
+	add_to_variable = { global.mo_ukr_novelty_n = 1 }
+	if = {
+		limit = { check_variable = { global.mo_ukr_novelty_n > 4 } }
+		set_variable = { global.mo_ukr_novelty_n = 1 }
+	}
+	country_event = { id = mo_ukr.22 days = 5 }
+	RUS = {
+		if = {
+			limit = {
+				has_country_flag = mo_rus_slow_answer
+				NOT = { has_country_flag = mo_rus_answer_coming }
+			}
+			set_country_flag = { flag = mo_rus_answer_coming value = 1 days = 400 }
+			country_event = { id = mo_hidden.1 days = 240 }
+		}
+	}
+}
+# === РОССИЯ: СОСТОЯНИЕ ===
+mo_rus_state_refresh = {
+	set_variable = { global.mo_rus_normal_true = 100 }
+	subtract_from_variable = { global.mo_rus_normal_true = global.mo_rus_feedback }
+	multiply_variable = { global.mo_rus_normal_true = -0.25 }
+	add_to_variable = { global.mo_rus_normal_true = global.mo_rus_normal }
+	clamp_variable = { var = global.mo_rus_normal_true min = 0 max = 100 }
+	set_variable = { mo_dm_prod = 0 }
+	set_variable = { mo_dm_stab = 0 }
+	set_variable = { mo_dm_pp = 0 }
+	set_variable = { mo_dm_att = 0 }
+	set_variable = { mo_dm_plan = 0 }
+	set_variable = { mo_dm_cg = 0 }
+	set_variable = { mo_dm_build = 0 }
+	if = {
+		limit = { check_variable = { global.mo_rus_hand > 74 } }
+		add_to_variable = { mo_dm_pp = 0.10 }
+	}
+	if = {
+		limit = { check_variable = { global.mo_rus_hand < 40 } }
+		add_to_variable = { mo_dm_pp = -0.15 }
+	}
+	if = {
+		limit = { check_variable = { global.mo_rus_normal_true > 59 } }
+		add_to_variable = { mo_dm_stab = 0.08 }
+	}
+	if = {
+		limit = { check_variable = { global.mo_rus_normal_true < 35 } }
+		add_to_variable = { mo_dm_stab = -0.10 }
+	}
+	if = {
+		limit = { check_variable = { global.mo_rus_wear > 79 } }
+		add_to_variable = { mo_dm_prod = -0.10 }
+		add_to_variable = { mo_dm_build = -0.15 }
+	}
+	else_if = {
+		limit = { check_variable = { global.mo_rus_wear > 59 } }
+		add_to_variable = { mo_dm_prod = -0.04 }
+		add_to_variable = { mo_dm_build = -0.08 }
+	}
+	if = {
+		limit = { check_variable = { global.mo_ukr_next_line < 20 } }
+		add_to_variable = { mo_dm_att = 0.12 }
+	}
+	else_if = {
+		limit = { check_variable = { global.mo_ukr_next_line < 50 } }
+		add_to_variable = { mo_dm_att = 0.05 }
+	}
+	if = {
+		limit = { check_variable = { global.mo_fear_rus > 59 } }
+		add_to_variable = { mo_dm_plan = 0.05 }
+	}
+	if = {
+		limit = { has_global_flag = mo_deal_ports }
+		add_to_variable = { mo_dm_cg = -0.02 }
+	}
+}
+mo_rus_change = {
+	if = {
+		limit = { has_war_with = UKR }
+		add_to_variable = { global.mo_rus_normal = -0.7 }
+		add_to_variable = { global.mo_rus_wear = 0.8 }
+		add_to_variable = { global.mo_rus_feedback = -0.6 }
+		mo_ur_clamp = yes
+	}
+	else = {
+		add_to_variable = { global.mo_rus_normal = 0.1 }
+		add_to_variable = { global.mo_rus_wear = 0.2 }
+		add_to_variable = { global.mo_rus_feedback = -0.2 }
+		mo_ur_clamp = yes
+	}
+	if = {
+		limit = { check_variable = { global.mo_rus_hand > 50 } }
+		set_temp_variable = { mo_t = global.mo_rus_hand }
+		subtract_from_temp_variable = { mo_t = 50 }
+		divide_temp_variable = { mo_t = 60 }
+		add_to_variable = { global.mo_rus_wear = mo_t }
+	}
+	if = {
+		limit = { has_country_flag = mo_rus_mfeed }
+		add_to_variable = { global.mo_rus_feedback = 1 }
+		mo_ur_clamp = yes
+	}
+	mo_ur_clamp = yes
+}
+mo_rus_quarter = {
+	if = {
+		limit = {
+			is_power_balance_in_range = { id = mo_rus_shape range = mo_rus_heritage_edge }
+		}
+		add_to_variable = { global.mo_rus_wear = 1 }
+		mo_ur_clamp = yes
+	}
+	if = {
+		limit = {
+			is_power_balance_in_range = { id = mo_rus_shape range = mo_rus_country_edge }
+		}
+		add_to_variable = { global.mo_rus_normal = 1 }
+		mo_ur_clamp = yes
+	}
+	if = {
+		limit = { has_country_flag = mo_rus_bad_order }
+		add_to_variable = { global.mo_rus_normal = -2 }
+		add_to_variable = { global.mo_rus_feedback = -1 }
+		mo_ur_clamp = yes
+	}
+	if = {
+		limit = { has_country_flag = mo_rus_stay }
+		add_to_variable = { global.mo_rus_normal = -0.5 }
+		mo_ur_clamp = yes
+	}
+	if = {
+		limit = { has_country_flag = mo_rus_letters_open }
+		add_to_variable = { global.mo_rus_letter_n = 1 }
+		if = {
+			limit = { check_variable = { global.mo_rus_letter_n > 8 } }
+			set_variable = { global.mo_rus_letter_n = 1 }
+		}
+		country_event = { id = mo_rus.3 days = 12 }
+	}
+	if = {
+		limit = {
+			has_country_flag = mo_rus_folder_open
+			check_variable = { global.mo_rus_exception < 75 }
+		}
+		mo_rus_measure_pick = yes
+		if = {
+			limit = { check_variable = { global.mo_rus_m_idx > 0 } }
+			country_event = { id = mo_rus.90 days = 19 }
+		}
+	}
+	if = {
+		limit = { check_variable = { global.mo_rus_wear > 79 } }
+		random_list = {
+			30 = { add_to_variable = { global.mo_rus_normal = -3 } mo_ur_clamp = yes }
+			30 = { add_to_variable = { survival_stockpile = -2 } mo_ur_clamp = yes }
+			40 = { add_to_variable = { global.mo_rus_feedback = -1 } mo_ur_clamp = yes }
+		}
+	}
+}
+mo_rus_bill_send = {
+	add_to_variable = { global.mo_rus_bill_n = 1 }
+	if = {
+		limit = { check_variable = { global.mo_rus_bill_n > 4 } }
+		set_variable = { global.mo_rus_bill_n = 1 }
+	}
+	if = {
+		limit = { check_variable = { global.mo_rus_bill_debt > 1 } }
+		set_variable = { global.mo_rus_bill_debt = 0 }
+		add_to_variable = { global.mo_rus_wear = 4 }
+		add_to_variable = { global.mo_rus_normal = -3 }
+		mo_ur_clamp = yes
+	}
+	country_event = { id = mo_rus.17 days = 16 }
+}
+mo_bill_paid = { set_variable = { global.mo_rus_bill_debt = 0 } }
+mo_bill_passed = { add_to_variable = { global.mo_rus_bill_debt = 1 } }
+mo_letter_ministry = {
+	if = {
+		limit = { has_country_flag = mo_rus_loud_duma }
+		add_political_power = 25
+	}
+	set_temp_variable = { mo_ok = 100 }
+	subtract_from_temp_variable = { mo_ok = global.mo_rus_hand }
+	set_temp_variable = { mo_no = global.mo_rus_hand }
+	clr_country_flag = mo_rus_letter_ok
+	random_list = { mo_ok = { set_country_flag = mo_rus_letter_ok } mo_no = { } }
+	country_event = { id = mo_rus.87 days = 14 }
+}
+mo_letter_apply = {
+	if = {
+		limit = { has_country_flag = mo_rus_letter_ok }
+		add_to_variable = { global.mo_rus_normal = 3 }
+		add_to_variable = { global.mo_rus_feedback = 1 }
+		mo_ur_clamp = yes
+	}
+	else = { add_to_variable = { global.mo_rus_normal = -2 } mo_ur_clamp = yes }
+	clr_country_flag = mo_rus_letter_ok
+}
+mo_petition_hear = {
+	random_list = {
+		45 = { set_variable = { global.mo_rus_pet_trait = 1 } }
+		30 = { set_variable = { global.mo_rus_pet_trait = 2 } }
+		25 = { set_variable = { global.mo_rus_pet_trait = 3 } }
+	}
+	country_event = { id = mo_rus.86 days = 10 }
+}
+mo_petition_apply = {
+	add_to_variable = { global.mo_rus_feedback = 5 }
+	mo_ur_clamp = yes
+	if = {
+		limit = { check_variable = { global.mo_rus_pet_trait = 1 } }
+		add_to_variable = { global.mo_rus_normal = 2 }
+		add_to_variable = { global.mo_rus_wear = -1 }
+		mo_ur_clamp = yes
+	}
+	if = {
+		limit = { check_variable = { global.mo_rus_pet_trait = 2 } }
+		add_to_variable = { global.mo_rus_normal = -4 }
+		mo_ur_clamp = yes
+	}
+	if = {
+		limit = { check_variable = { global.mo_rus_pet_trait = 3 } }
+		add_to_variable = { global.mo_rus_normal = -2 }
+		add_to_variable = { global.mo_rus_wear = 3 }
+		mo_ur_clamp = yes
+	}
+}
+mo_campaign_check = {
+	clr_country_flag = mo_rus_camp_taken
+	if = {
+		limit = { check_variable = { global.mo_rus_camp = 1 } controls_state = 1030 }
+		set_country_flag = mo_rus_camp_taken
+	}
+	if = {
+		limit = { check_variable = { global.mo_rus_camp = 2 } controls_state = 694 }
+		set_country_flag = mo_rus_camp_taken
+	}
+	if = {
+		limit = { check_variable = { global.mo_rus_camp = 3 } controls_state = 696 }
+		set_country_flag = mo_rus_camp_taken
+	}
+	if = {
+		limit = { check_variable = { global.mo_rus_camp = 4 } controls_state = 1088 }
+		set_country_flag = mo_rus_camp_taken
+	}
+}
+mo_rus_normal_check = {
+	if = {
+		limit = {
+			check_variable = { global.mo_rus_normal_true < 35 }
+			NOT = { has_country_flag = mo_rus_normal_recent }
+			OR = {
+				has_country_flag = mo_rus_bad_order
+				has_global_flag = mo_kaliningrad_fallen
+				has_country_flag = mo_done_RUS_second_wave
+				date > 2030.6.1
+			}
+		}
+		set_country_flag = { flag = mo_rus_normal_recent value = 1 days = 300 }
+		country_event = { id = mo_rus.63 days = 8 }
+	}
+	if = {
+		limit = {
+			check_variable = { global.mo_rus_feedback < 25 }
+			has_stability < 0.25
+			NOT = { has_country_flag = mo_rus_committee_sits }
+		}
+		set_country_flag = mo_rus_committee_sits
+		country_event = { id = mo_rus.64 days = 20 }
+	}
+}
+mo_crisis_start_rus = {
+	if = {
+		limit = { has_country_flag = mo_rus_normal_second }
+		set_country_flag = mo_rus_normal_third
+		add_stability = -0.10
+	}
+	else_if = {
+		limit = { has_country_flag = mo_rus_normal_first }
+		set_country_flag = mo_rus_normal_second
+		add_stability = -0.06
+	}
+	else = { set_country_flag = mo_rus_normal_first add_stability = -0.03 }
+}
+mo_crisis_self = {
+	if = {
+		limit = { check_variable = { global.mo_rus_self_visits < 1 } }
+		add_to_variable = { global.mo_rus_normal = 12 }
+		mo_ur_clamp = yes
+	}
+	else_if = {
+		limit = { check_variable = { global.mo_rus_self_visits < 2 } }
+		add_to_variable = { global.mo_rus_normal = 6 }
+		mo_ur_clamp = yes
+	}
+	else = { add_to_variable = { global.mo_rus_normal = -3 } mo_ur_clamp = yes }
+	add_to_variable = { global.mo_rus_self_visits = 1 }
+}
+mo_ukr_measure_after = {
+	if = {
+		limit = { check_variable = { global.mo_ukr_exception > 49 } }
+		add_stability = -0.03
+	}
+	add_to_variable = { global.mo_ukr_accord = 6 }
+	add_to_variable = { global.mo_ukr_exception = -5 }
+	mo_ur_clamp = yes
+}
+mo_ukr_measure_cancel_elections = {
+	if = {
+		limit = { has_idea = mo_ukr_m_elections }
+		remove_ideas = mo_ukr_m_elections
+		mo_ukr_measure_after = yes
+	}
+}
+mo_ukr_measure_perm_elections = {
+	if = {
+		limit = { has_idea = mo_ukr_m_elections }
+		swap_ideas = { remove_idea = mo_ukr_m_elections add_idea = mo_ukr_m_elections_perm }
+		add_to_variable = { global.mo_ukr_exception = 15 }
+		mo_ur_clamp = yes
+	}
+}
+mo_ukr_measure_cancel_voice = {
+	if = {
+		limit = { has_idea = mo_ukr_m_voice }
+		remove_ideas = mo_ukr_m_voice
+		mo_ukr_measure_after = yes
+	}
+}
+mo_ukr_measure_perm_voice = {
+	if = {
+		limit = { has_idea = mo_ukr_m_voice }
+		swap_ideas = { remove_idea = mo_ukr_m_voice add_idea = mo_ukr_m_voice_perm }
+		add_to_variable = { global.mo_ukr_exception = 15 }
+		mo_ur_clamp = yes
+	}
+}
+mo_ukr_measure_cancel_exit = {
+	if = {
+		limit = { has_idea = mo_ukr_m_exit }
+		remove_ideas = mo_ukr_m_exit
+		mo_ukr_measure_after = yes
+	}
+}
+mo_ukr_measure_perm_exit = {
+	if = {
+		limit = { has_idea = mo_ukr_m_exit }
+		swap_ideas = { remove_idea = mo_ukr_m_exit add_idea = mo_ukr_m_exit_perm }
+		add_to_variable = { global.mo_ukr_exception = 15 }
+		mo_ur_clamp = yes
+	}
+}
+mo_ukr_measure_cancel_tenders = {
+	if = {
+		limit = { has_idea = mo_ukr_m_tenders }
+		remove_ideas = mo_ukr_m_tenders
+		mo_ukr_measure_after = yes
+	}
+}
+mo_ukr_measure_perm_tenders = {
+	if = {
+		limit = { has_idea = mo_ukr_m_tenders }
+		swap_ideas = { remove_idea = mo_ukr_m_tenders add_idea = mo_ukr_m_tenders_perm }
+		add_to_variable = { global.mo_ukr_exception = 15 }
+		mo_ur_clamp = yes
+	}
+}
+mo_ukr_measure_cancel_appointed = {
+	if = {
+		limit = { has_idea = mo_ukr_m_appointed }
+		remove_ideas = mo_ukr_m_appointed
+		mo_ukr_measure_after = yes
+	}
+}
+mo_ukr_measure_perm_appointed = {
+	if = {
+		limit = { has_idea = mo_ukr_m_appointed }
+		swap_ideas = { remove_idea = mo_ukr_m_appointed add_idea = mo_ukr_m_appointed_perm }
+		add_to_variable = { global.mo_ukr_exception = 15 }
+		mo_ur_clamp = yes
+	}
+}
+mo_ukr_measure_cancel_idx = {
+	if = {
+		limit = { check_variable = { global.mo_ukr_m_idx = 1 } }
+		mo_ukr_measure_cancel_elections = yes
+	}
+	else_if = {
+		limit = { check_variable = { global.mo_ukr_m_idx = 2 } }
+		mo_ukr_measure_cancel_voice = yes
+	}
+	else_if = {
+		limit = { check_variable = { global.mo_ukr_m_idx = 3 } }
+		mo_ukr_measure_cancel_exit = yes
+	}
+	else_if = {
+		limit = { check_variable = { global.mo_ukr_m_idx = 4 } }
+		mo_ukr_measure_cancel_tenders = yes
+	}
+	else_if = {
+		limit = { check_variable = { global.mo_ukr_m_idx = 5 } }
+		mo_ukr_measure_cancel_appointed = yes
+	}
+}
+mo_ukr_measure_perm_idx = {
+	if = {
+		limit = { check_variable = { global.mo_ukr_m_idx = 1 } }
+		mo_ukr_measure_perm_elections = yes
+	}
+	else_if = {
+		limit = { check_variable = { global.mo_ukr_m_idx = 2 } }
+		mo_ukr_measure_perm_voice = yes
+	}
+	else_if = {
+		limit = { check_variable = { global.mo_ukr_m_idx = 3 } }
+		mo_ukr_measure_perm_exit = yes
+	}
+	else_if = {
+		limit = { check_variable = { global.mo_ukr_m_idx = 4 } }
+		mo_ukr_measure_perm_tenders = yes
+	}
+	else_if = {
+		limit = { check_variable = { global.mo_ukr_m_idx = 5 } }
+		mo_ukr_measure_perm_appointed = yes
+	}
+}
+mo_ukr_measure_cancel_one = {
+	if = {
+		limit = { has_idea = mo_ukr_m_elections }
+		mo_ukr_measure_cancel_elections = yes
+	}
+	else_if = {
+		limit = { has_idea = mo_ukr_m_voice }
+		mo_ukr_measure_cancel_voice = yes
+	}
+	else_if = { limit = { has_idea = mo_ukr_m_exit } mo_ukr_measure_cancel_exit = yes }
+	else_if = {
+		limit = { has_idea = mo_ukr_m_tenders }
+		mo_ukr_measure_cancel_tenders = yes
+	}
+	else_if = {
+		limit = { has_idea = mo_ukr_m_appointed }
+		mo_ukr_measure_cancel_appointed = yes
+	}
+}
+mo_ukr_measure_perm_one = {
+	if = {
+		limit = { has_idea = mo_ukr_m_elections }
+		mo_ukr_measure_perm_elections = yes
+	}
+	else_if = { limit = { has_idea = mo_ukr_m_voice } mo_ukr_measure_perm_voice = yes }
+	else_if = { limit = { has_idea = mo_ukr_m_exit } mo_ukr_measure_perm_exit = yes }
+	else_if = {
+		limit = { has_idea = mo_ukr_m_tenders }
+		mo_ukr_measure_perm_tenders = yes
+	}
+	else_if = {
+		limit = { has_idea = mo_ukr_m_appointed }
+		mo_ukr_measure_perm_appointed = yes
+	}
+}
+mo_ukr_measure_add = {
+	if = {
+		limit = {
+			NOT = { has_idea = mo_ukr_m_elections }
+			NOT = { has_idea = mo_ukr_m_elections_perm }
+		}
+		add_ideas = mo_ukr_m_elections
+	}
+	else_if = {
+		limit = {
+			NOT = { has_idea = mo_ukr_m_voice }
+			NOT = { has_idea = mo_ukr_m_voice_perm }
+		}
+		add_ideas = mo_ukr_m_voice
+	}
+	else_if = {
+		limit = {
+			NOT = { has_idea = mo_ukr_m_exit }
+			NOT = { has_idea = mo_ukr_m_exit_perm }
+		}
+		add_ideas = mo_ukr_m_exit
+	}
+	else_if = {
+		limit = {
+			NOT = { has_idea = mo_ukr_m_tenders }
+			NOT = { has_idea = mo_ukr_m_tenders_perm }
+		}
+		add_ideas = mo_ukr_m_tenders
+	}
+	else_if = {
+		limit = {
+			NOT = { has_idea = mo_ukr_m_appointed }
+			NOT = { has_idea = mo_ukr_m_appointed_perm }
+		}
+		add_ideas = mo_ukr_m_appointed
+	}
+}
+mo_ukr_measure_extend_idx = {
+	add_to_variable = { global.mo_ukr_exception = 5 }
+	mo_ur_clamp = yes
+	if = {
+		limit = { has_country_flag = mo_ukr_court }
+		add_to_variable = { global.mo_ukr_exception = 5 }
+		mo_ur_clamp = yes
+	}
+}
+mo_ukr_measure_cancel_all = {
+	if = {
+		limit = { has_idea = mo_ukr_m_elections }
+		remove_ideas = mo_ukr_m_elections
+	}
+	if = {
+		limit = { has_idea = mo_ukr_m_elections_perm }
+		remove_ideas = mo_ukr_m_elections_perm
+	}
+	if = { limit = { has_idea = mo_ukr_m_voice } remove_ideas = mo_ukr_m_voice }
+	if = {
+		limit = { has_idea = mo_ukr_m_voice_perm }
+		remove_ideas = mo_ukr_m_voice_perm
+	}
+	if = { limit = { has_idea = mo_ukr_m_exit } remove_ideas = mo_ukr_m_exit }
+	if = {
+		limit = { has_idea = mo_ukr_m_exit_perm }
+		remove_ideas = mo_ukr_m_exit_perm
+	}
+	if = {
+		limit = { has_idea = mo_ukr_m_tenders }
+		remove_ideas = mo_ukr_m_tenders
+	}
+	if = {
+		limit = { has_idea = mo_ukr_m_tenders_perm }
+		remove_ideas = mo_ukr_m_tenders_perm
+	}
+	if = {
+		limit = { has_idea = mo_ukr_m_appointed }
+		remove_ideas = mo_ukr_m_appointed
+	}
+	if = {
+		limit = { has_idea = mo_ukr_m_appointed_perm }
+		remove_ideas = mo_ukr_m_appointed_perm
+	}
+	add_to_variable = { global.mo_ukr_accord = 10 }
+	add_to_variable = { global.mo_ukr_exception = -20 }
+	mo_ur_clamp = yes
+}
+mo_ukr_measure_pick = {
+	if = {
+		limit = {
+			OR = {
+				has_idea = mo_ukr_m_elections
+				has_idea = mo_ukr_m_voice
+				has_idea = mo_ukr_m_exit
+				has_idea = mo_ukr_m_tenders
+				has_idea = mo_ukr_m_appointed
+			}
+		}
+		set_temp_variable = { mo_last = global.mo_ukr_m_idx }
+		random_list = {
+			10 = {
+				modifier = { factor = 0 NOT = { has_idea = mo_ukr_m_elections } }
+				modifier = { factor = 0.1 check_variable = { mo_last = 1 } }
+				set_variable = { global.mo_ukr_m_idx = 1 }
+			}
+			10 = {
+				modifier = { factor = 0 NOT = { has_idea = mo_ukr_m_voice } }
+				modifier = { factor = 0.1 check_variable = { mo_last = 2 } }
+				set_variable = { global.mo_ukr_m_idx = 2 }
+			}
+			10 = {
+				modifier = { factor = 0 NOT = { has_idea = mo_ukr_m_exit } }
+				modifier = { factor = 0.1 check_variable = { mo_last = 3 } }
+				set_variable = { global.mo_ukr_m_idx = 3 }
+			}
+			10 = {
+				modifier = { factor = 0 NOT = { has_idea = mo_ukr_m_tenders } }
+				modifier = { factor = 0.1 check_variable = { mo_last = 4 } }
+				set_variable = { global.mo_ukr_m_idx = 4 }
+			}
+			10 = {
+				modifier = { factor = 0 NOT = { has_idea = mo_ukr_m_appointed } }
+				modifier = { factor = 0.1 check_variable = { mo_last = 5 } }
+				set_variable = { global.mo_ukr_m_idx = 5 }
+			}
+		}
+	}
+	else = { set_variable = { global.mo_ukr_m_idx = 0 } }
+}
+mo_rus_measure_after = {
+	if = {
+		limit = { check_variable = { global.mo_rus_exception > 49 } }
+		add_stability = -0.03
+	}
+	add_to_variable = { global.mo_rus_normal = 6 }
+	add_to_variable = { global.mo_rus_exception = -5 }
+	mo_ur_clamp = yes
+}
+mo_rus_measure_cancel_elections = {
+	if = {
+		limit = { has_idea = mo_rus_m_elections }
+		remove_ideas = mo_rus_m_elections
+		mo_rus_measure_after = yes
+	}
+}
+mo_rus_measure_perm_elections = {
+	if = {
+		limit = { has_idea = mo_rus_m_elections }
+		swap_ideas = { remove_idea = mo_rus_m_elections add_idea = mo_rus_m_elections_perm }
+		add_to_variable = { global.mo_rus_exception = 15 }
+		mo_ur_clamp = yes
+	}
+}
+mo_rus_measure_cancel_voice = {
+	if = {
+		limit = { has_idea = mo_rus_m_voice }
+		remove_ideas = mo_rus_m_voice
+		mo_rus_measure_after = yes
+	}
+}
+mo_rus_measure_perm_voice = {
+	if = {
+		limit = { has_idea = mo_rus_m_voice }
+		swap_ideas = { remove_idea = mo_rus_m_voice add_idea = mo_rus_m_voice_perm }
+		add_to_variable = { global.mo_rus_exception = 15 }
+		mo_ur_clamp = yes
+	}
+}
+mo_rus_measure_cancel_exit = {
+	if = {
+		limit = { has_idea = mo_rus_m_exit }
+		remove_ideas = mo_rus_m_exit
+		mo_rus_measure_after = yes
+	}
+}
+mo_rus_measure_perm_exit = {
+	if = {
+		limit = { has_idea = mo_rus_m_exit }
+		swap_ideas = { remove_idea = mo_rus_m_exit add_idea = mo_rus_m_exit_perm }
+		add_to_variable = { global.mo_rus_exception = 15 }
+		mo_ur_clamp = yes
+	}
+}
+mo_rus_measure_cancel_tenders = {
+	if = {
+		limit = { has_idea = mo_rus_m_tenders }
+		remove_ideas = mo_rus_m_tenders
+		mo_rus_measure_after = yes
+	}
+}
+mo_rus_measure_perm_tenders = {
+	if = {
+		limit = { has_idea = mo_rus_m_tenders }
+		swap_ideas = { remove_idea = mo_rus_m_tenders add_idea = mo_rus_m_tenders_perm }
+		add_to_variable = { global.mo_rus_exception = 15 }
+		mo_ur_clamp = yes
+	}
+}
+mo_rus_measure_cancel_stat = {
+	if = {
+		limit = { has_idea = mo_rus_m_stat }
+		remove_ideas = mo_rus_m_stat
+		mo_rus_measure_after = yes
+	}
+}
+mo_rus_measure_perm_stat = {
+	if = {
+		limit = { has_idea = mo_rus_m_stat }
+		swap_ideas = { remove_idea = mo_rus_m_stat add_idea = mo_rus_m_stat_perm }
+		add_to_variable = { global.mo_rus_exception = 15 }
+		mo_ur_clamp = yes
+	}
+}
+mo_rus_measure_cancel_assembly = {
+	if = {
+		limit = { has_idea = mo_rus_m_assembly }
+		remove_ideas = mo_rus_m_assembly
+		mo_rus_measure_after = yes
+	}
+}
+mo_rus_measure_perm_assembly = {
+	if = {
+		limit = { has_idea = mo_rus_m_assembly }
+		swap_ideas = { remove_idea = mo_rus_m_assembly add_idea = mo_rus_m_assembly_perm }
+		add_to_variable = { global.mo_rus_exception = 15 }
+		mo_ur_clamp = yes
+	}
+}
+mo_rus_measure_cancel_idx = {
+	if = {
+		limit = { check_variable = { global.mo_rus_m_idx = 1 } }
+		mo_rus_measure_cancel_elections = yes
+	}
+	else_if = {
+		limit = { check_variable = { global.mo_rus_m_idx = 2 } }
+		mo_rus_measure_cancel_voice = yes
+	}
+	else_if = {
+		limit = { check_variable = { global.mo_rus_m_idx = 3 } }
+		mo_rus_measure_cancel_exit = yes
+	}
+	else_if = {
+		limit = { check_variable = { global.mo_rus_m_idx = 4 } }
+		mo_rus_measure_cancel_tenders = yes
+	}
+	else_if = {
+		limit = { check_variable = { global.mo_rus_m_idx = 5 } }
+		mo_rus_measure_cancel_stat = yes
+	}
+	else_if = {
+		limit = { check_variable = { global.mo_rus_m_idx = 6 } }
+		mo_rus_measure_cancel_assembly = yes
+	}
+}
+mo_rus_measure_perm_idx = {
+	if = {
+		limit = { check_variable = { global.mo_rus_m_idx = 1 } }
+		mo_rus_measure_perm_elections = yes
+	}
+	else_if = {
+		limit = { check_variable = { global.mo_rus_m_idx = 2 } }
+		mo_rus_measure_perm_voice = yes
+	}
+	else_if = {
+		limit = { check_variable = { global.mo_rus_m_idx = 3 } }
+		mo_rus_measure_perm_exit = yes
+	}
+	else_if = {
+		limit = { check_variable = { global.mo_rus_m_idx = 4 } }
+		mo_rus_measure_perm_tenders = yes
+	}
+	else_if = {
+		limit = { check_variable = { global.mo_rus_m_idx = 5 } }
+		mo_rus_measure_perm_stat = yes
+	}
+	else_if = {
+		limit = { check_variable = { global.mo_rus_m_idx = 6 } }
+		mo_rus_measure_perm_assembly = yes
+	}
+}
+mo_rus_measure_cancel_one = {
+	if = {
+		limit = { has_idea = mo_rus_m_elections }
+		mo_rus_measure_cancel_elections = yes
+	}
+	else_if = {
+		limit = { has_idea = mo_rus_m_voice }
+		mo_rus_measure_cancel_voice = yes
+	}
+	else_if = { limit = { has_idea = mo_rus_m_exit } mo_rus_measure_cancel_exit = yes }
+	else_if = {
+		limit = { has_idea = mo_rus_m_tenders }
+		mo_rus_measure_cancel_tenders = yes
+	}
+	else_if = { limit = { has_idea = mo_rus_m_stat } mo_rus_measure_cancel_stat = yes }
+	else_if = {
+		limit = { has_idea = mo_rus_m_assembly }
+		mo_rus_measure_cancel_assembly = yes
+	}
+}
+mo_rus_measure_perm_one = {
+	if = {
+		limit = { has_idea = mo_rus_m_elections }
+		mo_rus_measure_perm_elections = yes
+	}
+	else_if = { limit = { has_idea = mo_rus_m_voice } mo_rus_measure_perm_voice = yes }
+	else_if = { limit = { has_idea = mo_rus_m_exit } mo_rus_measure_perm_exit = yes }
+	else_if = {
+		limit = { has_idea = mo_rus_m_tenders }
+		mo_rus_measure_perm_tenders = yes
+	}
+	else_if = { limit = { has_idea = mo_rus_m_stat } mo_rus_measure_perm_stat = yes }
+	else_if = {
+		limit = { has_idea = mo_rus_m_assembly }
+		mo_rus_measure_perm_assembly = yes
+	}
+}
+mo_rus_measure_add = {
+	if = {
+		limit = {
+			NOT = { has_idea = mo_rus_m_elections }
+			NOT = { has_idea = mo_rus_m_elections_perm }
+		}
+		add_ideas = mo_rus_m_elections
+	}
+	else_if = {
+		limit = {
+			NOT = { has_idea = mo_rus_m_voice }
+			NOT = { has_idea = mo_rus_m_voice_perm }
+		}
+		add_ideas = mo_rus_m_voice
+	}
+	else_if = {
+		limit = {
+			NOT = { has_idea = mo_rus_m_exit }
+			NOT = { has_idea = mo_rus_m_exit_perm }
+		}
+		add_ideas = mo_rus_m_exit
+	}
+	else_if = {
+		limit = {
+			NOT = { has_idea = mo_rus_m_tenders }
+			NOT = { has_idea = mo_rus_m_tenders_perm }
+		}
+		add_ideas = mo_rus_m_tenders
+	}
+	else_if = {
+		limit = {
+			NOT = { has_idea = mo_rus_m_stat }
+			NOT = { has_idea = mo_rus_m_stat_perm }
+		}
+		add_ideas = mo_rus_m_stat
+	}
+	else_if = {
+		limit = {
+			NOT = { has_idea = mo_rus_m_assembly }
+			NOT = { has_idea = mo_rus_m_assembly_perm }
+		}
+		add_ideas = mo_rus_m_assembly
+	}
+}
+mo_rus_measure_extend_idx = { add_to_variable = { global.mo_rus_exception = 5 } mo_ur_clamp = yes }
+mo_rus_measure_cancel_all = {
+	if = {
+		limit = { has_idea = mo_rus_m_elections }
+		remove_ideas = mo_rus_m_elections
+	}
+	if = {
+		limit = { has_idea = mo_rus_m_elections_perm }
+		remove_ideas = mo_rus_m_elections_perm
+	}
+	if = { limit = { has_idea = mo_rus_m_voice } remove_ideas = mo_rus_m_voice }
+	if = {
+		limit = { has_idea = mo_rus_m_voice_perm }
+		remove_ideas = mo_rus_m_voice_perm
+	}
+	if = { limit = { has_idea = mo_rus_m_exit } remove_ideas = mo_rus_m_exit }
+	if = {
+		limit = { has_idea = mo_rus_m_exit_perm }
+		remove_ideas = mo_rus_m_exit_perm
+	}
+	if = {
+		limit = { has_idea = mo_rus_m_tenders }
+		remove_ideas = mo_rus_m_tenders
+	}
+	if = {
+		limit = { has_idea = mo_rus_m_tenders_perm }
+		remove_ideas = mo_rus_m_tenders_perm
+	}
+	if = { limit = { has_idea = mo_rus_m_stat } remove_ideas = mo_rus_m_stat }
+	if = {
+		limit = { has_idea = mo_rus_m_stat_perm }
+		remove_ideas = mo_rus_m_stat_perm
+	}
+	if = {
+		limit = { has_idea = mo_rus_m_assembly }
+		remove_ideas = mo_rus_m_assembly
+	}
+	if = {
+		limit = { has_idea = mo_rus_m_assembly_perm }
+		remove_ideas = mo_rus_m_assembly_perm
+	}
+	add_to_variable = { global.mo_rus_normal = 10 }
+	add_to_variable = { global.mo_rus_exception = -20 }
+	mo_ur_clamp = yes
+}
+mo_rus_measure_pick = {
+	if = {
+		limit = {
+			OR = {
+				has_idea = mo_rus_m_elections
+				has_idea = mo_rus_m_voice
+				has_idea = mo_rus_m_exit
+				has_idea = mo_rus_m_tenders
+				has_idea = mo_rus_m_stat
+				has_idea = mo_rus_m_assembly
+			}
+		}
+		set_temp_variable = { mo_last = global.mo_rus_m_idx }
+		random_list = {
+			10 = {
+				modifier = { factor = 0 NOT = { has_idea = mo_rus_m_elections } }
+				modifier = { factor = 0.1 check_variable = { mo_last = 1 } }
+				set_variable = { global.mo_rus_m_idx = 1 }
+			}
+			10 = {
+				modifier = { factor = 0 NOT = { has_idea = mo_rus_m_voice } }
+				modifier = { factor = 0.1 check_variable = { mo_last = 2 } }
+				set_variable = { global.mo_rus_m_idx = 2 }
+			}
+			10 = {
+				modifier = { factor = 0 NOT = { has_idea = mo_rus_m_exit } }
+				modifier = { factor = 0.1 check_variable = { mo_last = 3 } }
+				set_variable = { global.mo_rus_m_idx = 3 }
+			}
+			10 = {
+				modifier = { factor = 0 NOT = { has_idea = mo_rus_m_tenders } }
+				modifier = { factor = 0.1 check_variable = { mo_last = 4 } }
+				set_variable = { global.mo_rus_m_idx = 4 }
+			}
+			10 = {
+				modifier = { factor = 0 NOT = { has_idea = mo_rus_m_stat } }
+				modifier = { factor = 0.1 check_variable = { mo_last = 5 } }
+				set_variable = { global.mo_rus_m_idx = 5 }
+			}
+			10 = {
+				modifier = { factor = 0 NOT = { has_idea = mo_rus_m_assembly } }
+				modifier = { factor = 0.1 check_variable = { mo_last = 6 } }
+				set_variable = { global.mo_rus_m_idx = 6 }
+			}
+		}
+	}
+	else = { set_variable = { global.mo_rus_m_idx = 0 } }
+}
+mo_twin_cancel = {
+	if = {
+		limit = { NOT = { has_global_flag = mo_twin_one } }
+		set_global_flag = mo_twin_one
+	}
+	else = {
+		add_to_variable = { global.mo_fear_ukr = -10 }
+		add_to_variable = { global.mo_fear_rus = -10 }
+		add_to_variable = { global.mo_line_trust = 4 }
+		mo_ur_clamp = yes
+	}
+}
+# === ПЕРЕМИРИЕ ===
+mo_truce_offer = {
+	set_global_flag = { flag = mo_truce_talks value = 1 days = 180 }
+	UKR = {
+		clr_country_flag = mo_table_ready
+		clr_country_flag = mo_sign_yes
+		country_event = { id = mo_ukr.23 days = 2 }
+		country_event = { id = mo_ukr.24 days = 5 }
+	}
+	RUS = {
+		clr_country_flag = mo_table_ready
+		clr_country_flag = mo_sign_yes
+		country_event = { id = mo_rus.21 days = 2 }
+		country_event = { id = mo_rus.22 days = 5 }
+	}
+	UKR = { clr_country_flag = mo_point_mission }
+	RUS = { clr_country_flag = mo_point_mission }
+	UKR = { clr_country_flag = mo_point_station }
+	RUS = { clr_country_flag = mo_point_station }
+	UKR = { clr_country_flag = mo_point_exchange }
+	RUS = { clr_country_flag = mo_point_exchange }
+	UKR = { clr_country_flag = mo_point_sea }
+	RUS = { clr_country_flag = mo_point_sea }
+	UKR = { clr_country_flag = mo_point_dniester }
+	RUS = { clr_country_flag = mo_point_dniester }
+	UKR = { clr_country_flag = mo_point_range }
+	RUS = { clr_country_flag = mo_point_range }
+}
+mo_table_done = {
+	set_country_flag = mo_table_ready
+	if = {
+		limit = {
+			UKR = { has_country_flag = mo_table_ready }
+			RUS = { has_country_flag = mo_table_ready }
+		}
+		if = {
+			limit = {
+				OR = {
+					AND = {
+						UKR = { has_country_flag = mo_point_mission }
+						RUS = { has_country_flag = mo_point_mission }
+					}
+					AND = {
+						UKR = { has_country_flag = mo_point_station }
+						RUS = { has_country_flag = mo_point_station }
+					}
+					AND = {
+						UKR = { has_country_flag = mo_point_exchange }
+						RUS = { has_country_flag = mo_point_exchange }
+					}
+					AND = {
+						UKR = { has_country_flag = mo_point_sea }
+						RUS = { has_country_flag = mo_point_sea }
+					}
+					AND = {
+						UKR = { has_country_flag = mo_point_dniester }
+						RUS = { has_country_flag = mo_point_dniester }
+					}
+					AND = {
+						UKR = { has_country_flag = mo_point_range }
+						RUS = { has_country_flag = mo_point_range }
+					}
+				}
+			}
+			set_global_flag = mo_two_drafts
+			UKR = { country_event = { id = mo_ukr.26 days = 2 } }
+			RUS = { country_event = { id = mo_rus.24 days = 2 } }
+		}
+		UKR = { country_event = { id = mo_ukr.27 days = 5 } }
+		RUS = { country_event = { id = mo_rus.25 days = 6 } }
+	}
+}
+mo_sign_yes = {
+	set_country_flag = mo_sign_yes
+	if = {
+		limit = {
+			UKR = { has_country_flag = mo_sign_yes }
+			RUS = { has_country_flag = mo_sign_yes }
+			NOT = { has_global_flag = mo_truce_active }
+		}
+		mo_armistice = yes
+	}
+}
+mo_sign_no = {
+	if = {
+		limit = { tag = UKR }
+		add_to_variable = { global.mo_ukr_debt = 15 }
+		mo_ur_clamp = yes
+	}
+	else = { add_to_variable = { global.mo_rus_normal = -8 } mo_ur_clamp = yes }
+}
+mo_save_line = {
+	UKR = {
+		every_owned_state = { limit = { has_state_flag = mo_line_rus } clr_state_flag = mo_line_rus }
+	}
+	RUS = {
+		every_owned_state = { limit = { has_state_flag = mo_line_ukr } clr_state_flag = mo_line_ukr }
+	}
+	UKR = {
+		every_owned_state = { limit = { is_controlled_by = RUS } set_state_flag = mo_line_rus }
+	}
+	RUS = {
+		every_owned_state = { limit = { is_controlled_by = UKR } set_state_flag = mo_line_ukr }
+	}
+	# Три области, которые Линия делит пополам: Запорожская, Херсонская, Донецкая
+	if = {
+		limit = { RUS = { controls_province = 3399 } }
+		set_global_flag = mo_lp_3399
+	}
+	else = { clr_global_flag = mo_lp_3399 }
+	if = {
+		limit = { RUS = { controls_province = 9571 } }
+		set_global_flag = mo_lp_9571
+	}
+	else = { clr_global_flag = mo_lp_9571 }
+	if = {
+		limit = { RUS = { controls_province = 9729 } }
+		set_global_flag = mo_lp_9729
+	}
+	else = { clr_global_flag = mo_lp_9729 }
+	if = {
+		limit = { RUS = { controls_province = 11405 } }
+		set_global_flag = mo_lp_11405
+	}
+	else = { clr_global_flag = mo_lp_11405 }
+	if = {
+		limit = { RUS = { controls_province = 11700 } }
+		set_global_flag = mo_lp_11700
+	}
+	else = { clr_global_flag = mo_lp_11700 }
+	if = {
+		limit = { RUS = { controls_province = 14329 } }
+		set_global_flag = mo_lp_14329
+	}
+	else = { clr_global_flag = mo_lp_14329 }
+	if = {
+		limit = { RUS = { controls_province = 14439 } }
+		set_global_flag = mo_lp_14439
+	}
+	else = { clr_global_flag = mo_lp_14439 }
+	if = {
+		limit = { RUS = { controls_province = 14440 } }
+		set_global_flag = mo_lp_14440
+	}
+	else = { clr_global_flag = mo_lp_14440 }
+	if = {
+		limit = { RUS = { controls_province = 14441 } }
+		set_global_flag = mo_lp_14441
+	}
+	else = { clr_global_flag = mo_lp_14441 }
+	if = {
+		limit = { RUS = { controls_province = 16524 } }
+		set_global_flag = mo_lp_16524
+	}
+	else = { clr_global_flag = mo_lp_16524 }
+	if = {
+		limit = { RUS = { controls_province = 16527 } }
+		set_global_flag = mo_lp_16527
+	}
+	else = { clr_global_flag = mo_lp_16527 }
+	if = {
+		limit = { RUS = { controls_province = 16533 } }
+		set_global_flag = mo_lp_16533
+	}
+	else = { clr_global_flag = mo_lp_16533 }
+	if = {
+		limit = { RUS = { controls_province = 16534 } }
+		set_global_flag = mo_lp_16534
+	}
+	else = { clr_global_flag = mo_lp_16534 }
+	if = {
+		limit = { RUS = { controls_province = 16464 } }
+		set_global_flag = mo_lp_16464
+	}
+	else = { clr_global_flag = mo_lp_16464 }
+	if = {
+		limit = { RUS = { controls_province = 568 } }
+		set_global_flag = mo_lp_568
+	}
+	else = { clr_global_flag = mo_lp_568 }
+	if = {
+		limit = { RUS = { controls_province = 588 } }
+		set_global_flag = mo_lp_588
+	}
+	else = { clr_global_flag = mo_lp_588 }
+	if = {
+		limit = { RUS = { controls_province = 721 } }
+		set_global_flag = mo_lp_721
+	}
+	else = { clr_global_flag = mo_lp_721 }
+	if = {
+		limit = { RUS = { controls_province = 737 } }
+		set_global_flag = mo_lp_737
+	}
+	else = { clr_global_flag = mo_lp_737 }
+	if = {
+		limit = { RUS = { controls_province = 3755 } }
+		set_global_flag = mo_lp_3755
+	}
+	else = { clr_global_flag = mo_lp_3755 }
+	if = {
+		limit = { RUS = { controls_province = 6704 } }
+		set_global_flag = mo_lp_6704
+	}
+	else = { clr_global_flag = mo_lp_6704 }
+	if = {
+		limit = { RUS = { controls_province = 9712 } }
+		set_global_flag = mo_lp_9712
+	}
+	else = { clr_global_flag = mo_lp_9712 }
+	if = {
+		limit = { RUS = { controls_province = 11561 } }
+		set_global_flag = mo_lp_11561
+	}
+	else = { clr_global_flag = mo_lp_11561 }
+	if = {
+		limit = { RUS = { controls_province = 14435 } }
+		set_global_flag = mo_lp_14435
+	}
+	else = { clr_global_flag = mo_lp_14435 }
+	if = {
+		limit = { RUS = { controls_province = 14436 } }
+		set_global_flag = mo_lp_14436
+	}
+	else = { clr_global_flag = mo_lp_14436 }
+	if = {
+		limit = { RUS = { controls_province = 16526 } }
+		set_global_flag = mo_lp_16526
+	}
+	else = { clr_global_flag = mo_lp_16526 }
+	if = {
+		limit = { RUS = { controls_province = 16528 } }
+		set_global_flag = mo_lp_16528
+	}
+	else = { clr_global_flag = mo_lp_16528 }
+	if = {
+		limit = { RUS = { controls_province = 502 } }
+		set_global_flag = mo_lp_502
+	}
+	else = { clr_global_flag = mo_lp_502 }
+	if = {
+		limit = { RUS = { controls_province = 3466 } }
+		set_global_flag = mo_lp_3466
+	}
+	else = { clr_global_flag = mo_lp_3466 }
+	if = {
+		limit = { RUS = { controls_province = 3479 } }
+		set_global_flag = mo_lp_3479
+	}
+	else = { clr_global_flag = mo_lp_3479 }
+	if = {
+		limit = { RUS = { controls_province = 3491 } }
+		set_global_flag = mo_lp_3491
+	}
+	else = { clr_global_flag = mo_lp_3491 }
+	if = {
+		limit = { RUS = { controls_province = 6420 } }
+		set_global_flag = mo_lp_6420
+	}
+	else = { clr_global_flag = mo_lp_6420 }
+	if = {
+		limit = { RUS = { controls_province = 6776 } }
+		set_global_flag = mo_lp_6776
+	}
+	else = { clr_global_flag = mo_lp_6776 }
+	if = {
+		limit = { RUS = { controls_province = 14295 } }
+		set_global_flag = mo_lp_14295
+	}
+	else = { clr_global_flag = mo_lp_14295 }
+	if = {
+		limit = { RUS = { controls_province = 16530 } }
+		set_global_flag = mo_lp_16530
+	}
+	else = { clr_global_flag = mo_lp_16530 }
+	if = {
+		limit = { RUS = { controls_province = 16467 } }
+		set_global_flag = mo_lp_16467
+	}
+	else = { clr_global_flag = mo_lp_16467 }
+	if = {
+		limit = { RUS = { controls_province = 16479 } }
+		set_global_flag = mo_lp_16479
+	}
+	else = { clr_global_flag = mo_lp_16479 }
+	if = {
+		limit = { RUS = { controls_province = 16483 } }
+		set_global_flag = mo_lp_16483
+	}
+	else = { clr_global_flag = mo_lp_16483 }
+}
+mo_restore_line = {
+	UKR = {
+		every_owned_state = {
+			limit = { has_state_flag = mo_line_rus }
+			clr_state_flag = mo_line_rus
+			set_state_controller_to = RUS
+		}
+	}
+	RUS = {
+		every_owned_state = {
+			limit = { has_state_flag = mo_line_ukr }
+			clr_state_flag = mo_line_ukr
+			set_state_controller_to = UKR
+		}
+	}
+	if = {
+		limit = { has_global_flag = mo_lp_3399 }
+		RUS = { set_province_controller = 3399 }
+	}
+	else = { UKR = { set_province_controller = 3399 } }
+	if = {
+		limit = { has_global_flag = mo_lp_9571 }
+		RUS = { set_province_controller = 9571 }
+	}
+	else = { UKR = { set_province_controller = 9571 } }
+	if = {
+		limit = { has_global_flag = mo_lp_9729 }
+		RUS = { set_province_controller = 9729 }
+	}
+	else = { UKR = { set_province_controller = 9729 } }
+	if = {
+		limit = { has_global_flag = mo_lp_11405 }
+		RUS = { set_province_controller = 11405 }
+	}
+	else = { UKR = { set_province_controller = 11405 } }
+	if = {
+		limit = { has_global_flag = mo_lp_11700 }
+		RUS = { set_province_controller = 11700 }
+	}
+	else = { UKR = { set_province_controller = 11700 } }
+	if = {
+		limit = { has_global_flag = mo_lp_14329 }
+		RUS = { set_province_controller = 14329 }
+	}
+	else = { UKR = { set_province_controller = 14329 } }
+	if = {
+		limit = { has_global_flag = mo_lp_14439 }
+		RUS = { set_province_controller = 14439 }
+	}
+	else = { UKR = { set_province_controller = 14439 } }
+	if = {
+		limit = { has_global_flag = mo_lp_14440 }
+		RUS = { set_province_controller = 14440 }
+	}
+	else = { UKR = { set_province_controller = 14440 } }
+	if = {
+		limit = { has_global_flag = mo_lp_14441 }
+		RUS = { set_province_controller = 14441 }
+	}
+	else = { UKR = { set_province_controller = 14441 } }
+	if = {
+		limit = { has_global_flag = mo_lp_16524 }
+		RUS = { set_province_controller = 16524 }
+	}
+	else = { UKR = { set_province_controller = 16524 } }
+	if = {
+		limit = { has_global_flag = mo_lp_16527 }
+		RUS = { set_province_controller = 16527 }
+	}
+	else = { UKR = { set_province_controller = 16527 } }
+	if = {
+		limit = { has_global_flag = mo_lp_16533 }
+		RUS = { set_province_controller = 16533 }
+	}
+	else = { UKR = { set_province_controller = 16533 } }
+	if = {
+		limit = { has_global_flag = mo_lp_16534 }
+		RUS = { set_province_controller = 16534 }
+	}
+	else = { UKR = { set_province_controller = 16534 } }
+	if = {
+		limit = { has_global_flag = mo_lp_16464 }
+		RUS = { set_province_controller = 16464 }
+	}
+	else = { UKR = { set_province_controller = 16464 } }
+	if = {
+		limit = { has_global_flag = mo_lp_568 }
+		RUS = { set_province_controller = 568 }
+	}
+	else = { UKR = { set_province_controller = 568 } }
+	if = {
+		limit = { has_global_flag = mo_lp_588 }
+		RUS = { set_province_controller = 588 }
+	}
+	else = { UKR = { set_province_controller = 588 } }
+	if = {
+		limit = { has_global_flag = mo_lp_721 }
+		RUS = { set_province_controller = 721 }
+	}
+	else = { UKR = { set_province_controller = 721 } }
+	if = {
+		limit = { has_global_flag = mo_lp_737 }
+		RUS = { set_province_controller = 737 }
+	}
+	else = { UKR = { set_province_controller = 737 } }
+	if = {
+		limit = { has_global_flag = mo_lp_3755 }
+		RUS = { set_province_controller = 3755 }
+	}
+	else = { UKR = { set_province_controller = 3755 } }
+	if = {
+		limit = { has_global_flag = mo_lp_6704 }
+		RUS = { set_province_controller = 6704 }
+	}
+	else = { UKR = { set_province_controller = 6704 } }
+	if = {
+		limit = { has_global_flag = mo_lp_9712 }
+		RUS = { set_province_controller = 9712 }
+	}
+	else = { UKR = { set_province_controller = 9712 } }
+	if = {
+		limit = { has_global_flag = mo_lp_11561 }
+		RUS = { set_province_controller = 11561 }
+	}
+	else = { UKR = { set_province_controller = 11561 } }
+	if = {
+		limit = { has_global_flag = mo_lp_14435 }
+		RUS = { set_province_controller = 14435 }
+	}
+	else = { UKR = { set_province_controller = 14435 } }
+	if = {
+		limit = { has_global_flag = mo_lp_14436 }
+		RUS = { set_province_controller = 14436 }
+	}
+	else = { UKR = { set_province_controller = 14436 } }
+	if = {
+		limit = { has_global_flag = mo_lp_16526 }
+		RUS = { set_province_controller = 16526 }
+	}
+	else = { UKR = { set_province_controller = 16526 } }
+	if = {
+		limit = { has_global_flag = mo_lp_16528 }
+		RUS = { set_province_controller = 16528 }
+	}
+	else = { UKR = { set_province_controller = 16528 } }
+	if = {
+		limit = { has_global_flag = mo_lp_502 }
+		RUS = { set_province_controller = 502 }
+	}
+	else = { UKR = { set_province_controller = 502 } }
+	if = {
+		limit = { has_global_flag = mo_lp_3466 }
+		RUS = { set_province_controller = 3466 }
+	}
+	else = { UKR = { set_province_controller = 3466 } }
+	if = {
+		limit = { has_global_flag = mo_lp_3479 }
+		RUS = { set_province_controller = 3479 }
+	}
+	else = { UKR = { set_province_controller = 3479 } }
+	if = {
+		limit = { has_global_flag = mo_lp_3491 }
+		RUS = { set_province_controller = 3491 }
+	}
+	else = { UKR = { set_province_controller = 3491 } }
+	if = {
+		limit = { has_global_flag = mo_lp_6420 }
+		RUS = { set_province_controller = 6420 }
+	}
+	else = { UKR = { set_province_controller = 6420 } }
+	if = {
+		limit = { has_global_flag = mo_lp_6776 }
+		RUS = { set_province_controller = 6776 }
+	}
+	else = { UKR = { set_province_controller = 6776 } }
+	if = {
+		limit = { has_global_flag = mo_lp_14295 }
+		RUS = { set_province_controller = 14295 }
+	}
+	else = { UKR = { set_province_controller = 14295 } }
+	if = {
+		limit = { has_global_flag = mo_lp_16530 }
+		RUS = { set_province_controller = 16530 }
+	}
+	else = { UKR = { set_province_controller = 16530 } }
+	if = {
+		limit = { has_global_flag = mo_lp_16467 }
+		RUS = { set_province_controller = 16467 }
+	}
+	else = { UKR = { set_province_controller = 16467 } }
+	if = {
+		limit = { has_global_flag = mo_lp_16479 }
+		RUS = { set_province_controller = 16479 }
+	}
+	else = { UKR = { set_province_controller = 16479 } }
+	if = {
+		limit = { has_global_flag = mo_lp_16483 }
+		RUS = { set_province_controller = 16483 }
+	}
+	else = { UKR = { set_province_controller = 16483 } }
+}
+mo_armistice = {
+	set_global_flag = mo_truce_active
+	mo_save_line = yes
+	RUS = { white_peace = UKR }
+	mo_restore_line = yes
+	RUS = { set_truce = { target = UKR days = 780 } }
+	if = {
+		limit = {
+			UKR = { has_country_flag = mo_point_mission has_country_flag = mo_ukr_ready_mission }
+		}
+		mo_g_raise_eu = yes
+	}
+	if = {
+		limit = {
+			UKR = { has_country_flag = mo_point_station has_country_flag = mo_ukr_ready_station }
+		}
+		add_to_variable = { global.mo_line_trust = 4 }
+		add_to_variable = { global.mo_ukr_light = 3 }
+		mo_ur_clamp = yes
+	}
+	if = {
+		limit = {
+			RUS = { has_country_flag = mo_point_mission has_country_flag = mo_rus_ready_mission }
+		}
+		add_to_variable = { global.mo_rus_normal = 4 }
+		mo_ur_clamp = yes
+	}
+	if = {
+		limit = {
+			UKR = { has_country_flag = mo_point_mission }
+			RUS = { has_country_flag = mo_point_mission }
+		}
+		set_global_flag = mo_two_mission
+		add_to_variable = { global.mo_line_trust = -3 }
+		mo_ur_clamp = yes
+	}
+	else_if = {
+		limit = { UKR = { has_country_flag = mo_point_mission } }
+		add_to_variable = { global.mo_ukr_gdisc = 15 }
+		set_global_flag = mo_mission_open
+		mo_ur_clamp = yes
+	}
+	else_if = {
+		limit = { RUS = { has_country_flag = mo_point_mission } }
+		add_to_variable = { global.mo_fear_rus = -2 }
+		add_to_variable = { global.mo_ukr_gdisc = -5 }
+		set_global_flag = mo_mission_teachers
+		mo_ur_clamp = yes
+	}
+	else = {
+		add_to_variable = { global.mo_line_trust = -1 }
+		set_global_flag = mo_mission_unspoken
+		mo_ur_clamp = yes
+	}
+	if = {
+		limit = {
+			UKR = { has_country_flag = mo_point_station }
+			RUS = { has_country_flag = mo_point_station }
+		}
+		set_global_flag = mo_two_station
+		add_to_variable = { global.mo_line_trust = -3 }
+		mo_ur_clamp = yes
+	}
+	else_if = {
+		limit = { UKR = { has_country_flag = mo_point_station } }
+		add_to_variable = { global.mo_ukr_light = 10 }
+		set_global_flag = mo_station_mediated
+		mo_ur_clamp = yes
+	}
+	else_if = {
+		limit = { RUS = { has_country_flag = mo_point_station } }
+		add_to_variable = { global.mo_ukr_light = 4 }
+		add_to_variable = { global.mo_rus_normal = 3 }
+		set_global_flag = mo_station_russian
+		mo_ur_clamp = yes
+	}
+	else = { add_to_variable = { global.mo_line_trust = -1 } mo_ur_clamp = yes }
+	if = {
+		limit = {
+			UKR = { has_country_flag = mo_point_exchange }
+			RUS = { has_country_flag = mo_point_exchange }
+		}
+		set_global_flag = mo_two_exchange
+		add_to_variable = { global.mo_line_trust = -3 }
+		mo_ur_clamp = yes
+	}
+	else_if = {
+		limit = { UKR = { has_country_flag = mo_point_exchange } }
+		add_to_variable = { global.mo_ukr_debt = -15 }
+		add_to_variable = { global.mo_ukr_accord = 3 }
+		mo_ur_clamp = yes
+	}
+	else_if = {
+		limit = { RUS = { has_country_flag = mo_point_exchange } }
+		add_to_variable = { global.mo_ukr_debt = -5 }
+		add_to_variable = { global.mo_rus_feedback = -2 }
+		mo_ur_clamp = yes
+	}
+	else = { add_to_variable = { global.mo_ukr_debt = 2 } mo_ur_clamp = yes }
+	if = {
+		limit = {
+			UKR = { has_country_flag = mo_point_sea }
+			RUS = { has_country_flag = mo_point_sea }
+		}
+		set_global_flag = mo_two_sea
+		add_to_variable = { global.mo_line_trust = -3 }
+		mo_ur_clamp = yes
+	}
+	else_if = {
+		limit = { UKR = { has_country_flag = mo_point_sea } }
+		add_to_variable = { global.mo_ukr_money = 5 }
+		add_to_variable = { global.mo_europe_order = 2 }
+		set_global_flag = mo_sea_turkey
+		mo_ur_clamp = yes
+	}
+	else_if = {
+		limit = { RUS = { has_country_flag = mo_point_sea } }
+		add_to_variable = { global.mo_fear_rus = -3 }
+		add_to_variable = { global.mo_ukr_money = -2 }
+		mo_ur_clamp = yes
+	}
+	else = { add_to_variable = { global.mo_ukr_money = 1 } mo_ur_clamp = yes }
+	if = {
+		limit = {
+			UKR = { has_country_flag = mo_point_dniester }
+			RUS = { has_country_flag = mo_point_dniester }
+		}
+		set_global_flag = mo_two_dniester
+		add_to_variable = { global.mo_line_trust = -3 }
+		mo_ur_clamp = yes
+	}
+	else_if = {
+		limit = { UKR = { has_country_flag = mo_point_dniester } }
+		add_to_variable = { global.mo_fear_ukr = -3 }
+		add_to_variable = { survival_stockpile = 2 }
+		set_global_flag = mo_dniester_emptied
+		mo_ur_clamp = yes
+	}
+	else_if = {
+		limit = { RUS = { has_country_flag = mo_point_dniester } }
+		add_to_variable = { global.mo_fear_rus = -3 }
+		add_to_variable = { global.mo_rus_circle = 1 }
+		set_global_flag = mo_dniester_garrison
+		mo_ur_clamp = yes
+	}
+	else = { add_to_variable = { global.mo_europe_order = -1 } mo_ur_clamp = yes }
+	if = {
+		limit = {
+			UKR = { has_country_flag = mo_point_range }
+			RUS = { has_country_flag = mo_point_range }
+		}
+		set_global_flag = mo_two_range
+		add_to_variable = { global.mo_line_trust = -3 }
+		mo_ur_clamp = yes
+	}
+	else_if = {
+		limit = { UKR = { has_country_flag = mo_point_range } }
+		add_to_variable = { global.mo_fear_ukr = -3 }
+		add_to_variable = { global.mo_fear_rus = 5 }
+		set_global_flag = mo_range_free
+		mo_ur_clamp = yes
+	}
+	else_if = {
+		limit = { RUS = { has_country_flag = mo_point_range } }
+		add_to_variable = { global.mo_fear_ukr = -5 }
+		add_to_variable = { global.mo_fear_rus = -5 }
+		set_global_flag = mo_range_back
+		mo_ur_clamp = yes
+	}
+	else = { add_to_variable = { global.mo_fear_rus = 1 } mo_ur_clamp = yes }
+	add_to_variable = { global.mo_fear_ukr = -4 }
+	add_to_variable = { global.mo_fear_rus = -4 }
+	custom_effect_tooltip = mo_ut_102
+	add_to_variable = { global.mo_line_trust = 3 }
+	set_temp_variable = { mo_delta = -3 }
+	mo_add_doomsday_clock = yes
+	mo_ur_clamp = yes
+	UKR = {
+		load_focus_tree = { tree = mo_ukr_order_focus keep_completed = yes }
+		set_country_flag = mo_ukr_circle_open
+		mo_ukr_guarantee_cost = yes
+	}
+	RUS = { load_focus_tree = { tree = mo_rus_order_focus keep_completed = yes } }
+	news_event = { id = mo_rules_news.1 hours = 6 }
+}
+# === ЛЕСТНИЦА, МАЙ 2030 ===
+mo_ladder_cancel = {
+	set_global_flag = mo_ladder_done
+	add_to_variable = { global.mo_line_trust = 3 }
+	add_to_variable = { global.mo_fear_ukr = -3 }
+	mo_ur_clamp = yes
+	mo_hold_truce = yes
+}
+mo_ladder_strike = {
+	set_global_flag = mo_ladder_done
+	set_global_flag = mo_zhytomyr
+	custom_effect_tooltip = mo_ut_022
+	add_to_variable = { global.mo_fear_ukr = 8 }
+	add_to_variable = { global.ukraine_escalation = 8 }
+	add_to_variable = { global.mo_ukr_debt = 3 }
+	set_temp_variable = { mo_delta = 3 }
+	mo_add_doomsday_clock = yes
+	mo_ur_clamp = yes
+	if = {
+		limit = { has_global_flag = mo_ukr_dispersed }
+		custom_effect_tooltip = mo_ut_023
+		add_to_variable = { global.mo_fear_ukr = -3 }
+		set_temp_variable = { mo_delta = -1 }
+		mo_add_doomsday_clock = yes
+		mo_ur_clamp = yes
+	}
+	UKR = { country_event = { id = mo_hidden.2 days = 7 } }
+}
+mo_zhytomyr_hit = {
+	news_event = { id = mo_rules_news.2 }
+	RUS = { country_event = { id = mo_rus.51 days = 1 } }
+}
+mo_ladder_folder = { UKR = { country_event = { id = mo_ukr.53 days = 1 } } }
+mo_roll_guarantees = {
+	clr_global_flag = mo_ans_pol_full
+	clr_global_flag = mo_ans_pol_part
+	if = {
+		limit = { check_variable = { global.mo_g_pol > 2 } }
+		random_list = {
+			85 = { set_global_flag = mo_ans_pol_full }
+			10 = { set_global_flag = mo_ans_pol_part }
+			5 = { }
+		}
+	}
+	else_if = {
+		limit = { check_variable = { global.mo_g_pol > 1 } }
+		random_list = {
+			55 = { set_global_flag = mo_ans_pol_full }
+			30 = { set_global_flag = mo_ans_pol_part }
+			15 = { }
+		}
+	}
+	else_if = {
+		limit = { check_variable = { global.mo_g_pol > 0 } }
+		random_list = {
+			25 = { set_global_flag = mo_ans_pol_full }
+			40 = { set_global_flag = mo_ans_pol_part }
+			35 = { }
+		}
+	}
+	else = {
+		random_list = {
+			5 = { set_global_flag = mo_ans_pol_full }
+			25 = { set_global_flag = mo_ans_pol_part }
+			70 = { }
+		}
+	}
+	if = {
+		limit = { has_global_flag = mo_ans_pol_full }
+		add_to_variable = { global.mo_ukr_money = 3 }
+		add_to_variable = { global.mo_europe_order = 1 }
+		add_to_variable = { global.mo_fear_ukr = -2 }
+		add_equipment_to_stockpile = { type = mo_infantry_eq_2018 amount = 3000 producer = UKR }
+		mo_ur_clamp = yes
+	}
+	else_if = {
+		limit = {
+			NOT = { has_global_flag = mo_ans_pol_part }
+			check_variable = { global.mo_g_pol > 0 }
+		}
+		add_to_variable = { global.mo_ukr_accord = -2 }
+		add_to_variable = { global.mo_europe_order = -1 }
+		mo_ur_clamp = yes
+	}
+	clr_global_flag = mo_ans_fra_full
+	clr_global_flag = mo_ans_fra_part
+	if = {
+		limit = { check_variable = { global.mo_g_fra > 2 } }
+		random_list = {
+			85 = { set_global_flag = mo_ans_fra_full }
+			10 = { set_global_flag = mo_ans_fra_part }
+			5 = { }
+		}
+	}
+	else_if = {
+		limit = { check_variable = { global.mo_g_fra > 1 } }
+		random_list = {
+			55 = { set_global_flag = mo_ans_fra_full }
+			30 = { set_global_flag = mo_ans_fra_part }
+			15 = { }
+		}
+	}
+	else_if = {
+		limit = { check_variable = { global.mo_g_fra > 0 } }
+		random_list = {
+			25 = { set_global_flag = mo_ans_fra_full }
+			40 = { set_global_flag = mo_ans_fra_part }
+			35 = { }
+		}
+	}
+	else = {
+		random_list = {
+			5 = { set_global_flag = mo_ans_fra_full }
+			25 = { set_global_flag = mo_ans_fra_part }
+			70 = { }
+		}
+	}
+	if = {
+		limit = { has_global_flag = mo_ans_fra_full }
+		add_to_variable = { global.mo_ukr_money = 3 }
+		add_to_variable = { global.mo_europe_order = 1 }
+		add_to_variable = { global.mo_fear_ukr = -2 }
+		698 = {
+			if = {
+				limit = { is_controlled_by = UKR }
+				add_building_construction = { type = anti_air_building level = 1 instant_build = yes }
+			}
+		}
+		mo_ur_clamp = yes
+	}
+	else_if = {
+		limit = {
+			NOT = { has_global_flag = mo_ans_fra_part }
+			check_variable = { global.mo_g_fra > 0 }
+		}
+		add_to_variable = { global.mo_ukr_accord = -2 }
+		add_to_variable = { global.mo_europe_order = -1 }
+		mo_ur_clamp = yes
+	}
+	clr_global_flag = mo_ans_ger_full
+	clr_global_flag = mo_ans_ger_part
+	if = {
+		limit = { check_variable = { global.mo_g_ger > 2 } }
+		random_list = {
+			85 = { set_global_flag = mo_ans_ger_full }
+			10 = { set_global_flag = mo_ans_ger_part }
+			5 = { }
+		}
+	}
+	else_if = {
+		limit = { check_variable = { global.mo_g_ger > 1 } }
+		random_list = {
+			55 = { set_global_flag = mo_ans_ger_full }
+			30 = { set_global_flag = mo_ans_ger_part }
+			15 = { }
+		}
+	}
+	else_if = {
+		limit = { check_variable = { global.mo_g_ger > 0 } }
+		random_list = {
+			25 = { set_global_flag = mo_ans_ger_full }
+			40 = { set_global_flag = mo_ans_ger_part }
+			35 = { }
+		}
+	}
+	else = {
+		random_list = {
+			5 = { set_global_flag = mo_ans_ger_full }
+			25 = { set_global_flag = mo_ans_ger_part }
+			70 = { }
+		}
+	}
+	if = {
+		limit = { has_global_flag = mo_ans_ger_full }
+		add_to_variable = { global.mo_ukr_money = 3 }
+		add_to_variable = { global.mo_europe_order = 1 }
+		add_to_variable = { global.mo_fear_ukr = -2 }
+		add_equipment_to_stockpile = { type = mo_sam_2000 amount = 60 producer = UKR }
+		mo_ur_clamp = yes
+	}
+	else_if = {
+		limit = {
+			NOT = { has_global_flag = mo_ans_ger_part }
+			check_variable = { global.mo_g_ger > 0 }
+		}
+		add_to_variable = { global.mo_ukr_accord = -2 }
+		add_to_variable = { global.mo_europe_order = -1 }
+		mo_ur_clamp = yes
+	}
+	clr_global_flag = mo_ans_rom_full
+	clr_global_flag = mo_ans_rom_part
+	if = {
+		limit = { check_variable = { global.mo_g_rom > 2 } }
+		random_list = {
+			85 = { set_global_flag = mo_ans_rom_full }
+			10 = { set_global_flag = mo_ans_rom_part }
+			5 = { }
+		}
+	}
+	else_if = {
+		limit = { check_variable = { global.mo_g_rom > 1 } }
+		random_list = {
+			55 = { set_global_flag = mo_ans_rom_full }
+			30 = { set_global_flag = mo_ans_rom_part }
+			15 = { }
+		}
+	}
+	else_if = {
+		limit = { check_variable = { global.mo_g_rom > 0 } }
+		random_list = {
+			25 = { set_global_flag = mo_ans_rom_full }
+			40 = { set_global_flag = mo_ans_rom_part }
+			35 = { }
+		}
+	}
+	else = {
+		random_list = {
+			5 = { set_global_flag = mo_ans_rom_full }
+			25 = { set_global_flag = mo_ans_rom_part }
+			70 = { }
+		}
+	}
+	if = {
+		limit = { has_global_flag = mo_ans_rom_full }
+		add_to_variable = { global.mo_ukr_money = 3 }
+		add_to_variable = { global.mo_europe_order = 1 }
+		add_to_variable = { global.mo_fear_ukr = -2 }
+		add_fuel = 8000
+		mo_ur_clamp = yes
+	}
+	else_if = {
+		limit = {
+			NOT = { has_global_flag = mo_ans_rom_part }
+			check_variable = { global.mo_g_rom > 0 }
+		}
+		add_to_variable = { global.mo_ukr_accord = -2 }
+		add_to_variable = { global.mo_europe_order = -1 }
+		mo_ur_clamp = yes
+	}
+	clr_global_flag = mo_ans_tur_full
+	clr_global_flag = mo_ans_tur_part
+	if = {
+		limit = { check_variable = { global.mo_g_tur > 2 } }
+		random_list = {
+			85 = { set_global_flag = mo_ans_tur_full }
+			10 = { set_global_flag = mo_ans_tur_part }
+			5 = { }
+		}
+	}
+	else_if = {
+		limit = { check_variable = { global.mo_g_tur > 1 } }
+		random_list = {
+			55 = { set_global_flag = mo_ans_tur_full }
+			30 = { set_global_flag = mo_ans_tur_part }
+			15 = { }
+		}
+	}
+	else_if = {
+		limit = { check_variable = { global.mo_g_tur > 0 } }
+		random_list = {
+			25 = { set_global_flag = mo_ans_tur_full }
+			40 = { set_global_flag = mo_ans_tur_part }
+			35 = { }
+		}
+	}
+	else = {
+		random_list = {
+			5 = { set_global_flag = mo_ans_tur_full }
+			25 = { set_global_flag = mo_ans_tur_part }
+			70 = { }
+		}
+	}
+	if = {
+		limit = { has_global_flag = mo_ans_tur_full }
+		add_to_variable = { global.mo_ukr_money = 3 }
+		add_to_variable = { global.mo_europe_order = 1 }
+		add_to_variable = { global.mo_fear_ukr = -2 }
+		add_equipment_to_stockpile = { type = mo_drone_recon_2010 amount = 300 producer = UKR }
+		mo_ur_clamp = yes
+	}
+	else_if = {
+		limit = {
+			NOT = { has_global_flag = mo_ans_tur_part }
+			check_variable = { global.mo_g_tur > 0 }
+		}
+		add_to_variable = { global.mo_ukr_accord = -2 }
+		add_to_variable = { global.mo_europe_order = -1 }
+		mo_ur_clamp = yes
+	}
+	clr_global_flag = mo_ans_usa_full
+	clr_global_flag = mo_ans_usa_part
+	if = {
+		limit = { check_variable = { global.mo_g_usa > 2 } }
+		random_list = {
+			85 = { set_global_flag = mo_ans_usa_full }
+			10 = { set_global_flag = mo_ans_usa_part }
+			5 = { }
+		}
+	}
+	else_if = {
+		limit = { check_variable = { global.mo_g_usa > 1 } }
+		random_list = {
+			55 = { set_global_flag = mo_ans_usa_full }
+			30 = { set_global_flag = mo_ans_usa_part }
+			15 = { }
+		}
+	}
+	else_if = {
+		limit = { check_variable = { global.mo_g_usa > 0 } }
+		random_list = {
+			25 = { set_global_flag = mo_ans_usa_full }
+			40 = { set_global_flag = mo_ans_usa_part }
+			35 = { }
+		}
+	}
+	else = {
+		random_list = {
+			5 = { set_global_flag = mo_ans_usa_full }
+			25 = { set_global_flag = mo_ans_usa_part }
+			70 = { }
+		}
+	}
+	if = {
+		limit = { has_global_flag = mo_ans_usa_full }
+		add_to_variable = { global.mo_ukr_money = 3 }
+		add_to_variable = { global.mo_europe_order = 1 }
+		add_to_variable = { global.mo_fear_ukr = -2 }
+		add_equipment_to_stockpile = { type = mo_arty_2024_gmlrs amount = 40 producer = UKR }
+		mo_ur_clamp = yes
+	}
+	else_if = {
+		limit = {
+			NOT = { has_global_flag = mo_ans_usa_part }
+			check_variable = { global.mo_g_usa > 0 }
+		}
+		add_to_variable = { global.mo_ukr_accord = -2 }
+		add_to_variable = { global.mo_europe_order = -1 }
+		mo_ur_clamp = yes
+	}
+}
+mo_ladder_europe = { FRA = { country_event = { id = mo_neighbours.13 days = 2 } } }
+mo_ladder_bases = { RUS = { country_event = { id = mo_rus.52 days = 3 } } }
+mo_hold_truce = {
+	set_global_flag = mo_truce_held
+	add_to_variable = { global.mo_fear_ukr = -4 }
+	add_to_variable = { global.mo_fear_rus = -4 }
+	custom_effect_tooltip = mo_ut_023
+	set_temp_variable = { mo_delta = -1 }
+	mo_add_doomsday_clock = yes
+	mo_ur_clamp = yes
+	UKR = { mark_focus_tree_layout_dirty = yes }
+	RUS = { mark_focus_tree_layout_dirty = yes }
+}
+mo_ladder_hold = { mo_hold_truce = yes }
+mo_ladder_break = {
+	if = {
+		limit = { NOT = { has_global_flag = mo_truce_broken } }
+		set_global_flag = mo_truce_broken
+		clr_global_flag = mo_truce_active
+		clr_global_flag = mo_truce_held
+		custom_effect_tooltip = mo_ut_123
+		add_to_variable = { global.mo_line_trust = -6 }
+		add_to_variable = { global.ukraine_escalation = 15 }
+		set_temp_variable = { mo_delta = 4 }
+		mo_add_doomsday_clock = yes
+		mo_ur_clamp = yes
+		mo_save_line = yes
+		RUS = { declare_war_on = { target = UKR type = annex_everything } }
+		mo_restore_line = yes
+		if = {
+			limit = {
+				has_global_flag = mo_ans_pol_full
+				check_variable = { global.mo_g_pol > 2 }
+			}
+			POL = {
+				if = {
+					limit = { exists = yes NOT = { has_war_with = RUS } }
+					add_to_war = { targeted_alliance = UKR enemy = RUS hostility_reason = asked_to_join }
+				}
+			}
+		}
+		if = {
+			limit = {
+				has_global_flag = mo_ans_fra_full
+				check_variable = { global.mo_g_fra > 2 }
+			}
+			FRA = {
+				if = {
+					limit = { exists = yes NOT = { has_war_with = RUS } }
+					add_to_war = { targeted_alliance = UKR enemy = RUS hostility_reason = asked_to_join }
+				}
+			}
+			ENG = {
+				if = {
+					limit = { exists = yes NOT = { has_war_with = RUS } }
+					add_to_war = { targeted_alliance = UKR enemy = RUS hostility_reason = asked_to_join }
+				}
+			}
+		}
+		if = {
+			limit = {
+				has_global_flag = mo_ans_rom_full
+				check_variable = { global.mo_g_rom > 2 }
+			}
+			ROM = {
+				if = {
+					limit = { exists = yes NOT = { has_war_with = RUS } }
+					add_to_war = { targeted_alliance = UKR enemy = RUS hostility_reason = asked_to_join }
+				}
+			}
+			EST = {
+				if = {
+					limit = { exists = yes NOT = { has_war_with = RUS } }
+					add_to_war = { targeted_alliance = UKR enemy = RUS hostility_reason = asked_to_join }
+				}
+			}
+		}
+		UKR = {
+			mark_focus_tree_layout_dirty = yes
+			country_event = { id = mo_ukr.54 days = 24 }
+		}
+		RUS = {
+			mark_focus_tree_layout_dirty = yes
+			country_event = { id = mo_rus.53 days = 12 }
+		}
+		news_event = { id = mo_rules_news.3 hours = 12 }
+		if = {
+			limit = {
+				OR = { has_global_flag = mo_bases_hit has_global_flag = mo_europe_sky }
+			}
+			if = {
+				limit = { has_global_flag = mo_ukr_accession }
+				USA = { country_event = { id = mo_neighbours.14 days = 2 } }
+			}
+			else = { USA = { country_event = { id = mo_neighbours.14 days = 5 } } }
+		}
+	}
+}
+mo_nato_joins = {
+	set_global_flag = mo_article5
+	USA = {
+		if = {
+			limit = { exists = yes NOT = { has_war_with = RUS } }
+			add_to_war = { targeted_alliance = UKR enemy = RUS hostility_reason = asked_to_join }
+		}
+	}
+	ENG = {
+		if = {
+			limit = { exists = yes NOT = { has_war_with = RUS } }
+			add_to_war = { targeted_alliance = UKR enemy = RUS hostility_reason = asked_to_join }
+		}
+	}
+	FRA = {
+		if = {
+			limit = { exists = yes NOT = { has_war_with = RUS } }
+			add_to_war = { targeted_alliance = UKR enemy = RUS hostility_reason = asked_to_join }
+		}
+	}
+	GER = {
+		if = {
+			limit = { exists = yes NOT = { has_war_with = RUS } }
+			add_to_war = { targeted_alliance = UKR enemy = RUS hostility_reason = asked_to_join }
+		}
+	}
+	POL = {
+		if = {
+			limit = { exists = yes NOT = { has_war_with = RUS } }
+			add_to_war = { targeted_alliance = UKR enemy = RUS hostility_reason = asked_to_join }
+		}
+	}
+	ROM = {
+		if = {
+			limit = { exists = yes NOT = { has_war_with = RUS } }
+			add_to_war = { targeted_alliance = UKR enemy = RUS hostility_reason = asked_to_join }
+		}
+	}
+	EST = {
+		if = {
+			limit = { exists = yes NOT = { has_war_with = RUS } }
+			add_to_war = { targeted_alliance = UKR enemy = RUS hostility_reason = asked_to_join }
+		}
+	}
+	LAT = {
+		if = {
+			limit = { exists = yes NOT = { has_war_with = RUS } }
+			add_to_war = { targeted_alliance = UKR enemy = RUS hostility_reason = asked_to_join }
+		}
+	}
+	LIT = {
+		if = {
+			limit = { exists = yes NOT = { has_war_with = RUS } }
+			add_to_war = { targeted_alliance = UKR enemy = RUS hostility_reason = asked_to_join }
+		}
+	}
+	FIN = {
+		if = {
+			limit = { exists = yes NOT = { has_war_with = RUS } }
+			add_to_war = { targeted_alliance = UKR enemy = RUS hostility_reason = asked_to_join }
+		}
+	}
+	SWE = {
+		if = {
+			limit = { exists = yes NOT = { has_war_with = RUS } }
+			add_to_war = { targeted_alliance = UKR enemy = RUS hostility_reason = asked_to_join }
+		}
+	}
+	NOR = {
+		if = {
+			limit = { exists = yes NOT = { has_war_with = RUS } }
+			add_to_war = { targeted_alliance = UKR enemy = RUS hostility_reason = asked_to_join }
+		}
+	}
+	DEN = {
+		if = {
+			limit = { exists = yes NOT = { has_war_with = RUS } }
+			add_to_war = { targeted_alliance = UKR enemy = RUS hostility_reason = asked_to_join }
+		}
+	}
+	HOL = {
+		if = {
+			limit = { exists = yes NOT = { has_war_with = RUS } }
+			add_to_war = { targeted_alliance = UKR enemy = RUS hostility_reason = asked_to_join }
+		}
+	}
+	BEL = {
+		if = {
+			limit = { exists = yes NOT = { has_war_with = RUS } }
+			add_to_war = { targeted_alliance = UKR enemy = RUS hostility_reason = asked_to_join }
+		}
+	}
+	CAN = {
+		if = {
+			limit = { exists = yes NOT = { has_war_with = RUS } }
+			add_to_war = { targeted_alliance = UKR enemy = RUS hostility_reason = asked_to_join }
+		}
+	}
+	CZE = {
+		if = {
+			limit = { exists = yes NOT = { has_war_with = RUS } }
+			add_to_war = { targeted_alliance = UKR enemy = RUS hostility_reason = asked_to_join }
+		}
+	}
+	ITA = {
+		if = {
+			limit = { exists = yes NOT = { has_war_with = RUS } }
+			add_to_war = { targeted_alliance = UKR enemy = RUS hostility_reason = asked_to_join }
+		}
+	}
+	news_event = { id = mo_rules_news.4 hours = 10 }
+}
+mo_hole_send = {
+	add_to_variable = { global.mo_hole_n = 1 }
+	UKR = { country_event = { id = mo_ukr.72 days = 10 } }
+	RUS = { country_event = { id = mo_rus.81 days = 10 } }
+}
+mo_hole_break = {
+	if = { limit = { has_global_flag = mo_truce_held } mo_ladder_break = yes }
+}
+mo_second_promise = {
+	if = {
+		limit = { has_country_flag = mo_ukr_promised }
+		add_to_variable = { global.mo_ukr_accord = -12 }
+		add_to_variable = { global.mo_ukr_debt = 8 }
+		mo_ur_clamp = yes
+	}
+	else = {
+		add_to_variable = { global.mo_ukr_accord = -6 }
+		add_to_variable = { global.mo_ukr_debt = 3 }
+		mo_ur_clamp = yes
+	}
+	if = {
+		limit = { has_country_flag = mo_ukr_pres_veres }
+		add_to_variable = { global.mo_ukr_accord = 4 }
+		mo_ur_clamp = yes
+	}
+}
+mo_blr_joins = {
+	add_to_war = { targeted_alliance = RUS enemy = UKR hostility_reason = asked_to_join }
+}
+# === СТАНЦИЯ ===
+mo_station_start = {
+	set_global_flag = mo_station_crisis
+	clr_global_flag = mo_station_resolved
+	set_variable = { global.mo_station_tries = 3 }
+	if = {
+		limit = { UKR = { has_country_flag = mo_ukr_station_shift } }
+		add_to_variable = { global.mo_station_tries = 1 }
+	}
+	if = {
+		limit = { RUS = { has_country_flag = mo_rus_station_shift } }
+		add_to_variable = { global.mo_station_tries = 1 }
+	}
+	if = {
+		limit = { RUS = { has_country_flag = mo_rus_note_atom_strict } }
+		add_to_variable = { global.mo_station_tries = 1 }
+	}
+	mo_station_try = yes
+}
+mo_station_try = {
+	add_to_variable = { global.mo_station_tries = -1 }
+	UKR = {
+		clr_country_flag = mo_station_silent
+		country_event = { id = mo_ukr.56 days = 1 }
+	}
+	RUS = {
+		clr_country_flag = mo_station_silent
+		country_event = { id = mo_rus.65 days = 1 }
+	}
+	UKR = { country_event = { id = mo_hidden.3 days = 5 } }
+}
+mo_station_resolve = {
+	set_temp_variable = { mo_silent = 0 }
+	if = {
+		limit = {
+			UKR = {
+				OR = { has_country_flag = mo_station_silent has_country_flag = mo_station_order_quiet }
+			}
+		}
+		add_to_temp_variable = { mo_silent = 1 }
+	}
+	if = {
+		limit = {
+			RUS = {
+				OR = { has_country_flag = mo_station_silent has_country_flag = mo_station_order_quiet }
+			}
+		}
+		add_to_temp_variable = { mo_silent = 1 }
+	}
+	set_temp_variable = { mo_win = 0 }
+	set_temp_variable = { mo_lose = 100 }
+	if = {
+		limit = { check_variable = { mo_silent > 1 } }
+		set_temp_variable = { mo_win = 100 }
+		set_temp_variable = { mo_lose = 0 }
+	}
+	else_if = {
+		limit = { check_variable = { mo_silent > 0 } }
+		set_temp_variable = { mo_win = global.mo_line_trust }
+		divide_temp_variable = { mo_win = 2 }
+		subtract_from_temp_variable = { mo_lose = mo_win }
+	}
+	clr_global_flag = mo_station_fixed
+	random_list = { mo_win = { set_global_flag = mo_station_fixed } mo_lose = { } }
+	if = {
+		limit = { has_global_flag = mo_station_fixed }
+		set_global_flag = mo_station_resolved
+		set_global_flag = mo_station_saved
+		clr_global_flag = mo_station_crisis
+		UKR = { country_event = { id = mo_ukr.57 days = 1 } }
+		RUS = { country_event = { id = mo_rus.66 days = 1 } }
+		news_event = { id = mo_rules_news.5 hours = 30 }
+	}
+	else_if = {
+		limit = { check_variable = { global.mo_station_tries > 0 } }
+		mo_station_try = yes
+	}
+	else = {
+		set_global_flag = mo_station_resolved
+		set_global_flag = mo_station_dark
+		set_global_flag = mo_fuse_atom_broken
+		clr_global_flag = mo_station_saved
+		clr_global_flag = mo_station_crisis
+		clr_global_flag = mo_deal_repair
+		custom_effect_tooltip = mo_ut_124
+		add_to_variable = { global.mo_ukr_people = -4 }
+		add_to_variable = { global.mo_rus_normal = -8 }
+		add_to_variable = { global.mo_fear_ukr = 4 }
+		add_to_variable = { global.mo_fear_rus = 4 }
+		set_temp_variable = { mo_delta = 6 }
+		mo_add_doomsday_clock = yes
+		mo_ur_clamp = yes
+		UKR = {
+			add_timed_idea = { idea = mo_ukr_worst_winter days = 365 }
+			if = {
+				limit = { has_country_flag = mo_ukr_fifty_hertz }
+				add_to_variable = { global.mo_ukr_light = -30 }
+				mo_ur_clamp = yes
+			}
+			else = { add_to_variable = { global.mo_ukr_light = -12 } mo_ur_clamp = yes }
+			country_event = { id = mo_ukr.58 days = 12 }
+		}
+		news_event = { id = mo_rules_news.6 hours = 12 }
+	}
+}
+mo_station_silent = { set_country_flag = mo_station_silent }
+mo_station_wait = { clr_country_flag = mo_station_silent }
+# === КАЛИНИНГРАД ===
+mo_kgd_falls = {
+	set_global_flag = mo_kaliningrad_fallen
+	set_global_flag = mo_fuse_refuge_strained
+	custom_effect_tooltip = mo_ut_022
+	add_to_variable = { global.mo_rus_normal = -6 }
+	add_to_variable = { global.mo_fear_rus = 6 }
+	set_temp_variable = { mo_delta = 3 }
+	mo_add_doomsday_clock = yes
+	mo_ur_clamp = yes
+	if = {
+		limit = { 642 = { is_controlled_by = RUS } POL = { has_war_with = RUS } }
+		642 = { set_state_controller_to = POL }
+	}
+}
+# === МИР ===
+mo_peace_yes_u = {
+	set_global_flag = mo_peace_yes_u
+	if = { limit = { has_global_flag = mo_peace_yes_r } mo_make_peace = yes }
+	else = { RUS = { country_event = { id = mo_rus.76 days = 2 } } }
+}
+mo_peace_yes_r = {
+	set_global_flag = mo_peace_yes_r
+	if = { limit = { has_global_flag = mo_peace_yes_u } mo_make_peace = yes }
+	else = { UKR = { country_event = { id = mo_ukr.71 days = 2 } } }
+}
+mo_make_peace = {
+	if = {
+		limit = { NOT = { has_global_flag = mo_war_ended } }
+		set_global_flag = mo_war_ended
+		set_global_flag = mo_truce_active
+		mo_save_line = yes
+		RUS = { every_enemy_country = { white_peace = RUS } }
+		mo_restore_line = yes
+		custom_effect_tooltip = mo_ut_125
+		add_to_variable = { global.mo_fear_ukr = -15 }
+		add_to_variable = { global.mo_fear_rus = -15 }
+		add_to_variable = { global.mo_line_trust = 8 }
+		add_to_variable = { global.mo_rus_normal = 5 }
+		add_to_variable = { global.mo_ukr_accord = 4 }
+		set_temp_variable = { mo_delta = -8 }
+		mo_add_doomsday_clock = yes
+		mo_ur_clamp = yes
+		if = {
+			limit = { has_global_flag = mo_ukr_seat }
+			add_to_variable = { global.mo_ukr_accord = 6 }
+			add_to_variable = { global.mo_ukr_debt = -6 }
+			mo_ur_clamp = yes
+		}
+		UKR = { country_event = { id = mo_ukr.73 days = 60 } }
+		RUS = { country_event = { id = mo_rus.82 days = 60 } }
+	}
+}
+mo_treaty_sign = {
+	set_country_flag = mo_treaty_signed
+	if = {
+		limit = {
+			UKR = { has_country_flag = mo_treaty_signed }
+			RUS = { has_country_flag = mo_treaty_signed }
+		}
+		set_global_flag = mo_peace_treaty
+		set_global_flag = mo_war_ended
+		custom_effect_tooltip = mo_ut_126
+		add_to_variable = { global.mo_fear_ukr = -10 }
+		add_to_variable = { global.mo_fear_rus = -10 }
+		set_temp_variable = { mo_delta = -5 }
+		mo_add_doomsday_clock = yes
+		mo_ur_clamp = yes
+	}
+}
+# === ДОРОГИ ===
+mo_change_road = {
+	if = {
+		limit = {
+			has_country_flag = mo_ukr_road_republic
+			NOT = { check_variable = { global.mo_ukr_president = 1 } }
+		}
+		uncomplete_national_focus = {
+			focus = UKR_road_republic
+			uncomplete_children = yes
+			refund_political_power = no
+		}
+		if = {
+			limit = { has_idea = mo_ukr_arguing_rada }
+			remove_ideas = mo_ukr_arguing_rada
+		}
+		if = {
+			limit = { has_idea = mo_ukr_republic_spirit }
+			remove_ideas = mo_ukr_republic_spirit
+		}
+		clr_country_flag = mo_ukr_court
+		clr_country_flag = mo_ukr_prefix
+		clr_country_flag = mo_ukr_rada
+		clr_country_flag = mo_ukr_road_republic
+		clr_country_flag = mo_ukr_sunset
+		clr_country_flag = mo_ukr_wide_language
+	}
+	if = {
+		limit = {
+			has_country_flag = mo_ukr_road_fortress
+			NOT = { check_variable = { global.mo_ukr_president = 2 } }
+		}
+		uncomplete_national_focus = {
+			focus = UKR_road_fortress
+			uncomplete_children = yes
+			refund_political_power = no
+		}
+		if = {
+			limit = { has_idea = mo_ukr_brothers_cabinet }
+			remove_ideas = mo_ukr_brothers_cabinet
+		}
+		if = {
+			limit = { has_idea = mo_ukr_every_house }
+			remove_ideas = mo_ukr_every_house
+		}
+		if = {
+			limit = { has_idea = mo_ukr_fortress_spirit }
+			remove_ideas = mo_ukr_fortress_spirit
+		}
+		clr_country_flag = mo_ukr_memory_law
+		clr_country_flag = mo_ukr_own_missile
+		clr_country_flag = mo_ukr_road_fortress
+		clr_country_flag = mo_ukr_vets_in_power
+	}
+	if = {
+		limit = {
+			has_country_flag = mo_ukr_road_builder
+			NOT = { check_variable = { global.mo_ukr_president = 3 } }
+		}
+		uncomplete_national_focus = {
+			focus = UKR_road_builder
+			uncomplete_children = yes
+			refund_political_power = no
+		}
+		if = {
+			limit = { has_idea = mo_ukr_builder_spirit }
+			remove_ideas = mo_ukr_builder_spirit
+		}
+		if = {
+			limit = { has_idea = mo_ukr_creditors }
+			remove_ideas = mo_ukr_creditors
+		}
+		clr_country_flag = mo_ukr_bank
+		clr_country_flag = mo_ukr_new_town
+		clr_country_flag = mo_ukr_road_builder
+		clr_country_flag = mo_ukr_schools
+		clr_country_flag = mo_ukr_without_masters
+	}
+	if = {
+		limit = {
+			has_country_flag = mo_ukr_road_frontier
+			NOT = { check_variable = { global.mo_ukr_president = 4 } }
+		}
+		uncomplete_national_focus = {
+			focus = UKR_road_frontier
+			uncomplete_children = yes
+			refund_political_power = no
+		}
+		if = {
+			limit = { has_idea = mo_ukr_army_of_europe }
+			remove_ideas = mo_ukr_army_of_europe
+		}
+		if = {
+			limit = { has_idea = mo_ukr_frontier_spirit }
+			remove_ideas = mo_ukr_frontier_spirit
+		}
+		clr_country_flag = mo_ukr_accession
+		clr_country_flag = mo_ukr_army_europe
+		clr_country_flag = mo_ukr_barracks
+		clr_country_flag = mo_ukr_others_money
+		clr_country_flag = mo_ukr_road_frontier
+		clr_country_flag = mo_ukr_strike_veto
+	}
+	if = {
+		limit = {
+			has_country_flag = mo_ukr_road_bridge
+			NOT = { check_variable = { global.mo_ukr_president = 5 } }
+		}
+		uncomplete_national_focus = {
+			focus = UKR_road_bridge
+			uncomplete_children = yes
+			refund_political_power = no
+		}
+		if = {
+			limit = { has_idea = mo_ukr_bridge_spirit }
+			remove_ideas = mo_ukr_bridge_spirit
+		}
+		clr_country_flag = mo_ukr_guarantors
+		clr_country_flag = mo_ukr_neutral
+		clr_country_flag = mo_ukr_road_bridge
+		clr_country_flag = mo_ukr_trade_both
+		clr_country_flag = mo_ukr_two_languages
+		clr_country_flag = mo_ukr_wide_language
+	}
+	if = {
+		limit = {
+			check_variable = { global.mo_ukr_president = 1 }
+			NOT = { has_country_flag = mo_ukr_road_republic }
+		}
+		complete_national_focus = UKR_road_republic
+	}
+	if = {
+		limit = {
+			check_variable = { global.mo_ukr_president = 2 }
+			NOT = { has_country_flag = mo_ukr_road_fortress }
+		}
+		complete_national_focus = UKR_road_fortress
+	}
+	if = {
+		limit = {
+			check_variable = { global.mo_ukr_president = 3 }
+			NOT = { has_country_flag = mo_ukr_road_builder }
+		}
+		complete_national_focus = UKR_road_builder
+	}
+	if = {
+		limit = {
+			check_variable = { global.mo_ukr_president = 4 }
+			NOT = { has_country_flag = mo_ukr_road_frontier }
+		}
+		complete_national_focus = UKR_road_frontier
+	}
+	if = {
+		limit = {
+			check_variable = { global.mo_ukr_president = 5 }
+			NOT = { has_country_flag = mo_ukr_road_bridge }
+		}
+		complete_national_focus = UKR_road_bridge
+	}
+	mark_focus_tree_layout_dirty = yes
+}
+mo_change_road_rus = {
+	if = {
+		limit = { has_country_flag = mo_rus_road_siege }
+		uncomplete_national_focus = {
+			focus = RUS_road_siege
+			uncomplete_children = yes
+			refund_political_power = no
+		}
+		if = {
+			limit = { has_idea = mo_rus_sealed_network }
+			remove_ideas = mo_rus_sealed_network
+		}
+		if = {
+			limit = { has_idea = mo_rus_siege_economy }
+			remove_ideas = mo_rus_siege_economy
+		}
+		if = {
+			limit = { has_idea = mo_rus_siege_spirit }
+			remove_ideas = mo_rus_siege_spirit
+		}
+		clr_country_flag = mo_rus_guards_veto
+		clr_country_flag = mo_rus_loyalty
+		clr_country_flag = mo_rus_road_siege
+		clr_country_flag = mo_rus_sealed
+		clr_country_flag = mo_rus_without_term
+	}
+	if = {
+		limit = { has_country_flag = mo_rus_road_country }
+		uncomplete_national_focus = {
+			focus = RUS_road_country
+			uncomplete_children = yes
+			refund_political_power = no
+		}
+		if = {
+			limit = { has_idea = mo_rus_country_spirit }
+			remove_ideas = mo_rus_country_spirit
+		}
+		if = {
+			limit = { has_idea = mo_rus_third_room }
+			remove_ideas = mo_rus_third_room
+		}
+		clr_country_flag = mo_rus_account_closed
+		clr_country_flag = mo_rus_citizen
+		clr_country_flag = mo_rus_donbas_papers
+		clr_country_flag = mo_rus_road_country
+		clr_country_flag = mo_rus_roads
+		clr_country_flag = mo_rus_third_room
+	}
+	if = {
+		limit = { has_country_flag = mo_rus_road_republic }
+		uncomplete_national_focus = {
+			focus = RUS_road_republic
+			uncomplete_children = yes
+			refund_political_power = no
+		}
+		if = {
+			limit = { has_idea = mo_rus_minister_loses }
+			remove_ideas = mo_rus_minister_loses
+		}
+		if = {
+			limit = { has_idea = mo_rus_republic_spirit }
+			remove_ideas = mo_rus_republic_spirit
+		}
+		clr_country_flag = mo_rus_bad_news
+		clr_country_flag = mo_rus_loud_duma
+		clr_country_flag = mo_rus_minister_lost
+		clr_country_flag = mo_rus_removable_governor
+		clr_country_flag = mo_rus_road_republic
+		clr_country_flag = mo_rus_term
+	}
+	if = {
+		limit = { has_country_flag = mo_rus_road_restrainer }
+		uncomplete_national_focus = {
+			focus = RUS_road_restrainer
+			uncomplete_children = yes
+			refund_political_power = no
+		}
+		if = {
+			limit = { has_idea = mo_rus_own_language }
+			remove_ideas = mo_rus_own_language
+		}
+		if = {
+			limit = { has_idea = mo_rus_restrainer_spirit }
+			remove_ideas = mo_rus_restrainer_spirit
+		}
+		if = {
+			limit = { has_idea = mo_rus_sword_spirit }
+			remove_ideas = mo_rus_sword_spirit
+		}
+		clr_country_flag = mo_rus_parish
+		clr_country_flag = mo_rus_priests
+		clr_country_flag = mo_rus_road_restrainer
+		clr_country_flag = mo_rus_sword
+		clr_country_flag = mo_rus_vow
+	}
+	if = {
+		limit = { has_country_flag = mo_rus_road_gathering }
+		uncomplete_national_focus = {
+			focus = RUS_road_gathering
+			uncomplete_children = yes
+			refund_political_power = no
+		}
+		if = {
+			limit = { has_idea = mo_rus_gathering_spirit }
+			remove_ideas = mo_rus_gathering_spirit
+		}
+		clr_country_flag = mo_rus_right_to_opinion
+		clr_country_flag = mo_rus_road_gathering
+		clr_country_flag = mo_rus_south_table
+		clr_country_flag = mo_rus_steppe
+		clr_country_flag = mo_rus_two_flags
+	}
+	mark_focus_tree_layout_dirty = yes
+	set_country_flag = mo_rus_road_reopened
+	clr_global_flag = mo_rus_road_chosen
+}
+mo_vote_honest = {
+	random_list = {
+		20 = {
+			modifier = { factor = 2.5 has_country_flag = mo_ukr_lead_lesya }
+			modifier = { factor = 1.3 has_country_flag = mo_ukr_essay_republic }
+			modifier = { factor = 1.5 check_variable = { global.mo_ukr_accord > 60 } }
+			set_variable = { global.mo_ukr_president = 1 }
+		}
+		25 = {
+			modifier = { factor = 2.5 has_country_flag = mo_ukr_lead_veres }
+			modifier = { factor = 1.3 has_country_flag = mo_ukr_essay_fortress }
+			modifier = { factor = 1.5 check_variable = { global.mo_fear_ukr > 60 } }
+			set_variable = { global.mo_ukr_president = 2 }
+		}
+		18 = {
+			modifier = { factor = 2.5 has_country_flag = mo_ukr_lead_gaidai }
+			modifier = { factor = 1.3 has_country_flag = mo_ukr_essay_builder }
+			modifier = { factor = 1.5 check_variable = { global.mo_ukr_light < 45 } }
+			set_variable = { global.mo_ukr_president = 3 }
+		}
+		22 = {
+			modifier = { factor = 2.5 has_country_flag = mo_ukr_lead_lun }
+			modifier = { factor = 1.3 has_country_flag = mo_ukr_essay_frontier }
+			modifier = { factor = 1.5 check_variable = { global.mo_europe_order > 30 } }
+			set_variable = { global.mo_ukr_president = 4 }
+		}
+		15 = {
+			modifier = { factor = 2.5 has_country_flag = mo_ukr_lead_stasiuk }
+			modifier = { factor = 1.3 has_country_flag = mo_ukr_essay_bridge }
+			modifier = { factor = 1.6 check_variable = { global.mo_ukr_people < 40 } }
+			modifier = { factor = 0.5 check_variable = { global.mo_ukr_debt > 60 } }
+			set_variable = { global.mo_ukr_president = 5 }
+		}
+	}
+	country_event = { id = mo_ukr.40 days = 6 }
+}
+mo_vote_help = {
+	if = {
+		limit = { has_country_flag = mo_ukr_road_republic }
+		set_variable = { global.mo_ukr_president = 1 }
+	}
+	else_if = {
+		limit = { has_country_flag = mo_ukr_road_fortress }
+		set_variable = { global.mo_ukr_president = 2 }
+	}
+	else_if = {
+		limit = { has_country_flag = mo_ukr_road_builder }
+		set_variable = { global.mo_ukr_president = 3 }
+	}
+	else_if = {
+		limit = { has_country_flag = mo_ukr_road_frontier }
+		set_variable = { global.mo_ukr_president = 4 }
+	}
+	else_if = {
+		limit = { has_country_flag = mo_ukr_road_bridge }
+		set_variable = { global.mo_ukr_president = 5 }
+	}
+	country_event = { id = mo_ukr.40 days = 6 }
+}
+mo_take_oath = {
+	if = {
+		limit = { has_idea = mo_ukr_m_elections }
+		remove_ideas = mo_ukr_m_elections
+	}
+	if = {
+		limit = { has_idea = mo_ukr_m_elections_perm }
+		remove_ideas = mo_ukr_m_elections_perm
+	}
+	set_country_flag = mo_ukr_elections_held
+	if = {
+		limit = { check_variable = { global.mo_ukr_president = 1 } }
+		recruit_character = UKR_mo_lesya
+		promote_character = UKR_mo_lesya
+		set_country_flag = mo_ukr_pres_lesya
+		add_to_variable = { global.mo_ukr_exception = -5 }
+		mo_ur_clamp = yes
+		mo_ukr_guarantee_cost = yes
+		if = {
+			limit = {
+				has_global_flag = mo_ukr_road_chosen
+				NOT = { has_country_flag = mo_ukr_road_republic }
+			}
+			country_event = { id = mo_ukr.41 days = 12 }
+		}
+	}
+	if = {
+		limit = { check_variable = { global.mo_ukr_president = 2 } }
+		recruit_character = UKR_mo_veres
+		promote_character = UKR_mo_veres
+		set_country_flag = mo_ukr_pres_veres
+		add_war_support = 0.03
+		mo_ukr_guarantee_cost = yes
+		if = {
+			limit = {
+				has_global_flag = mo_ukr_road_chosen
+				NOT = { has_country_flag = mo_ukr_road_fortress }
+			}
+			country_event = { id = mo_ukr.41 days = 12 }
+		}
+	}
+	if = {
+		limit = { check_variable = { global.mo_ukr_president = 3 } }
+		recruit_character = UKR_mo_gaidai
+		promote_character = UKR_mo_gaidai
+		set_country_flag = mo_ukr_pres_gaidai
+		add_to_variable = { global.mo_ukr_light = 3 }
+		mo_ur_clamp = yes
+		mo_ukr_guarantee_cost = yes
+		if = {
+			limit = {
+				has_global_flag = mo_ukr_road_chosen
+				NOT = { has_country_flag = mo_ukr_road_builder }
+			}
+			country_event = { id = mo_ukr.41 days = 12 }
+		}
+	}
+	if = {
+		limit = { check_variable = { global.mo_ukr_president = 4 } }
+		recruit_character = UKR_mo_lun
+		promote_character = UKR_mo_lun
+		set_country_flag = mo_ukr_pres_lun
+		add_to_variable = { global.mo_ukr_gdisc = 10 }
+		mo_ur_clamp = yes
+		mo_ukr_guarantee_cost = yes
+		if = {
+			limit = {
+				has_global_flag = mo_ukr_road_chosen
+				NOT = { has_country_flag = mo_ukr_road_frontier }
+			}
+			country_event = { id = mo_ukr.41 days = 12 }
+		}
+	}
+	if = {
+		limit = { check_variable = { global.mo_ukr_president = 5 } }
+		recruit_character = UKR_mo_stasiuk
+		promote_character = UKR_mo_stasiuk
+		set_country_flag = mo_ukr_pres_stasiuk
+		add_to_variable = { global.mo_line_trust = 5 }
+		mo_ur_clamp = yes
+		mo_ukr_guarantee_cost = yes
+		if = {
+			limit = {
+				has_global_flag = mo_ukr_road_chosen
+				NOT = { has_country_flag = mo_ukr_road_bridge }
+			}
+			country_event = { id = mo_ukr.41 days = 12 }
+		}
+	}
+}
+mo_rus_leader_heir = {
+	RUS = { recruit_character = RUS_mo_heir promote_character = RUS_mo_heir }
+}
+mo_rus_leader_council = {
+	RUS = { recruit_character = RUS_mo_council promote_character = RUS_mo_council }
+}
+mo_rus_leader_committee = {
+	RUS = { recruit_character = RUS_mo_committee promote_character = RUS_mo_committee }
+}
+mo_month_sync = {
+	# Месяц года по общему счётчику дней: в движке нет триггера на месяц
+	set_temp_variable = { mo_d = global.num_days }
+	modulo_temp_variable = { mo_d = 365 }
+	divide_temp_variable = { mo_d = 30.42 }
+	add_to_temp_variable = { mo_d = 1 }
+	set_variable = { global.mo_month = mo_d }
+	subtract_from_variable = { global.mo_month = 0.499 }
+	round_variable = global.mo_month
+	clamp_variable = { var = global.mo_month min = 1 max = 12 }
+}
+mo_ukr_month = {
+	mo_month_sync = yes
+	mo_ukr_change = yes
+	mo_ukr_wave_check = yes
+	add_to_variable = { mo_quarter = 1 }
+	if = {
+		limit = { check_variable = { mo_quarter > 2 } }
+		set_variable = { mo_quarter = 0 }
+		mo_ukr_quarter = yes
+	}
+	if = {
+		limit = {
+			has_country_flag = mo_ukr_techrace
+			NOT = { has_country_flag = mo_ukr_novelty_recent }
+		}
+		if = {
+			limit = { has_country_flag = mo_ukr_hundred_workshops }
+			set_country_flag = { flag = mo_ukr_novelty_recent value = 1 days = 115 }
+		}
+		else = {
+			set_country_flag = { flag = mo_ukr_novelty_recent value = 1 days = 175 }
+		}
+		mo_novelty = yes
+	}
+	if = {
+		limit = {
+			has_war_with = RUS
+			check_variable = { global.mo_month < 3 }
+			date > 2027.12.1
+			NOT = { has_global_flag = mo_deal_energy }
+			NOT = { has_country_flag = mo_ukr_winter_recent }
+		}
+		set_country_flag = { flag = mo_ukr_winter_recent value = 1 days = 300 }
+		country_event = { id = mo_ukr.74 days = 9 }
+	}
+	if = {
+		limit = {
+			date > 2027.1.28
+			date < 2027.5.1
+			NOT = { has_global_flag = mo_cal_schedule }
+		}
+		set_global_flag = mo_cal_schedule
+		country_event = { id = mo_ukr.4 days = 9 }
+	}
+	if = {
+		limit = {
+			date > 2027.5.28
+			date < 2027.9.1
+			NOT = { has_global_flag = mo_cal_font }
+		}
+		set_global_flag = mo_cal_font
+		country_event = { id = mo_ukr.8 days = 19 }
+	}
+	if = {
+		limit = {
+			date > 2027.10.28
+			date < 2028.2.1
+			NOT = { has_global_flag = mo_cal_queue }
+			has_war_with = RUS
+		}
+		set_global_flag = mo_cal_queue
+		country_event = { id = mo_ukr.12 days = 14 }
+	}
+	if = {
+		limit = {
+			date > 2028.3.28
+			date < 2029.6.1
+			NOT = { has_global_flag = mo_cal_silence_shop }
+			has_global_flag = mo_truce_active
+		}
+		set_global_flag = mo_cal_silence_shop
+		country_event = { id = mo_ukr.18 days = 4 }
+	}
+	if = {
+		limit = {
+			date > 2028.11.28
+			date < 2030.4.1
+			NOT = { has_global_flag = mo_cal_ballot }
+			has_global_flag = mo_truce_active
+			has_country_flag = mo_ukr_law_lifted
+			OR = {
+				check_variable = { global.mo_month > 11 }
+				check_variable = { global.mo_month < 4 }
+			}
+		}
+		set_global_flag = mo_cal_ballot
+		country_event = { id = mo_ukr.39 days = 9 }
+	}
+	if = {
+		limit = {
+			date > 2029.3.28
+			date < 2030.5.1
+			NOT = { has_global_flag = mo_cal_meet }
+			has_global_flag = mo_ukr_road_chosen
+			has_global_flag = mo_rus_road_chosen
+		}
+		set_global_flag = mo_cal_meet
+		country_event = { id = mo_ukr.38 days = 5 }
+	}
+	if = {
+		limit = {
+			date > 2029.4.28
+			date < 2029.11.1
+			NOT = { has_global_flag = mo_cal_physicists }
+			has_global_flag = mo_truce_active
+		}
+		set_global_flag = mo_cal_physicists
+		country_event = { id = mo_ukr.43 days = 14 }
+	}
+	if = {
+		limit = {
+			date > 2029.9.28
+			date < 2030.3.1
+			NOT = { has_global_flag = mo_cal_common_tongue }
+			has_global_flag = mo_truce_active
+		}
+		set_global_flag = mo_cal_common_tongue
+		country_event = { id = mo_ukr.45 days = 9 }
+	}
+	if = {
+		limit = {
+			date > 2029.11.28
+			date < 2030.2.1
+			NOT = { has_global_flag = mo_cal_new_year_ukr }
+		}
+		set_global_flag = mo_cal_new_year_ukr
+		country_event = { id = mo_ukr.52 days = 28 }
+	}
+	if = {
+		limit = {
+			date > 2032.6.28
+			date < 2032.10.1
+			NOT = { has_global_flag = mo_cal_right_or_alive }
+			has_global_flag = mo_truce_broken
+			NOT = { has_global_flag = mo_war_ended }
+		}
+		set_global_flag = mo_cal_right_or_alive
+		country_event = { id = mo_ukr.65 days = 14 }
+	}
+	if = {
+		limit = {
+			date > 2032.9.28
+			date < 2032.12.1
+			NOT = { has_global_flag = mo_cal_last_schedule }
+		}
+		set_global_flag = mo_cal_last_schedule
+		country_event = { id = mo_ukr.66 days = 19 }
+	}
+	if = {
+		limit = {
+			date > 2032.1.28
+			date < 2032.5.1
+			NOT = { has_global_flag = mo_cal_same_machine_ukr }
+		}
+		set_global_flag = mo_cal_same_machine_ukr
+		country_event = { id = mo_ukr.63 days = 19 }
+	}
+	if = {
+		limit = {
+			NOT = { has_global_flag = mo_finale_u }
+			OR = { date > 2032.9.30 has_global_flag = mo_midnight_triggered }
+		}
+		set_global_flag = mo_finale_u
+		if = {
+			limit = { has_global_flag = mo_midnight_triggered }
+			country_event = { id = mo_ukr.75 days = 2 }
+		}
+		else = { country_event = { id = mo_ukr.75 days = 27 } }
+	}
+}
+mo_rus_month = {
+	mo_rus_change = yes
+	mo_rus_normal_check = yes
+	add_to_variable = { mo_quarter = 1 }
+	if = {
+		limit = { check_variable = { mo_quarter > 2 } }
+		set_variable = { mo_quarter = 0 }
+		mo_rus_quarter = yes
+	}
+	if = {
+		limit = {
+			has_country_flag = mo_rus_offices_open
+			NOT = { has_country_flag = mo_rus_bill_recent }
+		}
+		set_country_flag = { flag = mo_rus_bill_recent value = 1 days = 175 }
+		if = {
+			limit = { has_country_flag = mo_rus_bill_first }
+			mo_rus_bill_send = yes
+		}
+		else = { set_country_flag = mo_rus_bill_first }
+	}
+	if = {
+		limit = {
+			date > 2029.3.28
+			date < 2030.5.1
+			NOT = { has_global_flag = mo_cal_meet_r }
+			has_global_flag = mo_ukr_road_chosen
+			has_global_flag = mo_rus_road_chosen
+		}
+		set_global_flag = mo_cal_meet_r
+		country_event = { id = mo_rus.43 days = 5 }
+	}
+	if = {
+		limit = {
+			date > 2029.11.28
+			date < 2030.2.1
+			NOT = { has_global_flag = mo_cal_new_year_rus }
+		}
+		set_global_flag = mo_cal_new_year_rus
+		country_event = { id = mo_rus.49 days = 28 }
+	}
+	if = {
+		limit = {
+			date > 2032.1.28
+			date < 2032.5.1
+			NOT = { has_global_flag = mo_cal_same_machine_rus }
+		}
+		set_global_flag = mo_cal_same_machine_rus
+		country_event = { id = mo_rus.71 days = 19 }
+	}
+	if = {
+		limit = {
+			date > 2026.12.28
+			date < 2027.3.1
+			NOT = { has_global_flag = mo_cal_correction }
+		}
+		set_global_flag = mo_cal_correction
+		country_event = { id = mo_rus.4 days = 19 }
+	}
+	if = {
+		limit = {
+			date > 2027.6.28
+			date < 2027.11.1
+			NOT = { has_global_flag = mo_cal_petitioner }
+		}
+		set_global_flag = mo_cal_petitioner
+		country_event = { id = mo_rus.11 days = 24 }
+	}
+	if = {
+		limit = {
+			date > 2028.1.28
+			date < 2028.6.1
+			NOT = { has_global_flag = mo_cal_petitioner_energy }
+			NOT = { has_country_flag = mo_rus_closed_petitioner }
+		}
+		set_global_flag = mo_cal_petitioner_energy
+		country_event = { id = mo_rus.12 days = 4 }
+	}
+	if = {
+		limit = {
+			date > 2030.2.28
+			date < 2030.6.1
+			NOT = { has_global_flag = mo_cal_percent }
+		}
+		set_global_flag = mo_cal_percent
+		country_event = { id = mo_rus.47 days = 9 }
+	}
+	if = {
+		limit = {
+			date > 2030.3.28
+			date < 2031.12.1
+			NOT = { has_global_flag = mo_cal_new_broom }
+			OR = { has_country_flag = mo_rus_heir has_country_flag = mo_rus_council }
+			has_global_flag = mo_rus_road_chosen
+		}
+		set_global_flag = mo_cal_new_broom
+		country_event = { id = mo_rus.46 days = 7 }
+	}
+	if = {
+		limit = {
+			date > 2030.4.28
+			date < 2030.9.1
+			NOT = { has_global_flag = mo_cal_footnote }
+			has_global_flag = mo_truce_active
+			NOT = { has_global_flag = mo_ladder_done }
+			NOT = { has_global_flag = mo_peace_treaty }
+		}
+		set_global_flag = mo_cal_footnote
+		country_event = { id = mo_rus.50 days = 7 }
+	}
+	if = {
+		limit = {
+			date > 2030.8.28
+			date < 2031.2.1
+			NOT = { has_global_flag = mo_cal_first_run }
+			has_global_flag = mo_truce_broken
+			NOT = { has_global_flag = mo_kaliningrad_fallen }
+		}
+		set_global_flag = mo_cal_first_run
+		country_event = { id = mo_rus.57 days = 9 }
+	}
+	if = {
+		limit = {
+			date > 2030.11.28
+			date < 2031.4.1
+			NOT = { has_global_flag = mo_cal_vacation }
+			has_global_flag = mo_truce_broken
+		}
+		set_global_flag = mo_cal_vacation
+		country_event = { id = mo_rus.59 days = 19 }
+	}
+	if = {
+		limit = {
+			date > 2031.10.28
+			date < 2032.3.1
+			NOT = { has_global_flag = mo_cal_hundred_seven }
+			has_global_flag = mo_truce_broken
+		}
+		set_global_flag = mo_cal_hundred_seven
+		country_event = { id = mo_rus.69 days = 14 }
+	}
+	if = {
+		limit = {
+			date > 2031.12.28
+			date < 2032.4.1
+			NOT = { has_global_flag = mo_cal_oracle }
+		}
+		set_global_flag = mo_cal_oracle
+		country_event = { id = mo_rus.70 days = 24 }
+	}
+	if = {
+		limit = {
+			date > 2032.5.28
+			date < 2032.9.1
+			NOT = { has_global_flag = mo_cal_last_key }
+		}
+		set_global_flag = mo_cal_last_key
+		country_event = { id = mo_rus.72 days = 14 }
+	}
+	if = {
+		limit = {
+			date > 2032.8.28
+			date < 2032.11.1
+			NOT = { has_global_flag = mo_cal_no_signature }
+		}
+		set_global_flag = mo_cal_no_signature
+		country_event = { id = mo_rus.73 days = 9 }
+	}
+	if = {
+		limit = {
+			date > 2032.9.28
+			date < 2032.12.1
+			NOT = { has_global_flag = mo_cal_ladder }
+		}
+		set_global_flag = mo_cal_ladder
+		country_event = { id = mo_rus.74 days = 25 }
+	}
+	# Вопрос «кто после» закрывается в марте 2030 года сам, если на него не ответили
+	if = {
+		limit = {
+			date > 2030.2.28
+			NOT = { has_global_flag = mo_rus_succession }
+			NOT = { has_country_flag = mo_rus_default_stay }
+		}
+		set_country_flag = mo_rus_default_stay
+		set_country_flag = mo_rus_stay
+		set_global_flag = mo_rus_succession
+		add_to_variable = { global.mo_rus_hand = 10 }
+		add_to_variable = { global.mo_rus_normal = -2 }
+		mo_ur_clamp = yes
+	}
+	# Калининград: каждый прошедший рейс отодвигает август 2031 года на месяц
+	if = {
+		limit = {
+			has_global_flag = mo_truce_broken
+			date > 2031.7.28
+			NOT = { has_global_flag = mo_kaliningrad_fallen }
+			NOT = { has_global_flag = mo_cal_meeting }
+			NOT = { has_global_flag = mo_war_ended }
+		}
+		if = {
+			limit = { check_variable = { global.mo_kgd_hold > 0 } }
+			add_to_variable = { global.mo_kgd_hold = -1 }
+		}
+		else = {
+			set_global_flag = mo_cal_meeting
+			country_event = { id = mo_rus.68 days = 19 }
+		}
+	}
+	if = {
+		limit = {
+			NOT = { has_global_flag = mo_finale_r }
+			OR = { date > 2032.9.30 has_global_flag = mo_midnight_triggered }
+		}
+		set_global_flag = mo_finale_r
+		if = {
+			limit = { has_global_flag = mo_midnight_triggered }
+			country_event = { id = mo_rus.84 days = 3 }
+		}
+		else = { country_event = { id = mo_rus.84 days = 28 } }
+	}
+}
+mo_ur_world_month = {
+	mo_month_sync = yes
+	# Стол переговоров: март 2028 года, при отказе каждые полгода
+	if = {
+		limit = {
+			date > 2028.2.27
+			date < 2030.5.1
+			UKR = { has_war_with = RUS }
+			NOT = { has_global_flag = mo_truce_active }
+			NOT = { has_global_flag = mo_truce_broken }
+			NOT = { has_global_flag = mo_truce_talks }
+		}
+		mo_truce_offer = yes
+	}
+	# Перемирие с дырой: проверка раз в полгода
+	if = {
+		limit = {
+			has_global_flag = mo_truce_held
+			date > 2030.8.28
+			check_variable = { global.mo_hole_n < 4 }
+			NOT = { has_global_flag = mo_hole_recent }
+			NOT = { has_global_flag = mo_peace_treaty }
+		}
+		set_global_flag = { flag = mo_hole_recent value = 1 days = 175 }
+		mo_hole_send = yes
+	}
+	# Станция: четыре обрыва линии
+	if = {
+		limit = {
+			date > 2031.1.28
+			date < 2031.5.1
+			NOT = { has_global_flag = mo_station_n1 }
+			NOT = { has_global_flag = mo_station_dark }
+			NOT = { has_global_flag = mo_peace_treaty }
+		}
+		set_global_flag = mo_station_n1
+		mo_station_start = yes
+	}
+	if = {
+		limit = {
+			date > 2031.7.28
+			date < 2031.11.1
+			NOT = { has_global_flag = mo_station_n2 }
+			NOT = { has_global_flag = mo_station_dark }
+			NOT = { has_global_flag = mo_peace_treaty }
+		}
+		set_global_flag = mo_station_n2
+		add_to_variable = { global.mo_line_trust = -10 }
+		mo_ur_clamp = yes
+		mo_station_start = yes
+	}
+	if = {
+		limit = {
+			date > 2032.1.28
+			date < 2032.5.1
+			NOT = { has_global_flag = mo_station_n3 }
+			NOT = { has_global_flag = mo_station_dark }
+			NOT = { has_global_flag = mo_peace_treaty }
+		}
+		set_global_flag = mo_station_n3
+		add_to_variable = { global.mo_line_trust = -10 }
+		mo_ur_clamp = yes
+		mo_station_start = yes
+	}
+	if = {
+		limit = {
+			date > 2032.7.28
+			date < 2032.11.1
+			NOT = { has_global_flag = mo_station_n4 }
+			NOT = { has_global_flag = mo_station_dark }
+			NOT = { has_global_flag = mo_peace_treaty }
+		}
+		set_global_flag = mo_station_n4
+		add_to_variable = { global.mo_line_trust = -10 }
+		mo_ur_clamp = yes
+		mo_station_start = yes
+	}
+	if = {
+		limit = {
+			date > 2027.3.28
+			date < 2027.7.1
+			NOT = { has_global_flag = mo_cal_fra_vote }
+		}
+		set_global_flag = mo_cal_fra_vote
+		FRA = { country_event = { id = mo_neighbours.1 days = 27 } }
+	}
+	if = {
+		limit = {
+			date > 2028.3.28
+			date < 2028.8.1
+			NOT = { has_global_flag = mo_cal_mld_lock }
+		}
+		set_global_flag = mo_cal_mld_lock
+		MLV = { country_event = { id = mo_neighbours.3 days = 14 } }
+	}
+	if = {
+		limit = {
+			date > 2028.9.28
+			date < 2029.2.1
+			NOT = { has_global_flag = mo_cal_ger_factory }
+		}
+		set_global_flag = mo_cal_ger_factory
+		GER = { country_event = { id = mo_neighbours.4 days = 19 } }
+	}
+	if = {
+		limit = {
+			date > 2029.3.28
+			date < 2029.8.1
+			NOT = { has_global_flag = mo_cal_geo_visa }
+		}
+		set_global_flag = mo_cal_geo_visa
+		GEO = { country_event = { id = mo_neighbours.6 days = 4 } }
+	}
+	if = {
+		limit = {
+			date > 2029.6.28
+			date < 2029.11.1
+			NOT = { has_global_flag = mo_cal_eng_budget }
+		}
+		set_global_flag = mo_cal_eng_budget
+		ENG = { country_event = { id = mo_neighbours.8 days = 19 } }
+	}
+	if = {
+		limit = {
+			date > 2029.9.28
+			date < 2030.2.1
+			NOT = { has_global_flag = mo_cal_hun_veto }
+		}
+		set_global_flag = mo_cal_hun_veto
+		HUN = { country_event = { id = mo_neighbours.9 days = 19 } }
+	}
+	if = {
+		limit = {
+			date > 2029.12.28
+			date < 2030.4.1
+			NOT = { has_global_flag = mo_cal_bal_house }
+		}
+		set_global_flag = mo_cal_bal_house
+		EST = { country_event = { id = mo_neighbours.10 days = 19 } }
+	}
+	if = {
+		limit = {
+			date > 2029.10.28
+			date < 2030.3.1
+			NOT = { has_global_flag = mo_cal_chi_visit }
+		}
+		set_global_flag = mo_cal_chi_visit
+		CHI = { country_event = { id = mo_neighbours.12 days = 4 } }
+	}
+	if = {
+		limit = {
+			date > 2030.6.28
+			date < 2030.11.1
+			NOT = { has_global_flag = mo_cal_usa_invoice }
+		}
+		set_global_flag = mo_cal_usa_invoice
+		USA = { country_event = { id = mo_neighbours.15 days = 9 } }
+	}
+	if = {
+		limit = {
+			date > 2030.7.28
+			date < 2030.12.1
+			NOT = { has_global_flag = mo_cal_blr_term }
+		}
+		set_global_flag = mo_cal_blr_term
+		BLR = { country_event = { id = mo_neighbours.17 days = 14 } }
+	}
+	if = {
+		limit = {
+			date > 2031.4.28
+			date < 2031.9.1
+			NOT = { has_global_flag = mo_cal_tur_pilot }
+		}
+		set_global_flag = mo_cal_tur_pilot
+		TUR = { country_event = { id = mo_neighbours.18 days = 9 } }
+	}
+	if = {
+		limit = {
+			date > 2031.6.28
+			date < 2031.11.1
+			NOT = { has_global_flag = mo_cal_aze_line }
+		}
+		set_global_flag = mo_cal_aze_line
+		AZE = { country_event = { id = mo_neighbours.19 days = 14 } }
+	}
+	if = {
+		limit = {
+			date > 2032.4.28
+			date < 2032.8.1
+			NOT = { has_global_flag = mo_cal_chi_tea }
+			has_global_flag = mo_truce_broken
+			NOT = { has_global_flag = mo_war_ended }
+		}
+		set_global_flag = mo_cal_chi_tea
+		CHI = { country_event = { id = mo_neighbours.20 days = 14 } }
+	}
+}
+mo_fuel_hit = {
+	RUS = {
+		if = {
+			limit = { has_country_flag = mo_rus_nets }
+			add_timed_idea = { idea = mo_rus_refineries_burning days = 45 }
+		}
+		else = { add_timed_idea = { idea = mo_rus_refineries_burning days = 90 } }
+		if = {
+			limit = { NOT = { has_country_flag = mo_rus_raid_recent } }
+			set_country_flag = { flag = mo_rus_raid_recent value = 1 days = 270 }
+			country_event = { id = mo_rus.20 days = 2 }
+		}
+	}
+}
+mo_meet_effects = {
+	if = {
+		limit = {
+			UKR = { has_country_flag = mo_ukr_road_republic }
+			RUS = { has_country_flag = mo_rus_road_siege }
+		}
+		add_to_variable = { global.mo_rus_hand = 3 }
+		add_to_variable = { global.mo_rus_normal = 3 }
+		mo_ur_clamp = yes
+	}
+	else_if = {
+		limit = {
+			UKR = { has_country_flag = mo_ukr_road_republic }
+			RUS = { has_country_flag = mo_rus_road_country }
+		}
+		add_to_variable = { global.mo_fear_ukr = -8 }
+		add_to_variable = { global.mo_fear_rus = -8 }
+		mo_ur_clamp = yes
+	}
+	else_if = {
+		limit = {
+			UKR = { has_country_flag = mo_ukr_road_republic }
+			RUS = { has_country_flag = mo_rus_road_republic }
+		}
+		add_to_variable = { global.mo_europe_order = 10 }
+		mo_ur_clamp = yes
+	}
+	else_if = {
+		limit = {
+			UKR = { has_country_flag = mo_ukr_road_republic }
+			RUS = { has_country_flag = mo_rus_road_restrainer }
+		}
+		add_to_variable = { global.mo_frame_ravn = -5 }
+		mo_ur_clamp = yes
+	}
+	else_if = {
+		limit = {
+			UKR = { has_country_flag = mo_ukr_road_republic }
+			RUS = { has_country_flag = mo_rus_road_gathering }
+		}
+		add_to_variable = { global.mo_ukr_accord = -5 }
+		add_to_variable = { global.mo_fear_ukr = 6 }
+		mo_ur_clamp = yes
+	}
+	else_if = {
+		limit = {
+			UKR = { has_country_flag = mo_ukr_road_fortress }
+			RUS = { has_country_flag = mo_rus_road_siege }
+		}
+		add_to_variable = { global.mo_fear_ukr = 5 }
+		add_to_variable = { global.mo_fear_rus = 5 }
+		set_global_flag = mo_twins_early
+		mo_ur_clamp = yes
+	}
+	else_if = {
+		limit = {
+			UKR = { has_country_flag = mo_ukr_road_fortress }
+			RUS = { has_country_flag = mo_rus_road_country }
+		}
+		add_to_variable = { global.mo_ukr_debt = 5 }
+		mo_ur_clamp = yes
+	}
+	else_if = {
+		limit = {
+			UKR = { has_country_flag = mo_ukr_road_fortress }
+			RUS = { has_country_flag = mo_rus_road_republic }
+		}
+		add_to_variable = { global.mo_fear_ukr = 3 }
+		add_to_variable = { global.mo_fear_rus = -3 }
+		mo_ur_clamp = yes
+	}
+	else_if = {
+		limit = {
+			UKR = { has_country_flag = mo_ukr_road_fortress }
+			RUS = { has_country_flag = mo_rus_road_restrainer }
+		}
+		add_to_variable = { global.mo_fear_ukr = 3 }
+		add_to_variable = { global.mo_ukr_debt = 4 }
+		mo_ur_clamp = yes
+	}
+	else_if = {
+		limit = {
+			UKR = { has_country_flag = mo_ukr_road_fortress }
+			RUS = { has_country_flag = mo_rus_road_gathering }
+		}
+		add_to_variable = { global.mo_fear_ukr = 6 }
+		add_to_variable = { global.mo_fear_rus = 4 }
+		set_global_flag = mo_break_likely
+		mo_ur_clamp = yes
+	}
+	else_if = {
+		limit = {
+			UKR = { has_country_flag = mo_ukr_road_builder }
+			RUS = { has_country_flag = mo_rus_road_siege }
+		}
+		add_to_variable = { global.mo_ukr_people = 3 }
+		add_to_variable = { global.mo_rus_wear = 3 }
+		mo_ur_clamp = yes
+	}
+	else_if = {
+		limit = {
+			UKR = { has_country_flag = mo_ukr_road_builder }
+			RUS = { has_country_flag = mo_rus_road_country }
+		}
+		add_to_variable = { global.mo_fear_ukr = -5 }
+		add_to_variable = { global.mo_fear_rus = -5 }
+		1087 = {
+			if = {
+				limit = { is_controlled_by = UKR }
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
+			}
+		}
+		RUS = {
+			660 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
+			}
+		}
+		mo_ur_clamp = yes
+	}
+	else_if = {
+		limit = {
+			UKR = { has_country_flag = mo_ukr_road_builder }
+			RUS = { has_country_flag = mo_rus_road_republic }
+		}
+		add_to_variable = { global.mo_europe_order = 5 }
+		mo_ur_clamp = yes
+	}
+	else_if = {
+		limit = {
+			UKR = { has_country_flag = mo_ukr_road_builder }
+			RUS = { has_country_flag = mo_rus_road_restrainer }
+		}
+		add_to_variable = { global.mo_line_trust = 3 }
+		mo_ur_clamp = yes
+	}
+	else_if = {
+		limit = {
+			UKR = { has_country_flag = mo_ukr_road_builder }
+			RUS = { has_country_flag = mo_rus_road_gathering }
+		}
+		add_to_variable = { global.mo_ukr_money = 10 }
+		add_to_variable = { global.mo_ukr_accord = -6 }
+		mo_ur_clamp = yes
+	}
+	else_if = {
+		limit = {
+			UKR = { has_country_flag = mo_ukr_road_frontier }
+			RUS = { has_country_flag = mo_rus_road_siege }
+		}
+		add_to_variable = { global.mo_ukr_next_line = 10 }
+		add_to_variable = { global.mo_europe_order = -5 }
+		mo_ur_clamp = yes
+	}
+	else_if = {
+		limit = {
+			UKR = { has_country_flag = mo_ukr_road_frontier }
+			RUS = { has_country_flag = mo_rus_road_country }
+		}
+		add_to_variable = { global.mo_ukr_gdisc = -20 }
+		mo_ur_clamp = yes
+	}
+	else_if = {
+		limit = {
+			UKR = { has_country_flag = mo_ukr_road_frontier }
+			RUS = { has_country_flag = mo_rus_road_republic }
+		}
+		add_to_variable = { global.mo_europe_order = 8 }
+		add_to_variable = { global.mo_ukr_money = -5 }
+		mo_ur_clamp = yes
+	}
+	else_if = {
+		limit = {
+			UKR = { has_country_flag = mo_ukr_road_frontier }
+			RUS = { has_country_flag = mo_rus_road_restrainer }
+		}
+		add_to_variable = { global.mo_fear_ukr = 6 }
+		add_to_variable = { global.mo_fear_rus = 6 }
+		mo_ur_clamp = yes
+	}
+	else_if = {
+		limit = {
+			UKR = { has_country_flag = mo_ukr_road_frontier }
+			RUS = { has_country_flag = mo_rus_road_gathering }
+		}
+		add_to_variable = { global.mo_fear_ukr = 10 }
+		add_to_variable = { global.mo_fear_rus = 10 }
+		set_global_flag = mo_baltic_likely
+		mo_ur_clamp = yes
+	}
+	else_if = {
+		limit = {
+			UKR = { has_country_flag = mo_ukr_road_bridge }
+			RUS = { has_country_flag = mo_rus_road_siege }
+		}
+		add_to_variable = { global.mo_ukr_accord = -8 }
+		mo_ur_clamp = yes
+	}
+	else_if = {
+		limit = {
+			UKR = { has_country_flag = mo_ukr_road_bridge }
+			RUS = { has_country_flag = mo_rus_road_country }
+		}
+		add_to_variable = { global.mo_fear_ukr = -12 }
+		add_to_variable = { global.mo_fear_rus = -12 }
+		add_to_variable = { global.mo_line_trust = 10 }
+		mo_ur_clamp = yes
+	}
+	else_if = {
+		limit = {
+			UKR = { has_country_flag = mo_ukr_road_bridge }
+			RUS = { has_country_flag = mo_rus_road_republic }
+		}
+		add_to_variable = { global.mo_line_trust = 8 }
+		mo_ur_clamp = yes
+	}
+	else_if = {
+		limit = {
+			UKR = { has_country_flag = mo_ukr_road_bridge }
+			RUS = { has_country_flag = mo_rus_road_restrainer }
+		}
+		add_to_variable = { global.mo_line_trust = 6 }
+		add_to_variable = { global.mo_ukr_accord = -3 }
+		mo_ur_clamp = yes
+	}
+	else_if = {
+		limit = {
+			UKR = { has_country_flag = mo_ukr_road_bridge }
+			RUS = { has_country_flag = mo_rus_road_gathering }
+		}
+		add_to_variable = { global.mo_fear_ukr = 8 }
+		add_to_variable = { global.mo_ukr_accord = -6 }
+		mo_ur_clamp = yes
+	}
+}
