@@ -4,6 +4,7 @@ technologies = {
 	@rocket_artillery = 3
 
 	gw_artillery = {
+		start_year = 1960
 
 		enable_equipments = {
 			artillery_equipment_1
@@ -18,20 +19,8 @@ technologies = {
 			soft_attack = 0.1
 		}
 
-		path = {
-			leads_to_tech = interwar_artillery
-			research_cost_coeff = 1
-		}
 
-		path = {
-			leads_to_tech = interwar_antitank
-			research_cost_coeff = 1
-		}
 
-		path = {
-			leads_to_tech = interwar_antiair
-			research_cost_coeff = 1
-		}
 
 		enable_equipment_modules = {
 			ship_anti_air_1
@@ -53,10 +42,6 @@ technologies = {
 
 		research_cost = 1.5
 
-		folder = {
-			name = artillery_folder
-			position = { x = 0 y = 0 }
-		}
 
 		categories = {
 			artillery
@@ -83,6 +68,8 @@ technologies = {
 				date > "1939.1.1"
 			}
 		}
+			folder = { name = artillery_folder position = { x = 0 y = 0 } }
+		path = { leads_to_tech = interwar_artillery research_cost_coeff = 1 }
 	}
 
 	interwar_artillery = {
@@ -108,19 +95,11 @@ technologies = {
 			#secondary_turret_close_support_gun #MM: Has art and loc but no module definition
 		}
 
-		path = {
-			leads_to_tech = artillery1
-			research_cost_coeff = 1
-		}
 
 		research_cost = 1.5
 
-		start_year = 1990
+		start_year = 1980
 
-		folder = {
-			name = artillery_folder
-			position = { x = 0 y = 2 }
-		}
 
 		categories = {
 			artillery
@@ -158,6 +137,8 @@ technologies = {
 				original_tag = JAP
 			}
 		}
+			folder = { name = artillery_folder position = { x = 0 y = 4 } }
+		path = { leads_to_tech = artillery1 research_cost_coeff = 1 }
 	}
 
 	artillery1 = {
@@ -177,29 +158,13 @@ technologies = {
 			lc_assault_gun #Module for Land Cruiser
 		}
 
-		path = {
-			leads_to_tech = artillery2
-			research_cost_coeff = 1
-		}
 
-		path = {
-			leads_to_tech = sp_artillery_rocket_assisted_projectiles_tech
-			research_cost_coeff = 1
-		}
 
-		path = {
-			leads_to_tech = sp_artillery_purpose_built_gun_motor_carriages_tech
-			research_cost_coeff = 1
-		}
 
 		research_cost = 1
 
 		start_year = 2000
 
-		folder = {
-			name = artillery_folder
-			position = { x = 0 y = 4 }
-		}
 
 		categories = {
 			artillery
@@ -226,6 +191,7 @@ technologies = {
 				date > "1939.1.6"
 			}
 		}
+			folder = { name = artillery_folder position = { x = 0 y = 8 } }
 	}
 
 	artillery2 = {
@@ -246,24 +212,12 @@ technologies = {
 			soft_attack = 0.05
 		}
 
-		path = {
-			leads_to_tech = artillery3
-			research_cost_coeff = 1
-		}
 
-		path = {
-			leads_to_tech = rocket_artillery
-			research_cost_coeff = 1
-		}
 
 		research_cost = 1
 
 		start_year = 2010
 
-		folder = {
-			name = artillery_folder
-			position = { x = 0 y = 6 }
-		}
 
 		categories = {
 			artillery
@@ -318,19 +272,11 @@ technologies = {
 		enable_equipment_modules = {
 			tank_medium_howitzer_2
 		}
-		path = {
-			leads_to_tech = artillery4
-			research_cost_coeff = 1
-		}
 
 		research_cost = 1
 
 		start_year = 2010
 
-		folder = {
-			name = artillery_folder
-			position = { x = 0 y = 8 }
-		}
 
 		categories = {
 			artillery
@@ -373,19 +319,11 @@ technologies = {
 			tank_medium_cannon_2
 		}
 
-		path = {
-			leads_to_tech = artillery5
-			research_cost_coeff = 1
-		}
 
 		research_cost = 2
 
 		start_year = 2020
 
-		folder = {
-			name = artillery_folder
-			position = { x = 0 y = 10 }
-		}
 
 		categories = {
 			artillery
@@ -440,10 +378,6 @@ technologies = {
 
 		start_year = 2025
 
-		folder = {
-			name = artillery_folder
-			position = { x = 0 y = 12 }
-		}
 
 		categories = {
 			artillery
@@ -513,19 +447,11 @@ technologies = {
 			lc_rocket_launcher #Module for Land Cruiser
 		}
 
-		path = {
-			leads_to_tech = rocket_artillery2
-			research_cost_coeff = 1
-		}
 
 		research_cost = 2
 
-		start_year = 2010
+		start_year = 1970
 
-		folder = {
-			name = artillery_folder
-			position = { x = @rocket_artillery y = 6 }
-		}
 
 		ai_will_do = {
 			factor = 1
@@ -547,6 +473,8 @@ technologies = {
 			mio_cat_all_artillery_equipment
 		}
 		special_project_specialization = { specialization_air }
+			folder = { name = artillery_folder position = { x = 0 y = 2 } }
+		path = { leads_to_tech = rocket_artillery2 research_cost_coeff = 1 }
 	}
 
 	rocket_artillery2 = {
@@ -559,19 +487,11 @@ technologies = {
 			soft_attack = 0.1
 		}
 
-		path = {
-			leads_to_tech = rocket_artillery3
-			research_cost_coeff = 1
-		}
 
 		research_cost = 1
 
-		start_year = 2010
+		start_year = 1990
 
-		folder = {
-			name = artillery_folder
-			position = { x = @rocket_artillery y = 8 }
-		}
 
 		ai_will_do = {
 			factor = 1
@@ -587,6 +507,8 @@ technologies = {
 			mio_cat_all_artillery_equipment
 		}
 		special_project_specialization = { specialization_air }
+			folder = { name = artillery_folder position = { x = 0 y = 6 } }
+		path = { leads_to_tech = mo_precision_mlrs_2021 research_cost_coeff = 1 }
 	}
 
 	rocket_artillery3 = {
@@ -598,19 +520,11 @@ technologies = {
 			soft_attack = 0.1
 		}
 
-		path = {
-			leads_to_tech = rocket_artillery4
-			research_cost_coeff = 1
-		}
 
 		research_cost = 1
 
 		start_year = 2020
 
-		folder = {
-			name = artillery_folder
-			position = { x = @rocket_artillery y = 10 }
-		}
 
 		ai_will_do = {
 			factor = 1
@@ -643,10 +557,6 @@ technologies = {
 
 		start_year = 2025
 
-		folder = {
-			name = artillery_folder
-			position = { x = @rocket_artillery y = 12 }
-		}
 
 		ai_will_do = {
 			factor = 1
@@ -691,19 +601,11 @@ technologies = {
 			anti_air_battery
 		}
 
-		path = {
-			leads_to_tech = antiair1
-			research_cost_coeff = 1
-		}
 
 		research_cost = 1.5
 
 		start_year = 1990
 
-		folder = {
-			name = artillery_folder
-			position = { x = @anti_air y = 2 }
-		}
 
 		ai_will_do = {
 			factor = 1
@@ -776,19 +678,11 @@ technologies = {
 		}
 		tech_air_damage_factor = -0.02
 
-		path = {
-			leads_to_tech = antiair2
-			research_cost_coeff = 1
-		}
 
 		research_cost = 1
 
 		start_year = 2000
 
-		folder = {
-			name = artillery_folder
-			position = { x = @anti_air y = 4 }
-		}
 
 		ai_will_do = {
 			factor = 1
@@ -849,24 +743,12 @@ technologies = {
 			lc_heavy_anti_air_battery #Module for Land Cruiser
 		}
 
-		path = {
-			leads_to_tech = antiair3
-			research_cost_coeff = 1
-		}
 
-		path = {
-			leads_to_tech = sp_shock_hardening_techniques
-			research_cost_coeff = 1
-		}
 
 		research_cost = 1
 
 		start_year = 2010
 
-		folder = {
-			name = artillery_folder
-			position = { x = @anti_air y = 6 }
-		}
 
 		ai_will_do = {
 			factor = 2
@@ -940,19 +822,11 @@ technologies = {
 
 		tech_air_damage_factor = -0.02
 
-		path = {
-			leads_to_tech = antiair4
-			research_cost_coeff = 1
-		}
 
 		research_cost = 1
 
 		start_year = 2010
 
-		folder = {
-			name = artillery_folder
-			position = { x = @anti_air y = 8 }
-		}
 
 		ai_will_do = {
 			factor = 1
@@ -1023,19 +897,11 @@ technologies = {
 
 		tech_air_damage_factor = -0.02
 
-		path = {
-			leads_to_tech = antiair5
-			research_cost_coeff = 1
-		}
 
 		research_cost = 1
 
 		start_year = 2020
 
-		folder = {
-			name = artillery_folder
-			position = { x = @anti_air y = 10 }
-		}
 
 		ai_will_do = {
 			factor = 1
@@ -1096,10 +962,6 @@ technologies = {
 
 		start_year = 2025
 
-		folder = {
-			name = artillery_folder
-			position = { x = @anti_air y = 12 }
-		}
 
 		ai_will_do = {
 			factor = 1
@@ -1171,19 +1033,11 @@ technologies = {
 		}
 		#End Pfot
 
-		path = {
-			leads_to_tech = antitank1
-			research_cost_coeff = 1
-		}
 
 		research_cost = 1.5
 
-		start_year = 1990
+		start_year = 1970
 
-		folder = {
-			name = artillery_folder
-			position = { x = @anti_tank y = 2 }
-		}
 
 		ai_will_do = {
 			base = 1
@@ -1248,6 +1102,8 @@ technologies = {
 			mio_cat_all_artillery_equipment
 		}
 		special_project_specialization = { specialization_land }
+			folder = { name = artillery_folder position = { x = 0 y = 2 } }
+		path = { leads_to_tech = antitank1 research_cost_coeff = 1 }
 	}
 
 	antitank1 = {
@@ -1270,19 +1126,11 @@ technologies = {
 			tank_medium_cannon
 			squeezebore_adaptor
 		}
-		path = {
-			leads_to_tech = antitank2
-			research_cost_coeff = 1
-		}
 
 		research_cost = 1
 
-		start_year = 2000
+		start_year = 1990
 
-		folder = {
-			name = artillery_folder
-			position = { x = @anti_tank y = 4 }
-		}
 
 		ai_will_do = {
 			factor = 1
@@ -1324,6 +1172,8 @@ technologies = {
 			mio_cat_all_artillery_equipment
 		}
 		special_project_specialization = { specialization_land }
+			folder = { name = artillery_folder position = { x = 0 y = 6 } }
+		path = { leads_to_tech = antitank2 research_cost_coeff = 1 }
 	}
 
 	antitank2 = {
@@ -1342,19 +1192,11 @@ technologies = {
 			tank_heavy_cannon_2
 			tank_buster_2
 		}
-		path = {
-			leads_to_tech = antitank3
-			research_cost_coeff = 1
-		}
 
 		research_cost = 1
 
 		start_year = 2010
 
-		folder = {
-			name = artillery_folder
-			position = { x = @anti_tank y = 6 }
-		}
 
 		ai_will_do = {
 			factor = 1
@@ -1405,6 +1247,8 @@ technologies = {
 			mio_cat_all_artillery_equipment
 		}
 		special_project_specialization = { specialization_land }
+			folder = { name = artillery_folder position = { x = 0 y = 10 } }
+		path = { leads_to_tech = antitank3 research_cost_coeff = 1 }
 	}
 
 	antitank3 = {
@@ -1426,24 +1270,12 @@ technologies = {
 			ap_attack = 0.05
 		}
 
-		path = {
-			leads_to_tech = antitank4
-			research_cost_coeff = 1
-		}
 
-		path = { #Pfot
-			leads_to_tech = sp_advance_sabot_shells
-			research_cost_coeff = 1
-		}
 
 		research_cost = 1
 
-		start_year = 2010
+		start_year = 2027
 
-		folder = {
-			name = artillery_folder
-			position = { x = @anti_tank y = 8 }
-		}
 
 		categories = {
 			artillery
@@ -1496,6 +1328,7 @@ technologies = {
 				}
 			}
 		}
+			folder = { name = artillery_folder position = { x = 0 y = 14 } }
 	}
 
 	antitank4 = {
@@ -1518,19 +1351,11 @@ technologies = {
 			ap_attack = 0.05
 		}
 
-		path = {
-			leads_to_tech = antitank5
-			research_cost_coeff = 1
-		}
 
 		research_cost = 1
 
 		start_year = 2020
 
-		folder = {
-			name = artillery_folder
-			position = { x = @anti_tank y = 10 }
-		}
 
 		ai_will_do = {
 			factor = 1
@@ -1593,10 +1418,6 @@ technologies = {
 
 		start_year = 2025
 
-		folder = {
-			name = artillery_folder
-			position = { x = @anti_tank y = 12 }
-		}
 
 		ai_will_do = {
 			factor = 1
@@ -1736,10 +1557,6 @@ technologies = {
 
 		start_year = 2010
 
-		folder = {
-			name = artillery_folder
-			position = { x = -2 y = 6 }
-		}
 
 		categories = {
 			artillery
@@ -1790,10 +1607,6 @@ technologies = {
 
 		start_year = 2010
 
-		folder = {
-			name = artillery_folder
-			position = { x = -4 y = 6 }
-		}
 
 		categories = {
 			artillery
@@ -1830,19 +1643,11 @@ technologies = {
 		static_anti_air_damage_factor = 0.15
 		static_anti_air_hit_chance_factor = 0.3 
 
-		path = {
-			leads_to_tech = sp_variable_time_fuze_shells
-			research_cost_coeff = 1
-		}
         
         force_use_small_tech_layout = yes		
 		is_special_project_tech = yes	
 		research_cost = 1.5
 		start_year = 2010
-		folder = {
-			name = artillery_folder
-			position = { x = -9 y = 8 }
-		}
 
 		categories = {
 			artillery
@@ -1885,10 +1690,6 @@ technologies = {
 		start_year = 2020
 		is_special_project_tech = yes
 			
-		folder = {
-			name = artillery_folder
-			position = { x = -9 y = 10 }
-		}
 
 		categories = {
 			artillery
@@ -2046,10 +1847,6 @@ technologies = {
 		start_year = 2020
 		is_special_project_tech = yes
 			
-		folder = {
-			name = artillery_folder
-			position = { x = 5 y = 10 }
-		}
 
 		categories = {
 			artillery

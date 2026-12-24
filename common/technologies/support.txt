@@ -1867,20 +1867,8 @@ technologies = {
 
 		research_cost = 1.5
 		start_year = 1960
-		folder = {
-			name = support_folder
-			position = { x = 0 y = @1918 }
-		}
 
-		path = {
-			leads_to_tech = wartime_train
-			research_cost_coeff = 1
-		}
 
-		path = {
-			leads_to_tech = armored_train
-			research_cost_coeff = 1
-		}
 
 		categories = {
 			train_tech
@@ -1907,6 +1895,8 @@ technologies = {
 				date > "1938.1.1"
 			}
 		}
+			folder = { name = support_folder position = { x = 0 y = 0 } }
+		path = { leads_to_tech = wartime_train research_cost_coeff = 1 }
 	}
 
 	railway_gun = {
@@ -1927,10 +1917,6 @@ technologies = {
 
 		research_cost = 1.5
 		start_year = 1990
-		folder = {
-			name = support_folder
-			position = { x = 4 y = 3 }
-		}
 
 		categories = {
 			train_tech
@@ -1962,10 +1948,6 @@ technologies = {
 
 		research_cost = 1.5
 		start_year = 2000
-		folder = {
-			name = support_folder
-			position = { x = 0 y = @1939 }
-		}
 
 		categories = {
 			train_tech
@@ -1993,6 +1975,7 @@ technologies = {
 				date > "1942.1.1"
 			}
 		}
+			folder = { name = support_folder position = { x = 0 y = 8 } }
 	}
 
 	armored_train = {
@@ -2004,17 +1987,9 @@ technologies = {
 			has_dlc = "No Step Back"
 		}
 
-		path = {
-			leads_to_tech = railway_gun
-			research_cost_coeff = 1
-		}
 
 		research_cost = 1.5
 		start_year = 1990
-		folder = {
-			name = support_folder
-			position = { x = 2 y = 3 }
-		}
 
 		categories = {
 			train_tech

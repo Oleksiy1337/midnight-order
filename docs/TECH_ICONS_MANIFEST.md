@@ -373,11 +373,11 @@
 | `RUS` | `GFX_RUS_mo_arty_2024_gmlrs_medium` | `gfx/interface/technologies/mo_countries/RUS/mo_arty_2024_gmlrs.dds` | 172x64 / 64x64 | Торнадо-С (9М544) | custom |
 | `RUS` | `GFX_RUS_mo_arty_spg_1990_medium` | `gfx/interface/technologies/mo_countries/RUS/mo_arty_1990.dds` | 172x64 / 64x64 | mo_arty_spg_1990 | custom |
 | `RUS` | `GFX_RUS_mo_drone_fpv_2024_medium` | `gfx/interface/technologies/mo_countries/RUS/mo_drone_fpv_2024.dds` | 172x64 / 64x64 | Ланцет / Герань-2 | custom |
-| `RUS` | `GFX_RUS_mo_drone_recon_2010_medium` | `gfx/interface/technologies/mo_countries/RUS/mo_drone_recon_2010.dds` | 172x64 / 64x64 | Орлан-10 / ZALA | custom |
+| `RUS` | `GFX_RUS_mo_drone_recon_2010_medium` | `gfx/interface/technologies/mo_countries/RUS/mo_drone_recon_2010.dds` | 172x64 / 64x64 | Орлан-10 / ЗАЛА | custom |
 | `RUS` | `GFX_RUS_mo_fpv_drones_2023_medium` | `gfx/interface/technologies/mo_countries/RUS/mo_drone_fpv_2024.dds` | 172x64 / 64x64 | mo_fpv_drones_2023 | custom |
 | `RUS` | `GFX_RUS_mo_integrated_bmd_2028_medium` | `gfx/interface/technologies/mo_countries/RUS/mo_sam_2027.dds` | 172x64 / 64x64 | mo_integrated_bmd_2028 | custom |
 | `RUS` | `GFX_RUS_mo_mbt_2000_medium` | `gfx/interface/technologies/mo_countries/RUS/mo_mbt_2000.dds` | 172x64 / 64x64 | Т-90А / Т-72Б3 | custom |
-| `RUS` | `GFX_RUS_mo_mbt_2024_medium` | `gfx/interface/technologies/mo_countries/RUS/mo_mbt_2024.dds` | 172x64 / 64x64 | Т-90М Прорыв / Т-80БВМ | custom |
+| `RUS` | `GFX_RUS_mo_mbt_2024_medium` | `gfx/interface/technologies/mo_countries/RUS/mo_mbt_2024.dds` | 172x64 / 64x64 | Т-90М / Т-80БВМ | custom |
 | `RUS` | `GFX_RUS_mo_mbt_gen3_2000_medium` | `gfx/interface/technologies/mo_countries/RUS/mo_mbt_2000.dds` | 172x64 / 64x64 | mo_mbt_gen3_2000 | custom |
 | `RUS` | `GFX_RUS_mo_mbt_gen3p_2024_medium` | `gfx/interface/technologies/mo_countries/RUS/mo_mbt_2024.dds` | 172x64 / 64x64 | mo_mbt_gen3p_2024 | custom |
 | `RUS` | `GFX_RUS_mo_precision_mlrs_2021_medium` | `gfx/interface/technologies/mo_countries/RUS/mo_arty_2024_gmlrs.dds` | 172x64 / 64x64 | mo_precision_mlrs_2021 | custom |
@@ -388,7 +388,7 @@
 | `RUS` | `GFX_RUS_modern_small_airframe_medium` | `gfx/interface/technologies/mo_countries/RUS/small_plane_airframe_4.dds` | 172x64 / 64x64 | modern_small_airframe | custom |
 | `RUS` | `GFX_RUS_motorized_equipment_1_medium` | `gfx/interface/technologies/mo_countries/RUS/motorized_equipment_1.dds` | 172x64 / 64x64 | Тигр-М / КАМАЗ-5350 | custom |
 | `RUS` | `GFX_RUS_rocket_artillery_equipment_2_medium` | `gfx/interface/technologies/mo_countries/RUS/rocket_artillery_equipment_2.dds` | 172x64 / 64x64 | Торнадо-С | custom |
-| `RUS` | `GFX_RUS_ship_hull_light_3_medium` | `gfx/interface/technologies/mo_countries/RUS/ship_hull_light_3.dds` | 172x64 / 64x64 | Адмирал Горшков (пр. 22350) | custom |
+| `RUS` | `GFX_RUS_ship_hull_light_3_medium` | `gfx/interface/technologies/mo_countries/RUS/ship_hull_light_3.dds` | 172x64 / 64x64 | Адмирал Горшков | custom |
 | `RUS` | `GFX_RUS_ship_hull_submarine_2_medium` | `gfx/interface/technologies/mo_countries/RUS/ship_hull_submarine_2.dds` | 172x64 / 64x64 | Ясень-М (пр. 885М) | custom |
 | `RUS` | `GFX_RUS_small_plane_airframe_0_medium` | `gfx/interface/technologies/mo_countries/RUS/small_plane_airframe_0.dds` | 172x64 / 64x64 | МиГ-21бис / МиГ-23 | custom |
 | `RUS` | `GFX_RUS_small_plane_airframe_1_medium` | `gfx/interface/technologies/mo_countries/RUS/small_plane_airframe_1.dds` | 172x64 / 64x64 | Су-27 / МиГ-29 | custom |
@@ -517,44 +517,48 @@
 | `USA` | `GFX_USA_mo_sam_long_range_2024_medium` | `gfx/interface/technologies/mo_countries/USA/mo_sam_2000.dds` | 172x64 / 64x64 | mo_sam_long_range_2024 | custom |
 | `USA` | `GFX_USA_mo_uav_recon_2020_medium` | `gfx/interface/technologies/mo_countries/USA/mo_drone_recon_2010.dds` | 172x64 / 64x64 | mo_uav_recon_2020 | custom |
 
-## Базовые нейтральные спрайты Midnight Order (79 записей)
+## Базовые нейтральные спрайты Midnight Order (86 записей)
 
 | TAG | Sprite ID | Путь к файлу .dds | Размер (px) | Описание | Статус |
 | :--- | :--- | :--- | :---: | :--- | :--- |
-| `BASE` | `GFX_mo_ai_uav_2030_medium` | `gfx/interface/technologies/mo/mo_ai_uav_2030.dds` | 172x64 / 64x64 | Массовые доработные БПЛА (2035) | custom |
-| `BASE` | `GFX_mo_air_avionics_2035_medium` | `gfx/interface/technologies/mo/shared_USA_AIR_F-35A.dds` | 172x64 / 64x64 | Обновление БРЭО и ракет В-В (2035) | custom |
-| `BASE` | `GFX_mo_armor_cages_2027_medium` | `gfx/interface/technologies/mo/shared_USA_LAND_AbramsX.dds` | 172x64 / 64x64 | Антидрон-сетки и козырьки (2027) | custom |
+| `BASE` | `GFX_mo_ai_uav_2030_medium` | `gfx/interface/technologies/mo/mo_ai_uav_2030.dds` | 172x64 / 64x64 | Серийные БПЛА | custom |
+| `BASE` | `GFX_mo_air_avionics_2035_medium` | `gfx/interface/technologies/mo/shared_USA_AIR_F-35A.dds` | 172x64 / 64x64 | БРЭО и ракеты | custom |
+| `BASE` | `GFX_mo_apc_1970_medium` | `gfx/interface/technologies/mo/mo_apc_1970.dds` | 172x64 / 64x64 | БТР I (1978) | custom |
+| `BASE` | `GFX_mo_apc_1990_medium` | `gfx/interface/technologies/mo/mo_apc_1990.dds` | 172x64 / 64x64 | БТР II (1990) | custom |
+| `BASE` | `GFX_mo_apc_2015_medium` | `gfx/interface/technologies/mo/mo_apc_2015.dds` | 172x64 / 64x64 | БТР III (2015) | custom |
+| `BASE` | `GFX_mo_apc_2027_medium` | `gfx/interface/technologies/mo/mo_apc_2027.dds` | 172x64 / 64x64 | БТР IV (2027) | custom |
+| `BASE` | `GFX_mo_armor_cages_2027_medium` | `gfx/interface/technologies/mo/shared_USA_LAND_AbramsX.dds` | 172x64 / 64x64 | Антидрон-сетки | custom |
 | `BASE` | `GFX_mo_armor_fcs_2040_medium` | `gfx/interface/technologies/mo/shared_USA_LAND_AbramsX.dds` | 172x64 / 64x64 | Обновление СУВ и оптики (2040) | custom |
 | `BASE` | `GFX_mo_arty_1960_medium` | `gfx/interface/technologies/mo/shared_USA_LAND_M109A1.dds` | 172x64 / 64x64 | Гаубица (1960) | custom |
 | `BASE` | `GFX_mo_arty_1990_medium` | `gfx/interface/technologies/mo/shared_USA_LAND_M109A1.dds` | 172x64 / 64x64 | САУ (1990) | custom |
 | `BASE` | `GFX_mo_arty_2024_gmlrs_medium` | `gfx/interface/technologies/mo/shared_USA_LAND_M142.dds` | 172x64 / 64x64 | Высокоточная артиллерия (2024) | custom |
-| `BASE` | `GFX_mo_arty_2035_cheap_medium` | `gfx/interface/technologies/mo/shared_USA_LAND_M142.dds` | 172x64 / 64x64 | Артиллерия упрощённая (2035) | custom |
-| `BASE` | `GFX_mo_arty_cheap_2035_medium` | `gfx/interface/technologies/mo/shared_USA_LAND_M142.dds` | 172x64 / 64x64 | Упрощённая мобилизационная артиллерия (2035) | custom |
-| `BASE` | `GFX_mo_arty_counterbattery_2018_medium` | `gfx/interface/technologies/mo/shared_USA_LAND_M109A1.dds` | 172x64 / 64x64 | Контрбатарейные РЛС и высокоточные снаряды | custom |
+| `BASE` | `GFX_mo_arty_2035_cheap_medium` | `gfx/interface/technologies/mo/shared_USA_LAND_M142.dds` | 172x64 / 64x64 | Артиллерия (2035) | custom |
+| `BASE` | `GFX_mo_arty_cheap_2035_medium` | `gfx/interface/technologies/mo/shared_USA_LAND_M142.dds` | 172x64 / 64x64 | Артиллерия (2035) | custom |
+| `BASE` | `GFX_mo_arty_counterbattery_2018_medium` | `gfx/interface/technologies/mo/shared_USA_LAND_M109A1.dds` | 172x64 / 64x64 | Контрбат. САУ | custom |
 | `BASE` | `GFX_mo_arty_eq_medium` | `gfx/interface/technologies/mo/shared_USA_LAND_M109A1.dds` | 172x64 / 64x64 | Артиллерия и РСЗО | custom |
-| `BASE` | `GFX_mo_arty_spg_1990_medium` | `gfx/interface/technologies/mo/shared_USA_LAND_M109A1.dds` | 172x64 / 64x64 | Самоходная артиллерия (1990) | custom |
-| `BASE` | `GFX_mo_arty_towed_1960_medium` | `gfx/interface/technologies/mo/shared_USA_LAND_M109A1.dds` | 172x64 / 64x64 | Буксируемая артиллерия (1960) | custom |
+| `BASE` | `GFX_mo_arty_spg_1990_medium` | `gfx/interface/technologies/mo/shared_USA_LAND_M109A1.dds` | 172x64 / 64x64 | САУ (1990) | custom |
+| `BASE` | `GFX_mo_arty_towed_1960_medium` | `gfx/interface/technologies/mo/shared_USA_LAND_M109A1.dds` | 172x64 / 64x64 | САУ (1960) | custom |
 | `BASE` | `GFX_mo_automated_lines_2022_medium` | `gfx/interface/technologies/mo/mo_automated_lines_2022.dds` | 172x64 / 64x64 | Линии сборки БПЛА и боеприпасов | custom |
 | `BASE` | `GFX_mo_civil_defense_2040_medium` | `gfx/interface/technologies/mo/shared_0_generic_Industry_nuclear_energy.dds` | 172x64 / 64x64 | Гражданская оборона и убежища (2040) | custom |
 | `BASE` | `GFX_mo_coastal_ashm_1990_medium` | `gfx/interface/technologies/mo/shared_USA_NAV_DDGX.dds` | 172x64 / 64x64 | Береговые ПКР | custom |
-| `BASE` | `GFX_mo_cruise_missiles_2025_medium` | `gfx/interface/technologies/mo/mo_cruise_missiles_2025.dds` | 172x64 / 64x64 | Малозаметные крылатые ракеты | custom |
+| `BASE` | `GFX_mo_cruise_missiles_2025_medium` | `gfx/interface/technologies/mo/mo_cruise_missiles_2025.dds` | 172x64 / 64x64 | Крыл. ракеты | custom |
 | `BASE` | `GFX_mo_dome_ew_2025_medium` | `gfx/interface/technologies/mo/mo_dome_ew_2025.dds` | 172x64 / 64x64 | Купольные комплексы РЭБ (2027) | custom |
 | `BASE` | `GFX_mo_drone_eq_medium` | `gfx/interface/technologies/mo/shared_0_generic_infantry_afs_drone_2.dds` | 172x64 / 64x64 | Беспилотные системы | custom |
 | `BASE` | `GFX_mo_drone_fiber_2027_medium` | `gfx/interface/technologies/mo/shared_0_generic_infantry_afs_drone_2.dds` | 172x64 / 64x64 | FPV оптоволоконный (2027) | custom |
 | `BASE` | `GFX_mo_drone_fpv_2024_medium` | `gfx/interface/technologies/mo/shared_0_generic_infantry_afs_drone_2.dds` | 172x64 / 64x64 | FPV ударный (2024) | custom |
 | `BASE` | `GFX_mo_drone_mass_2035_medium` | `gfx/interface/technologies/mo/shared_0_generic_infantry_afs_drone_2.dds` | 172x64 / 64x64 | БПЛА серийный (2035) | custom |
 | `BASE` | `GFX_mo_drone_recon_2010_medium` | `gfx/interface/technologies/mo/shared_0_generic_infantry_afs_drone_2.dds` | 172x64 / 64x64 | Развед-БПЛА (2010) | custom |
-| `BASE` | `GFX_mo_fiber_swarm_2026_medium` | `gfx/interface/technologies/mo/mo_fiber_swarm_2026.dds` | 172x64 / 64x64 | Оптоволоконные каналы FPV | custom |
-| `BASE` | `GFX_mo_fpv_drones_2023_medium` | `gfx/interface/technologies/mo/mo_fpv_drones_2023.dds` | 172x64 / 64x64 | FPV-дроны и барражирующие боеприпасы | custom |
-| `BASE` | `GFX_mo_glide_bombs_2024_medium` | `gfx/interface/technologies/mo/shared_USA_AIR_F-35A.dds` | 172x64 / 64x64 | Планирующие авиабомбы (УМПК / JDAM-ER) | custom |
+| `BASE` | `GFX_mo_fiber_swarm_2026_medium` | `gfx/interface/technologies/mo/mo_fiber_swarm_2026.dds` | 172x64 / 64x64 | Оптоволокно FPV | custom |
+| `BASE` | `GFX_mo_fpv_drones_2023_medium` | `gfx/interface/technologies/mo/mo_fpv_drones_2023.dds` | 172x64 / 64x64 | FPV и бараж. БПЛА | custom |
+| `BASE` | `GFX_mo_glide_bombs_2024_medium` | `gfx/interface/technologies/mo/mo_glide_bombs_2024.dds` | 172x64 / 64x64 | УМПК / JDAM-ER | custom |
 | `BASE` | `GFX_mo_grid_resilience_2026_medium` | `gfx/interface/technologies/mo/mo_grid_resilience_2026.dds` | 172x64 / 64x64 | Защита энергосетей и дизель-генерация | custom |
-| `BASE` | `GFX_mo_hypersonic_intercept_2032_medium` | `gfx/interface/technologies/mo/mo_hypersonic_intercept_2032.dds` | 172x64 / 64x64 | Расширенный перехват БР (2035) | custom |
-| `BASE` | `GFX_mo_hypersonic_strike_2030_medium` | `gfx/interface/technologies/mo/mo_hypersonic_strike_2030.dds` | 172x64 / 64x64 | Аэробаллистические ударные ракеты (2030) | custom |
-| `BASE` | `GFX_mo_inf_antidrone_shotguns_2027_medium` | `gfx/interface/technologies/mo/shared_USA_INF_M4SOPMOD.dds` | 172x64 / 64x64 | Антидрон-ружья и дробовики (2027) | custom |
-| `BASE` | `GFX_mo_inf_atgm_1990_medium` | `gfx/interface/technologies/mo/shared_USA_INF_M4SOPMOD.dds` | 172x64 / 64x64 | Переносные ПТРК (1990) | custom |
-| `BASE` | `GFX_mo_inf_ew_backpacks_2030_medium` | `gfx/interface/technologies/mo/shared_USA_INF_M4SOPMOD.dds` | 172x64 / 64x64 | Окопные рюкзаки РЭБ (2030) | custom |
+| `BASE` | `GFX_mo_hypersonic_intercept_2032_medium` | `gfx/interface/technologies/mo/mo_hypersonic_intercept_2032.dds` | 172x64 / 64x64 | ПРО (2035) | custom |
+| `BASE` | `GFX_mo_hypersonic_strike_2030_medium` | `gfx/interface/technologies/mo/mo_hypersonic_strike_2030.dds` | 172x64 / 64x64 | Гиперзвук (2035) | custom |
+| `BASE` | `GFX_mo_inf_antidrone_shotguns_2027_medium` | `gfx/interface/technologies/mo/shared_USA_INF_M4SOPMOD.dds` | 172x64 / 64x64 | Антидрон-ружья | custom |
+| `BASE` | `GFX_mo_inf_atgm_1990_medium` | `gfx/interface/technologies/mo/shared_USA_INF_M4SOPMOD.dds` | 172x64 / 64x64 | ПТРК пехоты | custom |
+| `BASE` | `GFX_mo_inf_ew_backpacks_2030_medium` | `gfx/interface/technologies/mo/shared_USA_INF_M4SOPMOD.dds` | 172x64 / 64x64 | Рюкзаки РЭБ | custom |
 | `BASE` | `GFX_mo_inf_kit_2027_medium` | `gfx/interface/technologies/mo/shared_USA_INF_M4SOPMOD.dds` | 172x64 / 64x64 | Комплект пехоты (2027) | custom |
-| `BASE` | `GFX_mo_inf_manpads_2010_medium` | `gfx/interface/technologies/mo/shared_USA_INF_M4SOPMOD.dds` | 172x64 / 64x64 | ПЗРК (2010) | custom |
+| `BASE` | `GFX_mo_inf_manpads_2010_medium` | `gfx/interface/technologies/mo/shared_USA_INF_M4SOPMOD.dds` | 172x64 / 64x64 | ПЗРК пехоты | custom |
 | `BASE` | `GFX_mo_inf_mass_2035_medium` | `gfx/interface/technologies/mo/shared_USA_INF_M4SOPMOD.dds` | 172x64 / 64x64 | Упрощённый массовый комплект (2035) | custom |
 | `BASE` | `GFX_mo_inf_optics_2018_medium` | `gfx/interface/technologies/mo/shared_USA_INF_M4SOPMOD.dds` | 172x64 / 64x64 | Тепловизоры и ПНВ (2018) | custom |
 | `BASE` | `GFX_mo_inf_small_arms_1960_medium` | `gfx/interface/technologies/mo/shared_USA_INF_M4SOPMOD.dds` | 172x64 / 64x64 | Стрелковое оружие 1960-х | custom |
@@ -567,36 +571,39 @@
 | `BASE` | `GFX_mo_infantry_eq_2027_medium` | `gfx/interface/technologies/mo/shared_USA_INF_M4SOPMOD.dds` | 172x64 / 64x64 | Комплект пехоты (2027) | custom |
 | `BASE` | `GFX_mo_infantry_eq_2035_mass_medium` | `gfx/interface/technologies/mo/shared_USA_INF_M4SOPMOD.dds` | 172x64 / 64x64 | Массовый комплект (2035) | custom |
 | `BASE` | `GFX_mo_infantry_eq_medium` | `gfx/interface/technologies/mo/shared_USA_INF_M4SOPMOD.dds` | 172x64 / 64x64 | Пехотное снаряжение | custom |
-| `BASE` | `GFX_mo_integrated_bmd_2028_medium` | `gfx/interface/technologies/mo/mo_integrated_bmd_2028.dds` | 172x64 / 64x64 | Интегрированная ПРО (обновление ПО) | custom |
-| `BASE` | `GFX_mo_manpads_shorad_2020_medium` | `gfx/interface/technologies/mo/mo_manpads_shorad_2020.dds` | 172x64 / 64x64 | Моб. огневые группы и SHORAD | custom |
+| `BASE` | `GFX_mo_integrated_bmd_2028_medium` | `gfx/interface/technologies/mo/mo_integrated_bmd_2028.dds` | 172x64 / 64x64 | ЗРК III / ПРО | custom |
+| `BASE` | `GFX_mo_manpads_shorad_2020_medium` | `gfx/interface/technologies/mo/mo_manpads_shorad_2020.dds` | 172x64 / 64x64 | ЗРК I (1970) | custom |
 | `BASE` | `GFX_mo_mbt_1960_medium` | `gfx/interface/technologies/mo/shared_USA_LAND_M1A2.dds` | 172x64 / 64x64 | ОБТ I (1960) | custom |
 | `BASE` | `GFX_mo_mbt_1980_medium` | `gfx/interface/technologies/mo/shared_USA_LAND_M1A2.dds` | 172x64 / 64x64 | ОБТ II (1980) | custom |
 | `BASE` | `GFX_mo_mbt_2000_medium` | `gfx/interface/technologies/mo/shared_USA_LAND_M1A2sep.dds` | 172x64 / 64x64 | ОБТ III (2000) | custom |
 | `BASE` | `GFX_mo_mbt_2024_medium` | `gfx/interface/technologies/mo/shared_USA_LAND_M1A2sep.dds` | 172x64 / 64x64 | ОБТ III+ (2024) | custom |
 | `BASE` | `GFX_mo_mbt_2030_aps_medium` | `gfx/interface/technologies/mo/shared_USA_LAND_AbramsX.dds` | 172x64 / 64x64 | ОБТ с КАЗ (2030) | custom |
-| `BASE` | `GFX_mo_mbt_2035_mob_medium` | `gfx/interface/technologies/mo/shared_USA_LAND_AbramsX.dds` | 172x64 / 64x64 | ОБТ мобилизационный (2035) | custom |
-| `BASE` | `GFX_mo_mbt_aps_2030_medium` | `gfx/interface/technologies/mo/shared_USA_LAND_AbramsX.dds` | 172x64 / 64x64 | Пакет КАЗ (2030) | custom |
+| `BASE` | `GFX_mo_mbt_2035_mob_medium` | `gfx/interface/technologies/mo/shared_USA_LAND_AbramsX.dds` | 172x64 / 64x64 | ОБТ моб. (2035) | custom |
+| `BASE` | `GFX_mo_mbt_aps_2030_medium` | `gfx/interface/technologies/mo/shared_USA_LAND_AbramsX.dds` | 172x64 / 64x64 | ОБТ с КАЗ (2030) | custom |
 | `BASE` | `GFX_mo_mbt_eq_medium` | `gfx/interface/technologies/mo/shared_USA_LAND_M1A2.dds` | 172x64 / 64x64 | Основной боевой танк | custom |
 | `BASE` | `GFX_mo_mbt_gen1_1960_medium` | `gfx/interface/technologies/mo/shared_USA_LAND_M1A2.dds` | 172x64 / 64x64 | ОБТ I поколения (1960) | custom |
 | `BASE` | `GFX_mo_mbt_gen2_1980_medium` | `gfx/interface/technologies/mo/shared_USA_LAND_M1A2.dds` | 172x64 / 64x64 | ОБТ II поколения (1980) | custom |
 | `BASE` | `GFX_mo_mbt_gen3_2000_medium` | `gfx/interface/technologies/mo/shared_USA_LAND_M1A2sep.dds` | 172x64 / 64x64 | ОБТ III поколения (2000) | custom |
 | `BASE` | `GFX_mo_mbt_gen3p_2024_medium` | `gfx/interface/technologies/mo/shared_USA_LAND_M1A2sep.dds` | 172x64 / 64x64 | Модернизированный ОБТ (2024) | custom |
-| `BASE` | `GFX_mo_mbt_mob_2035_medium` | `gfx/interface/technologies/mo/shared_USA_LAND_AbramsX.dds` | 172x64 / 64x64 | Мобилизационный пакет ОБТ (2035) | custom |
+| `BASE` | `GFX_mo_mbt_mob_2035_medium` | `gfx/interface/technologies/mo/shared_USA_LAND_AbramsX.dds` | 172x64 / 64x64 | ОБТ моб. (2035) | custom |
+| `BASE` | `GFX_mo_mrap_1990_medium` | `gfx/interface/technologies/mo/mo_mrap_1990.dds` | 172x64 / 64x64 | ББМ I (1990) | custom |
+| `BASE` | `GFX_mo_mrap_2015_medium` | `gfx/interface/technologies/mo/mo_mrap_2015.dds` | 172x64 / 64x64 | ББМ II / MRAP | custom |
+| `BASE` | `GFX_mo_mrap_2027_medium` | `gfx/interface/technologies/mo/mo_mrap_2027.dds` | 172x64 / 64x64 | ББМ III (2027) | custom |
 | `BASE` | `GFX_mo_naval_mines_mcm_2018_medium` | `gfx/interface/technologies/mo/shared_USA_NAV_DDGX.dds` | 172x64 / 64x64 | Минная и противоминная война | custom |
 | `BASE` | `GFX_mo_network_ew_2029_medium` | `gfx/interface/technologies/mo/mo_network_ew_2029.dds` | 172x64 / 64x64 | Сетецентричная РЭБ (2035) | custom |
-| `BASE` | `GFX_mo_precision_mlrs_2021_medium` | `gfx/interface/technologies/mo/mo_precision_mlrs_2021.dds` | 172x64 / 64x64 | Высокоточные РСЗО | custom |
+| `BASE` | `GFX_mo_precision_mlrs_2021_medium` | `gfx/interface/technologies/mo/mo_precision_mlrs_2021.dds` | 172x64 / 64x64 | РСЗО точн. (2020) | custom |
 | `BASE` | `GFX_mo_sam_1970_medium` | `gfx/interface/technologies/mo/shared_USA_LAND_patriot.dds` | 172x64 / 64x64 | ЗРК I (1970) | custom |
 | `BASE` | `GFX_mo_sam_2000_medium` | `gfx/interface/technologies/mo/shared_USA_LAND_patriot.dds` | 172x64 / 64x64 | ЗРК II (2000) | custom |
 | `BASE` | `GFX_mo_sam_2027_medium` | `gfx/interface/technologies/mo/shared_USA_LAND_patriot.dds` | 172x64 / 64x64 | ЗРК III (2027) | custom |
-| `BASE` | `GFX_mo_sam_2035_mob_medium` | `gfx/interface/technologies/mo/shared_USA_LAND_AbramsX.dds` | 172x64 / 64x64 | ЗРК мобильный (2035) | custom |
+| `BASE` | `GFX_mo_sam_2035_mob_medium` | `gfx/interface/technologies/mo/mo_sam_2035_mob.dds` | 172x64 / 64x64 | ЗРК моб. (2035) | custom |
 | `BASE` | `GFX_mo_sam_eq_medium` | `gfx/interface/technologies/mo/shared_USA_LAND_patriot.dds` | 172x64 / 64x64 | ПВО / ЗРК | custom |
-| `BASE` | `GFX_mo_sam_long_range_2024_medium` | `gfx/interface/technologies/mo/mo_sam_long_range_2024.dds` | 172x64 / 64x64 | ЗРК средней и большой дальности | custom |
+| `BASE` | `GFX_mo_sam_long_range_2024_medium` | `gfx/interface/technologies/mo/mo_sam_long_range_2024.dds` | 172x64 / 64x64 | ЗРК II (2000) | custom |
 | `BASE` | `GFX_mo_satcom_grid_2023_medium` | `gfx/interface/technologies/mo/mo_satcom_grid_2023.dds` | 172x64 / 64x64 | Низкоорбитальная связь и контуры C2 | custom |
 | `BASE` | `GFX_mo_semicon_local_2027_medium` | `gfx/interface/technologies/mo/shared_0_generic_Industry_microchip_production_4.dds` | 172x64 / 64x64 | Локализация полупроводников (2027) | custom |
 | `BASE` | `GFX_mo_semicon_stockpile_2027_medium` | `gfx/interface/technologies/mo/shared_0_generic_Industry_microchip_production_4.dds` | 172x64 / 64x64 | Резервные склады чипов и компонентов | custom |
 | `BASE` | `GFX_mo_tactical_ew_2021_medium` | `gfx/interface/technologies/mo/mo_tactical_ew_2021.dds` | 172x64 / 64x64 | Тактическая РЭБ и РЭР | custom |
-| `BASE` | `GFX_mo_uav_recon_2020_medium` | `gfx/interface/technologies/mo/mo_uav_recon_2020.dds` | 172x64 / 64x64 | Разведывательные БПЛА | custom |
-| `BASE` | `GFX_mo_ugv_logistics_2030_medium` | `gfx/interface/technologies/mo/shared_0_generic_infantry_afs_drone_2.dds` | 172x64 / 64x64 | Наземные дроны снабжения и эвакуации | custom |
+| `BASE` | `GFX_mo_uav_recon_2020_medium` | `gfx/interface/technologies/mo/mo_uav_recon_2020.dds` | 172x64 / 64x64 | Развед-БПЛА | custom |
+| `BASE` | `GFX_mo_ugv_logistics_2030_medium` | `gfx/interface/technologies/mo/mo_ugv_logistics_2030.dds` | 172x64 / 64x64 | Наземные дроны | custom |
 | `BASE` | `GFX_mo_underground_industry_2030_medium` | `gfx/interface/technologies/mo/mo_underground_industry_2030.dds` | 172x64 / 64x64 | Децентрализация цехов (2030) | custom |
 | `BASE` | `GFX_mo_usv_strike_2027_medium` | `gfx/interface/technologies/mo/shared_USA_NAV_DDGX.dds` | 172x64 / 64x64 | Морские ударные БПЛА (БЭК) | custom |
 | `BASE` | `GFX_mo_usv_swarm_2035_medium` | `gfx/interface/technologies/mo/shared_USA_NAV_DDGX.dds` | 172x64 / 64x64 | Серийные БЭК с улучшенной связью (2035) | custom |

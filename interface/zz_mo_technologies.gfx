@@ -1877,7 +1877,7 @@ spriteTypes = {
 	}
 	SpriteType = {
 		name = "GFX_mo_glide_bombs_2024_medium"
-		texturefile = "gfx/interface/technologies/mo/shared_USA_AIR_F-35A.dds"
+		texturefile = "gfx/interface/technologies/mo/mo_glide_bombs_2024.dds"
 	}
 	SpriteType = {
 		name = "GFX_mo_inf_antidrone_shotguns_2027_medium"
@@ -2017,7 +2017,7 @@ spriteTypes = {
 	}
 	SpriteType = {
 		name = "GFX_mo_sam_2035_mob_medium"
-		texturefile = "gfx/interface/technologies/mo/shared_USA_LAND_AbramsX.dds"
+		texturefile = "gfx/interface/technologies/mo/mo_sam_2035_mob.dds"
 	}
 	SpriteType = {
 		name = "GFX_mo_sam_eq_medium"
@@ -2033,7 +2033,7 @@ spriteTypes = {
 	}
 	SpriteType = {
 		name = "GFX_mo_ugv_logistics_2030_medium"
-		texturefile = "gfx/interface/technologies/mo/shared_0_generic_infantry_afs_drone_2.dds"
+		texturefile = "gfx/interface/technologies/mo/mo_ugv_logistics_2030.dds"
 	}
 	SpriteType = {
 		name = "GFX_mo_usv_strike_2027_medium"
@@ -2042,5 +2042,33 @@ spriteTypes = {
 	SpriteType = {
 		name = "GFX_mo_usv_swarm_2035_medium"
 		texturefile = "gfx/interface/technologies/mo/shared_USA_NAV_DDGX.dds"
+	}
+	SpriteType = {
+		name = "GFX_mo_apc_1970_medium"
+		texturefile = "gfx/interface/technologies/mo/mo_apc_1970.dds"
+	}
+	SpriteType = {
+		name = "GFX_mo_apc_1990_medium"
+		texturefile = "gfx/interface/technologies/mo/mo_apc_1990.dds"
+	}
+	SpriteType = {
+		name = "GFX_mo_apc_2015_medium"
+		texturefile = "gfx/interface/technologies/mo/mo_apc_2015.dds"
+	}
+	SpriteType = {
+		name = "GFX_mo_apc_2027_medium"
+		texturefile = "gfx/interface/technologies/mo/mo_apc_2027.dds"
+	}
+	SpriteType = {
+		name = "GFX_mo_mrap_1990_medium"
+		texturefile = "gfx/interface/technologies/mo/mo_mrap_1990.dds"
+	}
+	SpriteType = {
+		name = "GFX_mo_mrap_2015_medium"
+		texturefile = "gfx/interface/technologies/mo/mo_mrap_2015.dds"
+	}
+	SpriteType = {
+		name = "GFX_mo_mrap_2027_medium"
+		texturefile = "gfx/interface/technologies/mo/mo_mrap_2027.dds"
 	}
 }

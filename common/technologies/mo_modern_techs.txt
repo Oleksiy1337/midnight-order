@@ -13,40 +13,32 @@ technologies = {
 	mo_inf_small_arms_1960 = {
 		research_cost = 1.0
 		start_year = 1960
-		folder = { name = infantry_folder position = { x = 0 y = 0 } }
 		categories = { infantry_weapons infantry_tech }
 		enable_equipments = { mo_infantry_eq_1960 }
-		path = { leads_to_tech = mo_inf_small_arms_1980 research_cost_coeff = 1 }
 		ai_will_do = { factor = 4 }
 	}
 
 	mo_inf_small_arms_1980 = {
 		research_cost = 1.2
 		start_year = 1980
-		folder = { name = infantry_folder position = { x = 0 y = 2 } }
 		categories = { infantry_weapons infantry_tech }
 		enable_equipments = { mo_infantry_eq_1980 }
-		path = { leads_to_tech = mo_inf_small_arms_2000 research_cost_coeff = 1 }
 		ai_will_do = { factor = 4 }
 	}
 
 	mo_inf_small_arms_2000 = {
 		research_cost = 1.4
 		start_year = 2000
-		folder = { name = infantry_folder position = { x = 0 y = 4 } }
 		categories = { infantry_weapons infantry_tech }
 		enable_equipments = { mo_infantry_eq_2000 }
-		path = { leads_to_tech = mo_inf_optics_2018 research_cost_coeff = 1 }
 		ai_will_do = { factor = 4 }
 	}
 
 	mo_inf_optics_2018 = {
 		research_cost = 1.6
 		start_year = 2018
-		folder = { name = infantry_folder position = { x = 0 y = 8 } }
 		categories = { infantry_weapons night_vision }
 		enable_equipments = { mo_infantry_eq_2018 }
-		path = { leads_to_tech = mo_inf_kit_2027 research_cost_coeff = 1 }
 		land_night_attack = 0.08
 		ai_will_do = { factor = 4 }
 	}
@@ -54,10 +46,8 @@ technologies = {
 	mo_inf_kit_2027 = {
 		research_cost = 1.8
 		start_year = 2027
-		folder = { name = infantry_folder position = { x = 0 y = 12 } }
 		categories = { infantry_weapons infantry_tech }
 		enable_equipments = { mo_infantry_eq_2027 }
-		path = { leads_to_tech = mo_inf_mass_2035 research_cost_coeff = 1 }
 		army_defence_factor = 0.04
 		ai_will_do = { factor = 5 }
 	}
@@ -65,7 +55,6 @@ technologies = {
 	mo_inf_mass_2035 = {
 		research_cost = 1.9
 		start_year = 2035
-		folder = { name = infantry_folder position = { x = 0 y = 16 } }
 		categories = { infantry_weapons infantry_tech }
 		enable_equipments = { mo_infantry_eq_2035_mass }
 		supply_consumption_factor = -0.05
@@ -75,41 +64,41 @@ technologies = {
 	mo_inf_atgm_1990 = {
 		research_cost = 1.4
 		start_year = 1990
-		folder = { name = infantry_folder position = { x = 0 y = 4 } }
 		categories = { cat_anti_tank infantry_tech }
-		path = { leads_to_tech = mo_inf_manpads_2010 research_cost_coeff = 1 }
 		army_attack_factor = 0.03
 		ai_will_do = { factor = 3 }
+			folder = { name = infantry_folder position = { x = 0 y = 6 } }
+		path = { leads_to_tech = mo_inf_manpads_2010 research_cost_coeff = 1 }
 	}
 
 	mo_inf_manpads_2010 = {
 		research_cost = 1.6
 		start_year = 2010
-		folder = { name = infantry_folder position = { x = 0 y = 8 } }
 		categories = { cat_anti_air infantry_tech }
-		path = { leads_to_tech = mo_inf_antidrone_shotguns_2027 research_cost_coeff = 1 }
 		static_anti_air_damage_factor = 0.08
 		ai_will_do = { factor = 4 }
+			folder = { name = infantry_folder position = { x = 0 y = 10 } }
+		path = { leads_to_tech = mo_inf_antidrone_shotguns_2027 research_cost_coeff = 1 }
 	}
 
 	mo_inf_antidrone_shotguns_2027 = {
 		research_cost = 1.6
 		start_year = 2027
-		folder = { name = infantry_folder position = { x = 0 y = 12 } }
 		categories = { mo_ew_tech infantry_tech }
-		path = { leads_to_tech = mo_inf_ew_backpacks_2030 research_cost_coeff = 1 }
 		army_defence_factor = 0.04
 		ai_will_do = { factor = 5 }
+			folder = { name = infantry_folder position = { x = 0 y = 16 } }
+		path = { leads_to_tech = mo_inf_ew_backpacks_2030 research_cost_coeff = 1 }
 	}
 
 	mo_inf_ew_backpacks_2030 = {
 		research_cost = 1.8
 		start_year = 2030
-		folder = { name = infantry_folder position = { x = 0 y = 14 } }
 		categories = { mo_ew_tech infantry_tech }
 		army_defence_factor = 0.05
 		max_dig_in_factor = 0.06
 		ai_will_do = { factor = 5 }
+			folder = { name = infantry_folder position = { x = 0 y = 18 } }
 	}
 
 	# ---------------------------------------------------------------------
@@ -118,88 +107,74 @@ technologies = {
 	mo_mbt_gen1_1960 = {
 		research_cost = 1.2
 		start_year = 1960
-		folder = { name = nsb_armour_folder position = { x = 0 y = 0 } }
-		folder = { name = armour_folder position = { x = 0 y = 0 } }
 		categories = { armor cat_medium_armor }
 		enable_equipments = { mo_mbt_1960 }
-		path = { leads_to_tech = mo_mbt_gen2_1980 research_cost_coeff = 1 }
 		ai_will_do = { factor = 4 }
 	}
 
 	mo_mbt_gen2_1980 = {
 		research_cost = 1.5
 		start_year = 1978
-		folder = { name = nsb_armour_folder position = { x = 0 y = 2 } }
-		folder = { name = armour_folder position = { x = 0 y = 2 } }
 		categories = { armor cat_medium_armor }
 		enable_equipments = { mo_mbt_1980 }
-		path = { leads_to_tech = mo_mbt_gen3_2000 research_cost_coeff = 1 }
 		ai_will_do = { factor = 4 }
 	}
 
 	mo_mbt_gen3_2000 = {
 		research_cost = 1.8
 		start_year = 2005
-		folder = { name = nsb_armour_folder position = { x = 0 y = 4 } }
-		folder = { name = armour_folder position = { x = 0 y = 4 } }
 		categories = { armor cat_medium_armor }
 		enable_equipments = { mo_mbt_2000 }
-		path = { leads_to_tech = mo_mbt_gen3p_2024 research_cost_coeff = 1 }
 		ai_will_do = { factor = 5 }
 	}
 
 	mo_mbt_gen3p_2024 = {
 		research_cost = 2.0
 		start_year = 2024
-		folder = { name = nsb_armour_folder position = { x = 0 y = 6 } }
-		folder = { name = armour_folder position = { x = 0 y = 6 } }
 		categories = { armor cat_medium_armor }
 		enable_equipments = { mo_mbt_2024 }
-		path = { leads_to_tech = mo_mbt_aps_2030 research_cost_coeff = 1 }
-		path = { leads_to_tech = mo_mbt_mob_2035 research_cost_coeff = 1 }
 		ai_will_do = { factor = 5 }
 	}
 
 	mo_mbt_aps_2030 = {
 		research_cost = 2.2
 		start_year = 2030
-		folder = { name = nsb_armour_folder position = { x = 0 y = 8 } }
-		folder = { name = armour_folder position = { x = 0 y = 8 } }
 		categories = { armor cat_medium_armor }
 		xor = { mo_mbt_mob_2035 }
 		enable_equipments = { mo_mbt_2030_aps }
 		breakthrough_factor = 0.05
 		ai_will_do = { factor = 3 }
+			folder = { name = nsb_armour_folder position = { x = 0 y = 14 } }
+		folder = { name = armour_folder position = { x = 0 y = 14 } }
 	}
 
 	mo_mbt_mob_2035 = {
 		research_cost = 1.8
 		start_year = 2035
-		folder = { name = nsb_armour_folder position = { x = 2 y = 8 } }
-		folder = { name = armour_folder position = { x = 2 y = 8 } }
 		categories = { armor cat_medium_armor }
 		xor = { mo_mbt_aps_2030 }
 		enable_equipments = { mo_mbt_2035_mob }
 		equipment_conversion_speed = 0.12
 		ai_will_do = { factor = 4 }
+			folder = { name = nsb_armour_folder position = { x = 3 y = 14 } }
+		folder = { name = armour_folder position = { x = 3 y = 14 } }
 	}
 
 	mo_armor_cages_2027 = {
 		research_cost = 1.4
 		start_year = 2027
-		folder = { name = nsb_armour_folder position = { x = 0 y = 6 } }
-		folder = { name = armour_folder position = { x = 0 y = 6 } }
 		categories = { armor mo_drone_tech }
-		path = { leads_to_tech = mo_armor_fcs_2040 research_cost_coeff = 1 }
 		army_armor_defence_factor = 0.08
 		ai_will_do = { factor = 5 }
+			folder = { name = nsb_armour_folder position = { x = 0 y = 12 } }
+		folder = { name = armour_folder position = { x = 0 y = 12 } }
+		path = { leads_to_tech = mo_mbt_aps_2030 research_cost_coeff = 1 }
+		path = { leads_to_tech = mo_mbt_mob_2035 research_cost_coeff = 1 }
 	}
 
 	mo_armor_fcs_2040 = {
 		research_cost = 2.0
 		start_year = 2040
-		folder = { name = nsb_armour_folder position = { x = 0 y = 10 } }
-		folder = { name = armour_folder position = { x = 0 y = 10 } }
 		categories = { armor electronics }
 		army_armor_attack_factor = 0.06
 		ai_will_do = { factor = 3 }
@@ -211,64 +186,59 @@ technologies = {
 	mo_uav_recon_2020 = {
 		research_cost = 1.4
 		start_year = 2010
-		folder = { name = air_techs_folder position = { x = 0 y = 0 } }
-		folder = { name = bba_air_techs_folder position = { x = 0 y = 0 } }
 		categories = { mo_drone_tech light_air }
 		enable_equipments = { mo_drone_recon_2010 }
-		path = { leads_to_tech = mo_fpv_drones_2023 research_cost_coeff = 1 }
 		recon_factor = 0.15
 		initiative_factor = 0.04
 		ai_will_do = { factor = 5 }
+			folder = { name = artillery_folder position = { x = 0 y = 10 } }
+		path = { leads_to_tech = mo_fpv_drones_2023 research_cost_coeff = 1 }
 	}
 
 	mo_fpv_drones_2023 = {
 		research_cost = 1.6
-		start_year = 2024
-		folder = { name = air_techs_folder position = { x = 0 y = 2 } }
-		folder = { name = bba_air_techs_folder position = { x = 0 y = 2 } }
+		start_year = 2020
 		categories = { mo_drone_tech cas_bomber }
 		enable_equipments = { mo_drone_fpv_2024 }
-		path = { leads_to_tech = mo_fiber_swarm_2026 research_cost_coeff = 1 }
 		army_attack_factor = 0.04
 		breakthrough_factor = 0.04
 		ai_will_do = { factor = 6 }
+			folder = { name = artillery_folder position = { x = 0 y = 12 } }
+		path = { leads_to_tech = mo_fiber_swarm_2026 research_cost_coeff = 1 }
 	}
 
 	mo_fiber_swarm_2026 = {
 		research_cost = 1.9
 		start_year = 2027
-		folder = { name = air_techs_folder position = { x = 0 y = 4 } }
-		folder = { name = bba_air_techs_folder position = { x = 0 y = 4 } }
 		categories = { mo_drone_tech cas_bomber }
 		enable_equipments = { mo_drone_fiber_2027 }
-		path = { leads_to_tech = mo_ai_uav_2030 research_cost_coeff = 1 }
 		army_attack_factor = 0.06
 		planning_speed = 0.08
 		ai_will_do = { factor = 6 }
+			folder = { name = artillery_folder position = { x = 0 y = 14 } }
+		path = { leads_to_tech = mo_ai_uav_2030 research_cost_coeff = 1 }
 	}
 
 	mo_ai_uav_2030 = {
 		research_cost = 2.0
 		start_year = 2035
-		folder = { name = air_techs_folder position = { x = 0 y = 6 } }
-		folder = { name = bba_air_techs_folder position = { x = 0 y = 6 } }
 		categories = { mo_drone_tech light_air }
 		enable_equipments = { mo_drone_mass_2035 }
 		army_org_factor = 0.04
 		army_attack_factor = 0.06
 		ai_will_do = { factor = 5 }
+			folder = { name = artillery_folder position = { x = 0 y = 16 } }
 	}
 
 	mo_ugv_logistics_2030 = {
 		research_cost = 1.7
 		start_year = 2030
-		folder = { name = air_techs_folder position = { x = 0 y = 4 } }
-		folder = { name = bba_air_techs_folder position = { x = 0 y = 4 } }
 		categories = { mo_drone_tech logistics_tech }
 		dependencies = { mo_fpv_drones_2023 = 1 }
 		supply_consumption_factor = -0.06
 		attrition = -0.05
 		ai_will_do = { factor = 4 }
+			folder = { name = infantry_folder position = { x = 0 y = 18 } }
 	}
 
 	# ---------------------------------------------------------------------
@@ -277,23 +247,23 @@ technologies = {
 	mo_glide_bombs_2024 = {
 		research_cost = 1.6
 		start_year = 2024
-		folder = { name = air_techs_folder position = { x = 0 y = 2 } }
-		folder = { name = bba_air_techs_folder position = { x = 0 y = 2 } }
 		categories = { cas_bomber mo_missile_tech }
-		path = { leads_to_tech = mo_air_avionics_2035 research_cost_coeff = 1 }
 		air_cas_present_factor = 0.12
 		ai_will_do = { factor = 5 }
+			folder = { name = air_techs_folder position = { x = 0 y = 0 } }
+		folder = { name = bba_air_techs_folder position = { x = 0 y = 0 } }
+		path = { leads_to_tech = mo_air_avionics_2035 research_cost_coeff = 1 }
 	}
 
 	mo_air_avionics_2035 = {
 		research_cost = 2.0
 		start_year = 2028
-		folder = { name = air_techs_folder position = { x = 0 y = 6 } }
-		folder = { name = bba_air_techs_folder position = { x = 0 y = 6 } }
 		categories = { light_fighter electronics }
 		air_agility_factor = 0.06
 		air_superiority_efficiency = 0.08
 		ai_will_do = { factor = 4 }
+			folder = { name = air_techs_folder position = { x = 2 y = 0 } }
+		folder = { name = bba_air_techs_folder position = { x = 2 y = 0 } }
 	}
 
 	# ---------------------------------------------------------------------
@@ -302,117 +272,117 @@ technologies = {
 	mo_arty_towed_1960 = {
 		research_cost = 1.1
 		start_year = 1960
-		folder = { name = artillery_folder position = { x = 0 y = 0 } }
 		categories = { artillery }
 		enable_equipments = { mo_arty_1960 }
-		path = { leads_to_tech = mo_arty_spg_1990 research_cost_coeff = 1 }
 		ai_will_do = { factor = 4 }
+			folder = { name = artillery_folder position = { x = 0 y = 0 } }
+		path = { leads_to_tech = mo_arty_spg_1990 research_cost_coeff = 1 }
 	}
 
 	mo_arty_spg_1990 = {
 		research_cost = 1.5
 		start_year = 1990
-		folder = { name = artillery_folder position = { x = 0 y = 4 } }
 		categories = { artillery }
 		enable_equipments = { mo_arty_1990 }
-		path = { leads_to_tech = mo_arty_counterbattery_2018 research_cost_coeff = 1 }
 		ai_will_do = { factor = 4 }
+			folder = { name = artillery_folder position = { x = 0 y = 6 } }
+		path = { leads_to_tech = mo_arty_counterbattery_2018 research_cost_coeff = 1 }
 	}
 
 	mo_arty_counterbattery_2018 = {
 		research_cost = 1.7
-		start_year = 2018
-		folder = { name = artillery_folder position = { x = 0 y = 6 } }
+		start_year = 2020
 		categories = { artillery electronics }
 		enable_equipments = { mo_arty_2024_gmlrs }
-		path = { leads_to_tech = mo_arty_cheap_2035 research_cost_coeff = 1 }
 		army_artillery_attack_factor = 0.07
 		ai_will_do = { factor = 5 }
+			folder = { name = artillery_folder position = { x = 0 y = 12 } }
+		path = { leads_to_tech = mo_arty_cheap_2035 research_cost_coeff = 1 }
 	}
 
 	mo_arty_cheap_2035 = {
 		research_cost = 1.8
 		start_year = 2035
-		folder = { name = artillery_folder position = { x = 0 y = 10 } }
 		categories = { artillery }
 		enable_equipments = { mo_arty_2035_cheap }
 		supply_consumption_factor = -0.04
 		ai_will_do = { factor = 4 }
+			folder = { name = artillery_folder position = { x = 0 y = 16 } }
 	}
 
 	mo_manpads_shorad_2020 = {
 		research_cost = 1.4
 		start_year = 1970
-		folder = { name = artillery_folder position = { x = 0 y = 2 } }
 		categories = { mo_bmd_tech cat_anti_air }
 		enable_equipments = { mo_sam_1970 }
-		path = { leads_to_tech = mo_sam_long_range_2024 research_cost_coeff = 1 }
 		static_anti_air_damage_factor = 0.10
 		ai_will_do = { factor = 5 }
+			folder = { name = artillery_folder position = { x = 0 y = 2 } }
+		path = { leads_to_tech = mo_sam_long_range_2024 research_cost_coeff = 1 }
 	}
 
 	mo_sam_long_range_2024 = {
 		research_cost = 1.7
 		start_year = 2000
-		folder = { name = artillery_folder position = { x = 0 y = 6 } }
 		categories = { mo_bmd_tech cat_anti_air }
 		enable_equipments = { mo_sam_2000 }
-		path = { leads_to_tech = mo_integrated_bmd_2028 research_cost_coeff = 1 }
 		industry_air_damage_factor = -0.08
 		ai_will_do = { factor = 5 }
+			folder = { name = artillery_folder position = { x = 0 y = 8 } }
+		path = { leads_to_tech = mo_integrated_bmd_2028 research_cost_coeff = 1 }
 	}
 
 	mo_integrated_bmd_2028 = {
 		research_cost = 2.0
 		start_year = 2027
-		folder = { name = artillery_folder position = { x = 0 y = 10 } }
 		categories = { mo_bmd_tech cat_anti_air }
 		enable_equipments = { mo_sam_2027 }
-		path = { leads_to_tech = mo_hypersonic_intercept_2032 research_cost_coeff = 1 }
 		industry_air_damage_factor = -0.14
 		on_research_complete = { add_to_variable = { survival_bmd = 10 } }
 		ai_will_do = { factor = 5 }
+			folder = { name = artillery_folder position = { x = 0 y = 14 } }
+		path = { leads_to_tech = mo_hypersonic_intercept_2032 research_cost_coeff = 1 }
 	}
 
 	mo_hypersonic_intercept_2032 = {
 		research_cost = 2.3
 		start_year = 2035
-		folder = { name = artillery_folder position = { x = 0 y = 14 } }
 		categories = { mo_bmd_tech cat_anti_air }
 		enable_equipments = { mo_sam_2035_mob }
 		industry_air_damage_factor = -0.18
 		on_research_complete = { add_to_variable = { survival_bmd = 15 } }
 		ai_will_do = { factor = 4 }
+			folder = { name = artillery_folder position = { x = 0 y = 16 } }
 	}
 
 	mo_precision_mlrs_2021 = {
 		research_cost = 1.5
-		start_year = 2018
-		folder = { name = artillery_folder position = { x = 0 y = 2 } }
+		start_year = 2020
 		categories = { mo_missile_tech artillery }
-		path = { leads_to_tech = mo_cruise_missiles_2025 research_cost_coeff = 1 }
 		army_artillery_attack_factor = 0.08
 		ai_will_do = { factor = 5 }
+			folder = { name = artillery_folder position = { x = 0 y = 12 } }
+		path = { leads_to_tech = mo_cruise_missiles_2025 research_cost_coeff = 1 }
 	}
 
 	mo_cruise_missiles_2025 = {
 		research_cost = 1.9
-		start_year = 2024
-		folder = { name = artillery_folder position = { x = 0 y = 6 } }
+		start_year = 2027
 		categories = { mo_missile_tech rocketry }
-		path = { leads_to_tech = mo_hypersonic_strike_2030 research_cost_coeff = 1 }
 		air_strategic_bomber_bombing_factor = 0.12
 		ai_will_do = { factor = 4 }
+			folder = { name = artillery_folder position = { x = 0 y = 14 } }
+		path = { leads_to_tech = mo_hypersonic_strike_2030 research_cost_coeff = 1 }
 	}
 
 	mo_hypersonic_strike_2030 = {
 		research_cost = 2.3
-		start_year = 2030
-		folder = { name = artillery_folder position = { x = 0 y = 14 } }
+		start_year = 2035
 		categories = { mo_missile_tech rocketry }
 		army_attack_factor = 0.05
 		breakthrough_factor = 0.06
 		ai_will_do = { factor = 4 }
+			folder = { name = artillery_folder position = { x = 0 y = 16 } }
 	}
 
 	# ---------------------------------------------------------------------
@@ -572,6 +542,87 @@ technologies = {
 		categories = { mo_resilience_tech industry }
 		on_research_complete = { add_to_variable = { survival_population = 10 } }
 		stability_factor = 0.05
+		ai_will_do = { factor = 4 }
+	}
+
+	# ---------------------------------------------------------------------
+	# 9. БРОНЕТРАНСПОРТЁРЫ (БТР) -> nsb_armour_folder / armour_folder
+	# ---------------------------------------------------------------------
+	mo_apc_1970 = {
+		research_cost = 1.2
+		start_year = 1978
+		folder = { name = nsb_armour_folder position = { x = 0 y = 2 } }
+		folder = { name = armour_folder position = { x = 0 y = 2 } }
+		categories = { cat_mechanized_equipment armor }
+		path = { leads_to_tech = mo_apc_1990 research_cost_coeff = 1 }
+		mechanized = { defense = 0.05 maximum_speed = 0.05 }
+		ai_will_do = { factor = 4 }
+	}
+
+	mo_apc_1990 = {
+		research_cost = 1.4
+		start_year = 1990
+		folder = { name = nsb_armour_folder position = { x = 0 y = 4 } }
+		folder = { name = armour_folder position = { x = 0 y = 4 } }
+		categories = { cat_mechanized_equipment armor }
+		path = { leads_to_tech = mo_apc_2015 research_cost_coeff = 1 }
+		mechanized = { defense = 0.06 reliability = 0.04 }
+		ai_will_do = { factor = 4 }
+	}
+
+	mo_apc_2015 = {
+		research_cost = 1.6
+		start_year = 2015
+		folder = { name = nsb_armour_folder position = { x = 0 y = 8 } }
+		folder = { name = armour_folder position = { x = 0 y = 8 } }
+		categories = { cat_mechanized_equipment armor }
+		path = { leads_to_tech = mo_apc_2027 research_cost_coeff = 1 }
+		mechanized = { soft_attack = 0.06 defense = 0.06 }
+		ai_will_do = { factor = 5 }
+	}
+
+	mo_apc_2027 = {
+		research_cost = 1.8
+		start_year = 2027
+		folder = { name = nsb_armour_folder position = { x = 0 y = 12 } }
+		folder = { name = armour_folder position = { x = 0 y = 12 } }
+		categories = { cat_mechanized_equipment armor mo_drone_tech }
+		mechanized = { defense = 0.08 breakthrough = 0.05 reliability = 0.04 }
+		ai_will_do = { factor = 5 }
+	}
+
+	# ---------------------------------------------------------------------
+	# 10. ЛЁГКИЕ ББМ И MRAP -> nsb_armour_folder / armour_folder
+	# ---------------------------------------------------------------------
+	mo_mrap_1990 = {
+		research_cost = 1.2
+		start_year = 1990
+		folder = { name = nsb_armour_folder position = { x = 0 y = 4 } }
+		folder = { name = armour_folder position = { x = 0 y = 4 } }
+		categories = { motorized_equipment armor }
+		path = { leads_to_tech = mo_mrap_2015 research_cost_coeff = 1 }
+		motorized = { defense = 0.06 hardness = 0.05 }
+		ai_will_do = { factor = 3 }
+	}
+
+	mo_mrap_2015 = {
+		research_cost = 1.4
+		start_year = 2015
+		folder = { name = nsb_armour_folder position = { x = 0 y = 8 } }
+		folder = { name = armour_folder position = { x = 0 y = 8 } }
+		categories = { motorized_equipment armor }
+		path = { leads_to_tech = mo_mrap_2027 research_cost_coeff = 1 }
+		motorized = { defense = 0.08 hardness = 0.05 reliability = 0.04 }
+		ai_will_do = { factor = 4 }
+	}
+
+	mo_mrap_2027 = {
+		research_cost = 1.6
+		start_year = 2027
+		folder = { name = nsb_armour_folder position = { x = 0 y = 12 } }
+		folder = { name = armour_folder position = { x = 0 y = 12 } }
+		categories = { motorized_equipment armor mo_drone_tech }
+		motorized = { defense = 0.10 breakthrough = 0.05 supply_consumption = -0.05 }
 		ai_will_do = { factor = 4 }
 	}
 }
