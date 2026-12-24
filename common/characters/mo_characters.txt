@@ -1,0 +1,3 @@
+# Midnight Order: персонажи и лидеры стран.
+characters = {
+}
