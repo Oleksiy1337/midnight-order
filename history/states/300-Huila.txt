@@ -1,12 +1,12 @@
 state = {
 	id = 300
 	name = "STATE_300"
-	manpower = 2078193
+	manpower = 6114300
 	buildings_max_level_factor = 1.000
 	state_category = rural
 
 	history = {
-		owner = UNI
+		owner = AGL
 		add_core_of = AGL
 		add_core_of = UNI
 		victory_points = { 13366 5 }

@@ -1,27 +1,71 @@
+# Эфиопия: положение на 1 января 2027 года. Источники и допущения: docs/AFRICA.md
 capital = 233
 
+set_oob = "MO_ETH_2027"
+
 set_research_slots = 3
-set_stability = 0.50
-set_war_support = 0.50
+set_stability = 0.35
+set_war_support = 0.55
 
 set_politics = {
 	ruling_party = neutrality
-	last_election = "2024.1.1"
-	election_frequency = 48
+	last_election = "2026.6.1"
+	election_frequency = 60
 	elections_allowed = no
 }
 
 set_popularities = {
-	democratic = 30
-	neutrality = 58
-	communism = 6
-	fascism = 6
+	democratic = 24
+	neutrality = 62
+	communism = 4
+	fascism = 10
 }
 
 add_ideas = {
-	civilian_economy
-	export_focus
-	volunteer_only
+	partial_economic_mobilisation
+	limited_exports
+	extensive_conscription
+	mo_eth_five_fronts
+	mo_eth_landlocked
+	mo_eth_dam
+}
+
+set_technology = {
+	infantry_weapons = 1
+	infantry_weapons1 = 1
+	gw_artillery = 1
+	tech_support = 1
+	tech_engineers = 1
+	tech_trucks = 1
+	mo_inf_small_arms_1960 = 1
+	mo_inf_small_arms_1980 = 1
+	mo_arty_towed_1960 = 1
+	infantry_weapons2 = 1
+	support_weapons = 1
+	interwar_artillery = 1
+	tech_recon = 1
+	interwar_antiair = 1
+	interwar_antitank = 1
+	motorised_infantry = 1
+	armored_car1 = 1
+	mo_inf_atgm_1990 = 1
+	improved_infantry_weapons = 1
+	artillery1 = 1
+	mechanised_infantry = 1
+	rocket_artillery = 1
+	tech_maintenance_company = 1
+	tech_field_hospital = 1
+	tech_logistics_company = 1
+	tech_signal_company = 1
+	mo_inf_small_arms_2000 = 1
+	mo_mbt_gen1_1960 = 1
+	mo_mbt_gen2_1980 = 1
+	mo_arty_spg_1990 = 1
+	basic_machine_tools = 1
+	electronic_mechanical_engineering = 1
+	mo_uav_recon_2020 = 1
 }
 
 recruit_character = ETH_abiy_ahmed
+
+add_ai_strategy = { type = antagonize id = ERI value = 50 }

@@ -1,25 +1,46 @@
+# Бурунди: положение на 1 января 2027 года. Источники и допущения: docs/AFRICA.md
 capital = 251
 
-set_research_slots = 3
-set_stability = 0.50
-set_war_support = 0.50
+set_oob = "MO_BUR_2027"
+
+set_research_slots = 2
+set_stability = 0.52
+set_war_support = 0.45
 
 set_politics = {
 	ruling_party = neutrality
-	last_election = "2024.1.1"
-	election_frequency = 48
+	last_election = "2020.5.20"
+	election_frequency = 84
 	elections_allowed = no
 }
 
 set_popularities = {
-	democratic = 25
-	neutrality = 50
-	communism = 15
+	democratic = 16
+	neutrality = 70
+	communism = 4
 	fascism = 10
 }
 
 add_ideas = {
-	civilian_economy
+	low_economic_mobilisation
 	export_focus
-	volunteer_only
+	limited_conscription
+	mo_bur_beyond_rusizi
+	mo_afr_aid_gap
+	mo_afr_long_front
 }
+
+set_technology = {
+	infantry_weapons = 1
+	infantry_weapons1 = 1
+	gw_artillery = 1
+	tech_support = 1
+	tech_engineers = 1
+	tech_trucks = 1
+	mo_inf_small_arms_1960 = 1
+	mo_inf_small_arms_1980 = 1
+	mo_arty_towed_1960 = 1
+}
+
+recruit_character = BUR_evariste_ndayishimiye
+

@@ -759,8 +759,8 @@ characters = {
 			id = -1
 		}
 	}
-	MAL_anwar_ibrahim = {
-		name = MAL_anwar_ibrahim
+	MAY_anwar_ibrahim = {
+		name = MAY_anwar_ibrahim
 		country_leader = {
 			ideology = liberalism
 			expire = "2045.1.1.1"
@@ -788,8 +788,8 @@ characters = {
 			id = -1
 		}
 	}
-	SWS_guy_parmelin = {
-		name = SWS_guy_parmelin
+	SWI_guy_parmelin = {
+		name = SWI_guy_parmelin
 		country_leader = {
 			ideology = conservatism
 			expire = "2045.1.1.1"

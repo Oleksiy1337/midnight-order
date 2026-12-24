@@ -1,25 +1,44 @@
+# Джибути: положение на 1 января 2027 года. Источники и допущения: docs/AFRICA.md
 capital = 230
 
-set_research_slots = 3
-set_stability = 0.50
-set_war_support = 0.50
+set_oob = "MO_DJI_2027"
+
+set_research_slots = 2
+set_stability = 0.55
+set_war_support = 0.30
 
 set_politics = {
 	ruling_party = neutrality
-	last_election = "2024.1.1"
-	election_frequency = 48
+	last_election = "2026.4.10"
+	election_frequency = 60
 	elections_allowed = no
 }
 
 set_popularities = {
-	democratic = 25
-	neutrality = 50
-	communism = 15
-	fascism = 10
+	democratic = 22
+	neutrality = 72
+	communism = 2
+	fascism = 4
 }
 
 add_ideas = {
 	civilian_economy
-	export_focus
+	free_trade
 	volunteer_only
+	mo_dji_foreign_bases
+	mo_afr_import_bread
 }
+
+set_technology = {
+	infantry_weapons = 1
+	infantry_weapons1 = 1
+	gw_artillery = 1
+	tech_support = 1
+	tech_engineers = 1
+	tech_trucks = 1
+	mo_inf_small_arms_1960 = 1
+	mo_inf_small_arms_1980 = 1
+	mo_arty_towed_1960 = 1
+}
+
+recruit_character = DJI_ismail_omar_guelleh

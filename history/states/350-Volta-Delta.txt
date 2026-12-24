@@ -1,7 +1,7 @@
 state = {
 	id = 350
 	name = "STATE_350"
-	manpower = 5858755
+	manpower = 12298400
 	buildings_max_level_factor = 1.000
 	state_category = large_town
 
@@ -13,6 +13,7 @@ state = {
 		victory_points = { 10406 1 }
 
 		buildings = {
+			arms_factory = 1
 			air_base = 2
 			industrial_complex = 1
 		}

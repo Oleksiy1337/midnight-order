@@ -1,0 +1,704 @@
+# Midnight Order: национальные особенности Африки на 1 января 2027 года. Источники: docs/AFRICA.md
+ideas = {
+	country = {
+		mo_afr_import_bread = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_economic_crisis
+			modifier = {
+				consumer_goods_expected_value = 0.02
+				stability_factor = -0.03
+			}
+		}
+		mo_afr_military_rule = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_army_problems
+			modifier = {
+				political_power_factor = 0.05
+				war_support_factor = 0.05
+				stability_factor = -0.05
+			}
+		}
+		mo_afr_long_rule = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_king_handled
+			modifier = {
+				stability_factor = 0.05
+				political_power_factor = -0.10
+				research_speed_factor = -0.03
+			}
+		}
+		mo_afr_northern_border = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_fortify_the_borders
+			modifier = {
+				stability_factor = -0.03
+				army_defence_factor = 0.05
+				production_speed_buildings_factor = -0.03
+			}
+		}
+		mo_afr_africa_corps = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_volunteer_expedition_bonus
+			modifier = {
+				army_org_factor = 0.03
+				army_defence_factor = 0.05
+				political_power_factor = -0.05
+			}
+		}
+		mo_afr_aid_gap = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_economic_crisis
+			modifier = {
+				stability_factor = -0.03
+				monthly_population = -0.10
+				consumer_goods_expected_value = 0.01
+			}
+		}
+		mo_afr_fast_growth = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_economic_increase
+			modifier = {
+				production_speed_buildings_factor = 0.10
+				monthly_population = 0.10
+			}
+		}
+		mo_afr_battery_metals = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_exploit_mines
+			modifier = {
+				local_resources_factor = 0.10
+				industrial_capacity_factory = -0.03
+			}
+		}
+		mo_afr_cape_route = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_convoys
+			modifier = {
+				trade_opinion_factor = 0.10
+				political_power_factor = 0.03
+			}
+		}
+		mo_afr_closed_border = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_wall_line
+			modifier = {
+				army_core_defence_factor = 0.05
+				consumer_goods_expected_value = 0.01
+			}
+		}
+		mo_aes_confederation = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_conference
+			modifier = {
+				army_defence_factor = 0.05
+				war_support_factor = 0.05
+				trade_opinion_factor = -0.05
+			}
+		}
+		mo_afr_refugee_camps = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_immigration
+			modifier = {
+				consumer_goods_expected_value = 0.01
+				monthly_population = 0.05
+			}
+		}
+		mo_egy_nile_question = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_war_preparation
+			modifier = {
+				war_support_factor = 0.05
+				political_power_factor = -0.03
+			}
+		}
+		mo_egy_full_canal = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_convoys
+			modifier = {
+				consumer_goods_expected_value = -0.02
+				political_power_factor = 0.03
+			}
+		}
+		mo_alg_gas_valve = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_energy_concern
+			modifier = {
+				fuel_gain_factor = 0.10
+				political_power_factor = 0.05
+				trade_opinion_factor = 0.10
+			}
+		}
+		mo_mor_berm = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_wall_line
+			modifier = {
+				army_defence_factor = 0.05
+				dig_in_speed_factor = 0.10
+				political_power_factor = 0.03
+			}
+		}
+		mo_sha_camps = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_guerilla_warfare
+			modifier = {
+				army_defence_factor = 0.10
+				conscription = 0.03
+				supply_consumption_factor = -0.10
+			}
+		}
+		mo_tun_exception = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_oppression
+			modifier = {
+				political_power_factor = 0.05
+				stability_factor = -0.05
+			}
+		}
+		mo_lba_two_governments = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_disjointed_gov
+			modifier = {
+				political_power_factor = -0.10
+				stability_factor = -0.05
+				fuel_gain_factor = 0.10
+			}
+		}
+		mo_mal_roads_to_bamako = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_supply_lines
+			modifier = {
+				production_speed_buildings_factor = -0.20
+				industrial_capacity_factory = -0.10
+				stability_factor = -0.08
+				fuel_gain_factor = -0.25
+			}
+		}
+		mo_tua_desert = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_guerilla_warfare
+			modifier = {
+				army_speed_factor = 0.15
+				army_defence_factor = 0.20
+				supply_consumption_factor = -0.30
+				surrender_limit = 0.20
+				heat_attrition_factor = -0.40
+			}
+		}
+		mo_bfa_volunteers = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_manpower_bonus
+			modifier = {
+				conscription = 0.02
+				army_org_factor = -0.05
+				stability_factor = -0.08
+				army_defence_factor = 0.05
+			}
+		}
+		mo_ngr_algerian_contingent = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_foreign_capital
+			modifier = {
+				army_defence_factor = 0.05
+				stability_factor = -0.05
+				political_power_factor = -0.05
+			}
+		}
+		mo_nig_four_wars = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_army_problems
+			modifier = {
+				stability_factor = -0.08
+				army_org_factor = -0.05
+				production_speed_buildings_factor = -0.05
+				supply_consumption_factor = 0.10
+			}
+		}
+		mo_nig_january_vote = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_democratic_opposition
+			modifier = {
+				political_power_factor = -0.10
+				stability_factor = -0.03
+			}
+		}
+		mo_sen_two_men = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_disjointed_gov
+			modifier = {
+				political_power_factor = -0.05
+				stability_factor = -0.03
+			}
+		}
+		mo_sud_return_to_khartoum = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_central_management
+			modifier = {
+				army_core_attack_factor = 0.05
+				army_core_defence_factor = 0.05
+				industrial_capacity_factory = -0.10
+			}
+		}
+		mo_sud_hunger = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_economic_crisis
+			modifier = {
+				stability_factor = -0.10
+				monthly_population = -0.50
+				recruitable_population_factor = -0.15
+			}
+		}
+		mo_dar_gold_road = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_foreign_capital
+			modifier = {
+				army_speed_factor = 0.15
+				army_attack_factor = 0.05
+				supply_consumption_factor = -0.15
+				army_org_factor = -0.05
+			}
+		}
+		mo_ssu_split_army = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_army_problems
+			modifier = {
+				stability_factor = -0.12
+				army_org_factor = -0.15
+				army_attack_factor = -0.10
+				political_power_factor = -0.10
+			}
+		}
+		mo_ssu_pipeline = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_energy_concern
+			modifier = {
+				consumer_goods_expected_value = 0.03
+				fuel_gain_factor = -0.20
+			}
+		}
+		mo_eth_five_fronts = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_army_problems
+			modifier = {
+				stability_factor = -0.12
+				army_org_factor = -0.05
+				production_speed_buildings_factor = -0.10
+				supply_consumption_factor = 0.10
+			}
+		}
+		mo_eth_landlocked = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_coastal_navy
+			modifier = {
+				war_support_factor = 0.05
+				consumer_goods_expected_value = 0.02
+				justify_war_goal_time = -0.10
+			}
+		}
+		mo_eth_dam = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_electronics_concern_1
+			modifier = {
+				industrial_capacity_factory = 0.05
+				stability_factor = 0.03
+			}
+		}
+		mo_eri_endless_service = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_manpower_bonus
+			modifier = {
+				conscription = 0.04
+				army_core_defence_factor = 0.15
+				industrial_capacity_factory = -0.10
+				monthly_population = -0.30
+			}
+		}
+		mo_dji_foreign_bases = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_foreign_capital
+			modifier = {
+				political_power_factor = 0.10
+				consumer_goods_expected_value = -0.02
+			}
+		}
+		mo_som_expired_mandate = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_disjointed_gov
+			modifier = {
+				political_power_factor = -0.20
+				stability_factor = -0.10
+				army_attack_factor = -0.10
+			}
+		}
+		mo_som_aussom = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_volunteer_expedition_bonus
+			modifier = {
+				army_defence_factor = 0.15
+				dig_in_speed_factor = 0.10
+			}
+		}
+		mo_som_member_state = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_local_self_management
+			modifier = {
+				army_core_defence_factor = 0.10
+				political_power_factor = -0.05
+			}
+		}
+		mo_pun_calmiskaad = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_mountain_warfare
+			modifier = {
+				experience_gain_army_factor = 0.10
+				consumer_goods_expected_value = 0.02
+			}
+		}
+		mo_sml_recognition = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_flexible_foreign_policy
+			modifier = {
+				stability_factor = 0.05
+				war_support_factor = 0.05
+				trade_opinion_factor = 0.10
+			}
+		}
+		mo_aia_night_government = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_guerilla_warfare
+			modifier = {
+				army_defence_factor = 0.25
+				dig_in_speed_factor = 0.20
+				conscription = 0.04
+				surrender_limit = 0.30
+				supply_consumption_factor = -0.30
+			}
+		}
+		mo_ken_election_year = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_democratic_opposition
+			modifier = {
+				stability_factor = -0.03
+				political_power_factor = -0.05
+			}
+		}
+		mo_uga_shujaa = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_volunteer_expedition_bonus
+			modifier = {
+				experience_gain_army_factor = 0.10
+				consumer_goods_expected_value = 0.01
+				army_attack_factor = 0.03
+			}
+		}
+		mo_rwa_defensive_measures = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_volunteer_expedition_bonus
+			modifier = {
+				army_org_factor = 0.05
+				army_attack_factor = 0.05
+				send_volunteer_size = 2
+				send_volunteer_divisions_required = -0.75
+				trade_opinion_factor = -0.10
+			}
+		}
+		mo_bur_beyond_rusizi = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_volunteer_expedition_bonus
+			modifier = {
+				army_defence_factor = 0.05
+				consumer_goods_expected_value = 0.02
+				stability_factor = -0.03
+			}
+		}
+		mo_drc_eastern_war = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_army_problems
+			modifier = {
+				stability_factor = -0.08
+				army_org_factor = -0.10
+				army_attack_factor = -0.10
+				supply_consumption_factor = 0.10
+			}
+		}
+		mo_drc_ebola = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_economic_crisis
+			modifier = {
+				stability_factor = -0.05
+				monthly_population = -0.20
+				recruitable_population_factor = -0.05
+			}
+		}
+		mo_frn_lake_front = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_war_preparation
+			modifier = {
+				army_attack_factor = 0.10
+				army_org_factor = 0.10
+				supply_consumption_factor = -0.20
+				surrender_limit = 0.15
+			}
+		}
+		mo_cha_adre_camps = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_immigration
+			modifier = {
+				stability_factor = -0.05
+				consumer_goods_expected_value = 0.02
+				monthly_population = 0.10
+			}
+		}
+		mo_cam_ambazonia = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_army_problems
+			modifier = {
+				stability_factor = -0.05
+				army_org_factor = -0.03
+				production_speed_buildings_factor = -0.05
+			}
+		}
+		mo_moz_cabo_delgado = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_army_problems
+			modifier = {
+				stability_factor = -0.05
+				fuel_gain_factor = 0.05
+				army_org_factor = -0.05
+			}
+		}
+		mo_tnz_after_october = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_oppression
+			modifier = {
+				stability_factor = -0.05
+				political_power_factor = 0.05
+			}
+		}
+		mo_agl_lobito = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_railroads
+			modifier = {
+				production_speed_buildings_factor = 0.05
+				supply_consumption_factor = -0.05
+				local_resources_factor = 0.05
+			}
+		}
+		mo_saf_coalition = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_disjointed_gov
+			modifier = {
+				political_power_factor = -0.10
+				stability_factor = -0.03
+				research_speed_factor = 0.03
+			}
+		}
+		mo_bot_diamonds = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_devalue_currency
+			modifier = {
+				consumer_goods_expected_value = 0.02
+				stability_factor = 0.03
+			}
+		}
+		mo_mal_escorted_roads = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_supply_lines
+			modifier = {
+				production_speed_buildings_factor = -0.08
+				stability_factor = -0.03
+				fuel_gain_factor = -0.10
+			}
+		}
+		mo_drc_hold_uvira = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_fortify_the_borders
+			modifier = {
+				army_defence_factor = 0.10
+				dig_in_speed_factor = 0.10
+			}
+		}
+		mo_drc_regroup = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_army_war_college
+			modifier = {
+				army_org_factor = 0.08
+				army_morale_factor = 0.05
+			}
+		}
+		mo_nig_state_police = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_local_self_management
+			modifier = {
+				stability_factor = -0.03
+				political_power_factor = -0.05
+				army_org_factor = 0.02
+			}
+		}
+		mo_mor_cold_kitchens = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_energy_concern
+			modifier = {
+				industrial_capacity_factory = -0.05
+				consumer_goods_expected_value = 0.02
+			}
+		}
+		mo_eri_old_trench = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_fortify_the_borders
+			modifier = {
+				army_core_defence_factor = 0.15
+				max_dig_in = 5
+			}
+		}
+		mo_sml_base_lease = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_foreign_capital
+			modifier = {
+				political_power_factor = 0.10
+				consumer_goods_expected_value = -0.02
+				stability_factor = -0.02
+			}
+		}
+		mo_ngr_pipeline = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_energy_concern
+			modifier = {
+				production_speed_buildings_factor = 0.10
+				political_power_factor = 0.05
+			}
+		}
+		mo_lba_joint_count = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_political_support
+			modifier = {
+				stability_factor = 0.05
+				political_power_factor = 0.05
+			}
+		}
+		mo_lba_closed_terminals = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_energy_concern
+			modifier = {
+				fuel_gain_factor = -0.40
+				consumer_goods_expected_value = 0.04
+				stability_factor = -0.05
+			}
+		}
+		mo_afr_thin_bread = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_economic_crisis
+			modifier = {
+				stability_factor = -0.04
+				consumer_goods_expected_value = -0.01
+			}
+		}
+		mo_moz_own_guard = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_army_problems
+			modifier = {
+				stability_factor = -0.04
+				army_defence_factor = 0.05
+				war_support_factor = 0.03
+			}
+		}
+		mo_afr_port_works = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_coastal_navy
+			modifier = {
+				production_speed_buildings_factor = 0.10
+				consumer_goods_expected_value = 0.01
+			}
+		}
+		mo_afr_long_front = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_army_problems
+			modifier = {
+				army_attack_factor = -0.45
+				breakthrough_factor = -0.40
+				army_speed_factor = -0.35
+				army_defence_factor = 0.20
+				dig_in_speed_factor = 0.30
+			}
+		}
+		mo_eth_tigray_road = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_supply_lines
+			modifier = {
+				supply_consumption_factor = 0.15
+				army_attack_factor = -0.10
+				army_org_factor = -0.05
+			}
+		}
+	}
+}

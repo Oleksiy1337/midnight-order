@@ -1,0 +1,27 @@
+# Midnight Order: Африка. Категория видна только странам, для которых есть решения.
+mo_africa_category = {
+	icon = generic_independence
+	priority = 80
+	allowed = {
+		OR = {
+			tag = MAL
+			tag = TUA
+			tag = SUD
+			tag = DAR
+			tag = DRC
+			tag = FRN
+			tag = SOM
+			tag = ETH
+			tag = ERI
+			tag = NIG
+			tag = RWA
+			tag = MOR
+			tag = CHA
+			tag = EGY
+			tag = TUN
+			tag = SEN
+			tag = GAM
+			tag = MRT
+		}
+	}
+}

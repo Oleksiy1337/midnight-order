@@ -1,0 +1,668 @@
+add_namespace = mo_africa
+
+# Midnight Order: Африка, 2027–2028. Листы архива.
+# События приходят по календарю из common/on_actions/mo_africa_on_actions.txt.
+# Источники стартовых фактов: docs/AFRICA.md. Всё после 1 января 2027 года вымысел.
+
+# Лист 0006. Нигерия, выборы 16 января 2027 года
+country_event = {
+	id = mo_africa.1
+	title = mo_africa.1.t
+	desc = mo_africa.1.d
+	picture = GFX_report_event_usa_election_generic
+	is_triggered_only = yes
+
+	option = { # Принять протоколы в срок
+		name = mo_africa.1.a
+		ai_chance = { factor = 60 }
+		add_political_power = 50
+		add_stability = -0.04
+		remove_ideas = mo_nig_january_vote
+	}
+	option = { # Пересчитать северо-восток
+		name = mo_africa.1.b
+		ai_chance = { factor = 40 }
+		add_political_power = -50
+		add_stability = 0.05
+		remove_ideas = mo_nig_january_vote
+	}
+}
+
+# Лист 0010. ДР Конго, Увира
+country_event = {
+	id = mo_africa.2
+	title = mo_africa.2.t
+	desc = mo_africa.2.d
+	picture = GFX_report_event_merchant_ship_01
+	is_triggered_only = yes
+	trigger = {
+		has_war_with = FRN
+	}
+
+	option = { # Удерживать город
+		name = mo_africa.2.a
+		ai_chance = { factor = 70 }
+		add_war_support = 0.05
+		add_timed_idea = { idea = mo_drc_hold_uvira days = 150 }
+	}
+	option = { # Отвести части к Калемие
+		name = mo_africa.2.b
+		ai_chance = { factor = 30 }
+		add_stability = -0.05
+		add_timed_idea = { idea = mo_drc_regroup days = 240 }
+		custom_effect_tooltip = mo_africa.2.b.tt
+		hidden_effect = { FRN = { set_province_controller = 13512 } }
+	}
+}
+
+# Лист 0013. Сомали, конференция в Гароуэ
+country_event = {
+	id = mo_africa.3
+	title = mo_africa.3.t
+	desc = mo_africa.3.d
+	picture = GFX_report_event_generic_conference
+	is_triggered_only = yes
+
+	option = { # Приехать и сесть
+		name = mo_africa.3.a
+		ai_chance = { factor = 45 }
+		add_political_power = -50
+		add_stability = 0.08
+		remove_ideas = mo_som_expired_mandate
+		set_country_flag = mo_som_joined_garowe
+		PUN = { add_opinion_modifier = { target = SOM modifier = mo_afr_shared_table } }
+		JUB = { add_opinion_modifier = { target = SOM modifier = mo_afr_shared_table } }
+		SWS = { add_opinion_modifier = { target = SOM modifier = mo_afr_shared_table } }
+	}
+	option = { # Проводить выборы по своему графику
+		name = mo_africa.3.b
+		ai_chance = { factor = 55 }
+		add_political_power = 30
+		add_stability = -0.05
+		PUN = { add_opinion_modifier = { target = SOM modifier = mo_afr_empty_chair } }
+		JUB = { add_opinion_modifier = { target = SOM modifier = mo_afr_empty_chair } }
+		SWS = { add_opinion_modifier = { target = SOM modifier = mo_afr_empty_chair } }
+	}
+}
+
+# Лист 0014. Южный Судан, выборы 11 февраля 2027 года
+country_event = {
+	id = mo_africa.4
+	title = mo_africa.4.t
+	desc = mo_africa.4.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+
+	option = { # Голосовать одиннадцатого
+		name = mo_africa.4.a
+		ai_chance = { factor = 35 }
+		add_political_power = 75
+		add_popularity = { ideology = democratic popularity = 0.05 }
+		add_stability = -0.06
+	}
+	option = { # Перенести ещё раз
+		name = mo_africa.4.b
+		ai_chance = { factor = 65 }
+		add_political_power = -50
+		add_stability = -0.03
+		add_war_support = -0.03
+	}
+}
+
+# Лист 0022. Мали, колонна на Бамако
+country_event = {
+	id = mo_africa.5
+	title = mo_africa.5.t
+	desc = mo_africa.5.d
+	picture = GFX_report_event_generic_truck
+	is_triggered_only = yes
+	trigger = {
+		has_idea = mo_mal_roads_to_bamako
+	}
+
+	option = { # По колонне в неделю
+		name = mo_africa.5.a
+		ai_chance = { factor = 65 }
+		add_manpower = -1500
+		add_political_power = -25
+		swap_ideas = {
+			remove_idea = mo_mal_roads_to_bamako
+			add_idea = mo_mal_escorted_roads
+		}
+	}
+	option = { # Договориться с теми, кто держит дорогу
+		name = mo_africa.5.b
+		ai_chance = { factor = 35 }
+		remove_ideas = mo_mal_roads_to_bamako
+		add_political_power = -75
+		add_stability = -0.04
+		add_war_support = -0.10
+	}
+}
+
+# Лист 0026. Сомалиленд, Бербера
+country_event = {
+	id = mo_africa.6
+	title = mo_africa.6.t
+	desc = mo_africa.6.d
+	picture = GFX_report_event_generic_construction_site
+	is_triggered_only = yes
+
+	option = { # Американцам
+		name = mo_africa.6.a
+		ai_chance = { factor = 45 }
+		add_ideas = mo_sml_base_lease
+		USA = { add_opinion_modifier = { target = SML modifier = mo_afr_base_lease } }
+		SOM = { add_opinion_modifier = { target = SML modifier = mo_afr_empty_chair } }
+	}
+	option = { # Эмиратам
+		name = mo_africa.6.b
+		ai_chance = { factor = 35 }
+		add_ideas = mo_sml_base_lease
+		UAE = { add_opinion_modifier = { target = SML modifier = mo_afr_base_lease } }
+		SOM = { add_opinion_modifier = { target = SML modifier = mo_afr_empty_chair } }
+	}
+	option = { # Никому, пока не признают
+		name = mo_africa.6.c
+		ai_chance = { factor = 20 }
+		add_stability = 0.05
+		add_political_power = -25
+	}
+}
+
+# Лист 0030. Судан, граница с Эфиопией
+country_event = {
+	id = mo_africa.7
+	title = mo_africa.7.t
+	desc = mo_africa.7.d
+	picture = GFX_report_event_generic_truck
+	is_triggered_only = yes
+	trigger = {
+		has_war_with = DAR
+		country_exists = ETH
+		NOT = { has_war_with = ETH }
+	}
+
+	option = { # Направить ноту
+		name = mo_africa.7.a
+		ai_chance = { factor = 65 }
+		add_political_power = -25
+		add_opinion_modifier = { target = ETH modifier = mo_afr_demand_treaty }
+	}
+	option = { # Ударить по складам за мостом
+		name = mo_africa.7.b
+		ai_chance = { factor = 35 }
+		add_war_support = 0.04
+		DAR = {
+			add_equipment_to_stockpile = { type = infantry_equipment_1 amount = -1500 producer = DAR }
+		}
+		add_to_variable = { global.precedent_of_force = 1 }
+		mo_clamp_all_global_vars = yes
+		ETH = {
+			add_opinion_modifier = { target = SUD modifier = mo_afr_border_raid }
+			hidden_effect = { country_event = { id = mo_africa.8 days = 3 } }
+		}
+	}
+}
+
+# Лист 0031. Эфиопия, Метемма
+country_event = {
+	id = mo_africa.8
+	title = mo_africa.8.t
+	desc = mo_africa.8.d
+	picture = GFX_report_event_generic_ruins
+	is_triggered_only = yes
+
+	option = { # Закрыть границу
+		name = mo_africa.8.a
+		ai_chance = { factor = 60 }
+		add_war_support = 0.04
+		add_political_power = -25
+		SUD = { add_opinion_modifier = { target = ETH modifier = mo_afr_border_raid } }
+	}
+	option = { # Убрать склады от границы
+		name = mo_africa.8.b
+		ai_chance = { factor = 40 }
+		add_stability = -0.02
+		SUD = { add_opinion_modifier = { target = ETH modifier = mo_afr_quiet_exchange } }
+	}
+}
+
+# Лист 0050. Мозамбик, охрана Афунжи
+country_event = {
+	id = mo_africa.9
+	title = mo_africa.9.t
+	desc = mo_africa.9.d
+	picture = GFX_report_event_south_africa_patrol
+	is_triggered_only = yes
+
+	option = { # Платить из будущего газа
+		name = mo_africa.9.a
+		ai_chance = { factor = 65 }
+		add_political_power = -60
+		add_stability = 0.03
+		RWA = { add_political_power = 25 }
+	}
+	option = { # Поставить своих
+		name = mo_africa.9.b
+		ai_chance = { factor = 35 }
+		add_ideas = mo_moz_own_guard
+		add_manpower = -2000
+	}
+}
+
+# Лист 0054. ЮАР, рейд Кейптауна
+country_event = {
+	id = mo_africa.10
+	title = mo_africa.10.t
+	desc = mo_africa.10.d
+	picture = GFX_report_event_merchant_ship_01
+	is_triggered_only = yes
+
+	option = { # Поднять сбор
+		name = mo_africa.10.a
+		ai_chance = { factor = 50 }
+		add_political_power = 75
+	}
+	option = { # Строить причал
+		name = mo_africa.10.b
+		ai_chance = { factor = 50 }
+		add_political_power = -25
+		add_timed_idea = { idea = mo_afr_port_works days = 365 }
+	}
+}
+
+# Лист 0070. Египет, уровень воды
+country_event = {
+	id = mo_africa.11
+	title = mo_africa.11.t
+	desc = mo_africa.11.d
+	picture = GFX_report_event_generic_calm_farmers
+	is_triggered_only = yes
+	trigger = {
+		country_exists = ETH
+	}
+
+	option = { # Обмениваться сводками без подписи
+		name = mo_africa.11.a
+		ai_chance = { factor = 50 }
+		add_stability = 0.03
+		add_opinion_modifier = { target = ETH modifier = mo_afr_quiet_exchange }
+		ETH = { add_opinion_modifier = { target = EGY modifier = mo_afr_quiet_exchange } }
+	}
+	option = { # Требовать договора
+		name = mo_africa.11.b
+		ai_chance = { factor = 50 }
+		add_war_support = 0.05
+		add_opinion_modifier = { target = ETH modifier = mo_afr_demand_treaty }
+		ETH = { add_opinion_modifier = { target = EGY modifier = mo_afr_demand_treaty } }
+	}
+}
+
+# Лист 0079. Кения, август 2027 года
+country_event = {
+	id = mo_africa.12
+	title = mo_africa.12.t
+	desc = mo_africa.12.d
+	picture = GFX_report_event_gathering_protest
+	is_triggered_only = yes
+
+	option = { # Открыть протоколы участков
+		name = mo_africa.12.a
+		ai_chance = { factor = 55 }
+		add_political_power = -50
+		add_stability = 0.05
+		remove_ideas = mo_ken_election_year
+	}
+	option = { # Перекрыть центр
+		name = mo_africa.12.b
+		ai_chance = { factor = 45 }
+		add_political_power = 25
+		add_stability = -0.05
+		remove_ideas = mo_ken_election_year
+	}
+}
+
+# Лист 0093. Нигер, труба через Сахару
+country_event = {
+	id = mo_africa.13
+	title = mo_africa.13.t
+	desc = mo_africa.13.d
+	picture = GFX_report_event_generic_construction_site
+	is_triggered_only = yes
+
+	option = { # Вести трубу дальше
+		name = mo_africa.13.a
+		ai_chance = { factor = 75 }
+		add_ideas = mo_ngr_pipeline
+		add_opinion_modifier = { target = ALG modifier = mo_afr_shared_table }
+		ALG = { add_political_power = 25 }
+	}
+	option = { # Остановить до весны
+		name = mo_africa.13.b
+		ai_chance = { factor = 25 }
+		add_stability = 0.03
+		add_political_power = 25
+		ALG = { add_opinion_modifier = { target = NGR modifier = mo_afr_empty_chair } }
+	}
+}
+
+# Лист 0102. Алжир, вентиль на западной нитке
+country_event = {
+	id = mo_africa.14
+	title = mo_africa.14.t
+	desc = mo_africa.14.d
+	picture = GFX_report_event_generic_factory
+	is_triggered_only = yes
+	trigger = {
+		country_exists = MOR
+		NOT = { has_war_with = MOR }
+	}
+
+	option = { # Оставить закрытым
+		name = mo_africa.14.a
+		ai_chance = { factor = 75 }
+		add_political_power = 25
+		MOR = {
+			add_timed_idea = { idea = mo_mor_cold_kitchens days = 150 }
+			add_opinion_modifier = { target = ALG modifier = mo_afr_closed_valve }
+		}
+	}
+	option = { # Открыть на зиму
+		name = mo_africa.14.b
+		ai_chance = { factor = 25 }
+		add_political_power = -25
+		add_stability = 0.02
+		set_global_flag = mo_afr_valve_open
+		MOR = { add_opinion_modifier = { target = ALG modifier = mo_afr_open_valve } }
+		add_opinion_modifier = { target = MOR modifier = mo_afr_open_valve }
+	}
+}
+
+# Лист 0105. Египет, Тунис, Сенегал: вес батона, голодная зима
+country_event = {
+	id = mo_africa.15
+	title = mo_africa.15.t
+	desc = mo_africa.15.d
+	picture = GFX_report_event_generic_riot
+	is_triggered_only = yes
+
+	option = { # Уменьшить вес
+		name = mo_africa.15.a
+		ai_chance = { factor = 50 }
+		add_timed_idea = { idea = mo_afr_thin_bread days = 180 }
+	}
+	option = { # Поднять цену
+		name = mo_africa.15.b
+		ai_chance = { factor = 20 }
+		add_political_power = 50
+		add_stability = -0.08
+	}
+	option = { # Купить по любой цене
+		name = mo_africa.15.c
+		ai_chance = { factor = 30 }
+		add_political_power = -100
+		add_stability = 0.02
+	}
+}
+
+# Лист 0110. Эфиопия, дорога на Ассэб. Голодная зима доводит до большой войны у Красного моря
+country_event = {
+	id = mo_africa.16
+	title = mo_africa.16.t
+	desc = mo_africa.16.d
+	picture = GFX_report_event_ETH_ethiopian_warriors
+	is_triggered_only = yes
+	trigger = {
+		country_exists = ERI
+		NOT = { has_war_with = ERI }
+	}
+
+	option = { # До их шлагбаума
+		name = mo_africa.16.a
+		ai_chance = { factor = 85 }
+		add_war_support = 0.05
+		add_to_variable = { global.doomsday_clock = 2 }
+		add_to_variable = { global.precedent_of_force = 3 }
+		mo_clamp_all_global_vars = yes
+		declare_war_on = {
+			target = ERI
+			type = annex_everything
+		}
+		add_ideas = mo_afr_long_front
+		ERI = { add_ideas = mo_afr_long_front }
+		hidden_effect = {
+			ERI = { country_event = { id = mo_africa.17 days = 2 } }
+			EGY = {
+				add_ai_strategy = { type = send_volunteers_desire id = "ERI" value = 100 }
+				add_ai_strategy = { type = send_lend_lease_desire id = "ERI" value = 100 }
+			}
+		}
+	}
+	option = { # Заглушить двигатель
+		name = mo_africa.16.b
+		ai_chance = { factor = 15 }
+		add_political_power = -75
+		add_stability = -0.04
+		add_war_support = -0.05
+	}
+}
+
+# Лист 0111. Эритрея, старая линия
+country_event = {
+	id = mo_africa.17
+	title = mo_africa.17.t
+	desc = mo_africa.17.d
+	picture = GFX_report_event_african_soldiers
+	is_triggered_only = yes
+
+	option = { # Занять старую линию
+		name = mo_africa.17.a
+		ai_chance = { factor = 60 }
+		add_timed_idea = { idea = mo_eri_old_trench days = 540 }
+	}
+	option = { # Открыть дорогу тыграйцам
+		name = mo_africa.17.b
+		ai_chance = { factor = 40 }
+		add_political_power = -50
+		add_manpower = 20000
+		ETH = {
+			add_stability = -0.10
+			add_war_support = -0.05
+			add_timed_idea = { idea = mo_eth_tigray_road days = 365 }
+		}
+	}
+}
+
+# Лист 0161. Ливия (Триполи), выборы в августе 2028 года
+country_event = {
+	id = mo_africa.18
+	title = mo_africa.18.t
+	desc = mo_africa.18.d
+	picture = GFX_report_event_usa_election_generic
+	is_triggered_only = yes
+	trigger = {
+		country_exists = CYR
+		NOT = { has_war_with = CYR }
+	}
+
+	option = { # Считать оба комплекта
+		name = mo_africa.18.a
+		ai_chance = { factor = 60 }
+		add_political_power = -50
+		hidden_effect = { CYR = { country_event = { id = mo_africa.19 days = 2 } } }
+	}
+	option = { # Считать только свои
+		name = mo_africa.18.b
+		ai_chance = { factor = 40 }
+		add_political_power = 25
+		add_stability = -0.05
+		CYR = {
+			add_opinion_modifier = { target = LBA modifier = mo_afr_empty_chair }
+			hidden_effect = { country_event = { id = mo_africa.19 days = 2 } }
+		}
+	}
+}
+
+# Лист 0162. Ливия (Бенгази), терминалы
+country_event = {
+	id = mo_africa.19
+	title = mo_africa.19.t
+	desc = mo_africa.19.d
+	picture = GFX_report_event_merchant_ship_01
+	is_triggered_only = yes
+
+	option = { # Признать общий протокол
+		name = mo_africa.19.a
+		ai_chance = {
+			factor = 60
+			modifier = {
+				factor = 0.3
+				has_opinion_modifier = mo_afr_empty_chair
+			}
+		}
+		swap_ideas = {
+			remove_idea = mo_lba_two_governments
+			add_idea = mo_lba_joint_count
+		}
+		LBA = {
+			swap_ideas = {
+				remove_idea = mo_lba_two_governments
+				add_idea = mo_lba_joint_count
+			}
+		}
+	}
+	option = { # Закрыть терминалы
+		name = mo_africa.19.b
+		ai_chance = { factor = 40 }
+		add_political_power = 50
+		add_ideas = mo_lba_closed_terminals
+		LBA = {
+			add_ideas = mo_lba_closed_terminals
+			add_opinion_modifier = { target = CYR modifier = mo_afr_closed_valve }
+		}
+		diplomatic_relation = {
+			country = LBA
+			relation = non_aggression_pact
+			active = no
+		}
+		create_wargoal = {
+			type = annex_everything
+			target = LBA
+		}
+	}
+}
+
+# Предложение о прекращении огня из решения mo_afr_offer_ceasefire. FROM: кто предложил
+country_event = {
+	id = mo_africa.20
+	title = mo_africa.20.t
+	desc = mo_africa.20.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	trigger = {
+		has_war_with = FROM
+	}
+
+	option = { # Да
+		name = mo_africa.20.a
+		ai_chance = {
+			base = 35
+			modifier = {
+				add = 40
+				date > 2028.3.1
+			}
+			modifier = {
+				add = 25
+				has_war_support < 0.35
+			}
+			# Война у Красного моря только началась, до весны 2029 года о мире не договорятся
+			modifier = {
+				factor = 0.1
+				OR = {
+					tag = ETH
+					tag = ERI
+				}
+				date < 2029.3.1
+			}
+		}
+		white_peace = FROM
+		# Бурунди воюет на стороне Киншасы и останавливается вместе с ней
+		if = {
+			limit = {
+				OR = {
+					tag = FRN
+					FROM = { tag = FRN }
+				}
+				country_exists = BUR
+				country_exists = FRN
+				BUR = { has_war_with = FRN }
+			}
+			BUR = {
+				white_peace = FRN
+				remove_ideas = mo_afr_long_front
+			}
+		}
+		# Нигер и Буркина-Фасо воюют на стороне Бамако и останавливаются вместе с ним
+		if = {
+			limit = {
+				OR = {
+					tag = TUA
+					FROM = { tag = TUA }
+				}
+				country_exists = NGR
+				country_exists = TUA
+				NGR = { has_war_with = TUA }
+			}
+			NGR = { white_peace = TUA }
+		}
+		if = {
+			limit = {
+				OR = {
+					tag = TUA
+					FROM = { tag = TUA }
+				}
+				country_exists = BFA
+				country_exists = TUA
+				BFA = { has_war_with = TUA }
+			}
+			BFA = { white_peace = TUA }
+		}
+		# Затяжной фронт уходит вместе с последней войной
+		if = {
+			limit = { has_war = no }
+			remove_ideas = mo_afr_long_front
+		}
+		FROM = {
+			if = {
+				limit = { has_war = no }
+				remove_ideas = mo_afr_long_front
+			}
+		}
+		add_stability = 0.03
+	}
+	option = { # Нет
+		name = mo_africa.20.b
+		ai_chance = {
+			base = 65
+		}
+		add_war_support = 0.02
+		hidden_effect = {
+			FROM = { country_event = { id = mo_africa.21 days = 1 } }
+		}
+	}
+}
+
+# Отказ. FROM: кто отказал
+country_event = {
+	id = mo_africa.21
+	title = mo_africa.21.t
+	desc = mo_africa.21.d
+	picture = GFX_report_event_generic_truck
+	is_triggered_only = yes
+
+	option = { # Ждать
+		name = mo_africa.21.a
+		add_political_power = 10
+	}
+}

@@ -7,8 +7,9 @@ state = {
 	}
 
 	history = {
-		owner = LBA
+		owner = CYR
 		add_core_of = LBA
+		add_core_of = CYR
 		add_core_of = TRP
 		victory_points = {
 			4047 1
@@ -26,7 +27,7 @@ state = {
 	provinces = {
 		1041 1118 3303 4047 4117 7136 7194 9795 10046 10117 13073
 	}
-	manpower = 110519
+	manpower = 163000
 	buildings_max_level_factor = 1.000
 	state_category = enclave
 }

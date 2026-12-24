@@ -1,29 +1,60 @@
+# Судан: положение на 1 января 2027 года. Источники и допущения: docs/AFRICA.md
 capital = 220
 
+set_oob = "MO_SUD_2027"
+
 set_research_slots = 3
-set_stability = 0.50
-set_war_support = 0.50
+set_stability = 0.42
+set_war_support = 0.65
 
 set_politics = {
 	ruling_party = neutrality
-	last_election = "2024.1.1"
-	election_frequency = 48
+	last_election = "2015.4.13"
+	election_frequency = 60
 	elections_allowed = no
 }
 
 set_popularities = {
-	democratic = 25
-	neutrality = 50
-	communism = 15
-	fascism = 10
+	democratic = 20
+	neutrality = 58
+	communism = 4
+	fascism = 18
 }
 
 add_ideas = {
-	civilian_economy
+	war_economy
 	export_focus
-	volunteer_only
+	extensive_conscription
+	mo_sud_return_to_khartoum
+	mo_sud_hunger
+	mo_afr_long_front
 }
-declare_war_on = {
-	target = DAR
-	type = annex_everything
+
+set_technology = {
+	infantry_weapons = 1
+	infantry_weapons1 = 1
+	gw_artillery = 1
+	tech_support = 1
+	tech_engineers = 1
+	tech_trucks = 1
+	mo_inf_small_arms_1960 = 1
+	mo_inf_small_arms_1980 = 1
+	mo_arty_towed_1960 = 1
+	infantry_weapons2 = 1
+	support_weapons = 1
+	interwar_artillery = 1
+	tech_recon = 1
+	interwar_antiair = 1
+	interwar_antitank = 1
+	motorised_infantry = 1
+	armored_car1 = 1
+	mo_inf_atgm_1990 = 1
+	mo_uav_recon_2020 = 1
+	mo_fpv_drones_2023 = 1
 }
+
+recruit_character = SUD_abdel_fattah_al_burhan
+
+add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 6000 producer = SUD }
+add_equipment_to_stockpile = { type = support_equipment_1 amount = 300 producer = SUD }
+add_equipment_to_stockpile = { type = artillery_equipment_1 amount = 200 producer = SUD }

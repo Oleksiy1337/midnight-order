@@ -1,27 +1,46 @@
+# Юго-Западный штат: положение на 1 января 2027 года. Источники и допущения: docs/AFRICA.md
 capital = 584
 
-set_research_slots = 3
-set_stability = 0.50
-set_war_support = 0.50
+set_oob = "MO_SWS_2027"
+
+set_research_slots = 2
+set_stability = 0.40
+set_war_support = 0.40
 
 set_politics = {
-	ruling_party = democratic
-	last_election = "2024.1.1"
-	election_frequency = 48
+	ruling_party = neutrality
+	last_election = "2018.12.19"
+	election_frequency = 60
 	elections_allowed = no
 }
 
 set_popularities = {
-	democratic = 82
-	neutrality = 12
-	communism = 3
-	fascism = 3
+	democratic = 26
+	neutrality = 54
+	communism = 2
+	fascism = 18
 }
 
 add_ideas = {
 	civilian_economy
 	export_focus
 	volunteer_only
+	mo_som_member_state
+	mo_afr_long_front
 }
 
-recruit_character = SWS_guy_parmelin
+set_technology = {
+	infantry_weapons = 1
+	infantry_weapons1 = 1
+	gw_artillery = 1
+	tech_support = 1
+	tech_engineers = 1
+	tech_trucks = 1
+	mo_inf_small_arms_1960 = 1
+	mo_inf_small_arms_1980 = 1
+	mo_arty_towed_1960 = 1
+}
+
+recruit_character = SWS_abdiaziz_laftagareen
+
+give_military_access = SOM

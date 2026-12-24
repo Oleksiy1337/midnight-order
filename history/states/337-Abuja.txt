@@ -26,7 +26,7 @@ state = {
 	provinces = {
 		2025 8021 11226 11238 1992
 	}
-	manpower = 6464992
+	manpower = 12832900
 	buildings_max_level_factor = 1.000
 	state_category = large_town
 }

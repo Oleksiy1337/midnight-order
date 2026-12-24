@@ -1,0 +1,689 @@
+﻿# Midnight Order: имена генералов и асов для стран Африки, у которых в моде другой тег, чем в базовой игре, или нет своего списка
+
+AGL = {
+	male = {
+		names = {
+			José Eduardo Henrique Alberto Joaquim Dinho Demosthenes Amos Kafundanga Jeremias Valdemar Mendes Rodrigues Agostinho Viriato Nito
+		   }
+	}
+	female = {
+		names = { Aldara Beatriz Berengaria Branca Blanche Constance Estevainha Stephania Fruilhe Guiomar Joana Leonor Margarida Maria Sancha Teresa Constança }
+	}
+	surnames = {
+		"dos Santos" Tiago "N'zita" Vinama Chingunji Chilingutila Chitunda Chidondo "de Carvalho" Mingas Neto "da Cruz" Alves
+	 }
+	callsigns = { }
+}
+
+DRC = {
+	male = {
+		names = {
+			 Mobutu Joseph Patrice Antoine Laurent Albert Moise Etienne Nzimbi Ngbale Jérôme
+		   }
+	}
+	female = {
+		names = { Ana Sarah Alexandrine Maria Nzinga Jetta Vandana Zody }
+	}
+	surnames = {
+	  	 Kasavubu Lumumba Gizenga Delvaux Mbariko Tshombo Kimba Mobutu Ileo Adoula Anany Bamba Mahamba Bangala Efomi Kasa-Vubu
+	 }
+	callsigns = { }
+}
+
+FRN = {
+	male = {
+		names = {
+			 Mobutu Joseph Patrice Antoine Laurent Albert Moise Etienne Nzimbi Ngbale Jérôme
+		   }
+	}
+	female = {
+		names = { Ana Sarah Alexandrine Maria Nzinga Jetta Vandana Zody }
+	}
+	surnames = {
+	  	 Kasavubu Lumumba Gizenga Delvaux Mbariko Tshombo Kimba Mobutu Ileo Adoula Anany Bamba Mahamba Bangala Efomi Kasa-Vubu
+	 }
+	callsigns = { }
+}
+
+BUR = {
+	male = {
+		names = {
+			Aboubakar Aime Alexis Aloys Alphonse Arthemon Augustin Beni Bilgho Charles Cyprien Dani David Dieudonne Domitien Dramane Egide Ernest Evariste Faustin Francois Frédéric Gabriel Gael Gaston Gerard Germain Gilbert
+			Isidore "Jean-Baptiste" "Jean-Claude" "Jean-Patrick" Joachim Joseph Justin Kassim Laurent Louis	Melchior Michel Moro Mutaga Mwambutsa Mwami Ntare Olivier Onèsphore Pierre Renovat Simon Sylvestre Therence Venerand
+			Venuste Zabore Zacharie
+		}
+	}
+	female = {
+		names = {
+			Alice Antoinette Diane Elsie Esther Francine Immaculée Khadja Marina Marthe Odette Sylvie
+		}
+	}
+	surnames = {
+		Bagaza Bakevyumusaya Bamina Bamvuginyumvira Bangiricenge Barampama Barancira Batumubwira Bigirimana Binobagira Bizimana Buyoya Bwakira Gahutu Gisabo Habarugira Hatungimana Irabaruta Kabushemeye Kamatari Kavakure Kavumbagu
+		Kinigi Kitenge Kwizera Manirumva Mbariza Mbikije Micombero Mutamo Kabore "Ki-Zerbo" Koala Kobeane Kone Kora Kougri Kouyate Lamizana Ndaday Ndagushimiye Ndayirukiye Ndayuizeye Nduhirubusa Ndikumana Nduwimanaana Ngendandumwe
+		Ngeze Ngoyagoye Nibizi Nin Nkunzimana Niyongabo Niyonsaba Niyonzigiye Niyonizigiye Niyoyankana Niyungeko Nizigama Nkazamyampi Nsanze Nshimirimana Ntahomvukiye Ntahondereye Ntahonvukiye Ntamwana "Nukuri-Johnson" Nyandwi
+		Ntaryamira Ntibantunganya Ntisezerana Nyandwi Nzojibwami Nzomukunda Nzoyisaba Rugamba Rwagasore Sinduhije Sinunguruza Tuhabonye Uwamahoro
+	}
+	callsigns = { }
+}
+
+MOZ = {
+	male = {
+		names = {
+			José Eduardo Henrique Alberto Joaquim Dinho Demosthenes Amos Kafundanga Jeremias Valdemar Mendes Rodrigues Agostinho Viriato Nito
+		   }
+	}
+	female = {
+		names = { Yuran Mussa Jassi Jossais Adia Bongani }
+	}
+	surnames = {
+	  	"dos Santos" Tiago "N'zita" Vinama Chingunji Chilingutila Chitunda Chidondo "de Carvalho" Mingas Neto "da Cruz" Alves Machel
+	 }
+	callsigns = { }
+}
+
+CNG = {
+	male = {
+		names = {
+			Alain Andre Barel Bill Burnel Curd Delvin Denis Edson Emmanuel Ferdinand Francine Francis Francois Goma Guy Henri Isidore Jean "Jean-Michel" Jerome Paul Rodolphe Sebastien Serge Sylvain Tchichelle
+		}
+	}
+	female = {
+		names = {
+			Adele Annette Cecile Claudia Elsie Jeannette Paula Rhode Tatiana Yolande
+		}
+	}
+	surnames = {
+		Adada Akanati Ayayen Bathsheba Bemba "Caby-Livannah" Diamoneka Dongala Essous Etoumba Ibaka Kamba Kouelany Lambu Laurans Litsing "Lomami-Tshibamba" Lopes Mabanckou Mafouta "Makout-Mboukou" Malonga Matondo Mendga Milongo
+		Minga Mouangassa Mouko Mvouba Ndebeka "N'Dinga" Nguesso Nkodia "Okana-Stazi" Ossebi Ridel Tchichelle Tchissoukou Tchivela Tsila Tsolo Yoka
+	}
+	callsigns = { }
+}
+
+NIG = {
+	male = {
+		names = {
+			Abidemi Abiodun Abubakar Adebayo Adebowale Adegoke Adisa Akachi Akpofure Alhaji Amadi Ayodele Ayomide Azubuike Babatunde Bitrus Chibueze Chibuzo Chidiebere Chidiegwu Chidubem Chijindum Chikelu Chima Chinedu Chinwe
+			Chinwendu Chioma Cuks Chukwuemeka Dayo Efemena Ejiroghene Ekenedilichukwu Ekwueme Emem Enitan Eseoghene Folami Idowu Ikenna Iniobong Itoro Kayin Kyauta Lekan Ndidi Nkemdilim Obi Oghenekevwe Okafor Okonkwo Okoro
+			Olamide Olanrewaju Olufemi Olufunmilayo Olujimi Olumide Oluwafunmilayo Oluwasegun Oluwaseyi Oluwayemisi Onyekachi Opeyemi Oyibo Udo Uduakobong Umukoro Uzoma
+		}
+	}
+	female = {
+		names = {
+			Abeni Abiodun Adanna Ade Adebowale Detokunbo Akachi Akuchi Alheri Amara Anuli Ayodele Ayotunde Bosede Chiamaka Chibuike Chichi Chidiebere Chidiegwu Chijindum Chike Chikere Chinedu Chinwe Chinwendu Chinyelu Chioma
+			Dada Ebele Efemena Ejiroghene Ekenedilichukwu Emem Enitan Fadimatu Fumnanya Gbemisola Idowu Ifiok Ime Inyene Kayin Mojisola Ndidi Nkechi Nkemdilim Nkiruka Nnenna Nwanneka Ogechukwukama Oghenekevwe Olamide Olubunmi
+			Olufunke Olufunmilola Oluwakanyinsola Oluwaseun Oluwatoyin Omobolanle Oni Onyekachi Opeyemi Oyibo Temitope Udo Uduakobong Uzoma Yejide
+		}
+	}
+	surnames = {
+		Abdullahi Abiola Abioye Abubakar Adeoye Adoti Adebayo Adesina Adeyemi Aduba Agbaje Agrinya Agu Agumanu Akenzua Akerele Akinjide Akintola Akinyemi Akpabio Ali Aliu Amaechi Attah Azebry Azikiwe Baba Babangida Balogun
+		Bankole Bassey Bello Bolaji Chukwu Danjuma Darego Effiong Ejiofor Etienam Eze Ezekwesili Gbadamosi Hassan Ibeh Ibrahim Igbinedion Ikande Imam Iwuchukwu Jaja Kabir Kalu Kazah Konkwo Lawal Mohammed Nenge Njoku Nwankwo
+		Obasanjo Obi Oderasak Odoemene Odusanya Ojukwu Okafor Okeke Okereke Okonkwo Okorie Okoro Okoye Okpara Olanrewaju Olatunji Oni Onyilogwu Oparei Orji Osagie Osahon Oyawale Pepple Popoola Princewill Shehu Tersoo Tinubu Uba
+		Umburter Uthman Voeman
+	}
+	callsigns = { }
+}
+
+TNZ = {
+	male = {
+		names = {
+			Benjamin Chief Daniel Dully Euphrase George Godfrey Hasheem Hukwe Imani Jakaya James Jayantilal Joseph Julius Juma Justinian Mangi Mizengo Mohammed Muhammed Mustafa Paul Reginald Thomas Tumi William Wilson
+		}
+	}
+	female = {
+		names = {
+			Anna Bi Bibi Flaviana Gertrude Judith Nakaaya Nancy Rose Saida
+		}
+	}
+	surnames = {
+		Abdulaziz Abdulla Akukweti Bomani Chande Dandu Hassanali Haule Karoli Kezilahabi Kidude Kikwete Kinyonga Lilanga Marealle Matata Mbibo Mbilinyi Meli Mengi Mhando Misiani Mkapa Mkwawa Mohammed Molekane Mongella Mwakikagile
+		Nyerere Pinda Rweyemamu Sanga Shija Sumari Sykes Thabeet Tibaijuka Zawose
+	}
+	callsigns = { }
+}
+
+DAR = {
+	male = {
+		names = {
+			Abdelkarim "Abdel Aziz" Ahmad Alexander Alfred Alkhalifa Awn Gaafar Hassan Haitham Ismail John Lam Mandour Minni Mo Mohammed Nagmeldin Omar Omer Osman Rashid Sadiq Sayed Tayeb Todd Abel Alek Aldo Aliir "Angelo Dayu" Ataui Ater Dominic Deng Francis Guor Kiir Kuol Luol Jacob Jackson John Majak Manute "Nhial Deng" Philip Salva Santino Thon Valentino
+		}
+	}
+	female = {
+		names = {
+			Zeinab Anjelina Margret Rose
+		}
+	}
+	surnames = {
+	    Abdullah Abubakr Akol AlKabli "Al-Azhari" "Al-Bashir" "Al-Mahdi" "Al-Mirghani" Alsharif Badawi BakrElmahdi Eltayeb Garang Ibrahim Ismail "El Kachief" Keir Khalifa "Matthews-Jouda" Minnawi "El Mubarak" Mustafa Nimeiry
+		Salman Salih Siddig Taban Wardi Abugo Agor Adut Alier Aliir Aligo Bol Bok "Bul Dau" Daw Deng Dut Garang Hassan Kenyi Lohalith Lokonyen Majok Maker Marial Mayardit "Manyang Juuk" Nhial Panyang Wek
+	}
+	callsigns = { }
+}
+
+CYR = {
+	male = {
+		names = {
+			"Abd Allah" "Abd al-Karim" "Abd al-Malik" "Abd al-Qadir" "Abd al-Rahman" "Abu Bakr" Ahmad Ali
+			Fawzi Fuad Halil Hasan Hisham Ibrahim Ishaq Iskandar Ja'far Jamal Kamil Khalid
+			Muhammad Mustafa "Nur al-Din" "Sa'd al-Din" Salim  Sa'ud Shukri
+			Tawfiq Umar Uthman Yahya Yusuf Zafir
+		}
+		surnames = {
+			"ibn Abd Allah" "ibn Abd al-Qadir" "ibn Abu Bakr" "ibn Ahmad" "ibn Ali"
+				"ibn Fuad" "ibn Halil" "ibn Hasan" "ibn Hisham" "ibn Ishaq" "ibn Ja'far" "ibm Kamil" "ibn Khalid"
+				"ibn Muhammad" "ibn Mustafa" "ibn Salim"
+				"ibn Umar" "ibn Uthman" "ibn Yusuf"
+				"al-Najdi" "al-Hijazi"
+		}
+	}
+	female = {
+		names = {
+			Randa Tabassum 	Dema Dimah Dinara Dua Durra Durriyya Edza Eleonorka Eleanor Faghissa Fahriya Fariza Fedada
+			Tazenkwedt Tazirit Tazrurt Tella Temzi Tfit Tigmi Tikinas Tilelli Timmi Tinhinan Tintadefi
+		}
+		surnames = {
+			"bint Abd Allah" "bint Abd al-Qadir" "bint Abu Bakr" "bint Ahmad" "bint Ali"
+				"bint Fuad" "bint Halil" "bint Hasan" "bint Hisham" "bint Ishaq" "bint Ja'far" "ibm Kamil" "bint Khalid"
+				"bint Muhammad" "bint Mustafa" "bint Salim"
+				"bint Umar" "bint Uthman" "bint Yusuf"
+				"al-Najdi" "al-Hijazi"
+		}
+	}
+	callsigns = { }
+}
+
+GAH = {
+	male = {
+		names = {
+			Abdul Ablade Akwasi Albert Alex Aliu Anthony Ataa Austin Ave Awal Ben Bernard Cephas Clement Daniel Ebenezer Eddie Edward El Elom Emmanuel Ephraim Eric Francis Frank Fred George Gloria Godfried Gyearbuor Hilla
+			Ignatius Isaac Jackie James Jerry Joachim Joe John Joseph Joshua Kobina Koby Kofi Kow Kudjoe Kwadwo Kwaku Kwame Kwamena Kwaw Kwesi Majid Mamood Mark Maxwell Michael Mikki Mohammed Nana Nat Nii Obed Obo Oli Patrick
+			Peter Philip Prince Richie Rikki Rudolf Sammi Samuel Shamo Simon Tetteh Van Victor Yaw
+		}
+	}
+	female = {
+		names = {
+			Akosua Cecilia Juliet Leila Mavis Nadia Nana Shirley Suzzy Yvonne
+		}
+	}
+	surnames = {
+		Abongo Adablah Addy Adjei Adu Affutu Agbee Aggudey Aidoo Akuetteh "Akufo-Addo" Alhassan Amadu Amankwah "Amenga-Etego" Amissah Amoah Amu Anatsui Anin Annan Ansah Apea Arkaah Aryee Asante Ayensu Baah Berko Blay Buari Busia
+		Chireh Djansi Dossey "Frimpong-Manso" Gbeho "de Graft-Johnson" Ibrahim Kalilu Konadu Kuffour Kumah Labi Limann Mahama McBrown Mensah Michel Mumuni Nikoi Nyarko Oko Ollennu Preko Quartey Quaynor Rahman "Sintim-Misa"
+		"Wemega-Kwawu" Yaw
+	}
+	callsigns = { }
+}
+
+CDI = {
+	male = {
+		names = {
+			Aboubakar Abraham Adogon Ahmadou Ahmed Alain Alcide Alfred Alpha Amadou Amara Amon Ananias Athanase Bamba Barthelemy "Ben-Youssef" Bernard Brice Brou Charles Christian Constance Daniel Denis Edgar Emmanuel Emile Ernest
+			Ernesto Etienne Felix Francois "Francois-Joseph" Franck Frederic Gaoussou Georges Gernard Gilbert Gnagno Guy Henri Ibraham Innocent Isaach Ismael Jacques Jean Jeannot "Jean-Baptiste" "Jean-Louis" "Jean-Marie" Jems
+			Jerome Kinapeya Kinidinnin Koffi Kouassi Koutoua Laurent Leon Loubo Mamadou Marcel Marcelin Martial Mathieu Max Michel Miezan Noel Noumandiez Ouattara Patrick Paul Pierre Rene Robert Salomon Sebastien Sekou Seydou
+			Sidiki Simeon Soum Tiken Vetcho Victor Vincent Wadja Youssouf Youssoufou
+		}
+	}
+	female = {
+		names = {
+			Adjoua Alimata Amandine Amenan Angele Annabelle Awa Badjo Christine Dobet Fatou Fatoumata Habiba Henriette Louise Manou Marguerite Mariam "Marie-Therese" Mathilde Melagne Murielle Nayanka Ndri "N'Cho" Paula Rachelle
+			Ruth Simone Tanella Tanoh Tina Werewere Won Yohou
+		}
+	}
+	surnames = {
+		Abehi Abia Abouet Achi Adiaffi Adjobi Adogon Affoue Agre Ahipeaud Ahoure "Ahoussou-Kouadio" "Aka-Ahizi" "Aka-Akesse" Ake Akoun Amichia Amiot "d'Aby" Amondji Anaky Andji Angoua Assemon Assie Ayetotche Babou Bah Bakaba
+		Bakary Bakayoko Bamba "de Bankole" Banny "Bassole-Ouedraogo" Baugre Bedie Bell Benie Bi Bill Billon Blondy "Ble-Goude" Boda Bohiri Boni Brito Brou Bouabre Camara Cisse Coulibaly Courcelles Dadie Dago Dali Dally
+		"Dan-Moussa" Dembele Diabate Diarra Djaument Diawara Djabla Djedje Djessou Dosso Doudou Doue Douhou Duncan Edi Edoukou Egnankou Ehui Essy Fagnidi Fakoly Gallo Gaye Gbagbi Gbagbo Gnahore "Gondo-Bredou" Groud Guede Guie Guei
+		"Houphouet-Boigny" Isaac Kalou Kangah Karamoko Keita Koffi Konan Konate Kone Kouame Kouassi Koulibaly Kourouma Kouyo Kragbe Kwahule Lagazane Lath Lattier Liking Loba Lobouet Lolas Mamadou Mambo "M'Boule" "M'Broh" Meite
+		Meledje Mockey Momboye Monnet Moraeau "N'Da" "N'Douba" "N'Dri" "N'Drin" Neruda "N'Gama" "N'Goran" "N'Guessan" Niako Nidal Nikiema Norgy Nwakanma Okou Ouattara Oulouma Sanganoko Sanon Savane Sedji Sery Sika Siriki Soman
+		Soro Sylla Tagro Tanoh Tiacoh Tian Toualy Toure Traoure Traore Waota Watts Wodie Yace Yago Yankou "Yan-N'Dre" Zaourou Ziga Zirignon
+	}
+	callsigns = { }
+}
+
+MAU = {
+	male = {
+		names = {
+			Abdallahi Abderrahmane Abdoulaye Adama Ahmad Ahmed Ahmedou Ba Birama Boulah Cheikh Dah Dahmed Diallo Doudou Drissa Ely Hmeida Ibrahima Jidou Khalid Maaouya Mahfoud Messaoud Mohamed Moktar Moulaye Moussa Moustapha
+			Mustafa Saleh Sghair Sid Sidi Souleyman Tene Thiam Tijani Yahya Zeidane Zeine
+		}
+	}
+	female = {
+		names = {
+			Aicha Dimi Malouma Mintata
+		}
+	}
+	surnames = {
+		Abba Abdallahi Abdi "Al-Shinqiti" "Abdel Aziz" Ba Bneijara "Ould Bneijara" "Ould Boubacar" "Ould Bouceif" "Ould Boulkheir" "Ould Daddah" Diagana Diallo Diombar Ebnou Fall Gaye Gueye Guidileye Guig "Ould Haidalla"
+		"Ould Hanenna" "Ould Harouna" Hedeid "Ben Hmeida" "Ould Hmeida" Hondo "Ould Kerim" "Ould Mohamed Khouna" "Ould Mohamed Laghdaf" "Ould Mohamed Lemine" "Ould Lemrabott" "Ould Louly" "Ould Maaouya" "dit Mbare"
+		"Ould M'Bareck" Miske "El Moctar" Moctar "Ould Mogueye" "Ould Sidi Mohammed" "Ould Mohamedou" "Ould-Abdallah" Razqa "Ould Salek" Sall Sarr "Ould Sid'Ahmed" Sissako "Ould Ahmed Taleb" "Ould Sid'Ahmed Taya" "Ould Teguedi"
+		Timbo "Ould Tolba" Toure "Ould Mohammed Vall" "Ould Ahmed El Waghef" "Ould Zeidane"
+	}
+	callsigns = { }
+}
+
+MAL = {
+	male = {
+		names = {
+			Abdoulaye Abu Adama Afel Alioune Alpha Amadou Amadu Barema Boucader Brehima Cheick Daba Dramane Drissa Habib Ibrahima Ismael Issa Janvier "Jean-Charles" Keletigui Koman Lamine Louis Mamadou Manthia Mari Massa Mohamed
+			Mohammed Moussa Ousmane Seku Soueloum Soumaila Soumbeila Soungalo Souleymane Sulayman Tiebile Toumani Waly Yaya Yoro
+		}
+		surnames = {
+			Abouta "Al-Sahili" Aya Ba Bagayogo Bagayoko Bastide Bocoum Camara Cisse Coulibaly Dabo Damba Dembele Diabate Diagho Diakite Diallo Diarra Diawara Diop Doumbia Drame Fakoly "ibn Gao" Guindo "ag Hamani" "Al Kaburi" Keita
+			"Ba Konare" Konare Kone Kouyate Maiga "Maiga-Ba" Mariko "Al Massufi" "M'Bodji" Modja "N'Diaye" Niare Oiane Ouologuem Taleb Taya Teguedi Timbo Tolba Toure Tall Tamboura Tireira Tounkara Toure Traore "ibn Umar" Zabo
+		}
+	}
+	female = {
+		names = {
+			Astan Diene Fanta Fatoumata Kadiatou Mah Mariam Mariatou Mintou Nagnouma Nare Rahmatou Ramata Sidibe
+		}
+		surnames = {
+			Abouta "Al-Sahili" Aya Ba Bagayogo Bagayoko Bastide Bocoum Camara Cisse Coulibaly Dabo Damba Dembele Diabate Diagho Diakite Diallo Diarra Diawara Diop Doumbia Drame Fakoly "bint Gao" Guindo "ag Hamani" "Al Kaburi" Keita
+			"Ba Konare" Konare Kone Kouyate Maiga "Maiga-Ba" Mariko "Al Massufi" "M'Bodji" Modja "N'Diaye" Niare Oiane Ouologuem Taleb Taya Teguedi Timbo Tolba Toure Tall Tamboura Tireira Tounkara Toure Traore "bint Umar" Zabo
+		}
+	}
+	callsigns = { }
+}
+
+GUI = {
+	male = {
+		names = {
+			Abdoulaye Abdourahmane Aboubacar Achkar Ahmed Alassane Albert Alexandre Alfa Alioune Alpha Alseny Amara Arafan Bakary Balla Bengaly Boubacar Camara Cellou Condetto Damantang Diarra Diawadou Djeli Djely Djibril Edouard
+			Elhadj Eugene Facinet Faraban Fode Fodeba Francois Frobert Ibrahima Ismael "Jean-Marie" Joseph Kabele Kabine Karim Lamine Lansana Louis Mamadi Mamadou Mamady Mamba Manimou Maxime Mohamed Morcire Mory Moussa Nabie
+			Najib "N'Faly" "N'Famara" Oumar Ousmane Philippe "Raymond-Marie" Saidou Saifoulaye Samory Sekou	Sekouba Siaka Sidya Siradou Solomana Soriba Souleymane Tierno Williams Yacine
+		}
+	}
+	female = {
+		names = {
+			Aissata Aissatou Dede Djene Fatmata Fatoumata Loffo Mariama Rabiatou Sirah Sona
+		}
+	}
+	surnames = {
+		Accar Bah Balde Bangoura Barry Beavogui Benjamin Bokoum Camara Cisse Conde Conte Diabate Diakite Diallo Diane Diawara Diop Dore Drame Fall Fofana Fofanah Guilavogui Gushein Kante Karifa Keita Komara Konate Kourouma
+		Kouyate Laye "Lejeune-Kaba" Liurette Loua Marof Monenembo "Nenekhaly-Camara" Niane Sano Sarah Sassine Sidime Sompare Souare Soumah Sylla Tchidimbo Telli Toure Traore Ture Yansane
+	}
+	callsigns = { }
+}
+
+GUB = {
+	male = {
+		names = {
+			Abdulai Adelino Adiato Adilson Adul Alamara Alfredo Amarildo Amilcar Antonio Aristides Artur Baciro Bubo Caetano Carlos Cipriano Constantino Faustino Fernando Flora Francisco Helder Henrique Holder Ibraima Joao Jose
+			Kimi Kumba Luis Malam Mamadi Mamadu Manuel Mario Martinho Mohamed Raimundo Rogerio Rui Soares Talata Vasco Verissimo Victor Zamora
+		}
+	}
+	female = {
+		names = {
+			Carmen Domingas Eneida Graciela Jacira Maria
+		}
+	}
+	surnames = {
+		Almeida Arlete Balde "de Barros" "na Bissign" Cabral Cassama Correia "da Costa" Dabo Dja Djabate Djalo Embalo Fadul Gomes Herbert Iala Imbali Indjai Induta Kabi Kuruma Maria Marta Martins Mendes Mendonca Monteiro Nandigna
+		Nhamadjo Nhasse "N'Tchama" Pereira Pires Proenca Queita Queta Rosa Sambu Sanha Schwarz Seabra Sila "da Silva" Tchuto Teixeira Togna Vieira
+	}
+	callsigns = { }
+}
+
+NAM = {
+	male = {
+		names = {
+			Albert Alfredo Andimba Asser Ben Bernard Calle Constance Danie Dawid Deon Dirk Dorian Elia Erastus Evilastus Fanuel Frankie Frans Hage Hans Hansina Harry Hendrick Hidipo Hifikepunye Hosea Ida Immanuel Jackson John
+			Johnny Joseph Justus Kaire Kandy Katuutire Mandume Marco Martin Merlin Moses Nahas Nangolo Ngarikutuke Niko Paulus Petrus Percy Phil Pierre Ras Richard Sam Samuel Stefan Steve "Theo-Ben" Tjekero Usutuaije Utoni
+		}
+	}
+	female = {
+		names = {
+			Agnes Angelika Bience Bridget Christi Clara Ella Emma Gaby Helalia Lempy Lesedi Libertina Loide Lucia Lydia Margaret Marichen Marlene Michelle Monica Netumbo Ngohauvi Nora Pauline Penehupifo Petrina Priscilla Rebecca
+			Rosalia Saara Teopolina Tjipekapora Uilika
+		}
+	}
+	surnames = {
+		Ahrens Amathila Andjaba Angula Ankama Basson Bessinger Beukes Bezuidenhout Bohitile Boois Christiaan Dahl Damaseb Dempers Diamond Diergaardt Diescho Doeseb Esau Fredericks Garoeb Gawanas Geingob Gowases Gurirab Haarhoff
+		Haingura Hamutenya Hausiku Hengari Herunga Hoffmann Iilonga Indongo Jacobs Johannes Kaaronda Kaiyamo Kamanya Kamwi Kapere Kasingo Katjita Katjiuongua Kaujeua Kaura Kavetu Kawane Keulder Kgosiemang Kotze Kozonguizi
+		Kutako Kuugongelwa Kwedhi Limbo Lucas Ludik Luiperth Maamberua Maharero Mbuende Mbumba McLean "Mensah-Williams" Mogotsi Montgomery Mudge Muharukua Mungunda Mushelenga Nambahu "Nandi-Ndaitwah" "ya Nangoloh" Nashandi
+		"ya Ndemufayo" "Ndjoze-Ojo" Nehova Ngatjizeko Nghidinwa Nujoma Nujoma Nuumbembe Pandeni Pickering Pienaar Pohamba "Schimming-Chase" Schlettwein Sheehama Simon Tjiriange "ya Toivo" Tuahepa Tweya Ulenga Uutoni Warner
+		Witbooi
+	}
+	callsigns = { }
+}
+
+BFA = {
+	male = {
+		names = {
+			Ablasse Aboubakar Adama Alain Alidou Andre Aristide Bilgho Blaise Boubacar Boureima Constantin Dani Daniel Dieudonne Djibrill Dramane Emile Franck Francois Frederic Fulgence Gabin Gaston Gerard Hama Henri Idrissa Jacky Jean "Jean-Baptiste" Joseph Julien
+			Lassina "Luc-Adolphe" Malidoma Maurice Moro Moussa Nazi Norbert Olivier Paul Pierre Rabaki Rene Saye Sekou Serge Thomas Zabore
+		}
+	}
+	female = {
+		names = {
+			Alssata Angelika Celine Fanta Irene Juliette Koniswinde Marie "Marie-Ange" Marlene Marthe Monique Noellie Salimata Severine
+		}
+	}
+	surnames = {
+		Badini Balima Bassole Bassolet Bicaba Boni Bonkoungou Compaore Conombo Coulibaly Dabire Damiba Diallo Guirma Guissou Ido Ilboudo Kabore "Ki-Zerbo" Koala Kobeane Kone Kora Kougri Kouyate Lamizana Nacro Nebie Nombre
+		Ouedraogo Pare Sankara Sanon Sanou Savadogo Sawadogo Somda Somdah Some Soulama Tiao Tiendrebeogo Titinga Traore Yameogo Yoda Yougbara Yougbare Zebango Zerbo Zio Zongo Zoubga Zoungrana
+	}
+	callsigns = { }
+}
+
+BEN = {
+	male = {
+		names = {
+			Abdoulaye Abou Abraham Adrien Alois Alpohonse Angueran Anicet Antoine Assogba Aziz Basile Benoit Calixte Chabi Christian Christophe Daniel Dauda Djimon Edgar Emile Felix Florent Frederic Gabriel Georges Gnonnas Guy
+			Hubert Jean "Jean-Baptiste" "Jean-Marie" Jose Joseph Justin Khaled Leonard Lionel Mathiue Maurice Michel Migan Moussa Nicephore Noel Olympe Pascal Paul "Paul-Emile" Paulin Pierre "Rene-Marie" Robert Rogatien Romuald
+			Shafiq Simon Sourou Tahirou Theodore Theophile Tiamiou Tometin Wilfried Yayi Zul
+		}
+	}
+	female = {
+		names = {
+			Adelaide Angelique "Berthe-Evelyne" Christine Colette Fabienne Gloria Mariam "Marie-Elise" Odile Rosine
+		}
+	}
+	surnames = {
+		Adeagbo Adenon Adjamonsi Adjibade Affo Agba Ahomadegbe Ahouanmenou Ahouanwanou Alladaye Alley Apithy Badaru Balagoun "Bhely-Quenum" Biaou Boni Chitou Congacou "Couao-Zotti" Couchoro Dakpogan Dansou Darboux Diallo Dohou
+		Dossou "Dossou-Yavo" Edjekpan Ehouzou Ehuzu Fantodji Fassinou Feraez Gbaguidi Gbedo Gnanligo Gnimagon Gnonlonfoun Hacheme Hazoume Holo Houeto Houngbedji Hounsou Hountondji Idohou Joachim Kerekou Kidjo Kolawole Kotchoni
+		Kouandete Koussihouede Loueke Lozes Maga Maiga Mama Monnou Moumouni Nata Ogoudjobi Ogouma Okanla Oke Oladipo Osho Ouzerou Pedro Pliva Pliya Salami Savi Sinzogan Soglo "de Souza" Tawema Tevoedjre Wantchekon Zinsou
+		Zinzindohoue
+	}
+	callsigns = { }
+}
+
+EGU = {
+	male = {
+		names = {
+			Adolfo Angel Anselmo Antumi Atanasio Ben Benjamin Bienvenido Bonifacio Camilo Candido Celestino Chupe Cristino Cruz Donato Eloy Emilio Eric Fabian Fausto Francisco Genoveva Gerardo Gregorio Gumersindo Gustavo Ignacio
+			Jacinto Jhon Jose Juan Juanjo Justo Leandro Leoncio Lino Malabo Micha Miguel Nene Pablo Pelayo Pilar Placido Reginaldo Ricardo Robert Severo Silvestre Teodoro Vicente Victor
+		}
+	}
+	female = {
+		names = {
+			Bibiana Casiano Emilia Emiliana Eva Maria Paloma Paula Piruchi Raquel
+		}
+	}
+	surnames = {
+		Abogo Angue Anonma Avomo Apo Bacale Ballina Boesa Biko Bile Bileka Bioko Bokung Boleka Bolopa Boneke Boriba Borico Boseka Botupa Buale Coka Dimarco Dougan Ebele Ecomba Edu Ela Enoy Envela "Envela-Makongo" Enzema Epam Eribo
+		Esi Esono Eyegue Faustino Fuma Ilonbe Iyanga Konate Laural Manga Mangue Manguire Mba Mbasogo Melaka Micha Miyone Moussambani Nchama Ndong "Ndongo-Bidyogo" Nfubea Nguea Ngui Nsa Nsue Nvo Olama Ondo Rivas Salvador Tang
+		Toasije Tomi
+	}
+	callsigns = { }
+}
+
+CAM = {
+	male = {
+		names = {
+			Achille Ahmadou Albert Alphonse "Andre-Marie" Andy Armand Augustin Bello Ben Bernard Bili Charles Cornelius Daniel Diboue Emile Emmanuel Ephraim Felix Fracoise Francis Goddy Henri "Jacques-Roger" Jean "Jean-Baptiste"
+			"Jean-Bernard" "Jean-Pierre" Joel John Joseph Josh Lauren Luc Koko Maikano Manu Mbella Mbonda Modeste Mongo Moni Ndedi Ndumbe Nicolas Njacko Njomgang Ntone Nzo Ousmane Patrice Patrick Paul Richard Roger Rudolf Sadou
+			Samuel Seraphin Serge Severin Simon Wes William
+		}
+	}
+	female = {
+		names = {
+			Axelle Bebe Calixte Chantal Charlotte Coco Ellie Henriette "Jeanne-Irene" "Marie-Therese" Mingana Myra Therese Werewere Yana
+		}
+	}
+	surnames = {
+		Abanda Abdoulaye Abega Achu Ahanda Ahidjo Allo Alnoudji Assale Atangana Ayang Ayissi Backo Bebey Bekolo Beleoken Bell Beni Bessala Beti Beyala Bibal Bidjocka Bile Billie Biya Black Blue Bona "Booh-Booh" Branco Dibango
+		Dikongue Dipanda Dipoko Ebongo Edjabe Ekangaki Ekoko Ela Elie Endeley Epalle Essomba Essome Esua Etone "Eto'o" Eyango Eyog Foncha Fonlon Forlon Fosso Fouda Foumbi Frankie Hayatou Inoni Isaac Jocky Kabou Kamwa Kome Komegne
+		Kotouo Kouomegni "Kuoh-Moukouri" Lecco Leye Liking Madiko Maigari Maimoh Manga Mayer "M'bami" Mbassi Mbembe Mbida "M'bo" Mboma Mboumoua Mey Meyong Milla
+	}
+	callsigns = { }
+}
+
+SML = {
+	male = {
+		names = {
+			Aar Abadir Abd Abdallah Abdi Abdihakim Abdillahi Abdiqasim Abdirahman Abdirashid Abdirizak Abdisalam Abdiweli Abdourahman Abdulkadir Abdullahi Abdulsalami Adan Aden Ahmed Ali Arawelo Ayub Dahir Daud Elman Faisal Farah Hasan Hassan Hirsi Ibrahim Ismail Jama Jaylaani Liban
+			Maxamed Mo Mohamed Mohammed Mohamoud Mohamud Muse Mustafa Nur Nuruddin Olol Omar Osman Rageh Salaad Sharif Shaykh Shire Uways Warsame Yusuf
+		}
+	}
+	female = {
+		names = {
+			Amina Asha Asli Ayaan Edna Fatima Fowziya Halima Hanan Hawa Hodan Idyl Iman Khadija Ladan Maryam Siham Waris Yasmin Yasmine Yussur Zahra
+		}
+	}
+	surnames = {
+		Aato Abade Abdi Abdillahi Abdulle Abdulmajid Abrar Abubakar Adan Addou Afrax "Al-Amawi" Ahmed Ali Allas Aptidon "Ar-Rida" Aweys Awl Bani "Al-Barawi" Barre Bile Daar Daud Diinle Dirie Duale Elmi Farah Farole Feiruz Galal
+		Galaydh Ghalib Ghedi Haji "Haji-Faqi" Hashi Hassan Hersi Hirsi Hussein Ibrahim Ibrahim Ikar Irro Islam Ismail Issa Isse "Al-Jabarti" Jama Osman Jibrell Kahin Kassim "Al-Kawneyn" Kediye Kenadid Kusow Liibaan Maanta Madobe
+		Mahamuud Malimey Moalim Mohallim Mohamed Muhammad Mukhtar Mumin Mursal Nalayeh Nur Omaar Omer Osman Osoble Qalanjo Qarshe "Al-Qutbi" Said Samatar Sharmarke Shermarke Shirdon Shire Siad Silanyo Sinimo Sufi Timacade Waberi
+		Warfa Warsame "Al-Zayla'i"
+	}
+	callsigns = { }
+}
+
+PUN = {
+	male = {
+		names = {
+			Aar Abadir Abd Abdallah Abdi Abdihakim Abdillahi Abdiqasim Abdirahman Abdirashid Abdirizak Abdisalam Abdiweli Abdourahman Abdulkadir Abdullahi Abdulsalami Adan Aden Ahmed Ali Arawelo Ayub Dahir Daud Elman Faisal Farah Hasan Hassan Hirsi Ibrahim Ismail Jama Jaylaani Liban
+			Maxamed Mo Mohamed Mohammed Mohamoud Mohamud Muse Mustafa Nur Nuruddin Olol Omar Osman Rageh Salaad Sharif Shaykh Shire Uways Warsame Yusuf
+		}
+	}
+	female = {
+		names = {
+			Amina Asha Asli Ayaan Edna Fatima Fowziya Halima Hanan Hawa Hodan Idyl Iman Khadija Ladan Maryam Siham Waris Yasmin Yasmine Yussur Zahra
+		}
+	}
+	surnames = {
+		Aato Abade Abdi Abdillahi Abdulle Abdulmajid Abrar Abubakar Adan Addou Afrax "Al-Amawi" Ahmed Ali Allas Aptidon "Ar-Rida" Aweys Awl Bani "Al-Barawi" Barre Bile Daar Daud Diinle Dirie Duale Elmi Farah Farole Feiruz Galal
+		Galaydh Ghalib Ghedi Haji "Haji-Faqi" Hashi Hassan Hersi Hirsi Hussein Ibrahim Ibrahim Ikar Irro Islam Ismail Issa Isse "Al-Jabarti" Jama Osman Jibrell Kahin Kassim "Al-Kawneyn" Kediye Kenadid Kusow Liibaan Maanta Madobe
+		Mahamuud Malimey Moalim Mohallim Mohamed Muhammad Mukhtar Mumin Mursal Nalayeh Nur Omaar Omer Osman Osoble Qalanjo Qarshe "Al-Qutbi" Said Samatar Sharmarke Shermarke Shirdon Shire Siad Silanyo Sinimo Sufi Timacade Waberi
+		Warfa Warsame "Al-Zayla'i"
+	}
+	callsigns = { }
+}
+
+JUB = {
+	male = {
+		names = {
+			Aar Abadir Abd Abdallah Abdi Abdihakim Abdillahi Abdiqasim Abdirahman Abdirashid Abdirizak Abdisalam Abdiweli Abdourahman Abdulkadir Abdullahi Abdulsalami Adan Aden Ahmed Ali Arawelo Ayub Dahir Daud Elman Faisal Farah Hasan Hassan Hirsi Ibrahim Ismail Jama Jaylaani Liban
+			Maxamed Mo Mohamed Mohammed Mohamoud Mohamud Muse Mustafa Nur Nuruddin Olol Omar Osman Rageh Salaad Sharif Shaykh Shire Uways Warsame Yusuf
+		}
+	}
+	female = {
+		names = {
+			Amina Asha Asli Ayaan Edna Fatima Fowziya Halima Hanan Hawa Hodan Idyl Iman Khadija Ladan Maryam Siham Waris Yasmin Yasmine Yussur Zahra
+		}
+	}
+	surnames = {
+		Aato Abade Abdi Abdillahi Abdulle Abdulmajid Abrar Abubakar Adan Addou Afrax "Al-Amawi" Ahmed Ali Allas Aptidon "Ar-Rida" Aweys Awl Bani "Al-Barawi" Barre Bile Daar Daud Diinle Dirie Duale Elmi Farah Farole Feiruz Galal
+		Galaydh Ghalib Ghedi Haji "Haji-Faqi" Hashi Hassan Hersi Hirsi Hussein Ibrahim Ibrahim Ikar Irro Islam Ismail Issa Isse "Al-Jabarti" Jama Osman Jibrell Kahin Kassim "Al-Kawneyn" Kediye Kenadid Kusow Liibaan Maanta Madobe
+		Mahamuud Malimey Moalim Mohallim Mohamed Muhammad Mukhtar Mumin Mursal Nalayeh Nur Omaar Omer Osman Osoble Qalanjo Qarshe "Al-Qutbi" Said Samatar Sharmarke Shermarke Shirdon Shire Siad Silanyo Sinimo Sufi Timacade Waberi
+		Warfa Warsame "Al-Zayla'i"
+	}
+	callsigns = { }
+}
+
+SWS = {
+	male = {
+		names = {
+			Aar Abadir Abd Abdallah Abdi Abdihakim Abdillahi Abdiqasim Abdirahman Abdirashid Abdirizak Abdisalam Abdiweli Abdourahman Abdulkadir Abdullahi Abdulsalami Adan Aden Ahmed Ali Arawelo Ayub Dahir Daud Elman Faisal Farah Hasan Hassan Hirsi Ibrahim Ismail Jama Jaylaani Liban
+			Maxamed Mo Mohamed Mohammed Mohamoud Mohamud Muse Mustafa Nur Nuruddin Olol Omar Osman Rageh Salaad Sharif Shaykh Shire Uways Warsame Yusuf
+		}
+	}
+	female = {
+		names = {
+			Amina Asha Asli Ayaan Edna Fatima Fowziya Halima Hanan Hawa Hodan Idyl Iman Khadija Ladan Maryam Siham Waris Yasmin Yasmine Yussur Zahra
+		}
+	}
+	surnames = {
+		Aato Abade Abdi Abdillahi Abdulle Abdulmajid Abrar Abubakar Adan Addou Afrax "Al-Amawi" Ahmed Ali Allas Aptidon "Ar-Rida" Aweys Awl Bani "Al-Barawi" Barre Bile Daar Daud Diinle Dirie Duale Elmi Farah Farole Feiruz Galal
+		Galaydh Ghalib Ghedi Haji "Haji-Faqi" Hashi Hassan Hersi Hirsi Hussein Ibrahim Ibrahim Ikar Irro Islam Ismail Issa Isse "Al-Jabarti" Jama Osman Jibrell Kahin Kassim "Al-Kawneyn" Kediye Kenadid Kusow Liibaan Maanta Madobe
+		Mahamuud Malimey Moalim Mohallim Mohamed Muhammad Mukhtar Mumin Mursal Nalayeh Nur Omaar Omer Osman Osoble Qalanjo Qarshe "Al-Qutbi" Said Samatar Sharmarke Shermarke Shirdon Shire Siad Silanyo Sinimo Sufi Timacade Waberi
+		Warfa Warsame "Al-Zayla'i"
+	}
+	callsigns = { }
+}
+
+AIA = {
+	male = {
+		names = {
+			Aar Abadir Abd Abdallah Abdi Abdihakim Abdillahi Abdiqasim Abdirahman Abdirashid Abdirizak Abdisalam Abdiweli Abdourahman Abdulkadir Abdullahi Abdulsalami Adan Aden Ahmed Ali Arawelo Ayub Dahir Daud Elman Faisal Farah Hasan Hassan Hirsi Ibrahim Ismail Jama Jaylaani Liban
+			Maxamed Mo Mohamed Mohammed Mohamoud Mohamud Muse Mustafa Nur Nuruddin Olol Omar Osman Rageh Salaad Sharif Shaykh Shire Uways Warsame Yusuf
+		}
+	}
+	female = {
+		names = {
+			Amina Asha Asli Ayaan Edna Fatima Fowziya Halima Hanan Hawa Hodan Idyl Iman Khadija Ladan Maryam Siham Waris Yasmin Yasmine Yussur Zahra
+		}
+	}
+	surnames = {
+		Aato Abade Abdi Abdillahi Abdulle Abdulmajid Abrar Abubakar Adan Addou Afrax "Al-Amawi" Ahmed Ali Allas Aptidon "Ar-Rida" Aweys Awl Bani "Al-Barawi" Barre Bile Daar Daud Diinle Dirie Duale Elmi Farah Farole Feiruz Galal
+		Galaydh Ghalib Ghedi Haji "Haji-Faqi" Hashi Hassan Hersi Hirsi Hussein Ibrahim Ibrahim Ikar Irro Islam Ismail Issa Isse "Al-Jabarti" Jama Osman Jibrell Kahin Kassim "Al-Kawneyn" Kediye Kenadid Kusow Liibaan Maanta Madobe
+		Mahamuud Malimey Moalim Mohallim Mohamed Muhammad Mukhtar Mumin Mursal Nalayeh Nur Omaar Omer Osman Osoble Qalanjo Qarshe "Al-Qutbi" Said Samatar Sharmarke Shermarke Shirdon Shire Siad Silanyo Sinimo Sufi Timacade Waberi
+		Warfa Warsame "Al-Zayla'i"
+	}
+	callsigns = { }
+}
+
+SHA = {
+	male = {
+		names = {
+			Aali "Abd Al-Latif"  Abdul "Abdul-Rahman" Abu Adnan Ahmed Ali Amir Ammar Ashfaq Ayuub Baqi Bassem Danyal Esmail Fadil Fareed Fawzi Gabir Ghufran Haider Hakeem Hamid Hanif Hatim Houssam Husain Ibrahim
+			Idris Imen Iskandar "Ismai'il" Jafar Jamal Jibril Karim Latif Mahometus Maqsud "Mikha'il" Mohammed Mostafa Murtada Nadeem Najm Navid Nur Omar Osama Qasim Rais Rashid Rayan Ruh Saif Salih Shad Shakir
+			Shukri Sulaiman Taj Tayyib Wafai Yakub Yuhanna Zahi Zawar Zulfaqar
+			
+			Abbas Abd Abdalaati Abdallah Abdelaziz Abdelhak Abdelilah Abdelkader Abdellatif Abdessadeq "Abu Bakr" Ahmed Alber Albert Ali Andre Azzeddine Bachir Bouchaib Bouchta Brahim David Driss Elam Eli Faouzi Gad Hassan Hicham
+			Henry Hicham Imad Isaac Ismael Jamal Jamel Jaouad Jo Judah Kacem Khalid Laarbi Omar Maati Mahmoud Mehdi Mohamed Mohammed Moshe Mouad Moulay Nabil Nadir Najib Rachid Ralph Rhadi Robert Ryan Said Salah Samuel Samy
+			Shlomo
+		}
+		surnames = {
+			Abdullah Abdulrashid Ahmad Ahmed Ajam "Al-Amin" Alfarsi "Al-Ghazzawi" "Al-Hashim" Ali "Al-Mufti" Amjad Boulos Bousaid Hakim Hussain Kader Karim Karimi Mohammed Muhammad Naaji Nagi Najm Nejem Qadir Saab Samara
+			Saqqaf Sultan Tawfeek Tawfiq Zaman
+			
+			Aamara Abdelhadi Abouzeid Aflalo "ibn Al-Aftas" Alfasi "Abed Al-Jabri" Amhali Attar Balafej Basri Belhsen "Ben-Ami" Benhima Bensaidi "El Bidaoui" Bitton Bouabid Chami "Ali Cherif" Debbouze Elbaz Essaidi "Al-Fasi"
+			Ferroukhi "El Ghazzali" Guinia Hakmoun "Al-Hassar" "ben David Hayyuj" Ibrahim Jay Kaghat Khayat Laabi Lahlou Laraki Maan "El Marikh" Mezouar "El Moutawakel" Noury "El Othmani" Pinto Reno Roukhe Skah Tamsamani  Tietjen
+			Youssoufi Zarra
+		}
+	}
+	female = {
+		names = {
+			Aaliyah Aisha Amaal Anisa Ayda Basma Djamila Farah Fatin Gamila Hadia Haifa Haniyah Hosni Ihab Isaac Israa Jathibiyya Khalida Latifa Maha Mahi Mona Nadia Nashwa Nimat Rabab Rana Rayhana Ruqayyah Sahar Samia Sarah
+			Shahrizad Shayma Suraya Uzma Yasmin Zahia Zakiya Zulekha
+			
+			Amina Danielle Halima Hasna Latifa Leila Nadia Najat Nezha Sanaa Shatha Simone Sofia Yasmine
+		}
+		surnames = {
+			Abdullah Abdulrashid Ahmad Ahmed Ajam "Al-Amin" Alfarsi "Al-Ghazzawi" "Al-Hashim" Ali "Al-Mufti" Amjad Boulos Bousaid Hakim Hussain Kader Karim Karimi Mohammed Muhammad Naaji Nagi Najm Nejem Qadir Saab Samara
+			Saqqaf Sultan Tawfeek Tawfiq Zaman
+			
+			Aamara Abdelhadi Abouzeid Aflalo "bint Al-Aftas" Alfasi "Abed Al-Jabri" Amhali Attar Balafej Basri Belhsen "Ben-Ami" Benhima Bensaidi "El Bidaoui" Bitton Bouabid Chami "Ali Cherif" Debbouze Elbaz Essaidi "Al-Fasi"
+			Ferroukhi "El Ghazzali" Guinia Hakmoun "Al-Hassar" "ben David Hayyuj" Ibrahim Jay Kaghat Khayat Laabi Lahlou Laraki Maan "El Marikh" Mezouar "El Moutawakel" Noury "El Othmani" Pinto Reno Roukhe Skah Tamsamani  Tietjen
+			Youssoufi Zarra
+		}
+	}
+	callsigns = { }
+}
+
+COM = {
+	male = {
+		names = {
+			Aali "Abd Al-Latif"  Abdul "Abdul-Rahman" Abu Adnan Ahmed Ali Amir Ammar Ashfaq Ayuub Baqi Bassem Danyal Esmail Fadil Fareed Fawzi Gabir Ghufran Haider Hakeem Hamid Hanif Hatim Houssam Husain Ibrahim
+			Idris Imen Iskandar "Ismai'il" Jafar Jamal Jibril Karim Latif Mahometus Maqsud "Mikha'il" Mohammed Mostafa Murtada Nadeem Najm Navid Nur Omar Osama Qasim Rais Rashid Rayan Ruh Saif Salih Shad Shakir
+			Shukri Sulaiman Taj Tayyib Wafai Yakub Yuhanna Zahi Zawar Zulfaqar
+			
+			Abdallah Abdi Abdourahman Ahmed Ali Aden Awaleh Ayanleh Barkat Daher Dileita Djama Hassan Harbi Houssein Hussein Idriss Ismail Mahamoud Mohamed Moumin Moussa Mumin Omar Ougoureh Rachad Roble Souleiman Waberi Yacin
+		}
+	}
+	female = {
+		names = {
+			Aaliyah Aisha Amaal Anisa Ayda Basma Djamila Farah Fatin Gamila Hadia Haifa Haniyah Hosni Ihab Israa Jathibiyya Khalida Latifa Maha Mona Nadia Nashwa Nimat Rabab Rana Rayhana Ruqayyah Sahar Samia Sarah
+			Shahrizad Shayma Suraya Uzma Yasmin Zahia Zakiya Zulekha
+			
+			Courah Fathia Hasna Sally Yasmin Zeinab
+		}
+	}
+	surnames = {
+		Abdullah Abdulrashid Ahmad Ahmed Ajam "Al-Amin" Alfarsi "Al-Ghazzawi" "Al-Hashim" Ali "Al-Mufti" Amjad Boulos Bousaid Hakim Hussain Kader Karim Karimi Mohammed Muhammad Naaji Nagi Najm Nejem Qadir Saab Samara
+		Saqqaf Sultan Tawfeek Tawfiq Zaman
+		
+		Aden Ahmed Ali "Ali-Abdoulkader" "Ali-Bourrale" Aptidon Awaleh Barreh Bouh Charmakeh Chehem Daher Daoud Dato Dileita Djamah Farah Feiruz Gala "Goumane-Roble" Guelleh Hachi Hamadou Hassan Iltireh Kamil Mahamoud Mohamed
+		Moussa Nour Olhaye Osman Raguib Robleh Salah Souleiman Waberi Youssouf
+	}
+	callsigns = { }
+}
+
+SSU = {
+	male = {
+		names = { Achuil Akol Bol Chol Deng Garang Gatluak Gatwech James John Koang Kuol Lam Mabior Majok Makur Malual Manyang Mayen Nhial Peter Santino Simon Taban Tut William Wol }
+	}
+	female = {
+		names = { Abuk Achol Adut Akech Amer Ayen Mary Nyabol Nyakim Nyandeng Rebecca }
+	}
+	surnames = { Ajak Akuei Aleu Athian Biar Chuol Dak Dau Duot Gai Gatkuoth Jok Kur Ladu Lual Mawien Ngor Nyuon Ruot Thon Tor Wani Yak Yel }
+	callsigns = { }
+}
+
+TUA = {
+	male = {
+		names = { Akli Alhousseini Assalat Attaye Bilal Cheikh Hamma Ibrahim Mohamed Mossa Rhissa Sidi }
+	}
+	female = {
+		names = { Aminata Fadimata Fatimata Lalla Mariama Tina Zahra }
+	}
+	surnames = { "ag Ahmed" "ag Akli" "ag Alhousseini" "ag Attaher" "ag Bilal" "ag Hamma" "ag Ibrahim" "ag Mohamedoun" "ag Mossa" "ag Rhissa" "ag Sidi" }
+	callsigns = { }
+}
+
+SWA = {
+	male = {
+		names = { Bongani Mandla Mbongeni Mfanafuthi Musa Sabelo Sandile Sifiso Sipho Themba Thulani Vusi }
+	}
+	female = {
+		names = { Lindiwe Nomsa Phindile Thandeka Zanele }
+	}
+	surnames = { Dlamini Ginindza Hlophe Khumalo Mabuza Magagula Mamba Maseko Masuku Matsebula Nxumalo Shongwe Simelane Tsabedze Vilakati Zwane }
+	callsigns = { }
+}
+
+LES = {
+	male = {
+		names = { Khotso Lebohang Motlatsi Mpho Retselisitsoe Teboho Thabo Tsepo Tumelo }
+	}
+	female = {
+		names = { Lineo Mamello Palesa Refiloe }
+	}
+	surnames = { Lesaoana Letsie Makhetha Mofolo Mohapi Mokoena Molapo Phiri Ramaema Sekhonyana Tau Thamae }
+	callsigns = { }
+}
+
+SEY = {
+	male = {
+		names = { Andre Danny Guy Jean Marc Michel Philip Roland Terence Wavel }
+	}
+	female = {
+		names = { Marie Sylvette Vanessa }
+	}
+	surnames = { Adam Belle Bonte Confait Esparon Hoareau Larue Morel Payet Savy Uranie }
+	callsigns = { }
+}
+
+MRT = {
+	male = {
+		names = { Anil Ashvin "Jean-Claude" Kevin Rajiv Sanjay Steeve Vikash Yusuf }
+	}
+	female = {
+		names = { Anjali Priya Stephanie }
+	}
+	surnames = { Appadoo Bissoon Boodhoo Gungah Jhugroo Lafleur Li Ng Perrine Ramdin Seebaluck }
+	callsigns = { }
+}
+
+VER = {
+	male = {
+		names = { António Carlos João José Luís Manuel Nuno Orlando Pedro Rui }
+	}
+	female = {
+		names = { Ana Cristina Maria Sara }
+	}
+	surnames = { Almada Andrade Barbosa Évora Fortes Gomes Lima Monteiro Ramos Silva Tavares Varela }
+	callsigns = { }
+}
+
+SAO = {
+	male = {
+		names = { Aurélio Carlos Delfim Hélder Jorge Leonel Olegário Osvaldo }
+	}
+	female = {
+		names = { Filomena Maria Alda }
+	}
+	surnames = { Costa Espírito Menezes Neto Pires Quaresma Trovoada Vaz Viegas }
+	callsigns = { }
+}
+

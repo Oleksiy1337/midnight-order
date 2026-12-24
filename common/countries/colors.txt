@@ -1299,3 +1299,7 @@ ZIM = {
 	color = rgb { 107 68 64 }
 	color_ui = rgb { 107 68 64 }
 }
+FRN = {
+	color = rgb { 108 84 122 }
+	color_ui = rgb { 108 84 122 }
+}

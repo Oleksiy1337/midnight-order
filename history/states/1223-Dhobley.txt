@@ -2,7 +2,7 @@ state = {
 	id = 1223
 	name = "STATE_1223"
 	history = {
-		owner = SOM
+		owner = AIA
 		add_core_of = SOM
 		add_core_of = JUB
 		add_core_of = AIA
@@ -13,7 +13,7 @@ state = {
 	provinces = {
 		13875 13876 13877 16309 16310
 	}
-	manpower = 52000
+	manpower = 108300
 	buildings_max_level_factor = 1.000
 	state_category = pastoral
 }

@@ -1,25 +1,51 @@
+# Сомали: положение на 1 января 2027 года. Источники и допущения: docs/AFRICA.md
 capital = 593
 
-set_research_slots = 3
-set_stability = 0.50
-set_war_support = 0.50
+set_oob = "MO_SOM_2027"
+
+set_research_slots = 2
+set_stability = 0.32
+set_war_support = 0.40
 
 set_politics = {
 	ruling_party = neutrality
-	last_election = "2024.1.1"
+	last_election = "2022.5.15"
 	election_frequency = 48
 	elections_allowed = no
 }
 
 set_popularities = {
-	democratic = 25
-	neutrality = 50
-	communism = 15
-	fascism = 10
+	democratic = 28
+	neutrality = 48
+	communism = 4
+	fascism = 20
 }
 
 add_ideas = {
-	civilian_economy
+	low_economic_mobilisation
 	export_focus
-	volunteer_only
+	limited_conscription
+	mo_som_expired_mandate
+	mo_som_aussom
+	mo_afr_aid_gap
+	mo_afr_long_front
 }
+
+set_technology = {
+	infantry_weapons = 1
+	infantry_weapons1 = 1
+	gw_artillery = 1
+	tech_support = 1
+	tech_engineers = 1
+	tech_trucks = 1
+	mo_inf_small_arms_1960 = 1
+	mo_inf_small_arms_1980 = 1
+	mo_arty_towed_1960 = 1
+	mo_uav_recon_2020 = 1
+}
+
+recruit_character = SOM_hassan_sheikh_mohamud
+
+add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 2000 producer = SOM }
+give_military_access = JUB
+give_military_access = SWS

@@ -28,7 +28,7 @@ state = {
 		}
 		buildings = {
 			infrastructure = 0
-			industrial_complex = 1
+			industrial_complex = 2
 			air_base = 2
 			6039 = {
 				naval_base = 3
@@ -43,7 +43,7 @@ state = {
 	provinces = {
 		5036 5054 11326 11327 11329 6039 11330 13766 13767 13768 13769 13770 13771 13772 13773 13774 13775 13776 13777 13778 13789
 	}
-	manpower = 6472932
+	manpower = 12871900
 	buildings_max_level_factor = 1.000
 	state_category = large_town
 }

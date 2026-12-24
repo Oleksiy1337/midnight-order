@@ -3,8 +3,9 @@ state = {
 	name = "STATE_1202"
 
 	history = {
-		owner = LBA
+		owner = CYR
 		add_core_of = LBA
+		add_core_of = CYR
 		add_core_of = FEZ
 		add_core_of = TIE
 		buildings = {
@@ -16,7 +17,7 @@ state = {
 	provinces = {
 		1994
 	}
-	manpower = 195
+	manpower = 300
 	buildings_max_level_factor = 1.000
 	state_category = wasteland
 }

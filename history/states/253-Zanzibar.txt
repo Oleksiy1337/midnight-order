@@ -1,7 +1,7 @@
 state = {
 	id = 253
 	name = "STATE_253"
-	manpower = 981754
+	manpower = 2052900
 	buildings_max_level_factor = 1.000
 	state_category = pastoral
 

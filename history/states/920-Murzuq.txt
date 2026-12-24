@@ -3,8 +3,9 @@ state = {
 	name = "STATE_920"
 
 	history = {
-		owner = LBA
+		owner = CYR
 		add_core_of = LBA
+		add_core_of = CYR
 		add_core_of = FEZ
 		add_core_of = TIE
 		victory_points = {
@@ -16,7 +17,7 @@ state = {
 	provinces = {
 		3257 12022 14503
 	}
-	manpower = 61265
+	manpower = 90400
 	buildings_max_level_factor = 1.000
 	state_category = enclave
 }

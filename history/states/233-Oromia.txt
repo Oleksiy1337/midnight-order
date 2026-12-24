@@ -20,8 +20,8 @@ state = {
 		}
 		buildings = {
 			infrastructure = 1
-			arms_factory = 1
-			industrial_complex = 1
+			arms_factory = 2
+			industrial_complex = 2
 			air_base = 4
 		}
 		add_core_of = ETH
@@ -31,7 +31,7 @@ state = {
 	provinces = {
 		2009 5010 12856 326 328 350 4954 13809 13816 13817 13818 13819
 	}
-	manpower = 15726686
+	manpower = 33908200
 	buildings_max_level_factor = 1.000
 	state_category = large_city
 }

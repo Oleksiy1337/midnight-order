@@ -1,0 +1,31 @@
+# Midnight Order: отношения африканских стран после событий и решений
+opinion_modifiers = {
+	mo_afr_border_raid = {
+		value = -50
+		decay = 1
+	}
+	mo_afr_quiet_exchange = {
+		value = 25
+	}
+	mo_afr_closed_valve = {
+		value = -25
+		decay = 1
+	}
+	mo_afr_open_valve = {
+		value = 40
+	}
+	mo_afr_shared_table = {
+		value = 40
+	}
+	mo_afr_empty_chair = {
+		value = -30
+		decay = 1
+	}
+	mo_afr_base_lease = {
+		value = 40
+	}
+	mo_afr_demand_treaty = {
+		value = -20
+		decay = 1
+	}
+}

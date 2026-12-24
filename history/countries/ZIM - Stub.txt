@@ -1,25 +1,53 @@
+# Зимбабве: положение на 1 января 2027 года. Источники и допущения: docs/AFRICA.md
 capital = 290
 
+set_oob = "MO_ZIM_2027"
+
 set_research_slots = 3
-set_stability = 0.50
-set_war_support = 0.50
+set_stability = 0.42
+set_war_support = 0.30
 
 set_politics = {
 	ruling_party = neutrality
-	last_election = "2024.1.1"
-	election_frequency = 48
+	last_election = "2023.8.23"
+	election_frequency = 84
 	elections_allowed = no
 }
 
 set_popularities = {
-	democratic = 25
-	neutrality = 50
-	communism = 15
-	fascism = 10
+	democratic = 34
+	neutrality = 54
+	communism = 8
+	fascism = 4
 }
 
 add_ideas = {
 	civilian_economy
 	export_focus
 	volunteer_only
+	mo_afr_long_rule
+	mo_afr_battery_metals
 }
+
+set_technology = {
+	infantry_weapons = 1
+	infantry_weapons1 = 1
+	gw_artillery = 1
+	tech_support = 1
+	tech_engineers = 1
+	tech_trucks = 1
+	mo_inf_small_arms_1960 = 1
+	mo_inf_small_arms_1980 = 1
+	mo_arty_towed_1960 = 1
+	infantry_weapons2 = 1
+	support_weapons = 1
+	interwar_artillery = 1
+	tech_recon = 1
+	interwar_antiair = 1
+	interwar_antitank = 1
+	motorised_infantry = 1
+	armored_car1 = 1
+	mo_inf_atgm_1990 = 1
+}
+
+recruit_character = ZIM_emmerson_mnangagwa

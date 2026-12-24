@@ -1,25 +1,58 @@
-capital = 1222
+# «Аш-Шабаб»: положение на 1 января 2027 года. Источники и допущения: docs/AFRICA.md
+capital = 1223
 
-set_research_slots = 3
-set_stability = 0.50
-set_war_support = 0.50
+set_oob = "MO_AIA_2027"
+
+set_research_slots = 2
+set_stability = 0.67
+set_war_support = 0.92
 
 set_politics = {
 	ruling_party = neutrality
-	last_election = "2024.1.1"
+	last_election = "2014.9.6"
 	election_frequency = 48
 	elections_allowed = no
 }
 
 set_popularities = {
-	democratic = 25
-	neutrality = 50
-	communism = 15
-	fascism = 10
+	democratic = 0
+	neutrality = 70
+	communism = 0
+	fascism = 30
 }
 
 add_ideas = {
-	civilian_economy
+	low_economic_mobilisation
 	export_focus
-	volunteer_only
+	extensive_conscription
+	mo_aia_night_government
+	mo_afr_long_front
 }
+
+set_technology = {
+	infantry_weapons = 1
+	infantry_weapons1 = 1
+	gw_artillery = 1
+	tech_support = 1
+	tech_engineers = 1
+	tech_trucks = 1
+	mo_inf_small_arms_1960 = 1
+	mo_inf_small_arms_1980 = 1
+	mo_arty_towed_1960 = 1
+}
+
+recruit_character = AIA_ahmed_diriye
+
+declare_war_on = {
+	target = SWS
+	type = annex_everything
+}
+declare_war_on = {
+	target = JUB
+	type = annex_everything
+}
+declare_war_on = {
+	target = SOM
+	type = annex_everything
+}
+add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 3500 producer = AIA }

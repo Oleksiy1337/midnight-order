@@ -1,0 +1,104 @@
+# Алжир: сухопутные силы на 1 января 2027 года. Одна дивизия игры соответствует примерно 10–12 тысячам человек в строю.
+division_template = {
+	name = "Пехотная бригада"
+
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+		infantry = { x = 2 y = 0 }
+		infantry = { x = 2 y = 1 }
+		infantry = { x = 2 y = 2 }
+		artillery_brigade = { x = 3 y = 0 }
+		artillery_brigade = { x = 3 y = 1 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+	}
+}
+
+division_template = {
+	name = "Моторизованная бригада"
+
+	regiments = {
+		motorized = { x = 0 y = 0 }
+		motorized = { x = 0 y = 1 }
+		motorized = { x = 0 y = 2 }
+		motorized = { x = 1 y = 0 }
+		motorized = { x = 1 y = 1 }
+		motorized = { x = 1 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+	}
+}
+
+units = {
+	division = {
+		name = "1-я моторизованная бригада"
+		location = 1145
+		division_template = "Моторизованная бригада"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.9
+	}
+	division = {
+		name = "2-я моторизованная бригада"
+		location = 7065
+		division_template = "Моторизованная бригада"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.9
+	}
+	division = {
+		name = "3-я моторизованная бригада"
+		location = 7132
+		division_template = "Моторизованная бригада"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.9
+	}
+	division = {
+		name = "4-я пехотная бригада"
+		location = 1160
+		division_template = "Пехотная бригада"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.9
+	}
+	division = {
+		name = "5-я пехотная бригада"
+		location = 9960
+		division_template = "Пехотная бригада"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.9
+	}
+	division = {
+		name = "6-я пехотная бригада"
+		location = 12034
+		division_template = "Пехотная бригада"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.9
+	}
+	division = {
+		name = "7-я пехотная бригада"
+		location = 1126
+		division_template = "Пехотная бригада"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.9
+	}
+	division = {
+		name = "8-я пехотная бригада"
+		location = 5095
+		division_template = "Пехотная бригада"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.9
+	}
+	division = {
+		name = "9-я пехотная бригада"
+		location = 10731
+		division_template = "Пехотная бригада"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.9
+	}
+}
