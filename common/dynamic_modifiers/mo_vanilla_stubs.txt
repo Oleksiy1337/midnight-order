@@ -1,0 +1,18 @@
+# Минимальные заглушки ванильных динамических модификаторов,
+# на которые ссылаются базовые файлы resistance_activity / special_projects / continuous_focus.
+
+sabotaged_resources = {
+	enable = { always = no }
+}
+
+sp_land_stronghold_network_collapse_workers_drafted = {
+	enable = { always = no }
+}
+
+SWI_active_citizen_militia = {
+	enable = { always = no }
+}
+
+idea_RAJ_famine_country = {
+	enable = { always = no }
+}

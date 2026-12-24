@@ -5,7 +5,7 @@ strategic_region={
 	provinces={
 		705 3468 3686 3722 5412 6724 7906 8131 8256 8282 8308 8334 9677 9680 9718 11649 14328 9419 16520 16521 16522 16523
 	}
-	naval_terrain=water_littoral
+	naval_terrain=water_shallow_sea
 	weather={
 		period={
 			between={ 0.0 30.0 }

@@ -1,0 +1,17 @@
+ideas = {
+	hidden_ideas = {
+		# Заглушки для ванильных спецпроектов HOI4 1.20
+		special_project_consumer_costs_high = {
+			allowed = { always = no }
+			removal_cost = -1
+		}
+		special_project_consumer_costs_medium = {
+			allowed = { always = no }
+			removal_cost = -1
+		}
+		special_project_consumer_costs_low = {
+			allowed = { always = no }
+			removal_cost = -1
+		}
+	}
+}

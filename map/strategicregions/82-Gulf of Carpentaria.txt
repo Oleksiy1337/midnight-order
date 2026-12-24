@@ -5,7 +5,7 @@ strategic_region={
 	provinces={
 		5316 5340 5563 8993 9017 
 	}
-	naval_terrain=water_littoral
+	naval_terrain=water_shallow_sea
 	static_modifiers={
 				water_modifier_shark_infested=always
 
