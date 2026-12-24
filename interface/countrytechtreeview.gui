@@ -606,7 +606,7 @@ guiTypes = {
 						textureFile = ""
 						font = "hoi_36header"
 						borderSize = {x = 0 y = 4}
-						text = "1980"
+						text = "1970"
 						maxWidth = 80
 						maxHeight = 32
 						format = left
@@ -619,7 +619,7 @@ guiTypes = {
 						textureFile = ""
 						font = "hoi_36header"
 						borderSize = {x = 0 y = 4}
-						text = "1990"
+						text = "1978"
 						maxWidth = 80
 						maxHeight = 32
 						format = left
@@ -632,7 +632,7 @@ guiTypes = {
 						textureFile = ""
 						font = "hoi_36header"
 						borderSize = {x = 0 y = 4}
-						text = "2000"
+						text = "1990"
 						maxWidth = 80
 						maxHeight = 32
 						format = left
@@ -645,7 +645,7 @@ guiTypes = {
 						textureFile = ""
 						font = "hoi_36header"
 						borderSize = {x = 0 y = 4}
-						text = "2010"
+						text = "2005"
 						maxWidth = 80
 						maxHeight = 32
 						format = left
@@ -658,7 +658,7 @@ guiTypes = {
 						textureFile = ""
 						font = "hoi_36header"
 						borderSize = {x = 0 y = 4}
-						text = "2025"
+						text = "2024"
 						maxWidth = 80
 						maxHeight = 32
 						format = left
@@ -692,7 +692,7 @@ guiTypes = {
 						textureFile = ""
 						font = "hoi_36header"
 						borderSize = {x = 0 y = 4}
-						text = "1980"
+						text = "1970"
 						maxWidth = 80
 						maxHeight = 32
 						format = left
@@ -705,7 +705,7 @@ guiTypes = {
 						textureFile = ""
 						font = "hoi_36header"
 						borderSize = {x = 0 y = 4}
-						text = "1990"
+						text = "1978"
 						maxWidth = 80
 						maxHeight = 32
 						format = left
@@ -718,7 +718,7 @@ guiTypes = {
 						textureFile = ""
 						font = "hoi_36header"
 						borderSize = {x = 0 y = 4}
-						text = "2000"
+						text = "1990"
 						maxWidth = 80
 						maxHeight = 32
 						format = left
@@ -731,7 +731,7 @@ guiTypes = {
 						textureFile = ""
 						font = "hoi_36header"
 						borderSize = {x = 0 y = 4}
-						text = "2010"
+						text = "2005"
 						maxWidth = 80
 						maxHeight = 32
 						format = left
@@ -744,7 +744,7 @@ guiTypes = {
 						textureFile = ""
 						font = "hoi_36header"
 						borderSize = {x = 0 y = 4}
-						text = "2025"
+						text = "2024"
 						maxWidth = 80
 						maxHeight = 32
 						format = left
@@ -897,7 +897,7 @@ guiTypes = {
 						textureFile = ""
 						font = "hoi_36header"
 						borderSize = {x = 0 y = 4}
-						text = "1980"
+						text = "1970"
 						maxWidth = 80
 						maxHeight = 32
 						format = left
@@ -910,7 +910,7 @@ guiTypes = {
 						textureFile = ""
 						font = "hoi_36header"
 						borderSize = {x = 0 y = 4}
-						text = "1990"
+						text = "1978"
 						maxWidth = 80
 						maxHeight = 32
 						format = left
@@ -923,7 +923,7 @@ guiTypes = {
 						textureFile = ""
 						font = "hoi_36header"
 						borderSize = {x = 0 y = 4}
-						text = "2000"
+						text = "1990"
 						maxWidth = 80
 						maxHeight = 32
 						format = left
@@ -936,7 +936,7 @@ guiTypes = {
 						textureFile = ""
 						font = "hoi_36header"
 						borderSize = {x = 0 y = 4}
-						text = "2010"
+						text = "2005"
 						maxWidth = 80
 						maxHeight = 32
 						format = left
@@ -949,7 +949,7 @@ guiTypes = {
 						textureFile = ""
 						font = "hoi_36header"
 						borderSize = {x = 0 y = 4}
-						text = "2025"
+						text = "2024"
 						maxWidth = 80
 						maxHeight = 32
 						format = left
@@ -996,7 +996,7 @@ guiTypes = {
 						textureFile = ""
 						font = "hoi_36header"
 						borderSize = {x = 0 y = 4}
-						text = "1980"
+						text = "1970"
 						maxWidth = 80
 						maxHeight = 32
 						format = left
@@ -1009,7 +1009,7 @@ guiTypes = {
 						textureFile = ""
 						font = "hoi_36header"
 						borderSize = {x = 0 y = 4}
-						text = "1990"
+						text = "1978"
 						maxWidth = 80
 						maxHeight = 32
 						format = left
@@ -1022,7 +1022,7 @@ guiTypes = {
 						textureFile = ""
 						font = "hoi_36header"
 						borderSize = {x = 0 y = 4}
-						text = "2000"
+						text = "1990"
 						maxWidth = 80
 						maxHeight = 32
 						format = left
@@ -1035,7 +1035,7 @@ guiTypes = {
 						textureFile = ""
 						font = "hoi_36header"
 						borderSize = {x = 0 y = 4}
-						text = "2010"
+						text = "2005"
 						maxWidth = 80
 						maxHeight = 32
 						format = left
@@ -1048,7 +1048,7 @@ guiTypes = {
 						textureFile = ""
 						font = "hoi_36header"
 						borderSize = {x = 0 y = 4}
-						text = "2025"
+						text = "2024"
 						maxWidth = 80
 						maxHeight = 32
 						format = left
@@ -1544,7 +1544,7 @@ guiTypes = {
 					textureFile = ""
 					font = "hoi_36header"
 					borderSize = {x = 0 y = 4}
-					text = "1970"
+					text = "1960"
 					maxWidth = 170
 					maxHeight = 32
 					format = left
@@ -1557,7 +1557,7 @@ guiTypes = {
 					textureFile = ""
 					font = "hoi_36header"
 					borderSize = {x = 0 y = 4}
-					text = "1990"
+					text = "1980"
 					maxWidth = 170
 					maxHeight = 32
 					format = left
@@ -1570,7 +1570,7 @@ guiTypes = {
 					textureFile = ""
 					font = "hoi_36header"
 					borderSize = {x = 0 y = 4}
-					text = "2010"
+					text = "2000"
 					maxWidth = 170
 					maxHeight = 32
 					format = left
@@ -1583,7 +1583,7 @@ guiTypes = {
 					textureFile = ""
 					font = "hoi_36header"
 					borderSize = {x = 0 y = 4}
-					text = "2030"
+					text = "2018"
 					maxWidth = 170
 					maxHeight = 32
 					format = left
@@ -1835,7 +1835,7 @@ guiTypes = {
 					textureFile = ""
 					font = "hoi_36header"
 					borderSize = {x = 0 y = 4}
-					text = "1970"
+					text = "1960"
 					maxWidth = 170
 					maxHeight = 32
 					format = left
@@ -1848,7 +1848,7 @@ guiTypes = {
 					textureFile = ""
 					font = "hoi_36header"
 					borderSize = {x = 0 y = 4}
-					text = "1990"
+					text = "1980"
 					maxWidth = 170
 					maxHeight = 32
 					format = left
@@ -1874,7 +1874,7 @@ guiTypes = {
 					textureFile = ""
 					font = "hoi_36header"
 					borderSize = {x = 0 y = 4}
-					text = "2025"
+					text = "2018"
 					maxWidth = 170
 					maxHeight = 32
 					format = left
@@ -2057,7 +2057,7 @@ guiTypes = {
 					textureFile = ""
 					font = "hoi_36header"
 					borderSize = {x = 0 y = 4}
-					text = "1970"
+					text = "1960"
 					maxWidth = 170
 					maxHeight = 32
 					format = left
@@ -2070,7 +2070,7 @@ guiTypes = {
 					textureFile = ""
 					font = "hoi_36header"
 					borderSize = {x = 0 y = 4}
-					text = "1990"
+					text = "1980"
 					maxWidth = 170
 					maxHeight = 32
 					format = left
@@ -2083,7 +2083,7 @@ guiTypes = {
 					textureFile = ""
 					font = "hoi_36header"
 					borderSize = {x = 0 y = 4}
-					text = "2010"
+					text = "2000"
 					maxWidth = 170
 					maxHeight = 32
 					format = left
@@ -2096,7 +2096,7 @@ guiTypes = {
 					textureFile = ""
 					font = "hoi_36header"
 					borderSize = {x = 0 y = 4}
-					text = "2030"
+					text = "2018"
 					maxWidth = 170
 					maxHeight = 32
 					format = left
@@ -2304,7 +2304,7 @@ guiTypes = {
 				textureFile = ""
 				font = "hoi_36header"
 				borderSize = {x = 0 y = 4}
-				text = "1980"
+				text = "1960"
 				maxWidth = 170
 				maxHeight = 32
 				format = left
@@ -2317,7 +2317,7 @@ guiTypes = {
 				textureFile = ""
 				font = "hoi_36header"
 				borderSize = {x = 0 y = 4}
-				text = "1990"
+				text = "1976"
 				maxWidth = 170
 				maxHeight = 32
 				format = left
@@ -2330,7 +2330,7 @@ guiTypes = {
 				textureFile = ""
 				font = "hoi_36header"
 				borderSize = {x = 0 y = 4}
-				text = "2010"
+				text = "2000"
 				maxWidth = 170
 				maxHeight = 32
 				format = left
@@ -2343,7 +2343,7 @@ guiTypes = {
 				textureFile = ""
 				font = "hoi_36header"
 				borderSize = {x = 0 y = 4}
-				text = "2030"
+				text = "2005"
 				maxWidth = 170
 				maxHeight = 32
 				format = left
@@ -2356,7 +2356,7 @@ guiTypes = {
 				textureFile = ""
 				font = "hoi_36header"
 				borderSize = {x = 0 y = 4}
-				text = "2035"
+				text = "2015"
 				maxWidth = 170
 				maxHeight = 32
 				format = left
@@ -2369,7 +2369,7 @@ guiTypes = {
 				textureFile = ""
 				font = "hoi_36header"
 				borderSize = {x = 0 y = 4}
-				text = "2040"
+				text = "2035"
 				maxWidth = 170
 				maxHeight = 32
 				format = left
@@ -2388,7 +2388,7 @@ guiTypes = {
 					textureFile = ""
 					font = "hoi_36header"
 					borderSize = {x = 0 y = 4}
-					text = "1980"
+					text = "1960"
 					maxWidth = 170
 					maxHeight = 32
 					format = right
@@ -2401,7 +2401,7 @@ guiTypes = {
 					textureFile = ""
 					font = "hoi_36header"
 					borderSize = {x = 0 y = 4}
-					text = "1990"
+					text = "1976"
 					maxWidth = 170
 					maxHeight = 32
 					format = right
@@ -2414,7 +2414,7 @@ guiTypes = {
 					textureFile = ""
 					font = "hoi_36header"
 					borderSize = {x = 0 y = 4}
-					text = "2010"
+					text = "2000"
 					maxWidth = 170
 					maxHeight = 32
 					format = right
@@ -2427,7 +2427,7 @@ guiTypes = {
 					textureFile = ""
 					font = "hoi_36header"
 					borderSize = {x = 0 y = 4}
-					text = "2030"
+					text = "2005"
 					maxWidth = 170
 					maxHeight = 32
 					format = right
@@ -2440,7 +2440,7 @@ guiTypes = {
 					textureFile = ""
 					font = "hoi_36header"
 					borderSize = {x = 0 y = 4}
-					text = "2035"
+					text = "2015"
 					maxWidth = 170
 					maxHeight = 32
 					format = right
@@ -2453,7 +2453,7 @@ guiTypes = {
 					textureFile = ""
 					font = "hoi_36header"
 					borderSize = {x = 0 y = 4}
-					text = "2040"
+					text = "2035"
 					maxWidth = 170
 					maxHeight = 32
 					format = right
@@ -2686,7 +2686,7 @@ guiTypes = {
 					textureFile = ""
 					font = "hoi_36header"
 					borderSize = {x = 0 y = 4}
-					text = "1980"
+					text = "1960"
 					maxWidth = 170
 					maxHeight = 32
 					format = left
@@ -2699,7 +2699,7 @@ guiTypes = {
 					textureFile = ""
 					font = "hoi_36header"
 					borderSize = {x = 0 y = 4}
-					text = "1990"
+					text = "1976"
 					maxWidth = 170
 					maxHeight = 32
 					format = left
@@ -2712,7 +2712,7 @@ guiTypes = {
 					textureFile = ""
 					font = "hoi_36header"
 					borderSize = {x = 0 y = 4}
-					text = "2010"
+					text = "2000"
 					maxWidth = 170
 					maxHeight = 32
 					format = left
@@ -2725,7 +2725,7 @@ guiTypes = {
 					textureFile = ""
 					font = "hoi_36header"
 					borderSize = {x = 0 y = 4}
-					text = "2030"
+					text = "2005"
 					maxWidth = 170
 					maxHeight = 32
 					format = left
@@ -2738,7 +2738,7 @@ guiTypes = {
 					textureFile = ""
 					font = "hoi_36header"
 					borderSize = {x = 0 y = 4}
-					text = "2035"
+					text = "2015"
 					maxWidth = 170
 					maxHeight = 32
 					format = left
@@ -2751,7 +2751,7 @@ guiTypes = {
 					textureFile = ""
 					font = "hoi_36header"
 					borderSize = {x = 0 y = 4}
-					text = "2040"
+					text = "2035"
 					maxWidth = 170
 					maxHeight = 32
 					format = left
@@ -2771,7 +2771,7 @@ guiTypes = {
 					textureFile = ""
 					font = "hoi_36header"
 					borderSize = {x = 0 y = 4}
-					text = "1980"
+					text = "1960"
 					maxWidth = 170
 					maxHeight = 32
 					format = right
@@ -2784,7 +2784,7 @@ guiTypes = {
 					textureFile = ""
 					font = "hoi_36header"
 					borderSize = {x = 0 y = 4}
-					text = "1990"
+					text = "1976"
 					maxWidth = 170
 					maxHeight = 32
 					format = right
@@ -2797,7 +2797,7 @@ guiTypes = {
 					textureFile = ""
 					font = "hoi_36header"
 					borderSize = {x = 0 y = 4}
-					text = "2010"
+					text = "2000"
 					maxWidth = 170
 					maxHeight = 32
 					format = right
@@ -2810,7 +2810,7 @@ guiTypes = {
 					textureFile = ""
 					font = "hoi_36header"
 					borderSize = {x = 0 y = 4}
-					text = "2030"
+					text = "2005"
 					maxWidth = 170
 					maxHeight = 32
 					format = right
@@ -2823,7 +2823,7 @@ guiTypes = {
 					textureFile = ""
 					font = "hoi_36header"
 					borderSize = {x = 0 y = 4}
-					text = "2035"
+					text = "2015"
 					maxWidth = 170
 					maxHeight = 32
 					format = right
@@ -2836,7 +2836,7 @@ guiTypes = {
 					textureFile = ""
 					font = "hoi_36header"
 					borderSize = {x = 0 y = 4}
-					text = "2040"
+					text = "2035"
 					maxWidth = 170
 					maxHeight = 32
 					format = right
