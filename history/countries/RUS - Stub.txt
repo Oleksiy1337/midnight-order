@@ -29,6 +29,10 @@ set_popularities = {
 }
 
 recruit_character = RUS_vladimir_putin
+# Кандидаты: выходят на первое место только событиями и фокусами
+recruit_character = RUS_mo_heir
+recruit_character = RUS_mo_council
+recruit_character = RUS_mo_committee
 declare_war_on = {
 	target = UKR
 	type = annex_everything

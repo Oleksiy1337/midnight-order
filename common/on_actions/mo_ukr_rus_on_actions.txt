@@ -1,7 +1,7 @@
 # Украина и Россия: «Правила». Собрано из текстов замысла, см. docs/UKR_RUS_DESIGN.md
 on_actions = {
-	on_startup = { effect = { mo_ur_init = yes } }
+	on_startup = { effect = { UKR = { mo_ur_init = yes } } }
 	on_monthly_UKR = { effect = { mo_ukr_month = yes } }
 	on_monthly_RUS = { effect = { mo_rus_month = yes } }
-	on_monthly = { effect = { if = { limit = { tag = USA } mo_ur_world_month = yes } } }
+	on_monthly_USA = { effect = { mo_ur_world_month = yes } }
 }

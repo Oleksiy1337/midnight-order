@@ -29,6 +29,12 @@ set_popularities = {
 }
 
 recruit_character = UKR_volodymyr_zelenskyy
+# Кандидаты: выходят на первое место только событиями и фокусами
+recruit_character = UKR_mo_lesya
+recruit_character = UKR_mo_veres
+recruit_character = UKR_mo_gaidai
+recruit_character = UKR_mo_lun
+recruit_character = UKR_mo_stasiuk
 
 set_technology = {
 	mo_armor_cages_2027 = 1

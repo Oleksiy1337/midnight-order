@@ -3407,7 +3407,6 @@ mo_take_oath = {
 	set_country_flag = mo_ukr_elections_held
 	if = {
 		limit = { check_variable = { global.mo_ukr_president = 1 } }
-		recruit_character = UKR_mo_lesya
 		promote_character = UKR_mo_lesya
 		set_country_flag = mo_ukr_pres_lesya
 		add_to_variable = { global.mo_ukr_exception = -5 }
@@ -3423,7 +3422,6 @@ mo_take_oath = {
 	}
 	if = {
 		limit = { check_variable = { global.mo_ukr_president = 2 } }
-		recruit_character = UKR_mo_veres
 		promote_character = UKR_mo_veres
 		set_country_flag = mo_ukr_pres_veres
 		add_war_support = 0.03
@@ -3438,7 +3436,6 @@ mo_take_oath = {
 	}
 	if = {
 		limit = { check_variable = { global.mo_ukr_president = 3 } }
-		recruit_character = UKR_mo_gaidai
 		promote_character = UKR_mo_gaidai
 		set_country_flag = mo_ukr_pres_gaidai
 		add_to_variable = { global.mo_ukr_light = 3 }
@@ -3454,7 +3451,6 @@ mo_take_oath = {
 	}
 	if = {
 		limit = { check_variable = { global.mo_ukr_president = 4 } }
-		recruit_character = UKR_mo_lun
 		promote_character = UKR_mo_lun
 		set_country_flag = mo_ukr_pres_lun
 		add_to_variable = { global.mo_ukr_gdisc = 10 }
@@ -3470,7 +3466,6 @@ mo_take_oath = {
 	}
 	if = {
 		limit = { check_variable = { global.mo_ukr_president = 5 } }
-		recruit_character = UKR_mo_stasiuk
 		promote_character = UKR_mo_stasiuk
 		set_country_flag = mo_ukr_pres_stasiuk
 		add_to_variable = { global.mo_line_trust = 5 }
@@ -3485,18 +3480,14 @@ mo_take_oath = {
 		}
 	}
 }
-mo_rus_leader_heir = {
-	RUS = { recruit_character = RUS_mo_heir promote_character = RUS_mo_heir }
-}
-mo_rus_leader_council = {
-	RUS = { recruit_character = RUS_mo_council promote_character = RUS_mo_council }
-}
-mo_rus_leader_committee = {
-	RUS = { recruit_character = RUS_mo_committee promote_character = RUS_mo_committee }
-}
+mo_rus_leader_heir = { RUS = { promote_character = RUS_mo_heir } }
+mo_rus_leader_council = { RUS = { promote_character = RUS_mo_council } }
+mo_rus_leader_committee = { RUS = { promote_character = RUS_mo_committee } }
 mo_month_sync = {
 	# Месяц года по общему счётчику дней: в движке нет триггера на месяц
 	set_temp_variable = { mo_d = global.num_days }
+	# Запас в десять дней: первое число любого месяца попадает в свой месяц
+	add_to_temp_variable = { mo_d = 10 }
 	modulo_temp_variable = { mo_d = 365 }
 	divide_temp_variable = { mo_d = 30.42 }
 	add_to_temp_variable = { mo_d = 1 }
