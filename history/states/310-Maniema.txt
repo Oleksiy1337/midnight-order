@@ -19,8 +19,6 @@ state = {
 
 		}
 		add_core_of = DRC
-		add_core_of = RCD
-		add_core_of = MLC
 
 	}
 

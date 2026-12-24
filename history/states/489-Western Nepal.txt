@@ -5,7 +5,6 @@ state = {
 	history = {
 		owner = NEP
 		add_core_of = NEP
-		add_core_of = NPM
 		victory_points = {
 			10910 1
 		}

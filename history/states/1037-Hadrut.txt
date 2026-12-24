@@ -5,7 +5,6 @@ state = {
 	history = {
 		owner = AZE
 		controller = AZE
-		add_core_of = NKR
 		add_core_of = ARM
 		add_core_of = AZE
 		victory_points = {

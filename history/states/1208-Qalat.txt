@@ -10,7 +10,6 @@ state = {
 		victory_points = {
 			8090 1
 		}
-		add_core_of = AFG
 		add_core_of = TAL
 
 	}

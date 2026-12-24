@@ -4,7 +4,6 @@ state = {
 	history = {
 		owner = SOM
 		add_core_of = SOM
-		add_core_of = SNA
 		add_core_of = JUB
 		add_core_of = AIA
 		victory_points = {

@@ -13,7 +13,6 @@ state = {
 	history = {
 		owner = TAL
 		controller = TAL
-		add_core_of = AFG
 		add_core_of = TAL
 		victory_points = { 12653 1 }
 

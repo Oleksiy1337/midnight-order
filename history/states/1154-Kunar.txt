@@ -6,7 +6,6 @@ state = {
 		owner = TAL
 		controller = TAL
 		add_core_of = TAL
-		add_core_of = AFG
 		victory_points = { 10826 1 }
 		buildings = {
 			infrastructure = 0
