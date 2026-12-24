@@ -6,7 +6,8 @@ state = {
 	}
 
 	history = {
-		owner = SUD
+		owner = DAR
+		add_core_of = DAR
 		victory_points = {
 			10851 2
 		}

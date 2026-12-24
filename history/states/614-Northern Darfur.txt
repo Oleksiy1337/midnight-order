@@ -3,7 +3,8 @@ state = {
 	name = "STATE_614"
 
 	history = {
-		owner = SUD
+		owner = DAR
+		add_core_of = SUD
 		add_core_of = DAR
 		add_claim_by = SUD
 		add_claim_by = SSU

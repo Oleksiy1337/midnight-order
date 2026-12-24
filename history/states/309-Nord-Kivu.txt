@@ -8,6 +8,7 @@ state = {
 
 	history = {
 		owner = DRC
+		controller = RWA
 		RWA = {
 			set_province_controller = 1181
 			set_province_controller = 13515
