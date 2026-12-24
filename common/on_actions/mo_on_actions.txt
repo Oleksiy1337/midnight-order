@@ -1,24 +1,34 @@
 on_actions = {
 	on_startup = {
 		effect = {
-			# Global Doomsday Clock (0 = tense peace, 100 = 00:00 Midnight)
+			# Глобальные Часы Судного дня (0 = напряжённый мир, 100 = 00:00 Полночь)
 			if = {
 				limit = { NOT = { has_variable = global.doomsday_clock } }
 				set_variable = { global.doomsday_clock = 15 }
 			}
 
-			# Regional Theater Escalation Counters (0-100)
+			# Два глобальных ускорителя эскалации (эффект войны США в Иране)
+			if = {
+				limit = { NOT = { has_variable = global.us_influence } }
+				set_variable = { global.us_influence = 80 }
+			}
+			if = {
+				limit = { NOT = { has_variable = global.precedent_of_force } }
+				set_variable = { global.precedent_of_force = 15 }
+			}
+
+			# Напряжённость по театрам войны (0–100)
 			if = {
 				limit = { NOT = { has_variable = global.ukraine_escalation } }
 				set_variable = { global.ukraine_escalation = 45 }
 			}
 			if = {
-				limit = { NOT = { has_variable = global.taiwan_tension } }
-				set_variable = { global.taiwan_tension = 20 }
-			}
-			if = {
 				limit = { NOT = { has_variable = global.middle_east_tension } }
 				set_variable = { global.middle_east_tension = 30 }
+			}
+			if = {
+				limit = { NOT = { has_variable = global.taiwan_tension } }
+				set_variable = { global.taiwan_tension = 20 }
 			}
 			if = {
 				limit = { NOT = { has_variable = global.korea_tension } }
@@ -29,13 +39,27 @@ on_actions = {
 				set_variable = { global.south_asia_tension = 15 }
 			}
 
-			# Initialize Survival / Preparation pillars for every nation
+			# 5 параметров подготовки к Полуночи (инициализируются один раз на старте)
 			every_country = {
 				set_variable = { survival_industry = 0 }
 				set_variable = { survival_population = 0 }
 				set_variable = { survival_stockpile = 0 }
 				set_variable = { survival_command = 0 }
 				set_variable = { survival_bmd = 0 }
+			}
+		}
+	}
+
+	# Лёгкий ежемесячный тик (без on_daily и циклов по every_country ради оптимизации!)
+	# Выполняется только на одном теге-охраннике (USA), чтобы блок срабатывал ровно 1 раз в месяц.
+	on_monthly = {
+		effect = {
+			if = {
+				limit = {
+					tag = USA
+					NOT = { has_global_flag = mo_midnight_triggered }
+				}
+				mo_monthly_global_tick = yes
 			}
 		}
 	}

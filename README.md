@@ -63,4 +63,4 @@ midnight-order/
 2. Создай рядом файл `midnight-order.mod` с содержимым `descriptor.mod` + строкой `path="<путь_к_папке>"`.
 3. Включи **Midnight Order: Last Days of the Old World** в лаунчере HOI4.
 
-Документация проекта: [docs/GDD.md](docs/GDD.md) | [docs/LORE.md](docs/LORE.md) | [docs/TIMELINE.md](docs/TIMELINE.md) | [docs/MECHANICS.md](docs/MECHANICS.md).
+Документация проекта: [docs/GDD.md](docs/GDD.md) | [docs/LORE.md](docs/LORE.md) | [docs/TIMELINE.md](docs/TIMELINE.md) | [docs/MECHANICS.md](docs/MECHANICS.md) | [docs/FOCUSES_PLAN.md](docs/FOCUSES_PLAN.md) | [docs/USA_FOCUSES.md](docs/USA_FOCUSES.md).

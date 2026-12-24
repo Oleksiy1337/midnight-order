@@ -1,4 +1,4 @@
-# Утилиты для работы с Часами Судного дня и переменными театров
+# Утилиты для работы с Часами Судного дня, ускорителями и переменными театров
 
 mo_clamp_doomsday_clock = {
 	clamp_variable = {
@@ -6,6 +6,17 @@ mo_clamp_doomsday_clock = {
 		min = 0
 		max = 100
 	}
+}
+
+mo_clamp_all_global_vars = {
+	mo_clamp_doomsday_clock = yes
+	clamp_variable = { var = global.us_influence min = 0 max = 100 }
+	clamp_variable = { var = global.precedent_of_force min = 0 max = 100 }
+	clamp_variable = { var = global.ukraine_escalation min = 0 max = 100 }
+	clamp_variable = { var = global.middle_east_tension min = 0 max = 100 }
+	clamp_variable = { var = global.taiwan_tension min = 0 max = 100 }
+	clamp_variable = { var = global.korea_tension min = 0 max = 100 }
+	clamp_variable = { var = global.south_asia_tension min = 0 max = 100 }
 }
 
 mo_trigger_midnight_if_ready = {
@@ -25,5 +36,30 @@ mo_add_doomsday_clock = {
 	# Использует временную переменную mo_delta (устанавливается перед вызовом)
 	add_to_variable = { global.doomsday_clock = mo_delta }
 	mo_clamp_doomsday_clock = yes
+	mo_trigger_midnight_if_ready = yes
+}
+
+# Лёгкий ежемесячный тик (вызывается 1 раз в месяц из on_monthly)
+mo_monthly_global_tick = {
+	# Пока США вязнут в войне с Ираном без быстрой победы:
+	# 1) падает влияние США (сдерживание слабеет)
+	# 2) растёт прецедент безнаказанной силы (рушатся табу)
+	if = {
+		limit = {
+			has_global_flag = mo_iran_war_ongoing
+		}
+		add_to_variable = { global.us_influence = -2 }
+		add_to_variable = { global.precedent_of_force = 2 }
+	}
+
+	# Когда прецедент силы высок, мир постепенно ускоряется к Полуночи
+	if = {
+		limit = {
+			check_variable = { global.precedent_of_force > 40 }
+		}
+		add_to_variable = { global.doomsday_clock = 1 }
+	}
+
+	mo_clamp_all_global_vars = yes
 	mo_trigger_midnight_if_ready = yes
 }

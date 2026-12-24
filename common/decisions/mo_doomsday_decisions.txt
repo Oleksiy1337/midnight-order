@@ -43,11 +43,7 @@ mo_survival_category = {
 		}
 		remove_effect = {
 			add_to_variable = { survival_industry = 15 }
-			clamp_variable = {
-				var = survival_industry
-				min = 0
-				max = 100
-			}
+			clamp_variable = { var = survival_industry min = 0 max = 100 }
 		}
 	}
 
@@ -63,11 +59,59 @@ mo_survival_category = {
 		}
 		remove_effect = {
 			add_to_variable = { survival_population = 15 }
-			clamp_variable = {
-				var = survival_population
-				min = 0
-				max = 100
-			}
+			clamp_variable = { var = survival_population min = 0 max = 100 }
+		}
+	}
+
+	mo_build_strategic_stockpiles = {
+		icon = generic_construction
+		cost = 45
+		days_remove = 75
+		available = {
+			check_variable = { survival_stockpile < 100 }
+		}
+		modifier = {
+			consumer_goods_factor = 0.03
+		}
+		remove_effect = {
+			add_to_variable = { survival_stockpile = 15 }
+			clamp_variable = { var = survival_stockpile min = 0 max = 100 }
+		}
+	}
+
+	mo_harden_command_network = {
+		icon = generic_army_support
+		cost = 60
+		days_remove = 90
+		available = {
+			check_variable = { survival_command < 100 }
+		}
+		modifier = {
+			political_power_factor = -0.05
+		}
+		remove_effect = {
+			add_to_variable = { survival_command = 15 }
+			clamp_variable = { var = survival_command min = 0 max = 100 }
+			# Заметная подготовка бункеров управления чуть подталкивает Часы вперёд
+			add_to_variable = { global.doomsday_clock = 1 }
+			mo_clamp_doomsday_clock = yes
+			mo_trigger_midnight_if_ready = yes
+		}
+	}
+
+	mo_expand_bmd_grid = {
+		icon = generic_air
+		cost = 55
+		days_remove = 90
+		available = {
+			check_variable = { survival_bmd < 100 }
+		}
+		modifier = {
+			production_speed_buildings_factor = -0.05
+		}
+		remove_effect = {
+			add_to_variable = { survival_bmd = 15 }
+			clamp_variable = { var = survival_bmd min = 0 max = 100 }
 		}
 	}
 }

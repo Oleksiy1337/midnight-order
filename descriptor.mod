@@ -7,7 +7,7 @@ tags={
 }
 name="Midnight Order: Last Days of the Old World"
 supported_version="1.20.*"
-picture="assets/midnight_order_logo.jpg"
+picture="assets/midnight_order_icon.jpg"
 
 replace_path = "common/bookmarks"
 replace_path = "common/country_tags"
