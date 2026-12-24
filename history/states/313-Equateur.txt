@@ -5,16 +5,6 @@ state = {
 	history = {
 		owner = DRC
 		add_core_of = DRC
-		add_core_of = RCD
-		add_core_of = MLC
-		RCD = {
-			set_province_controller = 13595
-			set_province_controller = 6254
-		}
-		MLC = {
-			set_province_controller = 13612
-			set_province_controller = 13599
-		}
 		victory_points = { 13616 4 }
 		victory_points = { 6391 1 }
 		buildings = {

@@ -9,22 +9,6 @@ state = {
 
 	history = {
 		owner = DRC
-		RCD = {
-			set_province_controller = 3518
-			set_province_controller = 3554
-			set_province_controller = 3465
-			set_province_controller = 12907
-			set_province_controller = 13509
-			set_province_controller = 13508
-			set_province_controller = 13507
-			set_province_controller = 13505
-			set_province_controller = 13504
-			set_province_controller = 13501
-			set_province_controller = 13503
-			set_province_controller = 13502
-			set_province_controller = 13506
-			set_province_controller = 13500
-		}
 		victory_points = {
 			3554 1
 		}
@@ -36,8 +20,6 @@ state = {
 
 		}
 		add_core_of = DRC
-		add_core_of = RCD
-		add_core_of = MLC
 	}
 
 	provinces = {
