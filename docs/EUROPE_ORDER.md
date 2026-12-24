@@ -1,6 +1,6 @@
 # Порядок Европы и конец эпохи: контент
 
-**Состояние:** ждёт утверждения. Дополняет [UKR_RUS_DESIGN.md](UKR_RUS_DESIGN.md), [UKR_CONTENT.md](UKR_CONTENT.md) и [RUS_CONTENT.md](RUS_CONTENT.md).
+**Состояние:** события соседей перенесены в код 25 декабря 2026 года. Дополняет [UKR_RUS_DESIGN.md](UKR_RUS_DESIGN.md), [UKR_CONTENT.md](UKR_CONTENT.md) и [RUS_CONTENT.md](RUS_CONTENT.md).
 
 > **Две страны воюют, а решается, как будут жить двадцать.**
 
