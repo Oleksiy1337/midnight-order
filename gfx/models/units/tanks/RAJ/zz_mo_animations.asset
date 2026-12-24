@@ -1,0 +1,12 @@
+animation = {
+	name = "RAJ_medium_tank_Arjun_attack_animation"
+	file = "RAJ_medium_tank_Arjun_attack.anim"
+}
+animation = {
+	name = "RAJ_medium_tank_Arjun_idle_animation"
+	file = "RAJ_medium_tank_Arjun_idle.anim"
+}
+animation = {
+	name = "RAJ_medium_tank_Arjun_moving_animation"
+	file = "RAJ_medium_tank_Arjun_moving.anim"
+}

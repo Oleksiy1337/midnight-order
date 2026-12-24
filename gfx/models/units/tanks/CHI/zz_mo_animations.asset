@@ -1,0 +1,24 @@
+animation = {
+	name = "ZTZ99A_idle_animation"
+	file = "ZTZ99A_idle.anim"
+}
+animation = {
+	name = "ZTZ99A_move_animation"
+	file = "ZTZ99A_move.anim"
+}
+animation = {
+	name = "ZTZ99A_attack_animation"
+	file = "ZTZ99A_attack.anim"
+}
+animation = {
+	name = "ZTZ88_idle_animation"
+	file = "ZTZ88_idle.anim"
+}
+animation = {
+	name = "ZTZ88_move_animation"
+	file = "ZTZ88_move.anim"
+}
+animation = {
+	name = "ZTZ88_attack_animation"
+	file = "ZTZ88_attack.anim"
+}

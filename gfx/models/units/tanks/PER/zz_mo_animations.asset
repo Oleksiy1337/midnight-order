@@ -1,0 +1,12 @@
+animation = {
+	name = "PER_medium_tank_Karrar_attack_animation"
+	file = "PER_medium_tank_Karrar_attack.anim"
+}
+animation = {
+	name = "PER_medium_tank_Karrar_idle_animation"
+	file = "PER_medium_tank_Karrar_idle.anim"
+}
+animation = {
+	name = "PER_medium_tank_Karrar_moving_animation"
+	file = "PER_medium_tank_Karrar_moving.anim"
+}
