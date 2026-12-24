@@ -2083,7 +2083,7 @@ guiTypes = {
 
 			containerWindowType = {
 				name = "airtech_year_left"
-				position = { x=2220 y=0 }
+				position = { x=2690 y=0 }
 				size = { width = 200 height = 100% }
 				orientation = upper_left
 
@@ -2341,21 +2341,21 @@ guiTypes = {
 			}
 			gridboxtype = {
 				name = "mo_heli_atk_1967_tree"
-				position = { x = 120 y = 1040 }
-				size = { width = 1800 height = 100 }
+				position = { x = 2120 y = 32 }
+				size = { width = 220 height = 1100 }
 				slotsize = { width = 70 height = 70 }
-				format = "LEFT"
+				format = "UP"
 			}
 			gridboxtype = {
 				name = "mo_heli_util_1960_tree"
-				position = { x = 120 y = 1170 }
-				size = { width = 1800 height = 100 }
+				position = { x = 2400 y = 32 }
+				size = { width = 220 height = 1100 }
 				slotsize = { width = 70 height = 70 }
-				format = "LEFT"
+				format = "UP"
 			}
 			gridboxtype = {
 				name = "mo_glide_bombs_2024_tree"
-				position = { x = 120 y = 1300 }
+				position = { x = 1150 y = 960 }
 				size = { width = 600 height = 100 }
 				slotsize = { width = 70 height = 70 }
 				format = "LEFT"
@@ -2487,7 +2487,7 @@ guiTypes = {
 
 			containerWindowType = {
 				name = "airtech_year_right"
-				position = { x=2000 y=25 }
+				position = { x=2690 y=25 }
 				size = { width = 200 height = 100% }
 				orientation = upper_left
 
@@ -2698,7 +2698,7 @@ guiTypes = {
 			gridboxtype = {
 				name = "engines_1_tree"
 				position = { x = 1870 y = 32 }
-				size = { width = 400 height = 400 }
+				size = { width = 200 height = 1100 }
 				slotsize = { width = 70 height = 70 }
 				format = "UP"
 			}
@@ -2720,28 +2720,28 @@ guiTypes = {
 			}
 			gridboxtype = {
 				name = "mo_heli_atk_1967_tree"
-				position = { x = 120 y = 1040 }
-				size = { width = 1800 height = 100 }
+				position = { x = 2120 y = 32 }
+				size = { width = 220 height = 1100 }
 				slotsize = { width = 70 height = 70 }
-				format = "LEFT"
+				format = "UP"
 			}
 			gridboxtype = {
 				name = "mo_heli_util_1960_tree"
-				position = { x = 120 y = 1170 }
-				size = { width = 1800 height = 100 }
+				position = { x = 2400 y = 32 }
+				size = { width = 220 height = 1100 }
 				slotsize = { width = 70 height = 70 }
-				format = "LEFT"
+				format = "UP"
 			}
 			gridboxtype = {
 				name = "mo_glide_bombs_2024_tree"
-				position = { x = 120 y = 1300 }
+				position = { x = 1150 y = 960 }
 				size = { width = 600 height = 100 }
 				slotsize = { width = 70 height = 70 }
 				format = "LEFT"
 			}
-			instantTextBoxType = { name = "mo_heli_atk_hdr" position = { x = 120 y = 1008 } font = "hoi_24header" text = "MO_HDR_HELI_ATK" maxWidth = 400 maxHeight = 28 format = left Orientation = "UPPER_LEFT" }
-			instantTextBoxType = { name = "mo_heli_util_hdr" position = { x = 120 y = 1138 } font = "hoi_24header" text = "MO_HDR_HELI_UTIL" maxWidth = 400 maxHeight = 28 format = left Orientation = "UPPER_LEFT" }
-			instantTextBoxType = { name = "mo_glide_hdr" position = { x = 120 y = 1268 } font = "hoi_24header" text = "MO_HDR_GLIDE" maxWidth = 400 maxHeight = 28 format = left Orientation = "UPPER_LEFT" }
+			instantTextBoxType = { name = "mo_heli_atk_hdr" position = { x = 2090 y = 100 } font = "hoi_24header" text = "MO_HDR_HELI_ATK" maxWidth = 240 maxHeight = 28 format = center Orientation = "UPPER_LEFT" }
+			instantTextBoxType = { name = "mo_heli_util_hdr" position = { x = 2370 y = 100 } font = "hoi_24header" text = "MO_HDR_HELI_UTIL" maxWidth = 240 maxHeight = 28 format = center Orientation = "UPPER_LEFT" }
+			instantTextBoxType = { name = "mo_glide_hdr" position = { x = 1150 y = 928 } font = "hoi_24header" text = "MO_HDR_GLIDE" maxWidth = 400 maxHeight = 28 format = left Orientation = "UPPER_LEFT" }
 		}
 
 		containerWindowType = {

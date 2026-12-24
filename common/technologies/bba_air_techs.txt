@@ -982,15 +982,9 @@ technologies = {
 	}
 
 	early_bombs = {
-		enable_equipment_modules = {
-					bomb_locks
-					small_bomb_bay
-					medium_bomb_bay
-					large_bomb_bay
-		}
 			
 		research_cost = 1
-		start_year = 1970
+		start_year = 1975
 
 		folder = {
 			name = bba_air_techs_folder
@@ -1032,14 +1026,12 @@ technologies = {
 				factor = 5
 			}
 		}
+			enable_equipment_modules = { mo_agm_1 }
 	}
 
 
 
 	heavy_bombs = {
-		enable_equipment_modules = {
-			heavy_bomb_locks
-		}
 
 		on_research_complete = { 
 			custom_effect_tooltip = {
@@ -1053,7 +1045,7 @@ technologies = {
 		}
 			
 		research_cost = 1
-		start_year = 2010
+		start_year = 2015
 
 		folder = {
 			name = bba_air_techs_folder
@@ -1081,13 +1073,11 @@ technologies = {
 				factor = 5
 			}
 		}
+			enable_equipment_modules = { mo_kab_2 mo_agm_3 }
 	}
 
 
 	armor_piercing_bombs = {
-		enable_equipment_modules = {
-			armor_piercing_bomb_locks
-		}
 			
 		research_cost = 1
 		start_year = 1990
@@ -1122,6 +1112,7 @@ technologies = {
 				factor = 0.5
 			}
 		}
+			enable_equipment_modules = { mo_kab_1 mo_agm_2 }
 	}
 
 	photo_reconnaisance = {
@@ -1158,12 +1149,9 @@ technologies = {
 	}
 
 	air_torpedoe_1 = {
-		enable_equipment_modules = {
-			torpedo_mounting
-		}
 			
 		research_cost = 1
-		start_year = 1990
+		start_year = 1980
 
 		folder = {
 			name = bba_air_techs_folder
@@ -1198,15 +1186,13 @@ technologies = {
 				factor = 5
 			}
 		}
+			enable_equipment_modules = { mo_ashm_1 }
 	}
 
 	air_torpedoe_2 = {
-		enable_equipment_modules = {
-			torpedo_mounting_2
-		}
 			
 		research_cost = 1
-		start_year = 2010
+		start_year = 2005
 
 		folder = {
 			name = bba_air_techs_folder
@@ -1241,15 +1227,13 @@ technologies = {
 				factor = 5
 			}
 		}
+			enable_equipment_modules = { mo_ashm_2 }
 	}
 
 	air_torpedoe_3 = {
-		enable_equipment_modules = {
-			torpedo_mounting_3
-		}
 			
 		research_cost = 1
-		start_year = 2030
+		start_year = 2024
 
 		folder = {
 			name = bba_air_techs_folder
@@ -1279,19 +1263,14 @@ technologies = {
 				factor = 5
 			}
 		}
+			enable_equipment_modules = { mo_ashm_3 }
 	}
 
 	aa_lmg = {
 
-		enable_equipment_modules = {
-			light_mg_2x
-			light_mg_4x
-			lmg_defense_turret
-			lmg_defense_turret_2x
-		}
 		
 		research_cost = 1
-		start_year = 1970
+		start_year = 1960
 
 		folder = {
 			name = bba_air_techs_folder
@@ -1335,6 +1314,7 @@ technologies = {
 				factor = 5
 			}
 		}
+			enable_equipment_modules = { mo_autocannon_modern mo_aam_ir_1 }
 	}
 
 	survivability_studies = {
@@ -1398,15 +1378,9 @@ technologies = {
 
 	aa_hmg = {
 
-		enable_equipment_modules = {
-			heavy_mg_2x
-			heavy_mg_4x
-			hmg_defense_turret
-			hmg_defense_turret_2x
-		}
 		
 		research_cost = 1
-		start_year = 2000
+		start_year = 1978
 
 		folder = {
 			name = bba_air_techs_folder
@@ -1443,17 +1417,14 @@ technologies = {
 				factor = 5
 			}
 		}
+			enable_equipment_modules = { mo_aam_ir_2 mo_aam_bvr_1 }
 	}
 
 	aa_cannon_1 = {
 
-		enable_equipment_modules = {
-			aircraft_cannon_1_1x
-			aircraft_cannon_1_2x
-		}
 		
 		research_cost = 1
-		start_year = 2000
+		start_year = 1995
 
 		folder = {
 			name = bba_air_techs_folder
@@ -1499,19 +1470,14 @@ technologies = {
 				factor = 3
 			}
 		}
+			enable_equipment_modules = { mo_aam_ir_3 mo_aam_bvr_2 }
 	}
 
 	aa_cannon_2 = {
 
-		enable_equipment_modules = {
-			large_aircraft_cannon_1x
-			large_aircraft_cannon_2x
-			cannon_defense_turret
-			cannon_defense_turret_2x
-		}
 		
 		research_cost = 1.5
-		start_year = 2025
+		start_year = 2010
 
 		folder = {
 			name = bba_air_techs_folder
@@ -1548,19 +1514,14 @@ technologies = {
 				factor = 3
 			}
 		}
+			enable_equipment_modules = { mo_aam_bvr_3 }
 	}
 
 	aa_cannon_3 = {
 
-		enable_equipment_modules = {
-			aircraft_cannon_2_1x
-			aircraft_cannon_2_2x
-			cannon_defense_turret
-			cannon_defense_turret_2x
-		}
 		
 		research_cost = 2
-		start_year = 2035
+		start_year = 2024
 
 		folder = {
 			name = bba_air_techs_folder
@@ -1597,20 +1558,14 @@ technologies = {
 				factor = 3
 			}
 		}
+			enable_equipment_modules = { mo_aam_ir_4 mo_aam_bvr_4 }
 	}
 
 	engines_1 = {
 
-		enable_equipment_modules = {
-			engine_1_1x
-			engine_1_2x
-			engine_1_3x
-			engine_1_4x
-			engine_1_6x	
-		}
 		
 		research_cost = 1
-		start_year = 1970
+		start_year = 1960
 
 		folder = {
 			name = bba_air_techs_folder
@@ -1676,17 +1631,11 @@ technologies = {
 				factor = 3
 			}
 		}
+			enable_equipment_modules = { mo_jet_engine_1_1x mo_jet_engine_1_2x mo_jet_engine_1_3x mo_jet_engine_1_4x mo_jet_engine_1_6x }
 	}
 
 	engines_2 = {
 
-		enable_equipment_modules = {
-			engine_2_1x
-			engine_2_2x
-			engine_2_3x
-			engine_2_4x
-			engine_2_6x	
-		}
 		on_research_complete = {
 			custom_effect_tooltip = {
 				localization_key = SP_UNLOCK_PROJECT
@@ -1694,7 +1643,7 @@ technologies = {
 			}
 		}		
 		research_cost = 1
-		start_year = 1990
+		start_year = 1970
 
 		folder = {
 			name = bba_air_techs_folder
@@ -1742,17 +1691,11 @@ technologies = {
 				factor = 3
 			}
 		}
+			enable_equipment_modules = { mo_jet_engine_2_1x mo_jet_engine_2_2x mo_jet_engine_2_3x mo_jet_engine_2_4x mo_jet_engine_2_6x }
 	}
 
 	engines_3 = {
 
-		enable_equipment_modules = {
-			engine_3_1x
-			engine_3_2x
-			engine_3_3x
-			engine_3_4x
-			engine_3_6x	
-		}
 		on_research_complete = {
 			custom_effect_tooltip = {
 				localization_key = SP_UNLOCK_PROJECT
@@ -1760,7 +1703,7 @@ technologies = {
 			}
 		}		
 		research_cost = 1.5
-		start_year = 2010
+		start_year = 1980
 
 		folder = {
 			name = bba_air_techs_folder
@@ -1823,30 +1766,20 @@ technologies = {
 				factor = 5
 			}
 		}
+			enable_equipment_modules = { mo_jet_engine_3_1x mo_jet_engine_3_2x mo_jet_engine_3_3x mo_jet_engine_3_4x mo_jet_engine_3_6x }
 	}
 
 	engines_4 = {
 
-		enable_equipment_modules = {
-			engine_4_1x
-			engine_4_2x
-			engine_4_3x
-			engine_4_4x
-			engine_4_6x	
-		}
 		
 		research_cost = 1.5
-		start_year = 2030
+		start_year = 2000
 
 		folder = {
 			name = bba_air_techs_folder
 			position = { x = 0 y = 8 }
 		}
 
-		path = {
-			leads_to_tech = sp_centrifugal_jet_tech
-			research_cost_coeff = 1
-		}
 
 		categories = {
 			air_equipment
@@ -1884,6 +1817,8 @@ technologies = {
 				factor = 3
 			}
 		}
+			path = { leads_to_tech = mo_jet_engines_5 research_cost_coeff = 1 }
+		enable_equipment_modules = { mo_jet_engine_4_1x mo_jet_engine_4_2x mo_jet_engine_4_3x mo_jet_engine_4_4x mo_jet_engine_4_6x }
 	}
 
 	range_improvements = {
