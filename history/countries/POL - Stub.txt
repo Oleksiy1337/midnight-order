@@ -28,6 +28,11 @@ set_popularities = {
 recruit_character = POL_donald_tusk
 
 set_technology = {
+	iw_small_airframe = 1
+	basic_small_airframe = 1
+	improved_small_airframe = 1
+	advanced_small_airframe = 1
+	modern_small_airframe = 1
 	mo_arty_counterbattery_2018 = 1
 	mo_arty_spg_1990 = 1
 	mo_arty_towed_1960 = 1

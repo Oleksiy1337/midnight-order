@@ -117,7 +117,7 @@ technologies = {
 		}
 		
 		research_cost = 2
-		start_year = 1980
+		start_year = 1960
 		folder = {
 			name = air_techs_folder
 			position = { x = 0 y = 2 }
@@ -154,7 +154,7 @@ technologies = {
 		}
 	
 		research_cost = 1.0 #Carrier Variant
-		start_year = 1980
+		start_year = 1960
 		
 		categories = {
 			naval_air
@@ -195,7 +195,7 @@ technologies = {
 		}
 		
 		research_cost = 2
-		start_year = 1990
+		start_year = 1976
 
 		folder = {
 			name = air_techs_folder
@@ -252,7 +252,7 @@ technologies = {
 		}
 	
 		research_cost = 1 #Carrier Variant
-		start_year = 1990
+		start_year = 1976
 		
 		categories = {
 			naval_air
@@ -312,7 +312,7 @@ technologies = {
 				
 
 		research_cost = 2
-		start_year = 2010
+		start_year = 2000
 		folder = {
 			name = air_techs_folder
 			position = { x = 0 y = 6 }
@@ -374,7 +374,7 @@ technologies = {
 		}
 	
 		research_cost = 1.0 #Carrier Variant
-		start_year = 2010
+		start_year = 2000
 		
 		categories = {
 			naval_air
@@ -439,7 +439,7 @@ technologies = {
 		}
 		
 		research_cost = 2
-		start_year = 2030
+		start_year = 2005
 
 		folder = {
 			name = air_techs_folder
@@ -496,7 +496,7 @@ technologies = {
 		}
 	
 		research_cost = 1.0 #Carrier Variant
-		start_year = 2030
+		start_year = 2005
 		
 		categories = {
 			naval_air
@@ -561,7 +561,7 @@ technologies = {
 
 		is_special_project_tech = yes
 		research_cost = 2
-		start_year = 2035
+		start_year = 2015
 
 		folder = {
 			name = air_techs_folder
@@ -602,7 +602,7 @@ technologies = {
 		}
 		
 		research_cost = 2
-		start_year = 2040
+		start_year = 2027
 
 		folder = {
 			name = air_techs_folder
@@ -637,7 +637,7 @@ technologies = {
 		}
 		
 		research_cost = 2
-		start_year = 2040
+		start_year = 2035
 		
 		categories = {
 			light_air
@@ -664,7 +664,7 @@ technologies = {
 		}
 		
 		research_cost = 2
-		start_year = 1990
+		start_year = 1965
 
 		folder = {
 			name = air_techs_folder
@@ -712,7 +712,7 @@ technologies = {
 		}
 	
 		research_cost = 1.0 #Carrier Variant
-		start_year = 1990
+		start_year = 1965
 		
 		categories = {
 			naval_air
@@ -768,7 +768,7 @@ technologies = {
 		}
 		
 		research_cost = 2
-		start_year = 2010
+		start_year = 1978
 
 		folder = {
 			name = air_techs_folder
@@ -825,7 +825,7 @@ technologies = {
 		}
 	
 		research_cost = 1.0 #Carrier Variant
-		start_year = 2010
+		start_year = 1978
 		
 		categories = {
 			naval_air
@@ -881,7 +881,7 @@ technologies = {
 		}
 		
 		research_cost = 2
-		start_year = 2030
+		start_year = 2000
 		folder = {
 			name = air_techs_folder
 			position = { x = -4 y = 8 }
@@ -935,7 +935,7 @@ technologies = {
 		}
 	
 		research_cost = 1.0 #Carrier Variant
-		start_year = 2030
+		start_year = 2000
 		
 		categories = {
 			naval_air
@@ -1525,7 +1525,7 @@ technologies = {
 		}
 
 		research_cost = 2
-		start_year = 1990
+		start_year = 1976
 
 		folder = {
 			name = air_techs_folder
@@ -1598,7 +1598,7 @@ technologies = {
 		}
 
 		research_cost = 2
-		start_year = 2010
+		start_year = 2000
 		folder = {
 			name = air_techs_folder
 			position = { x = 2 y = 6 }
@@ -1653,7 +1653,7 @@ technologies = {
 		}
 
 		research_cost = 2
-		start_year = 2030
+		start_year = 2015
 		folder = {
 			name = air_techs_folder
 			position = { x = 2 y = 8 }
@@ -1781,7 +1781,7 @@ technologies = {
 		}
 
 		research_cost = 2
-		start_year = 1990
+		start_year = 1960
 		folder = {
 			name = air_techs_folder
 			position = { x = 0 y = 4 }
@@ -1849,7 +1849,7 @@ technologies = {
 		}
 		
 		research_cost = 2
-		start_year = 2010
+		start_year = 1981
 		folder = {
 			name = air_techs_folder
 			position = { x = 0 y = 6 }
@@ -1891,7 +1891,7 @@ technologies = {
 		}
 
 		research_cost = 2
-		start_year = 2030
+		start_year = 1997
 		folder = {
 			name = air_techs_folder
 			position = { x = 0 y = 8 }
@@ -1933,7 +1933,7 @@ technologies = {
 		}
 		
 		research_cost = 2
-		start_year = 2040
+		start_year = 2026
 
 		folder = {
 			name = air_techs_folder

@@ -46,7 +46,7 @@ technologies = {
 
 		research_cost = 1.5
 
-		start_year = 1970
+		start_year = 1960
 
 		folder = {
 			name = mtgnavalfolder
@@ -87,7 +87,7 @@ technologies = {
 
 		research_cost = 1.5
 
-		start_year = 1990
+		start_year = 1980
 
 		folder = {
 			name = mtgnavalfolder
@@ -185,7 +185,7 @@ technologies = {
 
 		research_cost = 2
 
-		start_year = 2025
+		start_year = 2018
 
 		folder = {
 			name = mtgnavalfolder
@@ -723,7 +723,7 @@ technologies = {
 
 		research_cost = 1.5
 
-		start_year = 1970
+		start_year = 1960
 
 		folder = {
 			name = mtgnavalfolder
@@ -771,7 +771,7 @@ technologies = {
 
 		research_cost = 1.5
 
-		start_year = 1990
+		start_year = 1980
 
 		folder = {
 			name = mtgnavalfolder
@@ -865,7 +865,7 @@ technologies = {
 		}
 		research_cost = 1.5
 
-		start_year = 2025
+		start_year = 2018
 
 		folder = {
 			name = mtgnavalfolder
@@ -1035,7 +1035,7 @@ technologies = {
 		}
 		research_cost = 1.75
 
-		start_year = 1970
+		start_year = 1960
 
 		folder = {
 			name = mtgnavalfolder
@@ -1093,7 +1093,7 @@ technologies = {
 		
 		research_cost = 1.5
 
-		start_year = 1990
+		start_year = 1980
 
 		folder = {
 			name = mtgnavalfolder
@@ -1239,7 +1239,7 @@ technologies = {
 		}
 		research_cost = 1.5
 
-		start_year = 2025
+		start_year = 2018
 
 		folder = {
 			name = mtgnavalfolder
@@ -1405,7 +1405,7 @@ early_ship_hull_carrier = {
 
 		research_cost = 1.75
 
-		start_year = 1970
+		start_year = 1960
 
 		folder = {
 			name = mtgnavalfolder
@@ -1457,7 +1457,7 @@ early_ship_hull_carrier = {
 
 		research_cost = 1.5
 
-		start_year = 1990
+		start_year = 1980
 
 		folder = {
 			name = mtgnavalfolder
@@ -1580,7 +1580,7 @@ early_ship_hull_carrier = {
 		}
 		research_cost = 1.5
 
-		start_year = 2025
+		start_year = 2018
 
 		folder = {
 			name = mtgnavalfolder
@@ -1642,7 +1642,7 @@ early_ship_hull_carrier = {
 
 		research_cost = 1.5
 
-		start_year = 1970
+		start_year = 1960
 
 		folder = {
 			name = mtgnavalfolder
@@ -1703,7 +1703,7 @@ early_ship_hull_carrier = {
 
 		research_cost = 1.5
 
-		start_year = 1990
+		start_year = 1980
 
 		folder = {
 			name = mtgnavalfolder
@@ -1799,7 +1799,7 @@ early_ship_hull_carrier = {
 
 		research_cost = 2.0
 
-		start_year = 2025
+		start_year = 2018
 
 		folder = {
 			name = mtgnavalfolder

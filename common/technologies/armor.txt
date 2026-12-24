@@ -128,7 +128,7 @@ technologies = {
 		}
 
 		research_cost = 2
-		start_year = 1980
+		start_year = 1970
 		folder = {
 			name = armour_folder
 			position = { x = -4 y = 2 }
@@ -620,7 +620,7 @@ technologies = {
 		}
 
 		research_cost = 2
-		start_year = 2010
+		start_year = 2015
 
 		folder = {
 			name = armour_folder
@@ -764,7 +764,7 @@ technologies = {
 		}
 
 		research_cost = 2
-		start_year = 2000
+		start_year = 1978
 
 		folder = {
 			name = armour_folder
@@ -1000,7 +1000,7 @@ technologies = {
 		}
 
 		research_cost = 2
-		start_year = 2010
+		start_year = 2005
 
 		folder = {
 			name = armour_folder
@@ -1230,7 +1230,7 @@ technologies = {
 		}
 
 		research_cost = 2
-		start_year = 2025
+		start_year = 2024
 
 		folder = {
 			name = armour_folder
@@ -1620,7 +1620,7 @@ technologies = {
 		}
 
 		research_cost = 2
-		start_year = 1980
+		start_year = 1978
 
 		folder = {
 			name = armour_folder
@@ -1807,7 +1807,7 @@ technologies = {
 		}
 
 		research_cost = 2.5
-		start_year = 2010
+		start_year = 2005
 
 		folder = {
 			name = armour_folder
@@ -1973,7 +1973,7 @@ technologies = {
 		}
 
 		research_cost = 2.5
-		start_year = 2025
+		start_year = 2024
 
 		folder = {
 			name = armour_folder

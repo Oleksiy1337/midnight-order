@@ -128,7 +128,7 @@ technologies = {
 
 	mo_mbt_gen2_1980 = {
 		research_cost = 1.5
-		start_year = 1980
+		start_year = 1978
 		folder = { name = nsb_armour_folder position = { x = 8 y = 2 } }
 		folder = { name = armour_folder position = { x = 8 y = 2 } }
 		categories = { armor cat_medium_armor }
@@ -139,7 +139,7 @@ technologies = {
 
 	mo_mbt_gen3_2000 = {
 		research_cost = 1.8
-		start_year = 2000
+		start_year = 2005
 		folder = { name = nsb_armour_folder position = { x = 8 y = 4 } }
 		folder = { name = armour_folder position = { x = 8 y = 4 } }
 		categories = { armor cat_medium_armor }
@@ -287,7 +287,7 @@ technologies = {
 
 	mo_air_avionics_2035 = {
 		research_cost = 2.0
-		start_year = 2035
+		start_year = 2028
 		folder = { name = air_techs_folder position = { x = 14 y = 14 } }
 		folder = { name = bba_air_techs_folder position = { x = 8 y = 14 } }
 		categories = { light_fighter electronics }
