@@ -28,6 +28,10 @@ set_popularities = {
 recruit_character = PAK_shehbaz_sharif
 
 set_technology = {
+	mo_heli_atk_1967 = 1
+	mo_heli_atk_1980 = 1
+	mo_heli_util_1960 = 1
+	mo_heli_util_1978 = 1
 	mo_arty_spg_1990 = 1
 	mo_arty_towed_1960 = 1
 	mo_coastal_ashm_1990 = 1

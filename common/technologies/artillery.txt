@@ -6,10 +6,6 @@ technologies = {
 	gw_artillery = {
 		start_year = 1960
 
-		enable_equipments = {
-			artillery_equipment_1
-
-		}
 
 		enable_subunits = {
 			field_guns
@@ -70,6 +66,7 @@ technologies = {
 		}
 			folder = { name = artillery_folder position = { x = 0 y = 0 } }
 		path = { leads_to_tech = interwar_artillery research_cost_coeff = 1 }
+		enable_equipments = { artillery_equipment_1 }
 	}
 
 	interwar_artillery = {
@@ -139,13 +136,11 @@ technologies = {
 		}
 			folder = { name = artillery_folder position = { x = 0 y = 4 } }
 		path = { leads_to_tech = artillery1 research_cost_coeff = 1 }
+		enable_equipments = { artillery_equipment_2 }
 	}
 
 	artillery1 = {
 
-		enable_equipments = {
-			artillery_equipment_2
-		}
 
 		armored_car = {
 			soft_attack = 0.1
@@ -192,6 +187,7 @@ technologies = {
 			}
 		}
 			folder = { name = artillery_folder position = { x = 0 y = 8 } }
+		enable_equipments = { artillery_equipment_3 }
 	}
 
 	artillery2 = {
@@ -432,9 +428,6 @@ technologies = {
 
 	rocket_artillery = {
 
-		enable_equipments = {
-			rocket_artillery_equipment_1
-		}
 
 		enable_subunits = {
 			rocket_battery
@@ -475,6 +468,7 @@ technologies = {
 		special_project_specialization = { specialization_air }
 			folder = { name = artillery_folder position = { x = 0 y = 2 } }
 		path = { leads_to_tech = rocket_artillery2 research_cost_coeff = 1 }
+		enable_equipments = { mo_mlrs_1970 }
 	}
 
 	rocket_artillery2 = {
@@ -490,7 +484,7 @@ technologies = {
 
 		research_cost = 1
 
-		start_year = 1990
+		start_year = 1980
 
 
 		ai_will_do = {
@@ -507,8 +501,9 @@ technologies = {
 			mio_cat_all_artillery_equipment
 		}
 		special_project_specialization = { specialization_air }
-			folder = { name = artillery_folder position = { x = 0 y = 6 } }
+			folder = { name = artillery_folder position = { x = 0 y = 4 } }
 		path = { leads_to_tech = mo_precision_mlrs_2021 research_cost_coeff = 1 }
+		enable_equipments = { mo_mlrs_1990 }
 	}
 
 	rocket_artillery3 = {
@@ -1002,9 +997,6 @@ technologies = {
 
 	interwar_antitank = {
 
-		enable_equipments = {
-			anti_tank_equipment_1
-		}
 		armored_car = {
 			ap_attack = 0.1
 		}		
@@ -1104,6 +1096,7 @@ technologies = {
 		special_project_specialization = { specialization_land }
 			folder = { name = artillery_folder position = { x = 0 y = 2 } }
 		path = { leads_to_tech = antitank1 research_cost_coeff = 1 }
+		enable_equipments = { anti_tank_equipment_1 }
 	}
 
 	antitank1 = {
@@ -1174,6 +1167,7 @@ technologies = {
 		special_project_specialization = { specialization_land }
 			folder = { name = artillery_folder position = { x = 0 y = 6 } }
 		path = { leads_to_tech = antitank2 research_cost_coeff = 1 }
+		enable_equipments = { anti_tank_equipment_2 }
 	}
 
 	antitank2 = {
@@ -1185,9 +1179,6 @@ technologies = {
 		armored_car = {
 			ap_attack = 0.1
 		}	
-		enable_equipments = {
-			anti_tank_equipment_2
-		}
 		enable_equipment_modules = {
 			tank_heavy_cannon_2
 			tank_buster_2
@@ -1195,7 +1186,7 @@ technologies = {
 
 		research_cost = 1
 
-		start_year = 2010
+		start_year = 2000
 
 
 		ai_will_do = {
@@ -1247,8 +1238,9 @@ technologies = {
 			mio_cat_all_artillery_equipment
 		}
 		special_project_specialization = { specialization_land }
-			folder = { name = artillery_folder position = { x = 0 y = 10 } }
+			folder = { name = artillery_folder position = { x = 0 y = 8 } }
 		path = { leads_to_tech = antitank3 research_cost_coeff = 1 }
+		enable_equipments = { anti_tank_equipment_3 }
 	}
 
 	antitank3 = {
@@ -1329,6 +1321,7 @@ technologies = {
 			}
 		}
 			folder = { name = artillery_folder position = { x = 0 y = 14 } }
+		enable_equipments = { mo_atgm_2027 }
 	}
 
 	antitank4 = {

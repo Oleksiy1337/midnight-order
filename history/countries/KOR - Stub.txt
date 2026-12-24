@@ -28,6 +28,13 @@ set_popularities = {
 recruit_character = KOR_lee_jae_myung
 
 set_technology = {
+	mo_heli_atk_1967 = 1
+	mo_heli_atk_1980 = 1
+	mo_heli_atk_1995 = 1
+	mo_heli_atk_2010 = 1
+	mo_heli_util_1960 = 1
+	mo_heli_util_1978 = 1
+	mo_heli_util_1995 = 1
 	iw_small_airframe = 1
 	basic_small_airframe = 1
 	improved_small_airframe = 1

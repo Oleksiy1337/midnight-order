@@ -176,14 +176,6 @@ spriteTypes = {
 		texturefile = "gfx/interface/technologies/mo/advanced_infantry_weapons2.dds"
 	}
 	SpriteType = {
-		name = "GFX_night_vision_medium"
-		texturefile = "gfx/interface/technologies/mo/night_vision.dds"
-	}
-	SpriteType = {
-		name = "GFX_night_vision2_medium"
-		texturefile = "gfx/interface/technologies/mo/night_vision2.dds"
-	}
-	SpriteType = {
 		name = "GFX_interwar_antitank_medium"
 		texturefile = "gfx/interface/technologies/mo/interwar_antitank.dds"
 	}
@@ -2070,5 +2062,165 @@ spriteTypes = {
 	SpriteType = {
 		name = "GFX_mo_mrap_2027_medium"
 		texturefile = "gfx/interface/technologies/mo/mo_mrap_2027.dds"
+	}
+	SpriteType = {
+		name = "GFX_mo_antidrone_eq_2027_medium"
+		texturefile = "gfx/interface/technologies/mo/mo_antidrone_eq_2027.dds"
+	}
+	SpriteType = {
+		name = "GFX_mo_heli_atk_eq_1967_medium"
+		texturefile = "gfx/interface/technologies/mo/mo_heli_atk_eq_1967.dds"
+	}
+	SpriteType = {
+		name = "GFX_mo_heli_util_eq_1978_medium"
+		texturefile = "gfx/interface/technologies/mo/mo_heli_util_eq_1978.dds"
+	}
+	SpriteType = {
+		name = "GFX_basic_train_medium"
+		texturefile = "gfx/interface/technologies/mo/modern_train_1.dds"
+	}
+	SpriteType = {
+		name = "GFX_mo_usv_2027_medium"
+		texturefile = "gfx/interface/technologies/mo/mo_usv_2027.dds"
+	}
+	SpriteType = {
+		name = "GFX_mo_heli_util_eq_2027_medium"
+		texturefile = "gfx/interface/technologies/mo/mo_heli_util_eq_2027.dds"
+	}
+	SpriteType = {
+		name = "GFX_mo_apc_eq_2027_medium"
+		texturefile = "gfx/interface/technologies/mo/mo_apc_eq_2027.dds"
+	}
+	SpriteType = {
+		name = "GFX_mo_mlrs_1970_medium"
+		texturefile = "gfx/interface/technologies/mo/mo_mlrs_1970.dds"
+	}
+	SpriteType = {
+		name = "GFX_mo_heli_atk_eq_1995_medium"
+		texturefile = "gfx/interface/technologies/mo/mo_heli_atk_eq_1995.dds"
+	}
+	SpriteType = {
+		name = "GFX_mo_atgm_eq_1990_medium"
+		texturefile = "gfx/interface/technologies/mo/mo_atgm_eq_1990.dds"
+	}
+	SpriteType = {
+		name = "GFX_mo_apc_eq_1990_medium"
+		texturefile = "gfx/interface/technologies/mo/mo_apc_eq_1990.dds"
+	}
+	SpriteType = {
+		name = "GFX_mo_manpads_eq_2010_medium"
+		texturefile = "gfx/interface/technologies/mo/mo_manpads_eq_2010.dds"
+	}
+	SpriteType = {
+		name = "GFX_mo_apc_eq_1978_medium"
+		texturefile = "gfx/interface/technologies/mo/mo_apc_eq_1978.dds"
+	}
+	SpriteType = {
+		name = "GFX_mo_mlrs_2020_medium"
+		texturefile = "gfx/interface/technologies/mo/mo_mlrs_2020.dds"
+	}
+	SpriteType = {
+		name = "GFX_mo_usv_2018_medium"
+		texturefile = "gfx/interface/technologies/mo/mo_usv_2018.dds"
+	}
+	SpriteType = {
+		name = "GFX_mo_apc_eq_2015_medium"
+		texturefile = "gfx/interface/technologies/mo/mo_apc_eq_2015.dds"
+	}
+	SpriteType = {
+		name = "GFX_mo_usv_1990_medium"
+		texturefile = "gfx/interface/technologies/mo/mo_usv_1990.dds"
+	}
+	SpriteType = {
+		name = "GFX_mo_heli_atk_eq_2010_medium"
+		texturefile = "gfx/interface/technologies/mo/mo_heli_atk_eq_2010.dds"
+	}
+	SpriteType = {
+		name = "GFX_train_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/mo/modern_train_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_mo_mlrs_2035_medium"
+		texturefile = "gfx/interface/technologies/mo/mo_mlrs_2035.dds"
+	}
+	SpriteType = {
+		name = "GFX_mo_heli_atk_eq_2032_medium"
+		texturefile = "gfx/interface/technologies/mo/mo_heli_atk_eq_2032.dds"
+	}
+	SpriteType = {
+		name = "GFX_mo_mrap_eq_2027_medium"
+		texturefile = "gfx/interface/technologies/mo/mo_mrap_eq_2027.dds"
+	}
+	SpriteType = {
+		name = "GFX_mo_heli_util_eq_2035_medium"
+		texturefile = "gfx/interface/technologies/mo/mo_heli_util_eq_2035.dds"
+	}
+	SpriteType = {
+		name = "GFX_mo_heli_atk_eq_1980_medium"
+		texturefile = "gfx/interface/technologies/mo/mo_heli_atk_eq_1980.dds"
+	}
+	SpriteType = {
+		name = "GFX_mo_ew_pack_eq_2030_medium"
+		texturefile = "gfx/interface/technologies/mo/mo_ew_pack_eq_2030.dds"
+	}
+	SpriteType = {
+		name = "GFX_mo_mrap_eq_1990_medium"
+		texturefile = "gfx/interface/technologies/mo/mo_mrap_eq_1990.dds"
+	}
+	SpriteType = {
+		name = "GFX_mo_atgm_2027_medium"
+		texturefile = "gfx/interface/technologies/mo/mo_atgm_2027.dds"
+	}
+	SpriteType = {
+		name = "GFX_mo_heli_util_eq_1960_medium"
+		texturefile = "gfx/interface/technologies/mo/mo_heli_util_eq_1960.dds"
+	}
+	SpriteType = {
+		name = "GFX_mo_mrap_eq_2015_medium"
+		texturefile = "gfx/interface/technologies/mo/mo_mrap_eq_2015.dds"
+	}
+	SpriteType = {
+		name = "GFX_mo_heli_util_eq_1995_medium"
+		texturefile = "gfx/interface/technologies/mo/mo_heli_util_eq_1995.dds"
+	}
+	SpriteType = {
+		name = "GFX_mo_usv_2035_medium"
+		texturefile = "gfx/interface/technologies/mo/mo_usv_2035.dds"
+	}
+	SpriteType = {
+		name = "GFX_mo_heli_util_eq_2015_medium"
+		texturefile = "gfx/interface/technologies/mo/mo_heli_util_eq_2015.dds"
+	}
+	SpriteType = {
+		name = "GFX_wartime_train_medium"
+		texturefile = "gfx/interface/technologies/mo/modern_train_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_mo_ugv_2030_medium"
+		texturefile = "gfx/interface/technologies/mo/mo_ugv_2030.dds"
+	}
+	SpriteType = {
+		name = "GFX_mo_mlrs_2027_medium"
+		texturefile = "gfx/interface/technologies/mo/mo_mlrs_2027.dds"
+	}
+	SpriteType = {
+		name = "GFX_train_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/mo/modern_train_1.dds"
+	}
+	SpriteType = {
+		name = "GFX_mo_mot_truck_2015_medium"
+		texturefile = "gfx/interface/technologies/mo/mo_mot_truck_2015.dds"
+	}
+	SpriteType = {
+		name = "GFX_mo_mbt_2027_cages_medium"
+		texturefile = "gfx/interface/technologies/mo/mo_mbt_2027_cages.dds"
+	}
+	SpriteType = {
+		name = "GFX_mo_heli_atk_eq_2024_medium"
+		texturefile = "gfx/interface/technologies/mo/mo_heli_atk_eq_2024.dds"
+	}
+	SpriteType = {
+		name = "GFX_mo_mlrs_1990_medium"
+		texturefile = "gfx/interface/technologies/mo/mo_mlrs_1990.dds"
 	}
 }

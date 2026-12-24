@@ -15,9 +15,6 @@ technologies = {
 
 	infantry_weapons = {
 
-		enable_equipments = {
-			infantry_equipment_0
-		}
 
 		enable_equipment_modules = {
 			tank_heavy_machine_gun
@@ -42,13 +39,11 @@ technologies = {
 		}
 			folder = { name = infantry_folder position = { x = 0 y = 0 } }
 		path = { leads_to_tech = infantry_weapons1 research_cost_coeff = 1 }
+			enable_equipments = { infantry_equipment_0 }
 	}
 
 	infantry_weapons1 = {
 
-		enable_equipments = {
-			infantry_equipment_1
-		}
 
 
 		research_cost = 1.5
@@ -89,6 +84,7 @@ technologies = {
 		}
 			folder = { name = infantry_folder position = { x = 0 y = 4 } }
 		path = { leads_to_tech = infantry_weapons2 research_cost_coeff = 1 }
+			enable_equipments = { infantry_equipment_1 }
 	}
 
 	infantry_weapons2 = {
@@ -149,6 +145,7 @@ technologies = {
 		}
 			folder = { name = infantry_folder position = { x = 0 y = 8 } }
 		path = { leads_to_tech = advanced_infantry_weapons research_cost_coeff = 1 }
+			enable_equipments = { infantry_equipment_2 }
 	}
 
 	improved_infantry_weapons = {
@@ -333,9 +330,6 @@ technologies = {
 
 	advanced_infantry_weapons = {
 
-		enable_equipments = {
-			infantry_equipment_3
-		}
 
 
 		research_cost = 2
@@ -376,6 +370,7 @@ technologies = {
 		}
 			folder = { name = infantry_folder position = { x = 0 y = 14 } }
 		path = { leads_to_tech = advanced_infantry_weapons2 research_cost_coeff = 1 }
+			enable_equipments = { infantry_equipment_3 }
 	}
 
 	advanced_infantry_weapons2 = {
@@ -416,6 +411,7 @@ technologies = {
 			}
 		}
 			folder = { name = infantry_folder position = { x = 0 y = 20 } }
+			enable_equipments = { mo_infantry_eq_2035_mass }
 	}
 
 	paratroopers = {
@@ -1825,7 +1821,7 @@ technologies = {
 			}
 		}
 			folder = { name = infantry_folder position = { x = 0 y = 6 } }
-		path = { leads_to_tech = mo_ugv_logistics_2030 research_cost_coeff = 1 }
+			path = { leads_to_tech = mo_mot_log_2015 research_cost_coeff = 1 }
 	}
 	motorized_rocket_unit = {
 
