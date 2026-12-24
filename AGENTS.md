@@ -24,6 +24,7 @@
 - [docs/TIMELINE.md](docs/TIMELINE.md) — детальная хронология событий 2027–2032.
 - [docs/MECHANICS.md](docs/MECHANICS.md) — Часы Судного дня, эффект «растянутого одеяла», 5 параметров выживания.
 - [docs/USA_FOCUSES.md](docs/USA_FOCUSES.md) — детальное дерево фокусов США.
+- [docs/SOV_FOCUSES.md](docs/SOV_FOCUSES.md) — детальное дерево фокусов России.
 - [docs/BALANCE.md](docs/BALANCE.md) — математика Часов, вязкость фронтов (эталон — Украина), сетка фокусов.
 
 ## Официальная документация HOI4 (Paradox Wiki)
