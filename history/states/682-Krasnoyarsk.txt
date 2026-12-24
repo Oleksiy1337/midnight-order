@@ -10,7 +10,7 @@ state = {
 	}
 
 	history = {
-		owner = SOV
+		owner = RUS
 		victory_points = { 4724 5 } #Krasnoyarsk
 		victory_points = { 7815 3 } #Achinsk
 		victory_points = { 12691 3 } #Zheleznogorsk
@@ -31,7 +31,7 @@ state = {
 			industrial_complex = 1
 		}
 
-		add_core_of = SOV
+		add_core_of = RUS
 
 	}
 

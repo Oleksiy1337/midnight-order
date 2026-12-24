@@ -5,8 +5,8 @@ state = {
 	state_category = enclave
 
 	history = {
-		owner = SOV
-		add_core_of = SOV
+		owner = RUS
+		add_core_of = RUS
 		add_core_of = JAP
 		victory_points = { 14853 1 } #Kunashir
 		victory_points = { 14854 1 } #Iturup

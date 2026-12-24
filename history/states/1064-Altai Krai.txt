@@ -9,7 +9,7 @@ state = {
 	}
 
 	history = {
-		owner = SOV
+		owner = RUS
 
 		victory_points = { 1297 5 } #Barnaul
 		victory_points = { 4803 3 } #Biysk
@@ -23,7 +23,7 @@ state = {
 			air_base = 2
 			arms_factory = 1
 		}
-		add_core_of = SOV
+		add_core_of = RUS
 	}
 
 	provinces = {

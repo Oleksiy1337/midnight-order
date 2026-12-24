@@ -5,7 +5,7 @@ state = {
 	state_category = enclave
 
 	history = {
-		owner = SOV
+		owner = RUS
 		victory_points = {
 			7672 3
 		}
@@ -14,7 +14,7 @@ state = {
 			infrastructure = 2
 		}
 
-		add_core_of = SOV
+		add_core_of = RUS
 	}
 
 	provinces = {

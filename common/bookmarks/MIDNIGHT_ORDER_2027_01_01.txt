@@ -10,8 +10,8 @@ bookmarks = {
 		"UKR" = {
 			history = "MO_UKR_2027_DESC"
 		}
-		"SOV" = {
-			history = "MO_SOV_2027_DESC"
+		"RUS" = {
+			history = "MO_RUS_2027_DESC"
 		}
 		"USA" = {
 			history = "MO_USA_2027_DESC"

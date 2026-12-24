@@ -9,7 +9,7 @@ state = {
 	}
 
 	history = {
-		owner = SOV
+		owner = RUS
 
 		victory_points = { 4824 10 } #Tyumen
 		victory_points = { 4659 3 } #Tobolsk
@@ -20,7 +20,7 @@ state = {
 			infrastructure = 3
 			industrial_complex = 1
 		}
-		add_core_of = SOV
+		add_core_of = RUS
 	}
 
 	provinces = {

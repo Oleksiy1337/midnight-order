@@ -5,8 +5,8 @@ state = {
 	state_category = enclave
 
 	history = {
-		owner = SOV
-		add_core_of = SOV
+		owner = RUS
+		add_core_of = RUS
 
 		victory_points = { 1399 1 } #Severo-Kurilsk
 

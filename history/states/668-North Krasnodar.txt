@@ -7,7 +7,7 @@ state = {
 		oil = 10
 	}
 	history = {
-		owner = SOV
+		owner = RUS
 		victory_points = {
 			3734 8
 		}
@@ -17,7 +17,7 @@ state = {
 			air_base = 10
 			industrial_complex = 1
 		}
-		add_core_of = SOV
+		add_core_of = RUS
 
 	}
 

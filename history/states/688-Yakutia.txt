@@ -11,7 +11,7 @@ state = {
 	}
 
 	history = {
-		owner = SOV
+		owner = RUS
 		victory_points = {
 			10641 5
 		}
@@ -49,7 +49,7 @@ state = {
 			arms_factory = 1
 		}
 
-		add_core_of = SOV
+		add_core_of = RUS
 		add_core_of = YAK
 	}
 

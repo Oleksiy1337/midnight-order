@@ -3,7 +3,7 @@ state = {
 	name = "STATE_645"
 
 	history = {
-		owner = SOV
+		owner = RUS
 		victory_points = {
 			117 5
 		}
@@ -18,7 +18,7 @@ state = {
 			industrial_complex = 1
 			air_base = 2
 		}
-		add_core_of = SOV
+		add_core_of = RUS
 	}
 
 	provinces = {

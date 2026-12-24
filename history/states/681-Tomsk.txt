@@ -5,7 +5,7 @@ state = {
 	state_category = rural
 
 	history = {
-		owner = SOV
+		owner = RUS
 
 		victory_points = { 7789 5 } #Tomsk
 		victory_points = { 1718 1 } #Asino
@@ -19,7 +19,7 @@ state = {
 			industrial_complex = 1
 		}
 
-		add_core_of = SOV
+		add_core_of = RUS
 
 	}
 

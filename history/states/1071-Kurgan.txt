@@ -9,7 +9,7 @@ state = {
 	}
 
 	history = {
-		owner = SOV
+		owner = RUS
 		victory_points = { 1292 5 } #Kurgan
 		victory_points = { 4242 3 } #Shadrinsk
 
@@ -23,7 +23,7 @@ state = {
 			}
 		}
 
-		add_core_of = SOV
+		add_core_of = RUS
 	}
 
 	provinces = {

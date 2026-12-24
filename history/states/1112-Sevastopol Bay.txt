@@ -3,10 +3,10 @@ state = {
 	name = "STATE_1112"
 
 	history = {
-		owner = SOV
+		owner = RUS
 		add_core_of = UKR
 		add_core_of = CRM
-		add_core_of = SOV
+		add_core_of = RUS
 
 		victory_points = { 3468 3 } #Sevastopol Bay
 

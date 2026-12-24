@@ -7,7 +7,7 @@ state = {
 		steel = 2
 	}
 	history = {
-		owner = SOV
+		owner = RUS
 		victory_points = {
 			9628 2
 		}
@@ -17,7 +17,7 @@ state = {
 			industrial_complex = 1
 		}
 		add_core_of = SOO
-		add_core_of = SOV
+		add_core_of = RUS
 	}
 
 	provinces = {

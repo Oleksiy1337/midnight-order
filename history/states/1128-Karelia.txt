@@ -7,7 +7,7 @@ state = {
 		chromium = 24
 	}
 	history = {
-		owner = SOV
+		owner = RUS
 		victory_points = {
 			11159 10
 		}
@@ -29,7 +29,7 @@ state = {
 		buildings = {
 			infrastructure = 1
 		}
-		add_core_of = SOV
+		add_core_of = RUS
 		add_core_of = KAE
 	}
 
