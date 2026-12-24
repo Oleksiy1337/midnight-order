@@ -3,7 +3,8 @@ state = {
 	name = "STATE_1154"
 
 	history = {
-		owner = AFG
+		owner = TAL
+		controller = TAL
 		add_core_of = TAL
 		add_core_of = AFG
 		victory_points = { 10826 1 }

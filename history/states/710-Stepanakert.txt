@@ -9,7 +9,8 @@ state = {
 	}
 
 	history = {
-		owner = NKR
+		owner = AZE
+		controller = AZE
 		victory_points = {
 			1610 1
 		}

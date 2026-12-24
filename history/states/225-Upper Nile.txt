@@ -7,7 +7,7 @@ state = {
 
 	history = {
 		owner = SSU
-		controller = SUD
+		controller = SSU
 		victory_points = {
 			13218 1
 		}

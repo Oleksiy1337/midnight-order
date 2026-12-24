@@ -8,6 +8,7 @@ state = {
 
 	history = {
 		owner = UKR
+		controller = RUS
 		add_core_of = UKR
 
 		victory_points = { 9461 6 } #Luhansk
