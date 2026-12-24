@@ -23,7 +23,8 @@
 - [docs/LORE.md](docs/LORE.md) — лор, три акта, театры войны, ключевые особенности.
 - [docs/TIMELINE.md](docs/TIMELINE.md) — детальная хронология событий 2027–2032.
 - [docs/MECHANICS.md](docs/MECHANICS.md) — Часы Судного дня, эффект «растянутого одеяла», 5 параметров выживания.
-- [docs/FOCUSES_PLAN.md](docs/FOCUSES_PLAN.md) — план стартовых деревьев фокусов (2027–2030) для 5 ключевых стран.
+- [docs/USA_FOCUSES.md](docs/USA_FOCUSES.md) — детальное дерево фокусов США.
+- [docs/BALANCE.md](docs/BALANCE.md) — математика Часов, вязкость фронтов (эталон — Украина), сетка фокусов.
 
 ## Официальная документация HOI4 (Paradox Wiki)
 - https://hoi4.paradoxwikis.com/Bookmark_modding
