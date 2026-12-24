@@ -21,7 +21,7 @@ state = {
 			nuclear_reactor = 1
 			11914 = {
 				naval_base = 4
-				naval_facility = 1
+				#naval_facility = 1
 			}
 			synthetic_refinery = 2
 		}

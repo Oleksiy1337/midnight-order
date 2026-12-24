@@ -45,7 +45,7 @@ state = {
 			}
 			3247 = {
 				# Daewoo
-				naval_facility = 1
+				#naval_facility = 1
 			}
 			synthetic_refinery = 2
 		}

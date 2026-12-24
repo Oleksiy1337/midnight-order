@@ -24,7 +24,7 @@ state = {
 			}
 			122 = {
 				naval_base = 6
-				naval_facility = 1
+				#naval_facility = 1
 			}
 		}
 		add_core_of = NRY

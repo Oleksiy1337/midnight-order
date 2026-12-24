@@ -22,7 +22,7 @@ state = {
 			nuclear_reactor = 1
 			11215 = {
 				naval_base = 5
-				naval_facility = 1
+				#naval_facility = 1
 			}
 			9279 = {
 				naval_base = 5

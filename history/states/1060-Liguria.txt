@@ -13,7 +13,7 @@ state = {
 			6788 = {
 				naval_base = 8
 				# fincantieri mil department
-				naval_facility = 1
+				#naval_facility = 1
 				naval_headquarters = {
 					level = 1
 					allowed = {

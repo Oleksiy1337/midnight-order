@@ -57,41 +57,7 @@ on_actions = {
 						add_dynamic_modifier = { modifier = mo_positional_war }
 					}
 				}
-				RUS = {
-					declare_war_on = {
-						target = UKR
-						type = annex_everything
-					}
-				}
 								# Актуальные вооружённые конфликты и гражданские войны 2026/2027
-				SUD = {
-					declare_war_on = {
-						target = DAR
-						type = annex_everything
-					}
-				}
-				BRM = {
-					declare_war_on = {
-						target = KAC
-						type = annex_everything
-					}
-					declare_war_on = {
-						target = SHN
-						type = annex_everything
-					}
-				}
-				DRC = {
-					declare_war_on = {
-						target = RWA
-						type = annex_everything
-					}
-				}
-				ISR = {
-					declare_war_on = {
-						target = HAM
-						type = annex_everything
-					}
-				}
 USA = {
 					country_event = { id = mo_hormuz.1 days = 14 }
 				}

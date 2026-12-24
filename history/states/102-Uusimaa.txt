@@ -32,7 +32,7 @@ state = {
 			}
 			3083 = {
 				naval_base = 3
-				naval_facility = 1	#Aker Finnyards in Turku
+				#naval_facility = 1	#Aker Finnyards in Turku
 			}
 			synthetic_refinery = 1
 

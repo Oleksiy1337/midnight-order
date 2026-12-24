@@ -25,3 +25,7 @@ add_ideas = {
 }
 
 recruit_character = DRC_felix_tshisekedi
+declare_war_on = {
+	target = RWA
+	type = annex_everything
+}

@@ -41,7 +41,7 @@ state = {
 			9458 = {
 				naval_base = 10
 				# BAE Naval
-				naval_facility = 1
+				#naval_facility = 1
 				naval_headquarters = {
 					level = 1
 					allowed = {

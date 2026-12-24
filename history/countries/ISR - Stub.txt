@@ -26,3 +26,7 @@ set_popularities = {
 }
 
 recruit_character = ISR_benjamin_netanyahu
+declare_war_on = {
+	target = HAM
+	type = annex_everything
+}

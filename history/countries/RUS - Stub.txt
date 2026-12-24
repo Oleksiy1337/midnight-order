@@ -29,3 +29,7 @@ set_popularities = {
 }
 
 recruit_character = RUS_vladimir_putin
+declare_war_on = {
+	target = UKR
+	type = annex_everything
+}
