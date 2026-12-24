@@ -1,0 +1,70 @@
+state = {
+	id = 215
+	name = "STATE_215"
+
+	resources = {
+		steel = 15
+	}
+
+	history = {
+		owner = EGY
+		set_variable = { state_renewable_capacity_factor_modifier_var = 1.165 }
+		victory_points = {
+			4143 22
+		}
+		victory_points = {
+			7011 23
+		}
+		victory_points = {
+			14511 3
+		}
+		victory_points = {
+			1068 2
+		}
+		buildings = {
+			infrastructure = 2
+			internet_station = 1
+			air_base = 8
+			arms_factory = 2
+			industrial_complex = 5
+			offices = 2
+			radar_station = 2
+			agriculture_district = 2
+			4143 = {
+				land_facility = 1
+			}
+			7011 = {
+				landmark_giza = {
+					level = 1
+				}
+			}
+			fossil_powerplant = 3
+			rail_terminal = 1
+		}
+		add_core_of = EGY
+		set_variable = { hydroelectric_energy_production_var = 0.493 }
+		set_variable = { hydroelectric_energy_storage_var = 0 }
+		add_dynamic_modifier = { modifier = hydroelectric_infrastructure_in_state }
+		set_variable = { productivity_state_var = 785 }
+
+		add_province_modifier = {
+			static_modifiers = { terrain_cairo }
+			province = { id = 4143 }
+		}
+		add_province_modifier = {
+			static_modifiers = { terrain_giza }
+			province = { id = 7011 }
+		}
+		add_province_modifier = {
+			static_modifiers = { terrain_al_fayoum }
+			province = { id = 1068 }
+		}
+	}
+
+	provinces = {
+		1048 1068 3996 4055 4143 7011 14510 14511 14156
+	}
+	manpower = 15933292
+	buildings_max_level_factor = 1.000
+	state_category = state_10
+}

@@ -1,0 +1,32 @@
+state = {
+	id = 632
+	name = "STATE_632"
+	manpower = 72233
+	state_category = state_00
+
+	history = {
+		owner = SPR
+		add_core_of = SPR
+		add_claim_by = MOR
+		set_variable = { state_renewable_capacity_factor_modifier_var = 1.085 }
+		victory_points = { 13229 1 } #Melilla
+		buildings = {
+			infrastructure = 2
+			internet_station = 2
+			13229 = {
+				naval_base = 1
+			}
+		}
+		set_variable = { productivity_state_var = 606 }
+
+		add_province_modifier = {
+			static_modifiers = { terrain_melilla }
+			province = { id = 13229 }
+		}
+	}
+
+	provinces = {
+		13229
+
+	}
+}

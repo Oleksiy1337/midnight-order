@@ -1,0 +1,41 @@
+state = {
+	id = 463
+	name = "STATE_463"
+	resources = {
+		oil = 1
+	}
+	manpower = 249550
+	state_category = state_00
+
+	history = {
+		owner = CHL
+		add_core_of = CHL
+		victory_points = { 5201 7 } #Punta Arenas
+		victory_points = { 2161 5 } #Coihaique
+		victory_points = { 8218 1 } #Puerto Natales
+		victory_points = { 5209 1 } #Porvenir
+		victory_points = { 10961 1 } #Cochrane
+
+		buildings = {
+			# Regional economic redesign: livestock, fishing and oil (Tierra del Fuego).
+			# Resource nerf and power generation restored.
+			infrastructure = 1
+			dockyard = 1
+			air_base = 3
+			fuel_silo = 1
+			internet_station = 1
+			5201 = {
+				naval_base = 4
+			}
+			5209 = {
+				naval_base = 1
+			}
+		}
+		set_variable = { state_renewable_capacity_factor_modifier_var = 1.518 }
+		set_variable = { productivity_state_var = 490 }
+	}
+
+	provinces = {
+		2161 5159 5201 5209 5215 8198 8218 8913 10961
+	}
+}

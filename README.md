@@ -34,13 +34,25 @@ midnight-order/
 │       └── mo_on_actions.txt        # Инициализация глобальных переменных и переменных выживания
 ├── events/
 │   └── mo_doomsday_events.txt       # Стартовые события и каркас финала 00:00
+├── history/
+│   └── states/                      # Регионы (база Millennium Dawn, CC-BY-SA-4.0)
+├── map/                             # Современная карта мира (база Millennium Dawn, CC-BY-SA-4.0)
 ├── localisation/
 │   ├── english/
 │   │   └── mo_l_english.yml         # Базовая английская локализация
 │   └── russian/
 │       └── mo_l_russian.yml         # Базовая русская локализация
+├── AGENTS.md                        # Правила репозитория и ссылки на Paradox Wiki
+├── CREDITS.md                       # Авторство и условия CC-BY-SA-4.0
+├── LICENSE                          # Текст лицензии CC-BY-SA-4.0
 └── descriptor.mod                   # Описание мода для HOI4 Launcher
 ```
+
+---
+
+## Лицензия и авторство карты
+
+Современная карта (`map/`) и база регионов (`history/states/`) импортированы из **[Millennium Dawn: A Modern Day Mod](https://github.com/MillenniumDawn/Millennium-Dawn)** по лицензии **[CC-BY-SA-4.0](LICENSE)**. Подробности — в [CREDITS.md](CREDITS.md).
 
 ---
 

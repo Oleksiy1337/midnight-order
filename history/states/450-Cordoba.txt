@@ -1,0 +1,43 @@
+state = {
+	id = 450
+	name = "STATE_450"
+	manpower = 5546434
+	buildings_max_level_factor = 1.000
+	state_category = state_05
+
+	history = {
+		owner = ARG
+		add_core_of = ARG
+		victory_points = { 4394 10 }
+		victory_points = { 3787 3 }
+		victory_points = { 10985 3 }
+		victory_points = { 10975 1 }
+		victory_points = { 7500 10 }
+		victory_points = { 5163 5 }
+		victory_points = { 14103 1 }
+		buildings = {
+			infrastructure = 2
+			internet_station = 1
+			offices = 5
+			renewable_energy_infra = 2
+			nuclear_reactor = 1
+			industrial_complex = 3
+			air_base = 1
+			synthetic_refinery = 1
+		}
+		set_variable = { state_renewable_capacity_factor_modifier_var = 0.718 }
+		set_variable = { hydroelectric_energy_production_var = 0.050 }
+		set_variable = { hydroelectric_energy_storage_var = 0 }
+		add_dynamic_modifier = { modifier = hydroelectric_infrastructure_in_state }
+		set_variable = { productivity_state_var = 710 }
+
+		add_province_modifier = {
+			static_modifiers = { terrain_cordoba }
+			province = { id = 4394 }
+		}
+	}
+
+	provinces = {
+		3787 4394 10975 10985 12942 7500 5163 13000 2172 14103 8169
+	}
+}

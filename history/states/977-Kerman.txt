@@ -1,0 +1,55 @@
+state = {
+	id = 977
+	name = "STATE_977"
+
+
+	history = {
+		owner = PER
+		set_variable = { state_renewable_capacity_factor_modifier_var = 0.848 }
+		victory_points = {
+			14271 4
+		}
+		victory_points = {
+			10913 1
+		}
+		victory_points = {
+			11517 1
+		}
+		victory_points = {
+			1986 1
+		}
+		buildings = {
+			infrastructure = 1
+			internet_station = 1
+			industrial_complex = 1
+			arms_factory = 1
+			fossil_powerplant = 1
+		}
+		add_core_of = PER
+		set_variable = { productivity_state_var = 342 }
+
+		add_province_modifier = {
+			static_modifiers = { terrain_kerman }
+			province = { id = 14271 }
+		}
+		add_province_modifier = {
+			static_modifiers = { terrain_sirjan }
+			province = { id = 10913 }
+		}
+		add_province_modifier = {
+			static_modifiers = { terrain_jiroft }
+			province = { id = 11517 }
+		}
+		add_province_modifier = {
+			static_modifiers = { terrain_bam }
+			province = { id = 1986 }
+		}
+	}
+
+	provinces = {
+		552 584 624 1986 3777 3870 10913 11249 11517 12780 12809 12863 14271 16561 16562 16563 16564 16566
+	}
+	manpower = 259311
+	buildings_max_level_factor = 1.000
+	state_category = state_04
+}

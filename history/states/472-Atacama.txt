@@ -1,0 +1,40 @@
+state = {
+	id = 472
+	name = "STATE_472"
+
+	resources = {
+		tungsten = 13
+		steel = 2
+		chromium = 6
+	}
+
+	history = {
+		owner = CHL
+		add_core_of = CHL
+		victory_points = {
+			4701 5
+		}
+		victory_points = {
+			5228 1
+		}
+		buildings = {
+			# Regional economic redesign: industrial support for mining. Resource nerf and
+			# power generation restored.
+			infrastructure = 2
+			air_base = 2
+			radar_station = 1
+			industrial_complex = 1
+			internet_station = 1
+			fossil_powerplant = 1
+		}
+		set_variable = { state_renewable_capacity_factor_modifier_var = 0.851 }
+		set_variable = { productivity_state_var = 550 }
+	}
+
+	provinces = {
+		5192 5228 11000 12914 4658 4701 4620 4648
+	}
+	manpower = 260920
+	buildings_max_level_factor = 1.000
+	state_category = state_00
+}

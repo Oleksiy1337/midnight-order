@@ -1,0 +1,44 @@
+state = {
+	id = 627
+	name = "STATE_627"
+	manpower = 1931323 #Includes Lingga, Anambas and Natuna
+	state_category = state_03
+
+	resources = {
+		oil = 1
+		tungsten = 2
+		rubber = 16
+	}
+
+	history = {
+		owner = IND
+		set_variable = { state_renewable_capacity_factor_modifier_var = 0.884 }
+		victory_points = { 12113 5 } #Batam
+		victory_points = { 16288 1 } #Tanjungpinang
+		victory_points = { 16289 1 } #Lingga
+
+		buildings = {
+			infrastructure = 2
+			internet_station = 1
+			air_base = 4
+
+			12113 = {
+				naval_base = 4
+			}
+
+		}
+		add_core_of = IND
+		add_core_of = MAY
+		set_variable = { productivity_state_var = 227 }
+
+		add_province_modifier = {
+			static_modifiers = { terrain_batam }
+			province = { id = 12113 }
+		}
+	}
+
+	provinces = {
+		12113 16288 16289
+
+	}
+}

@@ -1,0 +1,97 @@
+state = {
+	id = 38
+	name = "STATE_38"
+	manpower = 8584865
+	state_category = state_08
+
+	resources = {
+		steel = 17
+		oil = 24
+	}
+
+	history = {
+		owner = GER
+		victory_points = {
+			3326 5
+		}
+		victory_points = {
+			6377 4
+		}
+		victory_points = {
+			9375 1
+		}
+		victory_points = {
+			14632 1
+		}
+		victory_points = {
+			11388 1
+		}
+		victory_points = {
+			9375 1
+		}
+		victory_points = {
+			11493 1
+		}
+		buildings = {
+			air_base = 5
+			infrastructure = 2
+			internet_station = 2
+			industrial_complex = 3
+			arms_factory = 2
+			anti_air_building = 1
+			offices = 2
+			dockyard = 6
+			fuel_silo = 5
+			nuclear_reactor = 2
+			agriculture_district = 2
+			microchip_plant = 2
+			241 = {
+				naval_base = 8
+				naval_supply_hub = {
+					level = 1
+					allowed = {
+						has_dlc = "No Compromise, No Surrender"
+					}
+				}
+			}
+			6349 = {
+				# Lurrsen
+				naval_facility = 1
+			}
+			fossil_powerplant = 3
+			composite_plant = 1
+		}
+		set_variable = { state_renewable_capacity_factor_modifier_var = 1.140 }
+		add_core_of = GER
+		set_variable = { productivity_state_var = 1521 }
+
+		add_province_modifier = {
+			static_modifiers = { terrain_hannover }
+			province = { id = 6377 }
+		}
+		add_province_modifier = {
+			static_modifiers = { terrain_bremen }
+			province = { id = 3326 }
+		}
+		add_province_modifier = {
+			static_modifiers = { terrain_osnabruck }
+			province = { id = 11388 }
+		}
+		add_province_modifier = {
+			static_modifiers = { terrain_oldenburg }
+			province = { id = 14632 }
+		}
+		add_province_modifier = {
+			static_modifiers = { terrain_gottingen }
+			province = { id = 11493 }
+		}
+		add_province_modifier = {
+			static_modifiers = { terrain_braunschweig }
+			province = { id = 9375 }
+		}
+	}
+
+	provinces = {
+		241 309 526 3234 3271 3326 6263 6349 6377 9238 9264 9281 9375 11264 11360 11388 11493 14632
+	}
+}
