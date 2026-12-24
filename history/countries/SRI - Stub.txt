@@ -1,4 +1,4 @@
-capital = 482
+capital = 483
 
 set_research_slots = 3
 set_stability = 0.50
