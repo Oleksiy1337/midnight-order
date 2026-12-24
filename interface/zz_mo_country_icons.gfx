@@ -1,0 +1,1927 @@
+spriteTypes = {
+	# Уникальные иконки техники для 22 ключевых стран (источник: Millennium Dawn, лицензия CC BY-SA 4.0)
+	SpriteType = {
+		name = "GFX_USA_mo_infantry_eq_1960_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/USA/mo_infantry_eq_1960.dds"
+	}
+	SpriteType = {
+		name = "GFX_USA_mo_infantry_eq_1980_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/USA/mo_infantry_eq_1980.dds"
+	}
+	SpriteType = {
+		name = "GFX_USA_mo_infantry_eq_2000_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/USA/mo_infantry_eq_2000.dds"
+	}
+	SpriteType = {
+		name = "GFX_USA_mo_infantry_eq_2018_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/USA/mo_infantry_eq_2018.dds"
+	}
+	SpriteType = {
+		name = "GFX_USA_mo_infantry_eq_2027_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/USA/mo_infantry_eq_2027.dds"
+	}
+	SpriteType = {
+		name = "GFX_USA_mo_inf_kit_2027_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/USA/mo_infantry_eq_2027.dds"
+	}
+	SpriteType = {
+		name = "GFX_USA_mo_infantry_eq_2035_mass_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/USA/mo_infantry_eq_2035_mass.dds"
+	}
+	SpriteType = {
+		name = "GFX_USA_mo_inf_mass_2035_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/USA/mo_infantry_eq_2035_mass.dds"
+	}
+	SpriteType = {
+		name = "GFX_USA_mo_mbt_1960_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/USA/mo_mbt_1960.dds"
+	}
+	SpriteType = {
+		name = "GFX_USA_mo_mbt_1980_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/USA/mo_mbt_1980.dds"
+	}
+	SpriteType = {
+		name = "GFX_USA_mo_mbt_2000_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/USA/mo_mbt_2000.dds"
+	}
+	SpriteType = {
+		name = "GFX_USA_mo_mbt_gen3_2000_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/USA/mo_mbt_2000.dds"
+	}
+	SpriteType = {
+		name = "GFX_USA_mo_mbt_2024_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/USA/mo_mbt_2024.dds"
+	}
+	SpriteType = {
+		name = "GFX_USA_mo_mbt_gen3p_2024_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/USA/mo_mbt_2024.dds"
+	}
+	SpriteType = {
+		name = "GFX_USA_mo_mbt_2030_aps_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/USA/mo_mbt_2030_aps.dds"
+	}
+	SpriteType = {
+		name = "GFX_USA_mo_mbt_aps_2030_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/USA/mo_mbt_2030_aps.dds"
+	}
+	SpriteType = {
+		name = "GFX_USA_mo_mbt_2035_mob_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/USA/mo_mbt_2035_mob.dds"
+	}
+	SpriteType = {
+		name = "GFX_USA_mo_mbt_mob_2035_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/USA/mo_mbt_2035_mob.dds"
+	}
+	SpriteType = {
+		name = "GFX_USA_mo_drone_recon_2010_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/USA/mo_drone_recon_2010.dds"
+	}
+	SpriteType = {
+		name = "GFX_USA_mo_uav_recon_2020_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/USA/mo_drone_recon_2010.dds"
+	}
+	SpriteType = {
+		name = "GFX_USA_mo_drone_fpv_2024_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/USA/mo_drone_fpv_2024.dds"
+	}
+	SpriteType = {
+		name = "GFX_USA_mo_fpv_drones_2023_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/USA/mo_drone_fpv_2024.dds"
+	}
+	SpriteType = {
+		name = "GFX_USA_mo_arty_1990_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/USA/mo_arty_1990.dds"
+	}
+	SpriteType = {
+		name = "GFX_USA_mo_arty_spg_1990_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/USA/mo_arty_1990.dds"
+	}
+	SpriteType = {
+		name = "GFX_USA_mo_arty_2024_gmlrs_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/USA/mo_arty_2024_gmlrs.dds"
+	}
+	SpriteType = {
+		name = "GFX_USA_mo_precision_mlrs_2021_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/USA/mo_arty_2024_gmlrs.dds"
+	}
+	SpriteType = {
+		name = "GFX_USA_mo_sam_2000_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/USA/mo_sam_2000.dds"
+	}
+	SpriteType = {
+		name = "GFX_USA_mo_sam_long_range_2024_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/USA/mo_sam_2000.dds"
+	}
+	SpriteType = {
+		name = "GFX_USA_mo_sam_2027_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/USA/mo_sam_2027.dds"
+	}
+	SpriteType = {
+		name = "GFX_USA_mo_integrated_bmd_2028_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/USA/mo_sam_2027.dds"
+	}
+	SpriteType = {
+		name = "GFX_RUS_infantry_equipment_0_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/RUS/infantry_equipment_0.dds"
+	}
+	SpriteType = {
+		name = "GFX_RUS_infantry_weapons_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/RUS/infantry_equipment_0.dds"
+	}
+	SpriteType = {
+		name = "GFX_RUS_infantry_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/RUS/infantry_equipment_1.dds"
+	}
+	SpriteType = {
+		name = "GFX_RUS_infantry_weapons1_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/RUS/infantry_equipment_1.dds"
+	}
+	SpriteType = {
+		name = "GFX_RUS_infantry_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/RUS/infantry_equipment_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_RUS_infantry_weapons2_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/RUS/infantry_equipment_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_RUS_infantry_equipment_3_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/RUS/infantry_equipment_3.dds"
+	}
+	SpriteType = {
+		name = "GFX_RUS_advanced_infantry_weapons_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/RUS/infantry_equipment_3.dds"
+	}
+	SpriteType = {
+		name = "GFX_RUS_motorized_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/RUS/motorized_equipment_1.dds"
+	}
+	SpriteType = {
+		name = "GFX_RUS_mechanized_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/RUS/mechanized_equipment_1.dds"
+	}
+	SpriteType = {
+		name = "GFX_RUS_mechanized_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/RUS/mechanized_equipment_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_RUS_medium_tank_chassis_1_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/RUS/medium_tank_chassis_1.dds"
+	}
+	SpriteType = {
+		name = "GFX_RUS_basic_medium_tank_chassis_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/RUS/medium_tank_chassis_1.dds"
+	}
+	SpriteType = {
+		name = "GFX_RUS_medium_tank_chassis_2_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/RUS/medium_tank_chassis_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_RUS_improved_medium_tank_chassis_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/RUS/medium_tank_chassis_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_RUS_medium_tank_chassis_3_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/RUS/medium_tank_chassis_3.dds"
+	}
+	SpriteType = {
+		name = "GFX_RUS_advanced_medium_tank_chassis_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/RUS/medium_tank_chassis_3.dds"
+	}
+	SpriteType = {
+		name = "GFX_RUS_mo_mbt_2000_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/RUS/mo_mbt_2000.dds"
+	}
+	SpriteType = {
+		name = "GFX_RUS_mo_mbt_gen3_2000_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/RUS/mo_mbt_2000.dds"
+	}
+	SpriteType = {
+		name = "GFX_RUS_mo_mbt_2024_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/RUS/mo_mbt_2024.dds"
+	}
+	SpriteType = {
+		name = "GFX_RUS_mo_mbt_gen3p_2024_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/RUS/mo_mbt_2024.dds"
+	}
+	SpriteType = {
+		name = "GFX_RUS_mo_drone_recon_2010_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/RUS/mo_drone_recon_2010.dds"
+	}
+	SpriteType = {
+		name = "GFX_RUS_mo_uav_recon_2020_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/RUS/mo_drone_recon_2010.dds"
+	}
+	SpriteType = {
+		name = "GFX_RUS_mo_drone_fpv_2024_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/RUS/mo_drone_fpv_2024.dds"
+	}
+	SpriteType = {
+		name = "GFX_RUS_mo_fpv_drones_2023_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/RUS/mo_drone_fpv_2024.dds"
+	}
+	SpriteType = {
+		name = "GFX_RUS_artillery_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/RUS/artillery_equipment_1.dds"
+	}
+	SpriteType = {
+		name = "GFX_RUS_artillery_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/RUS/artillery_equipment_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_RUS_rocket_artillery_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/RUS/rocket_artillery_equipment_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_RUS_mo_arty_1990_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/RUS/mo_arty_1990.dds"
+	}
+	SpriteType = {
+		name = "GFX_RUS_mo_arty_spg_1990_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/RUS/mo_arty_1990.dds"
+	}
+	SpriteType = {
+		name = "GFX_RUS_mo_arty_2024_gmlrs_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/RUS/mo_arty_2024_gmlrs.dds"
+	}
+	SpriteType = {
+		name = "GFX_RUS_mo_precision_mlrs_2021_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/RUS/mo_arty_2024_gmlrs.dds"
+	}
+	SpriteType = {
+		name = "GFX_RUS_anti_tank_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/RUS/anti_tank_equipment_1.dds"
+	}
+	SpriteType = {
+		name = "GFX_RUS_anti_air_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/RUS/anti_air_equipment_1.dds"
+	}
+	SpriteType = {
+		name = "GFX_RUS_anti_air_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/RUS/anti_air_equipment_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_RUS_anti_air_equipment_3_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/RUS/anti_air_equipment_3.dds"
+	}
+	SpriteType = {
+		name = "GFX_RUS_mo_sam_2000_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/RUS/mo_sam_2000.dds"
+	}
+	SpriteType = {
+		name = "GFX_RUS_mo_sam_long_range_2024_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/RUS/mo_sam_2000.dds"
+	}
+	SpriteType = {
+		name = "GFX_RUS_mo_sam_2027_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/RUS/mo_sam_2027.dds"
+	}
+	SpriteType = {
+		name = "GFX_RUS_mo_integrated_bmd_2028_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/RUS/mo_sam_2027.dds"
+	}
+	SpriteType = {
+		name = "GFX_RUS_small_plane_airframe_0_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/RUS/small_plane_airframe_0.dds"
+	}
+	SpriteType = {
+		name = "GFX_RUS_iw_small_airframe_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/RUS/small_plane_airframe_0.dds"
+	}
+	SpriteType = {
+		name = "GFX_RUS_small_plane_airframe_1_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/RUS/small_plane_airframe_1.dds"
+	}
+	SpriteType = {
+		name = "GFX_RUS_basic_small_airframe_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/RUS/small_plane_airframe_1.dds"
+	}
+	SpriteType = {
+		name = "GFX_RUS_small_plane_airframe_2_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/RUS/small_plane_airframe_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_RUS_improved_small_airframe_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/RUS/small_plane_airframe_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_RUS_small_plane_airframe_3_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/RUS/small_plane_airframe_3.dds"
+	}
+	SpriteType = {
+		name = "GFX_RUS_advanced_small_airframe_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/RUS/small_plane_airframe_3.dds"
+	}
+	SpriteType = {
+		name = "GFX_RUS_small_plane_airframe_4_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/RUS/small_plane_airframe_4.dds"
+	}
+	SpriteType = {
+		name = "GFX_RUS_modern_small_airframe_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/RUS/small_plane_airframe_4.dds"
+	}
+	SpriteType = {
+		name = "GFX_RUS_medium_plane_airframe_1_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/RUS/medium_plane_airframe_1.dds"
+	}
+	SpriteType = {
+		name = "GFX_RUS_improved_medium_airframe_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/RUS/medium_plane_airframe_1.dds"
+	}
+	SpriteType = {
+		name = "GFX_RUS_large_plane_airframe_1_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/RUS/large_plane_airframe_1.dds"
+	}
+	SpriteType = {
+		name = "GFX_RUS_improved_large_airframe_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/RUS/large_plane_airframe_1.dds"
+	}
+	SpriteType = {
+		name = "GFX_RUS_ship_hull_light_3_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/RUS/ship_hull_light_3.dds"
+	}
+	SpriteType = {
+		name = "GFX_RUS_advanced_ship_hull_light_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/RUS/ship_hull_light_3.dds"
+	}
+	SpriteType = {
+		name = "GFX_RUS_ship_hull_submarine_2_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/RUS/ship_hull_submarine_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_RUS_improved_ship_hull_submarine_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/RUS/ship_hull_submarine_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_UKR_infantry_equipment_0_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/UKR/infantry_equipment_0.dds"
+	}
+	SpriteType = {
+		name = "GFX_UKR_infantry_weapons_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/UKR/infantry_equipment_0.dds"
+	}
+	SpriteType = {
+		name = "GFX_UKR_infantry_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/UKR/infantry_equipment_1.dds"
+	}
+	SpriteType = {
+		name = "GFX_UKR_infantry_weapons1_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/UKR/infantry_equipment_1.dds"
+	}
+	SpriteType = {
+		name = "GFX_UKR_infantry_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/UKR/infantry_equipment_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_UKR_infantry_weapons2_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/UKR/infantry_equipment_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_UKR_infantry_equipment_3_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/UKR/infantry_equipment_3.dds"
+	}
+	SpriteType = {
+		name = "GFX_UKR_advanced_infantry_weapons_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/UKR/infantry_equipment_3.dds"
+	}
+	SpriteType = {
+		name = "GFX_UKR_motorized_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/UKR/motorized_equipment_1.dds"
+	}
+	SpriteType = {
+		name = "GFX_UKR_mechanized_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/UKR/mechanized_equipment_1.dds"
+	}
+	SpriteType = {
+		name = "GFX_UKR_mechanized_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/UKR/mechanized_equipment_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_UKR_medium_tank_chassis_1_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/UKR/medium_tank_chassis_1.dds"
+	}
+	SpriteType = {
+		name = "GFX_UKR_basic_medium_tank_chassis_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/UKR/medium_tank_chassis_1.dds"
+	}
+	SpriteType = {
+		name = "GFX_UKR_medium_tank_chassis_2_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/UKR/medium_tank_chassis_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_UKR_improved_medium_tank_chassis_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/UKR/medium_tank_chassis_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_UKR_medium_tank_chassis_3_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/UKR/medium_tank_chassis_3.dds"
+	}
+	SpriteType = {
+		name = "GFX_UKR_advanced_medium_tank_chassis_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/UKR/medium_tank_chassis_3.dds"
+	}
+	SpriteType = {
+		name = "GFX_UKR_mo_mbt_2000_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/UKR/mo_mbt_2000.dds"
+	}
+	SpriteType = {
+		name = "GFX_UKR_mo_mbt_gen3_2000_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/UKR/mo_mbt_2000.dds"
+	}
+	SpriteType = {
+		name = "GFX_UKR_mo_mbt_2024_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/UKR/mo_mbt_2024.dds"
+	}
+	SpriteType = {
+		name = "GFX_UKR_mo_mbt_gen3p_2024_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/UKR/mo_mbt_2024.dds"
+	}
+	SpriteType = {
+		name = "GFX_UKR_mo_drone_recon_2010_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/UKR/mo_drone_recon_2010.dds"
+	}
+	SpriteType = {
+		name = "GFX_UKR_mo_uav_recon_2020_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/UKR/mo_drone_recon_2010.dds"
+	}
+	SpriteType = {
+		name = "GFX_UKR_mo_drone_fpv_2024_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/UKR/mo_drone_fpv_2024.dds"
+	}
+	SpriteType = {
+		name = "GFX_UKR_mo_fpv_drones_2023_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/UKR/mo_drone_fpv_2024.dds"
+	}
+	SpriteType = {
+		name = "GFX_UKR_artillery_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/UKR/artillery_equipment_1.dds"
+	}
+	SpriteType = {
+		name = "GFX_UKR_artillery_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/UKR/artillery_equipment_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_UKR_rocket_artillery_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/UKR/rocket_artillery_equipment_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_UKR_mo_arty_1990_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/UKR/mo_arty_1990.dds"
+	}
+	SpriteType = {
+		name = "GFX_UKR_mo_arty_spg_1990_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/UKR/mo_arty_1990.dds"
+	}
+	SpriteType = {
+		name = "GFX_UKR_mo_arty_2024_gmlrs_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/UKR/mo_arty_2024_gmlrs.dds"
+	}
+	SpriteType = {
+		name = "GFX_UKR_mo_precision_mlrs_2021_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/UKR/mo_arty_2024_gmlrs.dds"
+	}
+	SpriteType = {
+		name = "GFX_UKR_anti_tank_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/UKR/anti_tank_equipment_1.dds"
+	}
+	SpriteType = {
+		name = "GFX_UKR_anti_air_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/UKR/anti_air_equipment_1.dds"
+	}
+	SpriteType = {
+		name = "GFX_UKR_anti_air_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/UKR/anti_air_equipment_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_UKR_anti_air_equipment_3_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/UKR/anti_air_equipment_3.dds"
+	}
+	SpriteType = {
+		name = "GFX_UKR_mo_sam_2000_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/UKR/mo_sam_2000.dds"
+	}
+	SpriteType = {
+		name = "GFX_UKR_mo_sam_long_range_2024_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/UKR/mo_sam_2000.dds"
+	}
+	SpriteType = {
+		name = "GFX_UKR_mo_sam_2027_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/UKR/mo_sam_2027.dds"
+	}
+	SpriteType = {
+		name = "GFX_UKR_mo_integrated_bmd_2028_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/UKR/mo_sam_2027.dds"
+	}
+	SpriteType = {
+		name = "GFX_UKR_small_plane_airframe_1_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/UKR/small_plane_airframe_1.dds"
+	}
+	SpriteType = {
+		name = "GFX_UKR_basic_small_airframe_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/UKR/small_plane_airframe_1.dds"
+	}
+	SpriteType = {
+		name = "GFX_UKR_small_plane_airframe_2_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/UKR/small_plane_airframe_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_UKR_improved_small_airframe_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/UKR/small_plane_airframe_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_UKR_medium_plane_airframe_1_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/UKR/medium_plane_airframe_1.dds"
+	}
+	SpriteType = {
+		name = "GFX_UKR_improved_medium_airframe_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/UKR/medium_plane_airframe_1.dds"
+	}
+	SpriteType = {
+		name = "GFX_UKR_ship_hull_light_3_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/UKR/ship_hull_light_3.dds"
+	}
+	SpriteType = {
+		name = "GFX_UKR_advanced_ship_hull_light_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/UKR/ship_hull_light_3.dds"
+	}
+	SpriteType = {
+		name = "GFX_CHI_infantry_equipment_0_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/CHI/infantry_equipment_0.dds"
+	}
+	SpriteType = {
+		name = "GFX_CHI_infantry_weapons_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/CHI/infantry_equipment_0.dds"
+	}
+	SpriteType = {
+		name = "GFX_CHI_infantry_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/CHI/infantry_equipment_1.dds"
+	}
+	SpriteType = {
+		name = "GFX_CHI_infantry_weapons1_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/CHI/infantry_equipment_1.dds"
+	}
+	SpriteType = {
+		name = "GFX_CHI_infantry_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/CHI/infantry_equipment_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_CHI_infantry_weapons2_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/CHI/infantry_equipment_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_CHI_infantry_equipment_3_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/CHI/infantry_equipment_3.dds"
+	}
+	SpriteType = {
+		name = "GFX_CHI_advanced_infantry_weapons_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/CHI/infantry_equipment_3.dds"
+	}
+	SpriteType = {
+		name = "GFX_CHI_motorized_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/CHI/motorized_equipment_1.dds"
+	}
+	SpriteType = {
+		name = "GFX_CHI_mechanized_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/CHI/mechanized_equipment_1.dds"
+	}
+	SpriteType = {
+		name = "GFX_CHI_mechanized_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/CHI/mechanized_equipment_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_CHI_medium_tank_chassis_1_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/CHI/medium_tank_chassis_1.dds"
+	}
+	SpriteType = {
+		name = "GFX_CHI_basic_medium_tank_chassis_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/CHI/medium_tank_chassis_1.dds"
+	}
+	SpriteType = {
+		name = "GFX_CHI_medium_tank_chassis_2_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/CHI/medium_tank_chassis_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_CHI_improved_medium_tank_chassis_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/CHI/medium_tank_chassis_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_CHI_medium_tank_chassis_3_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/CHI/medium_tank_chassis_3.dds"
+	}
+	SpriteType = {
+		name = "GFX_CHI_advanced_medium_tank_chassis_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/CHI/medium_tank_chassis_3.dds"
+	}
+	SpriteType = {
+		name = "GFX_CHI_mo_mbt_2000_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/CHI/mo_mbt_2000.dds"
+	}
+	SpriteType = {
+		name = "GFX_CHI_mo_mbt_gen3_2000_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/CHI/mo_mbt_2000.dds"
+	}
+	SpriteType = {
+		name = "GFX_CHI_mo_mbt_2024_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/CHI/mo_mbt_2024.dds"
+	}
+	SpriteType = {
+		name = "GFX_CHI_mo_mbt_gen3p_2024_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/CHI/mo_mbt_2024.dds"
+	}
+	SpriteType = {
+		name = "GFX_CHI_mo_drone_recon_2010_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/CHI/mo_drone_recon_2010.dds"
+	}
+	SpriteType = {
+		name = "GFX_CHI_mo_uav_recon_2020_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/CHI/mo_drone_recon_2010.dds"
+	}
+	SpriteType = {
+		name = "GFX_CHI_mo_drone_fpv_2024_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/CHI/mo_drone_fpv_2024.dds"
+	}
+	SpriteType = {
+		name = "GFX_CHI_mo_fpv_drones_2023_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/CHI/mo_drone_fpv_2024.dds"
+	}
+	SpriteType = {
+		name = "GFX_CHI_artillery_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/CHI/artillery_equipment_1.dds"
+	}
+	SpriteType = {
+		name = "GFX_CHI_artillery_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/CHI/artillery_equipment_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_CHI_rocket_artillery_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/CHI/rocket_artillery_equipment_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_CHI_mo_arty_1990_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/CHI/mo_arty_1990.dds"
+	}
+	SpriteType = {
+		name = "GFX_CHI_mo_arty_spg_1990_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/CHI/mo_arty_1990.dds"
+	}
+	SpriteType = {
+		name = "GFX_CHI_mo_arty_2024_gmlrs_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/CHI/mo_arty_2024_gmlrs.dds"
+	}
+	SpriteType = {
+		name = "GFX_CHI_mo_precision_mlrs_2021_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/CHI/mo_arty_2024_gmlrs.dds"
+	}
+	SpriteType = {
+		name = "GFX_CHI_anti_tank_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/CHI/anti_tank_equipment_1.dds"
+	}
+	SpriteType = {
+		name = "GFX_CHI_anti_air_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/CHI/anti_air_equipment_1.dds"
+	}
+	SpriteType = {
+		name = "GFX_CHI_anti_air_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/CHI/anti_air_equipment_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_CHI_anti_air_equipment_3_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/CHI/anti_air_equipment_3.dds"
+	}
+	SpriteType = {
+		name = "GFX_CHI_mo_sam_2000_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/CHI/mo_sam_2000.dds"
+	}
+	SpriteType = {
+		name = "GFX_CHI_mo_sam_long_range_2024_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/CHI/mo_sam_2000.dds"
+	}
+	SpriteType = {
+		name = "GFX_CHI_mo_sam_2027_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/CHI/mo_sam_2027.dds"
+	}
+	SpriteType = {
+		name = "GFX_CHI_mo_integrated_bmd_2028_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/CHI/mo_sam_2027.dds"
+	}
+	SpriteType = {
+		name = "GFX_CHI_small_plane_airframe_0_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/CHI/small_plane_airframe_0.dds"
+	}
+	SpriteType = {
+		name = "GFX_CHI_iw_small_airframe_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/CHI/small_plane_airframe_0.dds"
+	}
+	SpriteType = {
+		name = "GFX_CHI_small_plane_airframe_1_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/CHI/small_plane_airframe_1.dds"
+	}
+	SpriteType = {
+		name = "GFX_CHI_basic_small_airframe_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/CHI/small_plane_airframe_1.dds"
+	}
+	SpriteType = {
+		name = "GFX_CHI_small_plane_airframe_2_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/CHI/small_plane_airframe_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_CHI_improved_small_airframe_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/CHI/small_plane_airframe_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_CHI_small_plane_airframe_3_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/CHI/small_plane_airframe_3.dds"
+	}
+	SpriteType = {
+		name = "GFX_CHI_advanced_small_airframe_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/CHI/small_plane_airframe_3.dds"
+	}
+	SpriteType = {
+		name = "GFX_CHI_small_plane_airframe_4_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/CHI/small_plane_airframe_4.dds"
+	}
+	SpriteType = {
+		name = "GFX_CHI_modern_small_airframe_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/CHI/small_plane_airframe_4.dds"
+	}
+	SpriteType = {
+		name = "GFX_CHI_large_plane_airframe_1_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/CHI/large_plane_airframe_1.dds"
+	}
+	SpriteType = {
+		name = "GFX_CHI_improved_large_airframe_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/CHI/large_plane_airframe_1.dds"
+	}
+	SpriteType = {
+		name = "GFX_CHI_ship_hull_light_3_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/CHI/ship_hull_light_3.dds"
+	}
+	SpriteType = {
+		name = "GFX_CHI_advanced_ship_hull_light_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/CHI/ship_hull_light_3.dds"
+	}
+	SpriteType = {
+		name = "GFX_CHI_ship_hull_submarine_2_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/CHI/ship_hull_submarine_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_CHI_improved_ship_hull_submarine_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/CHI/ship_hull_submarine_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_GER_infantry_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/GER/infantry_equipment_1.dds"
+	}
+	SpriteType = {
+		name = "GFX_GER_infantry_weapons1_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/GER/infantry_equipment_1.dds"
+	}
+	SpriteType = {
+		name = "GFX_GER_infantry_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/GER/infantry_equipment_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_GER_infantry_weapons2_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/GER/infantry_equipment_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_GER_mechanized_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/GER/mechanized_equipment_1.dds"
+	}
+	SpriteType = {
+		name = "GFX_GER_mechanized_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/GER/mechanized_equipment_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_GER_medium_tank_chassis_1_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/GER/medium_tank_chassis_1.dds"
+	}
+	SpriteType = {
+		name = "GFX_GER_basic_medium_tank_chassis_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/GER/medium_tank_chassis_1.dds"
+	}
+	SpriteType = {
+		name = "GFX_GER_medium_tank_chassis_2_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/GER/medium_tank_chassis_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_GER_improved_medium_tank_chassis_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/GER/medium_tank_chassis_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_GER_medium_tank_chassis_3_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/GER/medium_tank_chassis_3.dds"
+	}
+	SpriteType = {
+		name = "GFX_GER_advanced_medium_tank_chassis_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/GER/medium_tank_chassis_3.dds"
+	}
+	SpriteType = {
+		name = "GFX_GER_mo_mbt_2024_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/GER/mo_mbt_2024.dds"
+	}
+	SpriteType = {
+		name = "GFX_GER_mo_mbt_gen3p_2024_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/GER/mo_mbt_2024.dds"
+	}
+	SpriteType = {
+		name = "GFX_GER_artillery_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/GER/artillery_equipment_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_GER_anti_air_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/GER/anti_air_equipment_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_GER_mo_sam_2027_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/GER/mo_sam_2027.dds"
+	}
+	SpriteType = {
+		name = "GFX_GER_mo_integrated_bmd_2028_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/GER/mo_sam_2027.dds"
+	}
+	SpriteType = {
+		name = "GFX_GER_small_plane_airframe_2_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/GER/small_plane_airframe_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_GER_improved_small_airframe_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/GER/small_plane_airframe_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_GER_small_plane_airframe_4_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/GER/small_plane_airframe_4.dds"
+	}
+	SpriteType = {
+		name = "GFX_GER_modern_small_airframe_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/GER/small_plane_airframe_4.dds"
+	}
+	SpriteType = {
+		name = "GFX_FRA_infantry_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/FRA/infantry_equipment_1.dds"
+	}
+	SpriteType = {
+		name = "GFX_FRA_infantry_weapons1_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/FRA/infantry_equipment_1.dds"
+	}
+	SpriteType = {
+		name = "GFX_FRA_infantry_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/FRA/infantry_equipment_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_FRA_infantry_weapons2_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/FRA/infantry_equipment_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_FRA_mechanized_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/FRA/mechanized_equipment_1.dds"
+	}
+	SpriteType = {
+		name = "GFX_FRA_mechanized_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/FRA/mechanized_equipment_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_FRA_medium_tank_chassis_2_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/FRA/medium_tank_chassis_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_FRA_improved_medium_tank_chassis_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/FRA/medium_tank_chassis_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_FRA_medium_tank_chassis_3_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/FRA/medium_tank_chassis_3.dds"
+	}
+	SpriteType = {
+		name = "GFX_FRA_advanced_medium_tank_chassis_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/FRA/medium_tank_chassis_3.dds"
+	}
+	SpriteType = {
+		name = "GFX_FRA_mo_mbt_2024_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/FRA/mo_mbt_2024.dds"
+	}
+	SpriteType = {
+		name = "GFX_FRA_mo_mbt_gen3p_2024_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/FRA/mo_mbt_2024.dds"
+	}
+	SpriteType = {
+		name = "GFX_FRA_artillery_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/FRA/artillery_equipment_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_FRA_anti_air_equipment_3_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/FRA/anti_air_equipment_3.dds"
+	}
+	SpriteType = {
+		name = "GFX_FRA_mo_sam_2027_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/FRA/mo_sam_2027.dds"
+	}
+	SpriteType = {
+		name = "GFX_FRA_mo_integrated_bmd_2028_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/FRA/mo_sam_2027.dds"
+	}
+	SpriteType = {
+		name = "GFX_FRA_small_plane_airframe_2_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/FRA/small_plane_airframe_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_FRA_improved_small_airframe_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/FRA/small_plane_airframe_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_FRA_ship_hull_light_3_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/FRA/ship_hull_light_3.dds"
+	}
+	SpriteType = {
+		name = "GFX_FRA_advanced_ship_hull_light_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/FRA/ship_hull_light_3.dds"
+	}
+	SpriteType = {
+		name = "GFX_ENG_infantry_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/ENG/infantry_equipment_1.dds"
+	}
+	SpriteType = {
+		name = "GFX_ENG_infantry_weapons1_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/ENG/infantry_equipment_1.dds"
+	}
+	SpriteType = {
+		name = "GFX_ENG_infantry_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/ENG/infantry_equipment_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_ENG_infantry_weapons2_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/ENG/infantry_equipment_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_ENG_mechanized_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/ENG/mechanized_equipment_1.dds"
+	}
+	SpriteType = {
+		name = "GFX_ENG_mechanized_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/ENG/mechanized_equipment_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_ENG_medium_tank_chassis_2_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/ENG/medium_tank_chassis_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_ENG_improved_medium_tank_chassis_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/ENG/medium_tank_chassis_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_ENG_medium_tank_chassis_3_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/ENG/medium_tank_chassis_3.dds"
+	}
+	SpriteType = {
+		name = "GFX_ENG_advanced_medium_tank_chassis_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/ENG/medium_tank_chassis_3.dds"
+	}
+	SpriteType = {
+		name = "GFX_ENG_mo_mbt_2024_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/ENG/mo_mbt_2024.dds"
+	}
+	SpriteType = {
+		name = "GFX_ENG_mo_mbt_gen3p_2024_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/ENG/mo_mbt_2024.dds"
+	}
+	SpriteType = {
+		name = "GFX_ENG_small_plane_airframe_2_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/ENG/small_plane_airframe_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_ENG_improved_small_airframe_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/ENG/small_plane_airframe_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_ENG_small_plane_airframe_4_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/ENG/small_plane_airframe_4.dds"
+	}
+	SpriteType = {
+		name = "GFX_ENG_modern_small_airframe_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/ENG/small_plane_airframe_4.dds"
+	}
+	SpriteType = {
+		name = "GFX_ENG_ship_hull_carrier_3_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/ENG/ship_hull_carrier_3.dds"
+	}
+	SpriteType = {
+		name = "GFX_ENG_improved_ship_hull_carrier_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/ENG/ship_hull_carrier_3.dds"
+	}
+	SpriteType = {
+		name = "GFX_POL_infantry_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/POL/infantry_equipment_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_POL_infantry_weapons2_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/POL/infantry_equipment_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_POL_mechanized_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/POL/mechanized_equipment_1.dds"
+	}
+	SpriteType = {
+		name = "GFX_POL_mechanized_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/POL/mechanized_equipment_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_POL_medium_tank_chassis_1_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/POL/medium_tank_chassis_1.dds"
+	}
+	SpriteType = {
+		name = "GFX_POL_basic_medium_tank_chassis_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/POL/medium_tank_chassis_1.dds"
+	}
+	SpriteType = {
+		name = "GFX_POL_medium_tank_chassis_2_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/POL/medium_tank_chassis_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_POL_improved_medium_tank_chassis_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/POL/medium_tank_chassis_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_POL_medium_tank_chassis_3_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/POL/medium_tank_chassis_3.dds"
+	}
+	SpriteType = {
+		name = "GFX_POL_advanced_medium_tank_chassis_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/POL/medium_tank_chassis_3.dds"
+	}
+	SpriteType = {
+		name = "GFX_POL_mo_mbt_2024_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/POL/mo_mbt_2024.dds"
+	}
+	SpriteType = {
+		name = "GFX_POL_mo_mbt_gen3p_2024_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/POL/mo_mbt_2024.dds"
+	}
+	SpriteType = {
+		name = "GFX_POL_artillery_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/POL/artillery_equipment_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_POL_small_plane_airframe_2_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/POL/small_plane_airframe_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_POL_improved_small_airframe_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/POL/small_plane_airframe_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_POL_small_plane_airframe_4_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/POL/small_plane_airframe_4.dds"
+	}
+	SpriteType = {
+		name = "GFX_POL_modern_small_airframe_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/POL/small_plane_airframe_4.dds"
+	}
+	SpriteType = {
+		name = "GFX_FIN_infantry_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/FIN/infantry_equipment_1.dds"
+	}
+	SpriteType = {
+		name = "GFX_FIN_infantry_weapons1_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/FIN/infantry_equipment_1.dds"
+	}
+	SpriteType = {
+		name = "GFX_FIN_infantry_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/FIN/infantry_equipment_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_FIN_infantry_weapons2_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/FIN/infantry_equipment_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_FIN_mechanized_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/FIN/mechanized_equipment_1.dds"
+	}
+	SpriteType = {
+		name = "GFX_FIN_medium_tank_chassis_2_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/FIN/medium_tank_chassis_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_FIN_improved_medium_tank_chassis_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/FIN/medium_tank_chassis_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_FIN_mo_mbt_2024_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/FIN/mo_mbt_2024.dds"
+	}
+	SpriteType = {
+		name = "GFX_FIN_mo_mbt_gen3p_2024_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/FIN/mo_mbt_2024.dds"
+	}
+	SpriteType = {
+		name = "GFX_FIN_artillery_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/FIN/artillery_equipment_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_FIN_small_plane_airframe_2_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/FIN/small_plane_airframe_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_FIN_improved_small_airframe_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/FIN/small_plane_airframe_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_FIN_small_plane_airframe_4_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/FIN/small_plane_airframe_4.dds"
+	}
+	SpriteType = {
+		name = "GFX_FIN_modern_small_airframe_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/FIN/small_plane_airframe_4.dds"
+	}
+	SpriteType = {
+		name = "GFX_JAP_infantry_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/JAP/infantry_equipment_1.dds"
+	}
+	SpriteType = {
+		name = "GFX_JAP_infantry_weapons1_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/JAP/infantry_equipment_1.dds"
+	}
+	SpriteType = {
+		name = "GFX_JAP_infantry_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/JAP/infantry_equipment_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_JAP_infantry_weapons2_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/JAP/infantry_equipment_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_JAP_mechanized_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/JAP/mechanized_equipment_1.dds"
+	}
+	SpriteType = {
+		name = "GFX_JAP_medium_tank_chassis_1_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/JAP/medium_tank_chassis_1.dds"
+	}
+	SpriteType = {
+		name = "GFX_JAP_basic_medium_tank_chassis_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/JAP/medium_tank_chassis_1.dds"
+	}
+	SpriteType = {
+		name = "GFX_JAP_medium_tank_chassis_2_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/JAP/medium_tank_chassis_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_JAP_improved_medium_tank_chassis_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/JAP/medium_tank_chassis_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_JAP_mo_mbt_2024_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/JAP/mo_mbt_2024.dds"
+	}
+	SpriteType = {
+		name = "GFX_JAP_mo_mbt_gen3p_2024_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/JAP/mo_mbt_2024.dds"
+	}
+	SpriteType = {
+		name = "GFX_JAP_small_plane_airframe_1_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/JAP/small_plane_airframe_1.dds"
+	}
+	SpriteType = {
+		name = "GFX_JAP_basic_small_airframe_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/JAP/small_plane_airframe_1.dds"
+	}
+	SpriteType = {
+		name = "GFX_JAP_small_plane_airframe_2_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/JAP/small_plane_airframe_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_JAP_improved_small_airframe_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/JAP/small_plane_airframe_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_JAP_small_plane_airframe_4_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/JAP/small_plane_airframe_4.dds"
+	}
+	SpriteType = {
+		name = "GFX_JAP_modern_small_airframe_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/JAP/small_plane_airframe_4.dds"
+	}
+	SpriteType = {
+		name = "GFX_JAP_ship_hull_light_3_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/JAP/ship_hull_light_3.dds"
+	}
+	SpriteType = {
+		name = "GFX_JAP_advanced_ship_hull_light_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/JAP/ship_hull_light_3.dds"
+	}
+	SpriteType = {
+		name = "GFX_JAP_ship_hull_submarine_2_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/JAP/ship_hull_submarine_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_JAP_improved_ship_hull_submarine_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/JAP/ship_hull_submarine_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_KOR_infantry_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/KOR/infantry_equipment_1.dds"
+	}
+	SpriteType = {
+		name = "GFX_KOR_infantry_weapons1_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/KOR/infantry_equipment_1.dds"
+	}
+	SpriteType = {
+		name = "GFX_KOR_mechanized_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/KOR/mechanized_equipment_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_KOR_medium_tank_chassis_2_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/KOR/medium_tank_chassis_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_KOR_improved_medium_tank_chassis_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/KOR/medium_tank_chassis_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_KOR_mo_mbt_2024_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/KOR/mo_mbt_2024.dds"
+	}
+	SpriteType = {
+		name = "GFX_KOR_mo_mbt_gen3p_2024_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/KOR/mo_mbt_2024.dds"
+	}
+	SpriteType = {
+		name = "GFX_KOR_artillery_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/KOR/artillery_equipment_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_KOR_small_plane_airframe_2_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/KOR/small_plane_airframe_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_KOR_improved_small_airframe_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/KOR/small_plane_airframe_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_KOR_small_plane_airframe_4_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/KOR/small_plane_airframe_4.dds"
+	}
+	SpriteType = {
+		name = "GFX_KOR_modern_small_airframe_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/KOR/small_plane_airframe_4.dds"
+	}
+	SpriteType = {
+		name = "GFX_KOR_ship_hull_light_3_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/KOR/ship_hull_light_3.dds"
+	}
+	SpriteType = {
+		name = "GFX_KOR_advanced_ship_hull_light_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/KOR/ship_hull_light_3.dds"
+	}
+	SpriteType = {
+		name = "GFX_NKO_infantry_equipment_0_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/NKO/infantry_equipment_0.dds"
+	}
+	SpriteType = {
+		name = "GFX_NKO_infantry_weapons_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/NKO/infantry_equipment_0.dds"
+	}
+	SpriteType = {
+		name = "GFX_NKO_infantry_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/NKO/infantry_equipment_1.dds"
+	}
+	SpriteType = {
+		name = "GFX_NKO_infantry_weapons1_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/NKO/infantry_equipment_1.dds"
+	}
+	SpriteType = {
+		name = "GFX_NKO_medium_tank_chassis_1_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/NKO/medium_tank_chassis_1.dds"
+	}
+	SpriteType = {
+		name = "GFX_NKO_basic_medium_tank_chassis_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/NKO/medium_tank_chassis_1.dds"
+	}
+	SpriteType = {
+		name = "GFX_NKO_medium_tank_chassis_2_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/NKO/medium_tank_chassis_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_NKO_improved_medium_tank_chassis_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/NKO/medium_tank_chassis_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_NKO_mo_mbt_2000_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/NKO/mo_mbt_2000.dds"
+	}
+	SpriteType = {
+		name = "GFX_NKO_mo_mbt_gen3_2000_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/NKO/mo_mbt_2000.dds"
+	}
+	SpriteType = {
+		name = "GFX_NKO_artillery_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/NKO/artillery_equipment_1.dds"
+	}
+	SpriteType = {
+		name = "GFX_NKO_rocket_artillery_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/NKO/rocket_artillery_equipment_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_NKO_mo_arty_2024_gmlrs_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/NKO/mo_arty_2024_gmlrs.dds"
+	}
+	SpriteType = {
+		name = "GFX_NKO_mo_precision_mlrs_2021_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/NKO/mo_arty_2024_gmlrs.dds"
+	}
+	SpriteType = {
+		name = "GFX_NKO_small_plane_airframe_0_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/NKO/small_plane_airframe_0.dds"
+	}
+	SpriteType = {
+		name = "GFX_NKO_iw_small_airframe_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/NKO/small_plane_airframe_0.dds"
+	}
+	SpriteType = {
+		name = "GFX_NKO_small_plane_airframe_1_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/NKO/small_plane_airframe_1.dds"
+	}
+	SpriteType = {
+		name = "GFX_NKO_basic_small_airframe_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/NKO/small_plane_airframe_1.dds"
+	}
+	SpriteType = {
+		name = "GFX_TAI_infantry_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/TAI/infantry_equipment_1.dds"
+	}
+	SpriteType = {
+		name = "GFX_TAI_infantry_weapons1_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/TAI/infantry_equipment_1.dds"
+	}
+	SpriteType = {
+		name = "GFX_TAI_infantry_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/TAI/infantry_equipment_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_TAI_infantry_weapons2_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/TAI/infantry_equipment_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_TAI_mechanized_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/TAI/mechanized_equipment_1.dds"
+	}
+	SpriteType = {
+		name = "GFX_TAI_medium_tank_chassis_1_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/TAI/medium_tank_chassis_1.dds"
+	}
+	SpriteType = {
+		name = "GFX_TAI_basic_medium_tank_chassis_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/TAI/medium_tank_chassis_1.dds"
+	}
+	SpriteType = {
+		name = "GFX_TAI_medium_tank_chassis_2_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/TAI/medium_tank_chassis_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_TAI_improved_medium_tank_chassis_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/TAI/medium_tank_chassis_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_TAI_anti_air_equipment_3_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/TAI/anti_air_equipment_3.dds"
+	}
+	SpriteType = {
+		name = "GFX_TAI_mo_sam_2027_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/TAI/mo_sam_2027.dds"
+	}
+	SpriteType = {
+		name = "GFX_TAI_mo_integrated_bmd_2028_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/TAI/mo_sam_2027.dds"
+	}
+	SpriteType = {
+		name = "GFX_TAI_small_plane_airframe_2_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/TAI/small_plane_airframe_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_TAI_improved_small_airframe_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/TAI/small_plane_airframe_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_TAI_ship_hull_light_3_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/TAI/ship_hull_light_3.dds"
+	}
+	SpriteType = {
+		name = "GFX_TAI_advanced_ship_hull_light_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/TAI/ship_hull_light_3.dds"
+	}
+	SpriteType = {
+		name = "GFX_ISR_infantry_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/ISR/infantry_equipment_1.dds"
+	}
+	SpriteType = {
+		name = "GFX_ISR_infantry_weapons1_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/ISR/infantry_equipment_1.dds"
+	}
+	SpriteType = {
+		name = "GFX_ISR_mechanized_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/ISR/mechanized_equipment_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_ISR_medium_tank_chassis_2_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/ISR/medium_tank_chassis_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_ISR_improved_medium_tank_chassis_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/ISR/medium_tank_chassis_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_ISR_medium_tank_chassis_3_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/ISR/medium_tank_chassis_3.dds"
+	}
+	SpriteType = {
+		name = "GFX_ISR_advanced_medium_tank_chassis_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/ISR/medium_tank_chassis_3.dds"
+	}
+	SpriteType = {
+		name = "GFX_ISR_mo_mbt_2024_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/ISR/mo_mbt_2024.dds"
+	}
+	SpriteType = {
+		name = "GFX_ISR_mo_mbt_gen3p_2024_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/ISR/mo_mbt_2024.dds"
+	}
+	SpriteType = {
+		name = "GFX_ISR_anti_tank_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/ISR/anti_tank_equipment_1.dds"
+	}
+	SpriteType = {
+		name = "GFX_ISR_anti_air_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/ISR/anti_air_equipment_1.dds"
+	}
+	SpriteType = {
+		name = "GFX_ISR_anti_air_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/ISR/anti_air_equipment_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_ISR_anti_air_equipment_3_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/ISR/anti_air_equipment_3.dds"
+	}
+	SpriteType = {
+		name = "GFX_ISR_mo_sam_2027_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/ISR/mo_sam_2027.dds"
+	}
+	SpriteType = {
+		name = "GFX_ISR_mo_integrated_bmd_2028_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/ISR/mo_sam_2027.dds"
+	}
+	SpriteType = {
+		name = "GFX_ISR_small_plane_airframe_2_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/ISR/small_plane_airframe_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_ISR_improved_small_airframe_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/ISR/small_plane_airframe_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_ISR_small_plane_airframe_4_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/ISR/small_plane_airframe_4.dds"
+	}
+	SpriteType = {
+		name = "GFX_ISR_modern_small_airframe_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/ISR/small_plane_airframe_4.dds"
+	}
+	SpriteType = {
+		name = "GFX_PER_infantry_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/PER/infantry_equipment_1.dds"
+	}
+	SpriteType = {
+		name = "GFX_PER_infantry_weapons1_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/PER/infantry_equipment_1.dds"
+	}
+	SpriteType = {
+		name = "GFX_PER_anti_tank_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/PER/anti_tank_equipment_1.dds"
+	}
+	SpriteType = {
+		name = "GFX_PER_medium_tank_chassis_1_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/PER/medium_tank_chassis_1.dds"
+	}
+	SpriteType = {
+		name = "GFX_PER_basic_medium_tank_chassis_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/PER/medium_tank_chassis_1.dds"
+	}
+	SpriteType = {
+		name = "GFX_PER_medium_tank_chassis_2_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/PER/medium_tank_chassis_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_PER_improved_medium_tank_chassis_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/PER/medium_tank_chassis_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_PER_mo_mbt_2024_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/PER/mo_mbt_2024.dds"
+	}
+	SpriteType = {
+		name = "GFX_PER_mo_mbt_gen3p_2024_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/PER/mo_mbt_2024.dds"
+	}
+	SpriteType = {
+		name = "GFX_PER_mo_drone_recon_2010_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/PER/mo_drone_recon_2010.dds"
+	}
+	SpriteType = {
+		name = "GFX_PER_mo_uav_recon_2020_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/PER/mo_drone_recon_2010.dds"
+	}
+	SpriteType = {
+		name = "GFX_PER_mo_drone_fpv_2024_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/PER/mo_drone_fpv_2024.dds"
+	}
+	SpriteType = {
+		name = "GFX_PER_mo_fpv_drones_2023_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/PER/mo_drone_fpv_2024.dds"
+	}
+	SpriteType = {
+		name = "GFX_PER_anti_air_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/PER/anti_air_equipment_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_PER_anti_air_equipment_3_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/PER/anti_air_equipment_3.dds"
+	}
+	SpriteType = {
+		name = "GFX_PER_mo_sam_2027_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/PER/mo_sam_2027.dds"
+	}
+	SpriteType = {
+		name = "GFX_PER_mo_integrated_bmd_2028_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/PER/mo_sam_2027.dds"
+	}
+	SpriteType = {
+		name = "GFX_PER_rocket_artillery_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/PER/rocket_artillery_equipment_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_PER_small_plane_airframe_1_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/PER/small_plane_airframe_1.dds"
+	}
+	SpriteType = {
+		name = "GFX_PER_basic_small_airframe_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/PER/small_plane_airframe_1.dds"
+	}
+	SpriteType = {
+		name = "GFX_PER_small_plane_airframe_2_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/PER/small_plane_airframe_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_PER_improved_small_airframe_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/PER/small_plane_airframe_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_RAJ_infantry_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/RAJ/infantry_equipment_1.dds"
+	}
+	SpriteType = {
+		name = "GFX_RAJ_infantry_weapons1_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/RAJ/infantry_equipment_1.dds"
+	}
+	SpriteType = {
+		name = "GFX_RAJ_infantry_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/RAJ/infantry_equipment_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_RAJ_infantry_weapons2_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/RAJ/infantry_equipment_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_RAJ_medium_tank_chassis_1_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/RAJ/medium_tank_chassis_1.dds"
+	}
+	SpriteType = {
+		name = "GFX_RAJ_basic_medium_tank_chassis_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/RAJ/medium_tank_chassis_1.dds"
+	}
+	SpriteType = {
+		name = "GFX_RAJ_medium_tank_chassis_2_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/RAJ/medium_tank_chassis_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_RAJ_improved_medium_tank_chassis_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/RAJ/medium_tank_chassis_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_RAJ_mo_mbt_2024_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/RAJ/mo_mbt_2024.dds"
+	}
+	SpriteType = {
+		name = "GFX_RAJ_mo_mbt_gen3p_2024_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/RAJ/mo_mbt_2024.dds"
+	}
+	SpriteType = {
+		name = "GFX_RAJ_rocket_artillery_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/RAJ/rocket_artillery_equipment_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_RAJ_anti_air_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/RAJ/anti_air_equipment_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_RAJ_anti_air_equipment_3_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/RAJ/anti_air_equipment_3.dds"
+	}
+	SpriteType = {
+		name = "GFX_RAJ_small_plane_airframe_2_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/RAJ/small_plane_airframe_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_RAJ_improved_small_airframe_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/RAJ/small_plane_airframe_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_RAJ_ship_hull_carrier_3_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/RAJ/ship_hull_carrier_3.dds"
+	}
+	SpriteType = {
+		name = "GFX_RAJ_improved_ship_hull_carrier_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/RAJ/ship_hull_carrier_3.dds"
+	}
+	SpriteType = {
+		name = "GFX_PAK_infantry_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/PAK/infantry_equipment_1.dds"
+	}
+	SpriteType = {
+		name = "GFX_PAK_infantry_weapons1_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/PAK/infantry_equipment_1.dds"
+	}
+	SpriteType = {
+		name = "GFX_PAK_medium_tank_chassis_1_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/PAK/medium_tank_chassis_1.dds"
+	}
+	SpriteType = {
+		name = "GFX_PAK_basic_medium_tank_chassis_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/PAK/medium_tank_chassis_1.dds"
+	}
+	SpriteType = {
+		name = "GFX_PAK_medium_tank_chassis_2_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/PAK/medium_tank_chassis_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_PAK_improved_medium_tank_chassis_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/PAK/medium_tank_chassis_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_PAK_mo_mbt_2024_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/PAK/mo_mbt_2024.dds"
+	}
+	SpriteType = {
+		name = "GFX_PAK_mo_mbt_gen3p_2024_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/PAK/mo_mbt_2024.dds"
+	}
+	SpriteType = {
+		name = "GFX_PAK_anti_air_equipment_3_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/PAK/anti_air_equipment_3.dds"
+	}
+	SpriteType = {
+		name = "GFX_PAK_rocket_artillery_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/PAK/rocket_artillery_equipment_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_PAK_small_plane_airframe_2_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/PAK/small_plane_airframe_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_PAK_improved_small_airframe_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/PAK/small_plane_airframe_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_TUR_infantry_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/TUR/infantry_equipment_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_TUR_infantry_weapons2_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/TUR/infantry_equipment_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_TUR_medium_tank_chassis_2_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/TUR/medium_tank_chassis_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_TUR_improved_medium_tank_chassis_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/TUR/medium_tank_chassis_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_TUR_mo_mbt_2024_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/TUR/mo_mbt_2024.dds"
+	}
+	SpriteType = {
+		name = "GFX_TUR_mo_mbt_gen3p_2024_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/TUR/mo_mbt_2024.dds"
+	}
+	SpriteType = {
+		name = "GFX_TUR_artillery_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/TUR/artillery_equipment_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_TUR_mo_drone_recon_2010_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/TUR/mo_drone_recon_2010.dds"
+	}
+	SpriteType = {
+		name = "GFX_TUR_mo_uav_recon_2020_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/TUR/mo_drone_recon_2010.dds"
+	}
+	SpriteType = {
+		name = "GFX_TUR_mo_drone_fpv_2024_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/TUR/mo_drone_fpv_2024.dds"
+	}
+	SpriteType = {
+		name = "GFX_TUR_mo_fpv_drones_2023_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/TUR/mo_drone_fpv_2024.dds"
+	}
+	SpriteType = {
+		name = "GFX_TUR_anti_air_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/TUR/anti_air_equipment_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_TUR_anti_air_equipment_3_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/TUR/anti_air_equipment_3.dds"
+	}
+	SpriteType = {
+		name = "GFX_TUR_small_plane_airframe_2_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/TUR/small_plane_airframe_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_TUR_improved_small_airframe_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/TUR/small_plane_airframe_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_TUR_small_plane_airframe_4_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/TUR/small_plane_airframe_4.dds"
+	}
+	SpriteType = {
+		name = "GFX_TUR_modern_small_airframe_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/TUR/small_plane_airframe_4.dds"
+	}
+	SpriteType = {
+		name = "GFX_TUR_ship_hull_light_3_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/TUR/ship_hull_light_3.dds"
+	}
+	SpriteType = {
+		name = "GFX_TUR_advanced_ship_hull_light_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/TUR/ship_hull_light_3.dds"
+	}
+	SpriteType = {
+		name = "GFX_SWE_infantry_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/SWE/infantry_equipment_1.dds"
+	}
+	SpriteType = {
+		name = "GFX_SWE_infantry_weapons1_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/SWE/infantry_equipment_1.dds"
+	}
+	SpriteType = {
+		name = "GFX_SWE_mechanized_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/SWE/mechanized_equipment_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_SWE_medium_tank_chassis_2_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/SWE/medium_tank_chassis_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_SWE_improved_medium_tank_chassis_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/SWE/medium_tank_chassis_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_SWE_artillery_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/SWE/artillery_equipment_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_SWE_small_plane_airframe_2_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/SWE/small_plane_airframe_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_SWE_improved_small_airframe_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/SWE/small_plane_airframe_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_ITA_infantry_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/ITA/infantry_equipment_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_ITA_infantry_weapons2_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/ITA/infantry_equipment_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_ITA_mechanized_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/ITA/mechanized_equipment_1.dds"
+	}
+	SpriteType = {
+		name = "GFX_ITA_mechanized_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/ITA/mechanized_equipment_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_ITA_medium_tank_chassis_2_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/ITA/medium_tank_chassis_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_ITA_improved_medium_tank_chassis_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/ITA/medium_tank_chassis_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_ITA_small_plane_airframe_2_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/ITA/small_plane_airframe_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_ITA_improved_small_airframe_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/ITA/small_plane_airframe_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_ITA_small_plane_airframe_4_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/ITA/small_plane_airframe_4.dds"
+	}
+	SpriteType = {
+		name = "GFX_ITA_modern_small_airframe_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/ITA/small_plane_airframe_4.dds"
+	}
+	SpriteType = {
+		name = "GFX_AST_infantry_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/AST/infantry_equipment_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_AST_infantry_weapons2_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/AST/infantry_equipment_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_AST_mechanized_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/AST/mechanized_equipment_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_AST_medium_tank_chassis_2_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/AST/medium_tank_chassis_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_AST_improved_medium_tank_chassis_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/AST/medium_tank_chassis_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_AST_small_plane_airframe_2_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/AST/small_plane_airframe_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_AST_improved_small_airframe_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/AST/small_plane_airframe_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_AST_small_plane_airframe_4_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/AST/small_plane_airframe_4.dds"
+	}
+	SpriteType = {
+		name = "GFX_AST_modern_small_airframe_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/AST/small_plane_airframe_4.dds"
+	}
+	SpriteType = {
+		name = "GFX_AST_ship_hull_light_3_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/AST/ship_hull_light_3.dds"
+	}
+	SpriteType = {
+		name = "GFX_AST_advanced_ship_hull_light_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/AST/ship_hull_light_3.dds"
+	}
+	SpriteType = {
+		name = "GFX_BLR_infantry_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/BLR/infantry_equipment_1.dds"
+	}
+	SpriteType = {
+		name = "GFX_BLR_infantry_weapons1_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/BLR/infantry_equipment_1.dds"
+	}
+	SpriteType = {
+		name = "GFX_BLR_medium_tank_chassis_1_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/BLR/medium_tank_chassis_1.dds"
+	}
+	SpriteType = {
+		name = "GFX_BLR_basic_medium_tank_chassis_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/BLR/medium_tank_chassis_1.dds"
+	}
+	SpriteType = {
+		name = "GFX_BLR_rocket_artillery_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/BLR/rocket_artillery_equipment_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_BLR_mo_arty_2024_gmlrs_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/BLR/mo_arty_2024_gmlrs.dds"
+	}
+	SpriteType = {
+		name = "GFX_BLR_mo_precision_mlrs_2021_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/BLR/mo_arty_2024_gmlrs.dds"
+	}
+	SpriteType = {
+		name = "GFX_BLR_anti_air_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/BLR/anti_air_equipment_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_BLR_anti_air_equipment_3_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/BLR/anti_air_equipment_3.dds"
+	}
+	SpriteType = {
+		name = "GFX_BLR_small_plane_airframe_2_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/BLR/small_plane_airframe_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_BLR_improved_small_airframe_medium"
+		texturefile = "gfx/interface/technologies/mo_countries/BLR/small_plane_airframe_2.dds"
+	}
+}
