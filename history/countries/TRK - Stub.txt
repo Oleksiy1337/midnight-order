@@ -12,10 +12,10 @@ set_politics = {
 }
 
 set_popularities = {
-	democratic = 25
-	neutrality = 50
-	communism = 15
-	fascism = 10
+	democratic = 4
+	neutrality = 92
+	communism = 2
+	fascism = 2
 }
 
 add_ideas = {
@@ -23,3 +23,5 @@ add_ideas = {
 	export_focus
 	volunteer_only
 }
+
+recruit_character = TRK_serdar_berdimuhamedow

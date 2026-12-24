@@ -5,17 +5,17 @@ set_stability = 0.50
 set_war_support = 0.50
 
 set_politics = {
-	ruling_party = neutrality
+	ruling_party = democratic
 	last_election = "2024.1.1"
 	election_frequency = 48
 	elections_allowed = no
 }
 
 set_popularities = {
-	democratic = 25
-	neutrality = 50
-	communism = 15
-	fascism = 10
+	democratic = 68
+	neutrality = 24
+	communism = 4
+	fascism = 4
 }
 
 add_ideas = {
@@ -23,3 +23,5 @@ add_ideas = {
 	export_focus
 	volunteer_only
 }
+
+recruit_character = MON_uchral

@@ -12,10 +12,10 @@ set_politics = {
 }
 
 set_popularities = {
-	democratic = 25
-	neutrality = 50
-	communism = 15
-	fascism = 10
+	democratic = 5
+	neutrality = 90
+	communism = 1
+	fascism = 4
 }
 
 add_ideas = {
@@ -23,3 +23,5 @@ add_ideas = {
 	export_focus
 	volunteer_only
 }
+
+recruit_character = QAT_tamim_al_thani

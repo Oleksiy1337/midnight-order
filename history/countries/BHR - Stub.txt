@@ -12,10 +12,10 @@ set_politics = {
 }
 
 set_popularities = {
-	democratic = 25
-	neutrality = 50
-	communism = 15
-	fascism = 10
+	democratic = 10
+	neutrality = 84
+	communism = 2
+	fascism = 4
 }
 
 add_ideas = {
@@ -23,3 +23,5 @@ add_ideas = {
 	export_focus
 	volunteer_only
 }
+
+recruit_character = BHR_hamad_bin_isa
