@@ -12,9 +12,16 @@ state = {
 		add_core_of = UKR
 
 		RUS = {
-			set_province_controller = 11700
+			set_province_controller = 3399
 			set_province_controller = 9571
+			set_province_controller = 9729
+			set_province_controller = 11700
+			set_province_controller = 14439
 			set_province_controller = 14440
+			set_province_controller = 16524
+			set_province_controller = 16527
+			set_province_controller = 16533
+			set_province_controller = 16534
 		}
 		victory_points = { 11405 6 } #Zaporizhzhia
 		victory_points = { 11700 2 } #Melitopol

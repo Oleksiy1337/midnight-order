@@ -11,8 +11,12 @@ state = {
 		add_core_of = UKR
 
 		RUS = {
+			set_province_controller = 568
 			set_province_controller = 737
+			set_province_controller = 9712
 			set_province_controller = 14435
+			set_province_controller = 16526
+			set_province_controller = 16528
 		}
 		victory_points = { 3755 3 } #Kherson
 		victory_points = { 737 1 } #Nova Kakhovka

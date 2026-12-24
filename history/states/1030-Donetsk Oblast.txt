@@ -14,8 +14,11 @@ state = {
 
 		RUS = {
 			set_province_controller = 6420
+			set_province_controller = 6776
+			set_province_controller = 14295
 			set_province_controller = 16467
 			set_province_controller = 16479
+			set_province_controller = 16530
 		}
 		victory_points = { 6420 4 } #Mariupol
 		victory_points = { 502 2 } #Kramatorsk
