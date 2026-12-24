@@ -5,7 +5,8 @@ state = {
 	state_category = rural
 
 	history = {
-		owner = CHE
+		owner = RUS
+		add_core_of = RUS
 		add_core_of = CHE
 		RUS = {
 			set_province_controller = 11632

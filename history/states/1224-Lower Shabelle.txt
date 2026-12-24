@@ -6,7 +6,7 @@ state = {
 	state_category = pastoral
 
 	history = {
-		owner = SNA
+		owner = SOM
 		add_core_of = SOM
 		add_core_of = SNA
 		add_core_of = SWS

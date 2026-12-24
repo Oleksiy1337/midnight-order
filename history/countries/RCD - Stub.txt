@@ -1,4 +1,4 @@
-capital = 310
+# capital = 310 # (тег объединён / не владеет провинциями в 2027)
 
 set_research_slots = 3
 set_stability = 0.50

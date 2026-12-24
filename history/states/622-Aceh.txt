@@ -8,7 +8,8 @@ state = {
 	}
 
 	history = {
-		owner = ACE
+		owner = IND
+		add_core_of = IND
 		add_core_of = ACE
 		add_claim_by = IND
 		victory_points = {

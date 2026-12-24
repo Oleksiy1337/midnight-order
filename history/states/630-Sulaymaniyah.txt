@@ -3,7 +3,7 @@ state = {
 	name = "STATE_630"
 
 	history = {
-		owner = PUK
+		owner = KUR
 		add_core_of = KUR
 		add_core_of = PUK
 		add_core_of = IRQ

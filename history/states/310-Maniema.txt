@@ -6,7 +6,7 @@ state = {
 	}
 
 	history = {
-		owner = RCD
+		owner = DRC
 		DRC = {
 			set_province_controller = 7161
 

@@ -6,7 +6,7 @@ state = {
 	state_category = rural
 
 	history = {
-		owner = MLC
+		owner = DRC
 		add_core_of = DRC
 		add_core_of = RCD
 		add_core_of = MLC
