@@ -6,6 +6,7 @@ state = {
 
 	history = {
 		owner = ENG
+		add_core_of = ENG
 		add_core_of = STH
 		victory_points = { 16292 1 } #Edinburgh of the Seven Seas
 		buildings = {

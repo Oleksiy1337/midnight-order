@@ -1,8 +1,19 @@
 # Минимальные заглушки ванильных динамических модификаторов,
 # на которые ссылаются базовые файлы resistance_activity / special_projects / continuous_focus.
 
+# Диверсии сопротивления на оккупированной земле. Снимается, когда сопротивления в регионе больше нет.
 sabotaged_resources = {
-	enable = { always = no }
+	remove_trigger = {
+		ROOT = { has_resistance = no }
+	}
+	icon = GFX_modifiers_sabotaged_resource
+	temporary_state_resource_oil = sabotaged_oil
+	temporary_state_resource_aluminium = sabotaged_aluminium
+	temporary_state_resource_rubber = sabotaged_rubber
+	temporary_state_resource_tungsten = sabotaged_tungsten
+	temporary_state_resource_steel = sabotaged_steel
+	temporary_state_resource_chromium = sabotaged_chromium
+	temporary_state_resource_coal = sabotaged_coal
 }
 
 sp_land_stronghold_network_collapse_workers_drafted = {

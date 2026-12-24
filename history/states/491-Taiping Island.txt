@@ -4,6 +4,7 @@ state = {
 
 	history = {
 		owner = TAI
+		add_core_of = TAI
 		victory_points = {
 			11162 2
 		}

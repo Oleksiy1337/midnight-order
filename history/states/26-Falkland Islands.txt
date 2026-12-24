@@ -6,6 +6,7 @@ state = {
 
 	history = {
 		owner = ENG
+		add_core_of = ENG
 		add_claim_by = ARG
 		victory_points = { 14578 2 } #Stanley
 		buildings = {

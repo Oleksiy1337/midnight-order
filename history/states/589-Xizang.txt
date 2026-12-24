@@ -6,6 +6,7 @@ state = {
 
 	history = {
 		owner = CHI
+		add_core_of = CHI
 
 		victory_points = { 5033 10 } #Lhasa
 		victory_points = { 10856 1 } #Qamdo

@@ -4,6 +4,7 @@ state = {
 
 	history = {
 		owner = VIE
+		add_core_of = VIE
 		victory_points = {
 			11140 2
 		}

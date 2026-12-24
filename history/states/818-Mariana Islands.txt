@@ -6,6 +6,7 @@ state = {
 
 	history = {
 		owner = USA
+		add_core_of = USA
 		victory_points = { 12140 5 } #Guam
 		victory_points = { 3995 3 } #Saipan
 		victory_points = { 13023 1 } #Rota

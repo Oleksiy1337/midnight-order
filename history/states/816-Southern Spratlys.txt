@@ -4,6 +4,7 @@ state = {
 
 	history = {
 		owner = MAY
+		add_core_of = MAY
 		victory_points = {
 			11133 2
 		}

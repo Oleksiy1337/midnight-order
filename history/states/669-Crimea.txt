@@ -9,6 +9,8 @@ state = {
 	history = {
 		owner = UKR
 		controller = RUS
+		add_claim_by = RUS
+		set_compliance = 70
 		add_core_of = UKR
 		add_core_of = CRM
 

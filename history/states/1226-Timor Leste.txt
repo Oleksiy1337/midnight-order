@@ -10,9 +10,7 @@ state = {
 	}
 
 	history = {
-		owner = TML
-		add_core_of = TML
-		controller = TML
+		owner = TIM
 		victory_points = {
 			1326 1
 		}
