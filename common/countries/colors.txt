@@ -3,8 +3,6 @@ ABK = {
 	color = rgb { 170 106 128 }
 	color_ui = rgb { 170 106 128 }
 }
-ACE = {
-	color = rgb { 182 192 136 }
 	color_ui = rgb { 182 192 136 }
 }
 ADJ = {
@@ -19,8 +17,6 @@ ADY = {
 	color = rgb { 108 201 90 }
 	color_ui = rgb { 108 201 90 }
 }
-AFG = {
-	color = rgb { 126 67 146 }
 	color_ui = rgb { 126 67 146 }
 }
 AFR = {
@@ -227,8 +223,6 @@ CHA = {
 	color = rgb { 111 131 79 }
 	color_ui = rgb { 111 131 79 }
 }
-CHE = {
-	color = rgb { 132 113 68 }
 	color_ui = rgb { 132 113 68 }
 }
 CHI = {
@@ -511,8 +505,6 @@ ICE = {
 	color = rgb { 99 176 184 }
 	color_ui = rgb { 99 176 184 }
 }
-IEK = {
-	color = rgb { 70 101 86 }
 	color_ui = rgb { 70 101 86 }
 }
 IKR = {
@@ -687,8 +679,6 @@ LOR = {
 	color = rgb { 136 116 157 }
 	color_ui = rgb { 136 116 157 }
 }
-LUR = {
-	color = rgb { 116 154 73 }
 	color_ui = rgb { 116 154 73 }
 }
 LUX = {
@@ -739,8 +729,6 @@ MIC = {
 	color = rgb { 79 115 96 }
 	color_ui = rgb { 79 115 96 }
 }
-MLC = {
-	color = rgb { 95 124 78 }
 	color_ui = rgb { 95 124 78 }
 }
 MLD = {
@@ -843,16 +831,12 @@ NKO = {
 	color = rgb { 145 60 60 }
 	color_ui = rgb { 145 60 60 }
 }
-NKR = {
-	color = rgb { 193 121 199 }
 	color_ui = rgb { 193 121 199 }
 }
 NLA = {
 	color = rgb { 173 96 109 }
 	color_ui = rgb { 173 96 109 }
 }
-NPM = {
-	color = rgb { 65 90 130 }
 	color_ui = rgb { 65 90 130 }
 }
 NRY = {
@@ -935,8 +919,6 @@ PTR = {
 	color = rgb { 129 174 158 }
 	color_ui = rgb { 129 174 158 }
 }
-PUK = {
-	color = rgb { 79 100 104 }
 	color_ui = rgb { 79 100 104 }
 }
 PUN = {
@@ -959,8 +941,6 @@ RAJ = {
 	color = rgb { 82 69 159 }
 	color_ui = rgb { 82 69 159 }
 }
-RCD = {
-	color = rgb { 94 81 97 }
 	color_ui = rgb { 94 81 97 }
 }
 RGD = {
@@ -1071,8 +1051,6 @@ SML = {
 	color = rgb { 182 82 135 }
 	color_ui = rgb { 182 82 135 }
 }
-SNA = {
-	color = rgb { 65 73 198 }
 	color_ui = rgb { 65 73 198 }
 }
 SOL = {
