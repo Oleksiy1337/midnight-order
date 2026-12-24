@@ -1,0 +1,505 @@
+equipments = {
+
+	# =====================================================================
+	# MIDNIGHT ORDER (1960–2040): Реалистичные архетипы и поколения техники
+	# Плавное масштабирование статов, без sci-fi; 2030+ фокус на выживаемость,
+	# антидрон-защиту, надёжность и удешевление «года дешёвых вещей».
+	# =====================================================================
+
+	# ---------------------------------------------------------------------
+	# 1. ПЕХОТНОЕ ВООРУЖЕНИЕ И СНАРЯЖЕНИЕ (1960–2040)
+	# ---------------------------------------------------------------------
+	mo_infantry_eq = {
+		year = 1960
+		is_archetype = yes
+		picture = archetype_infantry_equipment
+		is_buildable = no
+		type = infantry
+		group_by = archetype
+		interface_category = interface_category_land
+		active = no
+		reliability = 0.85
+		maximum_speed = 4
+		defense = 20
+		breakthrough = 2
+		hardness = 0
+		armor_value = 0
+		soft_attack = 4
+		hard_attack = 0.5
+		ap_attack = 1
+		air_attack = 0
+		lend_lease_cost = 1
+		build_cost_ic = 0.5
+		resources = { steel = 2 }
+	}
+
+	mo_infantry_eq_1960 = {
+		year = 1960
+		archetype = mo_infantry_eq
+		priority = 10
+		reliability = 0.88
+		defense = 22
+		breakthrough = 2.5
+		soft_attack = 5
+		hard_attack = 0.5
+		ap_attack = 2
+		build_cost_ic = 0.45
+		resources = { steel = 2 }
+	}
+
+	mo_infantry_eq_1980 = {
+		year = 1980
+		archetype = mo_infantry_eq
+		parent = mo_infantry_eq_1960
+		priority = 10
+		reliability = 0.86
+		defense = 26
+		breakthrough = 3.5
+		soft_attack = 7
+		hard_attack = 1
+		ap_attack = 4
+		build_cost_ic = 0.55
+		resources = { steel = 2 }
+	}
+
+	mo_infantry_eq_2000 = {
+		year = 2000
+		archetype = mo_infantry_eq
+		parent = mo_infantry_eq_1980
+		priority = 10
+		reliability = 0.85
+		defense = 30
+		breakthrough = 4.5
+		soft_attack = 9
+		hard_attack = 1.5
+		ap_attack = 6
+		build_cost_ic = 0.65
+		resources = { steel = 3 }
+	}
+
+	mo_infantry_eq_2018 = {
+		year = 2018
+		archetype = mo_infantry_eq
+		parent = mo_infantry_eq_2000
+		priority = 10
+		reliability = 0.84
+		defense = 35
+		breakthrough = 5.5
+		soft_attack = 11
+		hard_attack = 2
+		ap_attack = 8
+		build_cost_ic = 0.80
+		resources = { steel = 3 }
+	}
+
+	mo_infantry_eq_2027 = {
+		year = 2027
+		archetype = mo_infantry_eq
+		parent = mo_infantry_eq_2018
+		priority = 10
+		reliability = 0.85
+		defense = 39
+		breakthrough = 6.5
+		soft_attack = 13
+		hard_attack = 2.5
+		ap_attack = 9
+		build_cost_ic = 0.90
+		resources = { steel = 3 }
+	}
+
+	mo_infantry_eq_2035_mass = {
+		year = 2035
+		archetype = mo_infantry_eq
+		parent = mo_infantry_eq_2027
+		priority = 10
+		reliability = 0.90
+		defense = 42
+		breakthrough = 7
+		soft_attack = 14
+		hard_attack = 3
+		ap_attack = 10
+		build_cost_ic = 0.72
+		resources = { steel = 2 }
+	}
+
+	# ---------------------------------------------------------------------
+	# 2. ОСНОВНЫЕ БОЕВЫЕ ТАНКИ (1960–2040)
+	# ---------------------------------------------------------------------
+	mo_mbt_eq = {
+		year = 1960
+		is_archetype = yes
+		picture = archetype_medium_tank_equipment
+		is_buildable = no
+		type = armor
+		group_by = archetype
+		interface_category = interface_category_armor
+		maximum_speed = 6
+		reliability = 0.78
+		defense = 5
+		breakthrough = 40
+		hardness = 0.85
+		armor_value = 60
+		soft_attack = 20
+		hard_attack = 18
+		ap_attack = 65
+		air_attack = 0
+		lend_lease_cost = 12
+		build_cost_ic = 12
+		resources = { steel = 3 oil = 1 }
+		fuel_consumption = 3.2
+	}
+
+	mo_mbt_1960 = {
+		year = 1960
+		archetype = mo_mbt_eq
+		priority = 50
+		maximum_speed = 6
+		reliability = 0.82
+		defense = 6
+		breakthrough = 42
+		hardness = 0.86
+		armor_value = 65
+		soft_attack = 22
+		hard_attack = 20
+		ap_attack = 70
+		build_cost_ic = 11
+		resources = { steel = 3 }
+		fuel_consumption = 3.0
+	}
+
+	mo_mbt_1980 = {
+		year = 1980
+		archetype = mo_mbt_eq
+		parent = mo_mbt_1960
+		priority = 50
+		maximum_speed = 7.5
+		reliability = 0.80
+		defense = 8
+		breakthrough = 54
+		hardness = 0.90
+		armor_value = 92
+		soft_attack = 28
+		hard_attack = 28
+		ap_attack = 95
+		build_cost_ic = 15
+		resources = { steel = 4 tungsten = 1 }
+		fuel_consumption = 4.2
+	}
+
+	mo_mbt_2000 = {
+		year = 2000
+		archetype = mo_mbt_eq
+		parent = mo_mbt_1980
+		priority = 50
+		maximum_speed = 8
+		reliability = 0.78
+		defense = 10
+		breakthrough = 66
+		hardness = 0.92
+		armor_value = 115
+		soft_attack = 33
+		hard_attack = 36
+		ap_attack = 120
+		build_cost_ic = 19
+		resources = { steel = 4 tungsten = 1 chromium = 1 }
+		fuel_consumption = 4.8
+	}
+
+	mo_mbt_2024 = {
+		year = 2024
+		archetype = mo_mbt_eq
+		parent = mo_mbt_2000
+		priority = 50
+		maximum_speed = 8.2
+		reliability = 0.79
+		defense = 12
+		breakthrough = 74
+		hardness = 0.94
+		armor_value = 132
+		soft_attack = 37
+		hard_attack = 42
+		ap_attack = 138
+		build_cost_ic = 22
+		resources = { steel = 4 tungsten = 2 chromium = 1 }
+		fuel_consumption = 5.0
+	}
+
+	mo_mbt_2030_aps = {
+		year = 2030
+		archetype = mo_mbt_eq
+		parent = mo_mbt_2024
+		priority = 50
+		maximum_speed = 8.0
+		reliability = 0.84
+		defense = 15
+		breakthrough = 78
+		hardness = 0.95
+		armor_value = 148
+		soft_attack = 39
+		hard_attack = 45
+		ap_attack = 146
+		build_cost_ic = 23.5
+		resources = { steel = 4 tungsten = 2 chromium = 1 }
+		fuel_consumption = 4.6
+	}
+
+	mo_mbt_2035_mob = {
+		year = 2035
+		archetype = mo_mbt_eq
+		parent = mo_mbt_2030_aps
+		priority = 50
+		maximum_speed = 7.8
+		reliability = 0.90
+		defense = 16
+		breakthrough = 76
+		hardness = 0.95
+		armor_value = 144
+		soft_attack = 38
+		hard_attack = 44
+		ap_attack = 145
+		build_cost_ic = 18.0
+		resources = { steel = 3 tungsten = 1 chromium = 1 }
+		fuel_consumption = 4.0
+	}
+
+	# ---------------------------------------------------------------------
+	# 3. БПЛА, FPV И НАЗЕМНЫЕ ДРОНЫ (2010–2040)
+	# ---------------------------------------------------------------------
+	mo_drone_eq = {
+		year = 2010
+		is_archetype = yes
+		picture = archetype_support_equipment
+		is_buildable = no
+		type = support
+		group_by = archetype
+		interface_category = interface_category_land
+		reliability = 0.82
+		defense = 1
+		breakthrough = 4
+		soft_attack = 6
+		hard_attack = 2
+		ap_attack = 18
+		air_attack = 0
+		lend_lease_cost = 2
+		build_cost_ic = 2.0
+		resources = { aluminium = 1 }
+		fuel_consumption = 0.1
+	}
+
+	mo_drone_recon_2010 = {
+		year = 2010
+		archetype = mo_drone_eq
+		priority = 30
+		reliability = 0.84
+		defense = 2
+		breakthrough = 3
+		soft_attack = 4
+		hard_attack = 1
+		ap_attack = 8
+		build_cost_ic = 2.2
+		resources = { aluminium = 1 }
+		fuel_consumption = 0.1
+	}
+
+	mo_drone_fpv_2024 = {
+		year = 2024
+		archetype = mo_drone_eq
+		parent = mo_drone_recon_2010
+		priority = 30
+		reliability = 0.86
+		defense = 2
+		breakthrough = 7
+		soft_attack = 12
+		hard_attack = 8
+		ap_attack = 45
+		build_cost_ic = 1.4
+		resources = { aluminium = 1 }
+		fuel_consumption = 0.05
+	}
+
+	mo_drone_fiber_2027 = {
+		year = 2027
+		archetype = mo_drone_eq
+		parent = mo_drone_fpv_2024
+		priority = 30
+		reliability = 0.90
+		defense = 3
+		breakthrough = 9
+		soft_attack = 15
+		hard_attack = 11
+		ap_attack = 55
+		build_cost_ic = 1.6
+		resources = { aluminium = 1 }
+		fuel_consumption = 0.02
+	}
+
+	mo_drone_mass_2035 = {
+		year = 2035
+		archetype = mo_drone_eq
+		parent = mo_drone_fiber_2027
+		priority = 30
+		reliability = 0.93
+		defense = 4
+		breakthrough = 11
+		soft_attack = 18
+		hard_attack = 13
+		ap_attack = 62
+		build_cost_ic = 1.1
+		resources = { aluminium = 1 }
+		fuel_consumption = 0.02
+	}
+
+	# ---------------------------------------------------------------------
+	# 4. САУ, РСЗО И КОНТРБАТАРЕЙНАЯ АРТИЛЛЕРИЯ (1960–2040)
+	# ---------------------------------------------------------------------
+	mo_arty_eq = {
+		year = 1960
+		is_archetype = yes
+		picture = archetype_artillery_equipment
+		is_buildable = no
+		type = artillery
+		group_by = archetype
+		interface_category = interface_category_land
+		reliability = 0.82
+		defense = 10
+		breakthrough = 6
+		soft_attack = 28
+		hard_attack = 3
+		ap_attack = 10
+		build_cost_ic = 4.0
+		resources = { steel = 2 tungsten = 1 }
+		fuel_consumption = 0.6
+	}
+
+	mo_arty_1960 = {
+		year = 1960
+		archetype = mo_arty_eq
+		priority = 50
+		reliability = 0.85
+		defense = 10
+		breakthrough = 6
+		soft_attack = 28
+		hard_attack = 2
+		ap_attack = 8
+		build_cost_ic = 3.8
+		resources = { steel = 2 }
+		fuel_consumption = 0.4
+	}
+
+	mo_arty_1990 = {
+		year = 1990
+		archetype = mo_arty_eq
+		parent = mo_arty_1960
+		priority = 50
+		reliability = 0.83
+		defense = 13
+		breakthrough = 9
+		soft_attack = 38
+		hard_attack = 4
+		ap_attack = 15
+		build_cost_ic = 5.2
+		resources = { steel = 3 tungsten = 1 }
+		fuel_consumption = 1.1
+	}
+
+	mo_arty_2024_gmlrs = {
+		year = 2024
+		archetype = mo_arty_eq
+		parent = mo_arty_1990
+		priority = 50
+		reliability = 0.84
+		defense = 16
+		breakthrough = 14
+		soft_attack = 48
+		hard_attack = 8
+		ap_attack = 28
+		build_cost_ic = 7.4
+		resources = { steel = 3 tungsten = 2 }
+		fuel_consumption = 1.4
+	}
+
+	mo_arty_2035_cheap = {
+		year = 2035
+		archetype = mo_arty_eq
+		parent = mo_arty_2024_gmlrs
+		priority = 50
+		reliability = 0.90
+		defense = 18
+		breakthrough = 13
+		soft_attack = 46
+		hard_attack = 7
+		ap_attack = 24
+		build_cost_ic = 5.4
+		resources = { steel = 2 tungsten = 1 }
+		fuel_consumption = 1.0
+	}
+
+	# ---------------------------------------------------------------------
+	# 5. ПВО, ЗРК И МОБИЛЬНЫЕ ОГНЕВЫЕ ГРУППЫ (1970–2040)
+	# ---------------------------------------------------------------------
+	mo_sam_eq = {
+		year = 1970
+		is_archetype = yes
+		picture = archetype_anti_air_equipment
+		is_buildable = no
+		type = anti_air
+		group_by = archetype
+		interface_category = interface_category_land
+		reliability = 0.82
+		defense = 6
+		breakthrough = 1
+		soft_attack = 3
+		hard_attack = 6
+		ap_attack = 20
+		air_attack = 24
+		build_cost_ic = 5.0
+		resources = { steel = 2 aluminium = 1 }
+		fuel_consumption = 0.5
+	}
+
+	mo_sam_1970 = {
+		year = 1970
+		archetype = mo_sam_eq
+		priority = 40
+		reliability = 0.80
+		air_attack = 24
+		build_cost_ic = 4.6
+		resources = { steel = 2 aluminium = 1 }
+	}
+
+	mo_sam_2000 = {
+		year = 2000
+		archetype = mo_sam_eq
+		parent = mo_sam_1970
+		priority = 40
+		reliability = 0.82
+		defense = 8
+		air_attack = 38
+		build_cost_ic = 6.8
+		resources = { steel = 2 aluminium = 2 tungsten = 1 }
+	}
+
+	mo_sam_2027 = {
+		year = 2027
+		archetype = mo_sam_eq
+		parent = mo_sam_2000
+		priority = 40
+		reliability = 0.85
+		defense = 10
+		air_attack = 52
+		build_cost_ic = 8.4
+		resources = { steel = 2 aluminium = 2 tungsten = 1 }
+	}
+
+	mo_sam_2035_mob = {
+		year = 2035
+		archetype = mo_sam_eq
+		parent = mo_sam_2027
+		priority = 40
+		reliability = 0.90
+		defense = 12
+		air_attack = 58
+		build_cost_ic = 6.6
+		resources = { steel = 2 aluminium = 1 }
+	}
+}

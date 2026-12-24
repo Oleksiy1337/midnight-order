@@ -21,7 +21,6 @@ state = {
 			set_province_controller = 16524
 			set_province_controller = 16527
 			set_province_controller = 16533
-			set_province_controller = 16534
 		}
 		victory_points = { 11405 6 } #Zaporizhzhia
 		victory_points = { 11700 2 } #Melitopol

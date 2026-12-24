@@ -24,3 +24,10 @@ set_popularities = {
 	communism = 5
 	fascism = 20
 }
+
+set_technology = {
+	mo_arty_towed_1960 = 1
+	mo_inf_atgm_1990 = 1
+	mo_inf_small_arms_1960 = 1
+	mo_inf_small_arms_1980 = 1
+}
