@@ -23,6 +23,7 @@
 - [docs/LORE.md](docs/LORE.md) — лор, три акта, театры войны, ключевые особенности.
 - [docs/TIMELINE.md](docs/TIMELINE.md) — детальная хронология событий 2027–2032.
 - [docs/MECHANICS.md](docs/MECHANICS.md) — Часы Судного дня, эффект «растянутого одеяла», 5 параметров выживания.
+- [docs/UKR_FOCUSES.md](docs/UKR_FOCUSES.md) — детальное дерево фокусов Украины.
 - [docs/USA_FOCUSES.md](docs/USA_FOCUSES.md) — детальное дерево фокусов США.
 - [docs/RUS_FOCUSES.md](docs/RUS_FOCUSES.md) — детальное дерево фокусов России.
 - [docs/BALANCE.md](docs/BALANCE.md) — математика Часов, вязкость фронтов (эталон — Украина), сетка фокусов.
