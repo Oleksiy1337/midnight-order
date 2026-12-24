@@ -16,27 +16,12 @@ state = {
 		}
 		buildings = {
 			infrastructure = 3
-			internet_station = 2
-			renewable_energy_infra = 1
-			offices = 2
 			nuclear_reactor = 2
 			air_base = 9
 		}
 
-		set_variable = { state_renewable_capacity_factor_modifier_var = 0.999 }
-		set_variable = { hydroelectric_energy_production_var = 0.800 } #bit sus as it might be storage
-		set_variable = { hydroelectric_energy_storage_var = 0 }
-		add_dynamic_modifier = { modifier = hydroelectric_infrastructure_in_state }
-		set_variable = { productivity_state_var = 1040 }
+ #bit sus as it might be storage
 
-		add_province_modifier = {
-			static_modifiers = { terrain_reims }
-			province = { id = 13011 }
-		}
-		add_province_modifier = {
-			static_modifiers = { terrain_nancy }
-			province = { id = 11488 }
-		}
 	}
 
 	provinces = {
@@ -44,5 +29,5 @@ state = {
 	}
 	manpower = 2517797
 	buildings_max_level_factor = 1.000
-	state_category = state_04
+	state_category = town
 }

@@ -2,7 +2,7 @@ state = {
 	id = 387
 	name = "STATE_387"
 	manpower = 5336660
-	state_category = state_06
+	state_category = large_town
 
 	resources = {
 		steel = 3
@@ -22,12 +22,10 @@ state = {
 		victory_points = { 4150 1 } #Sidi bel Abbès
 		buildings = {
 			infrastructure = 2
-			internet_station = 1
 			dockyard = 1
 			arms_factory = 1
 			industrial_complex = 1
 			air_base = 4
-			offices = 1
 			7132 = {
 				naval_base = 8
 				naval_facility = 1
@@ -38,13 +36,6 @@ state = {
 					}
 				}
 			}
-			fossil_powerplant = 1
-		}
-		set_variable = { state_renewable_capacity_factor_modifier_var = 1.227 }
-		set_variable = { productivity_state_var = 943 }
-		add_province_modifier = {
-			static_modifiers = { terrain_oran }
-			province = { id = 7132 }
 		}
 	}
 

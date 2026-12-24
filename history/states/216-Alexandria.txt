@@ -2,7 +2,7 @@ state = {
 	id = 216
 	name = "STATE_216"
 	manpower = 18150322
-	state_category = state_11
+	state_category = large_city
 
 	resources = {
 		oil = 7
@@ -10,7 +10,6 @@ state = {
 
 	history = {
 		owner = EGY
-		set_variable = { state_renewable_capacity_factor_modifier_var = 1.375 }
 		victory_points = {
 			4076 29
 		}
@@ -25,11 +24,9 @@ state = {
 		}
 		buildings = {
 			infrastructure = 1
-			internet_station = 0
 			arms_factory = 1
 			dockyard = 1
 			industrial_complex = 4
-			offices = 2
 			air_base = 7
 			4076 = {
 				naval_base = 8
@@ -41,28 +38,10 @@ state = {
 					}
 				}
 			}
-			fossil_powerplant = 3
 			synthetic_refinery = 1
 		}
 		add_core_of = EGY
-		set_variable = { productivity_state_var = 517 }
 
-		add_province_modifier = {
-			static_modifiers = { terrain_alexandria }
-			province = { id = 4076 }
-		}
-		add_province_modifier = {
-			static_modifiers = { terrain_marsa_matruh }
-			province = { id = 11967 }
-		}
-		add_province_modifier = {
-			static_modifiers = { terrain_damanhour }
-			province = { id = 10073 }
-		}
-		add_province_modifier = {
-			static_modifiers = { terrain_kafar_al_shaykh }
-			province = { id = 7091 }
-		}
 	}
 
 	provinces = {

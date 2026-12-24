@@ -10,7 +10,6 @@ state = {
 
 	history = {
 		owner = CAM
-		set_variable = { state_renewable_capacity_factor_modifier_var = 0.508 }
 		victory_points = {
 			10831 2
 		}
@@ -19,7 +18,6 @@ state = {
 		}
 		buildings = {
 			infrastructure = 1
-			internet_station = 0
 			air_base = 2
 			10831 = {
 				naval_base = 1
@@ -29,7 +27,6 @@ state = {
 		}
 		add_core_of = CAM
 		add_core_of = NIG
-		set_variable = { productivity_state_var = 638 }
 	}
 
 	provinces = {
@@ -37,5 +34,5 @@ state = {
 	}
 	manpower = 4559372
 	buildings_max_level_factor = 1.000
-	state_category = state_05
+	state_category = town
 }

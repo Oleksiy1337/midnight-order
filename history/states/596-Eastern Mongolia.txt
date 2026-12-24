@@ -53,20 +53,12 @@ state = {
 		}
 		buildings = {
 			infrastructure = 1
-			internet_station = 1
 			industrial_complex = 1
 			air_base = 4
-			fossil_powerplant = 2
 		}
-		set_variable = { state_renewable_capacity_factor_modifier_var = 1.063 }
 		add_core_of = MON
 		add_claim_by = TAI
-		set_variable = { productivity_state_var = 482 }
 
-		add_province_modifier = {
-			static_modifiers = { terrain_ulan_bator }
-			province = { id = 4801 }
-		}
 	}
 
 	provinces = {
@@ -74,5 +66,5 @@ state = {
 	}
 	manpower = 1915752
 	buildings_max_level_factor = 1.000
-	state_category = state_03
+	state_category = rural
 }

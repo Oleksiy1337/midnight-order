@@ -12,36 +12,13 @@ state = {
 		victory_points = { 9830 1 } #Nigde
 		buildings = {
 			infrastructure = 1
-			internet_station = 1
 			arms_factory = 1
 			industrial_complex = 2
 			air_base = 4
 		}
-		set_variable = { state_renewable_capacity_factor_modifier_var = 1.464 }
-		set_variable = { productivity_state_var = 490 }
 		
-		add_province_modifier = {
-			static_modifiers = { terrain_kayseri }
-			province = { id = 921 }
-		}
-		add_province_modifier = {
-			static_modifiers = { terrain_nevsehir }
-			province = { id = 961 }
-		}
-		add_province_modifier = {
-			static_modifiers = { terrain_konya }
-			province = { id = 940 }
-		}
 		
-		add_province_modifier = {
-			static_modifiers = { terrain_aksaray }
-			province = { id = 9763 }
-		}
 		
-		add_province_modifier = {
-			static_modifiers = { terrain_nigde }
-			province = { id = 9830 }
-		}
 	}
 
 	provinces = {
@@ -49,5 +26,5 @@ state = {
 	}
 	manpower = 4254351
 	buildings_max_level_factor = 1.000
-	state_category = state_05
+	state_category = town
 }

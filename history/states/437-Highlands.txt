@@ -2,7 +2,7 @@ state = {
 	id = 437
 	name = "STATE_437"
 	manpower = 357826
-	state_category = state_01
+	state_category = pastoral
 
 	history = {
 		owner = ENG
@@ -14,22 +14,12 @@ state = {
 		buildings = {
 			air_base = 1
 			infrastructure = 2
-			internet_station = 2
 			industrial_complex = 1
 			11064 = {
 				naval_base = 6
 			}
 		}
-		set_variable = { state_renewable_capacity_factor_modifier_var = 1.484 }
-		set_variable = { hydroelectric_energy_production_var = 0.730 }
-		set_variable = { hydroelectric_energy_storage_var = 0 }
-		add_dynamic_modifier = { modifier = hydroelectric_infrastructure_in_state }
-		set_variable = { productivity_state_var = 662 }
 
-		add_province_modifier = {
-			static_modifiers = { terrain_thurso }
-			province = { id = 11064 }
-		}
 	}
 
 	provinces = {

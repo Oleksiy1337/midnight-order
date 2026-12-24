@@ -2,7 +2,7 @@ state = {
 	id = 782
 	name = "STATE_782"
 	manpower = 4041769
-	state_category = state_05
+	state_category = town
 
 	resources = {
 		oil = 1
@@ -12,7 +12,6 @@ state = {
 
 	history = {
 		owner = USA
-		set_variable = { state_renewable_capacity_factor_modifier_var = 0.826 }
 		victory_points = { 15780 1 } #Louisville
 		victory_points = { 15777 5 } #Williamstown
 		victory_points = { 15784 1 } #Bowling Green
@@ -28,18 +27,13 @@ state = {
 
 		buildings = {
 			infrastructure = 2
-			internet_station = 2
 			arms_factory = 1
 			air_base = 1
 			industrial_complex = 1
-			renewable_energy_infra = 1
-			fossil_powerplant = 1
-			enrichment_facility = 1
 			synthetic_refinery = 1
 		}
 		add_core_of = USA
 		add_core_of = GLC
-		set_variable = { productivity_state_var = 985 }
 	}
 
 	provinces = {

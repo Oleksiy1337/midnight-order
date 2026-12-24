@@ -2,7 +2,7 @@ state = {
 	id = 888
 	name = "STATE_888"
 	manpower = 7918344
-	state_category = state_07
+	state_category = large_town
 
 	history = {
 		owner = BRA
@@ -14,26 +14,16 @@ state = {
 
 		buildings = {
 			infrastructure = 1
-			internet_station = 1
 			industrial_complex = 2
 			arms_factory = 2
-			renewable_energy_infra = 2
-			offices = 2
 			air_base = 1
 			5168 = {
 				naval_base = 2
 			}
-			fossil_powerplant = 1
 
 		}
-		set_variable = { state_renewable_capacity_factor_modifier_var = 1.430 }
 		add_core_of = BRA
-		set_variable = { productivity_state_var = 680 }
 
-		add_province_modifier = {
-			static_modifiers = { terrain_recife }
-			province = { id = 5168 }
-		}
 	}
 
 	provinces = {

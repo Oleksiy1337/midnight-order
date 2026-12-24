@@ -2,7 +2,7 @@ state = {
 	id = 537
 	name = "STATE_537"
 	manpower = 35527804
-	state_category = state_15
+	state_category = megalopolis
 
 	resources = {
 		oil = 35
@@ -45,9 +45,7 @@ state = {
 		}
 		buildings = {
 			infrastructure = 2
-			internet_station = 1
 			industrial_complex = 7
-			offices = 1
 			dockyard = 1
 			arms_factory = 2
 			fuel_silo = 1
@@ -55,36 +53,16 @@ state = {
 			nuclear_reactor = 1
 			radar_station = 1
 			anti_air_building = 1
-			agriculture_district = 6
 			7071 = {
 				naval_base = 6
 			}
 			4196 = {
 				naval_base = 4
 			}
-			fossil_powerplant = 3
 		}
-		set_variable = { state_renewable_capacity_factor_modifier_var = 0.948 }
 		add_core_of = CHI
 		add_core_of = TAI
-		set_variable = { productivity_state_var = 755 }
 
-		add_province_modifier = {
-			static_modifiers = { terrain_fuzhou }
-			province = { id = 4196 }
-		}
-		add_province_modifier = {
-			static_modifiers = { terrain_xiamen }
-			province = { id = 7071 }
-		}
-		add_province_modifier = {
-			static_modifiers = { terrain_zhangpu }
-			province = { id = 10010 }
-		}
-		add_province_modifier = {
-			static_modifiers = { terrain_quanzhou }
-			province = { id = 11986 }
-		}
 	}
 
 	provinces = {

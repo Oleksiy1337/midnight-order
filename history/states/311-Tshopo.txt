@@ -4,7 +4,6 @@ state = {
 
 	history = {
 		owner = DRC
-		set_variable = { state_renewable_capacity_factor_modifier_var = 0.506 }
 		add_core_of = DRC
 		add_core_of = RCD
 		add_core_of = MLC
@@ -55,16 +54,9 @@ state = {
 		victory_points = { 6248 2 }
 		buildings = {
 			infrastructure = 0
-			internet_station = 0
 			air_base = 2
 		}
 
-		set_variable = { productivity_state_var = 414 }
-
-		add_province_modifier = {
-			static_modifiers = { terrain_kisangani }
-			province = { id = 1950 }
-		}
 	}
 
 	provinces = {
@@ -72,5 +64,5 @@ state = {
 	}
 	manpower = 4258265
 	buildings_max_level_factor = 1.000
-	state_category = state_05
+	state_category = town
 }

@@ -2,7 +2,7 @@ state = {
 	id = 680
 	name = "STATE_680"
 	manpower = 2802771
-	state_category = state_03
+	state_category = rural
 
 	history = {
 		owner = SOV
@@ -15,24 +15,16 @@ state = {
 
 		buildings = {
 			infrastructure = 2
-			internet_station = 2
 			arms_factory = 1
 			air_base = 4
 			7274 = {
 				# Sukhoi?
 				air_facility = 1
 			}
-			rail_terminal = 1
 		}
 
-		set_variable = { state_renewable_capacity_factor_modifier_var = 0.823 }
 		add_core_of = SOV
-		set_variable = { productivity_state_var = 532 }
 
-		add_province_modifier = {
-			static_modifiers = { terrain_novosibirsk }
-			province = { id = 7274 }
-		}
 	}
 
 	provinces = {

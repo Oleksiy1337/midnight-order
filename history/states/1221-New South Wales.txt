@@ -21,13 +21,10 @@ state = {
 		victory_points = { 4500 1 }
 		buildings = {
 			infrastructure = 3
-			internet_station = 2
 			industrial_complex = 1
-			offices = 1
 			arms_factory = 1
 			dockyard = 1
 			air_base = 6
-			agriculture_district = 2
 			12406 = {
 				naval_base = 10
 				naval_headquarters = {
@@ -37,54 +34,6 @@ state = {
 					}
 				}
 			}
-			fossil_powerplant = 1
-			rail_terminal = 1
-		}
-		set_variable = { state_renewable_capacity_factor_modifier_var = 1.479 }
-		set_variable = { hydroelectric_energy_production_var = 4.157 }
-		set_variable = { hydroelectric_energy_storage_var = 0 }
-		add_dynamic_modifier = { modifier = hydroelectric_infrastructure_in_state }
-		set_variable = { productivity_state_var = 983 }
-
-		add_province_modifier = {
-			static_modifiers = { terrain_sydney }
-			province = { id = 12406 }
-		}
-		add_province_modifier = {
-			static_modifiers = { terrain_AST_newcastle }
-			province = { id = 7520 }
-		}
-		add_province_modifier = {
-			static_modifiers = { terrain_albury }
-			province = { id = 1667 }
-		}
-		add_province_modifier = {
-			static_modifiers = { terrain_wagga_wagga }
-			province = { id = 10455 }
-		}
-		add_province_modifier = {
-			static_modifiers = { terrain_wollongong }
-			province = { id = 4864 }
-		}
-		add_province_modifier = {
-			static_modifiers = { terrain_orange }
-			province = { id = 10427 }
-		}
-		add_province_modifier = {
-			static_modifiers = { terrain_dubbo }
-			province = { id = 4478 }
-		}
-		add_province_modifier = {
-			static_modifiers = { terrain_coffs_harbour }
-			province = { id = 7450 }
-		}
-		add_province_modifier = {
-			static_modifiers = { terrain_tamworth }
-			province = { id = 7471 }
-		}
-		add_province_modifier = {
-			static_modifiers = { terrain_broken_hill }
-			province = { id = 2114 }
 		}
 
 	}
@@ -94,5 +43,5 @@ state = {
 	}
 	manpower = 6480486
 	buildings_max_level_factor = 1.000
-	state_category = state_06
+	state_category = large_town
 }

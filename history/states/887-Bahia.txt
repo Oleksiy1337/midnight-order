@@ -48,26 +48,13 @@ state = {
 		}
 		buildings = {
 			infrastructure = 1
-			internet_station = 0
-			renewable_energy_infra = 1
 			air_base = 2
-			agriculture_district = 1
 			10946 = {
 				naval_base = 5
 			}
-			fossil_powerplant = 1
 		}
-		set_variable = { state_renewable_capacity_factor_modifier_var = 1.455 }
 		add_core_of = BRA
-		set_variable = { hydroelectric_energy_production_var = 3.091 }
-		set_variable = { hydroelectric_energy_storage_var = 0 }
-		add_dynamic_modifier = { modifier = hydroelectric_infrastructure_in_state }
-		set_variable = { productivity_state_var = 615 }
 
-		add_province_modifier = {
-			static_modifiers = { terrain_salvador }
-			province = { id = 10946 }
-		}
 	}
 
 	provinces = {
@@ -75,5 +62,5 @@ state = {
 	}
 	manpower = 13344794
 	buildings_max_level_factor = 1.000
-	state_category = state_10
+	state_category = large_city
 }

@@ -8,7 +8,6 @@ state = {
 
 	history = {
 		owner = CBD
-		set_variable = { state_renewable_capacity_factor_modifier_var = 0.618 }
 		victory_points = {
 			4302 5
 		}
@@ -17,17 +16,11 @@ state = {
 		}
 		buildings = {
 			infrastructure = 0
-			internet_station = 0
 			air_base = 1
 
 		}
 		add_core_of = CBD
-		set_variable = { productivity_state_var = 429 }
 
-		add_province_modifier = {
-			static_modifiers = { terrain_siem_reap }
-			province = { id = 4302 }
-		}
 	}
 
 	provinces = {
@@ -35,5 +28,5 @@ state = {
 	}
 	manpower = 2456165
 	buildings_max_level_factor = 1.000
-	state_category = state_03
+	state_category = rural
 }

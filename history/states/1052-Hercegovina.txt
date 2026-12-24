@@ -5,22 +5,15 @@ state = {
 
 	history = {
 		owner = BOS
-		set_variable = { state_renewable_capacity_factor_modifier_var = 0.846 }
 		victory_points = {
 			9894 1
 		}
 		buildings = {
 			infrastructure = 1
-			internet_station = 1
 		}
 		add_core_of = BOS
 		add_core_of = HZG
-		set_variable = { productivity_state_var = 461 }
 
-		add_province_modifier = {
-			static_modifiers = { terrain_mostar }
-			province = { id = 9894 }
-		}
 	}
 
 	provinces = {
@@ -28,5 +21,5 @@ state = {
 	}
 	manpower = 443485
 	buildings_max_level_factor = 1.000
-	state_category = state_01
+	state_category = pastoral
 }

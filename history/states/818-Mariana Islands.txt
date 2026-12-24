@@ -2,11 +2,10 @@ state = {
 	id = 818
 	name = "STATE_818"
 	manpower = 197846
-	state_category = state_00
+	state_category = enclave
 
 	history = {
 		owner = USA
-		set_variable = { state_renewable_capacity_factor_modifier_var = 1.398 }
 		victory_points = { 12140 5 } #Guam
 		victory_points = { 3995 3 } #Saipan
 		victory_points = { 13023 1 } #Rota
@@ -14,7 +13,6 @@ state = {
 
 		buildings = {
 			infrastructure = 3
-			internet_station = 2
 			air_base = 6
 
 			12140 = {
@@ -34,12 +32,7 @@ state = {
 			}
 		}
 		add_core_of = HWI
-		set_variable = { productivity_state_var = 580 }
 
-		add_province_modifier = {
-			static_modifiers = { terrain_guam }
-			province = { id = 12140 }
-		}
 	}
 
 	provinces = {

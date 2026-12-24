@@ -4,7 +4,6 @@ state = {
 
 	history = {
 		owner = ITA
-		set_variable = { state_renewable_capacity_factor_modifier_var = 0.926 }
 		add_core_of = ITA
 
 		victory_points = { 3780 10 }
@@ -12,30 +11,15 @@ state = {
 
 		buildings = {
 			infrastructure = 3
-			internet_station = 2
 			arms_factory = 4
 			industrial_complex = 3
-			offices = 6
 			air_base = 10
 			anti_air_building = 3
-			fossil_powerplant = 6
-			composite_plant = 1
 			synthetic_refinery = 1
-			rail_terminal = 1
 		}
-		set_variable = { hydroelectric_energy_production_var = 5.636 } #average power output in gw of all hydropower infrastructure in the state (you can convert it from annual twh if you have that data)
-		set_variable = { hydroelectric_energy_storage_var = 300 } #this is the storage capacity of the dam in gwh				   #divide the number of annual twh produced by 8.760 to obtain the average power in gw
-		add_dynamic_modifier = { modifier = hydroelectric_infrastructure_in_state }
-		set_variable = { productivity_state_var = 1386 }
+ #average power output in gw of all hydropower infrastructure in the state (you can convert it from annual twh if you have that data)
+ #this is the storage capacity of the dam in gwh				   #divide the number of annual twh produced by 8.760 to obtain the average power in gw
 
-		add_province_modifier = {
-			static_modifiers = { terrain_milan }
-			province = { id = 3780 }
-		}
-		add_province_modifier = {
-			static_modifiers = { terrain_brescia }
-			province = { id = 773 }
-		}
 	}
 
 	provinces = {
@@ -43,5 +27,5 @@ state = {
 	}
 	manpower = 9825530
 	buildings_max_level_factor = 1.000
-	state_category = state_08
+	state_category = city
 }

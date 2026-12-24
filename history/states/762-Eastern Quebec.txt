@@ -36,8 +36,6 @@ state = {
 		}
 		buildings = {
 			infrastructure = 3
-			internet_station = 2
-			offices = 2
 			arms_factory = 1
 			dockyard = 1
 			industrial_complex = 1
@@ -48,20 +46,9 @@ state = {
 			}
 		}
 
-		set_variable = { state_renewable_capacity_factor_modifier_var = 1.240 }
-
-		set_variable = { hydroelectric_energy_production_var = 15.987 }
-		set_variable = { hydroelectric_energy_storage_var = 0 }
-		add_dynamic_modifier = { modifier = hydroelectric_infrastructure_in_state }
-
 		add_core_of = CAN
 		add_core_of = QUE
-		set_variable = { productivity_state_var = 785 }
 
-		add_province_modifier = {
-			static_modifiers = { terrain_quebec }
-			province = { id = 12149 }
-		}
 	}
 
 	provinces = {
@@ -69,5 +56,5 @@ state = {
 	}
 	manpower = 4356921
 	buildings_max_level_factor = 1.000
-	state_category = state_05
+	state_category = town
 }

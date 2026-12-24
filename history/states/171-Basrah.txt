@@ -18,27 +18,14 @@ state = {
 		}
 		buildings = {
 			infrastructure = 1
-			internet_station = 1
 			arms_factory = 2
-			offices = 1
 			air_base = 2
 			9045 = {
 				naval_base = 2
 			}
-			fossil_powerplant = 1
 		}
-		set_variable = { state_renewable_capacity_factor_modifier_var = 1.225 }
 		add_core_of = IRQ
-		set_variable = { productivity_state_var = 484 }
 
-		add_province_modifier = {
-			static_modifiers = { terrain_basrah }
-			province = { id = 2089 }
-		}
-		add_province_modifier = {
-			static_modifiers = { terrain_az_zubayr }
-			province = { id = 9045 }
-		}
 	}
 
 	provinces = {
@@ -46,5 +33,5 @@ state = {
 	}
 	manpower = 1884407
 	buildings_max_level_factor = 1.000
-	state_category = state_03
+	state_category = rural
 }

@@ -2,14 +2,13 @@ state = {
 	id = 447
 	name = "STATE_447"
 	manpower = 94583410
-	state_category = state_18
+	state_category = megalopolis
 
 	resources = {
 		steel = 30
 	}
 	history = {
 		owner = RAJ
-		set_variable = { state_renewable_capacity_factor_modifier_var = 0.662 }
 		victory_points = {
 			4571 4
 		}
@@ -42,26 +41,10 @@ state = {
 		}
 		buildings = {
 			infrastructure = 0
-			internet_station = 0
 			arms_factory = 3
 			industrial_complex = 6
-			offices = 3
-			renewable_energy_infra = 1
-			fossil_powerplant = 5
-			composite_plant = 1
 		}
 		add_core_of = RAJ
-		set_variable = { productivity_state_var = 596 }
-
-		add_province_modifier = {
-			static_modifiers = { terrain_patna }
-			province = { id = 4516 }
-		}
-
-		add_province_modifier = {
-			static_modifiers = { terrain_geraldton }
-			province = { id = 1541 }
-		}
 
 	}
 

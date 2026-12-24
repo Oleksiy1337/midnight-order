@@ -32,32 +32,16 @@ state = {
 		}
 		buildings = {
 			infrastructure = 1
-			internet_station = 1
 			industrial_complex = 1
 			air_base = 2
 			10309 = {
 				naval_base = 4
 
 			}
-			fossil_powerplant = 1
 
 		}
-		set_variable = { state_renewable_capacity_factor_modifier_var = 0.867 }
 		add_core_of = VIE
-		set_variable = { productivity_state_var = 603 }
 
-		add_province_modifier = {
-			static_modifiers = { terrain_vinh }
-			province = { id = 4397 }
-		}
-		add_province_modifier = {
-			static_modifiers = { terrain_da_nang }
-			province = { id = 10309 }
-		}
-		add_province_modifier = {
-			static_modifiers = { terrain_quy_nhon }
-			province = { id = 4334 }
-		}
 	}
 
 	provinces = {
@@ -65,5 +49,5 @@ state = {
 	}
 	manpower = 13354014
 	buildings_max_level_factor = 1.000
-	state_category = state_10
+	state_category = large_city
 }

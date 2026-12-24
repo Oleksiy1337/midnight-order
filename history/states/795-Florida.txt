@@ -2,11 +2,10 @@ state = {
 	id = 795
 	name = "STATE_795"
 	manpower = 15982378
-	state_category = state_10
+	state_category = large_city
 
 	history = {
 		owner = USA
-		set_variable = { state_renewable_capacity_factor_modifier_var = 1.248 }
 		victory_points = { 1843 10 } #Miami
 		victory_points = { 15930 5 } #Tampa
 		victory_points = { 12439 5 } #Orlando
@@ -30,12 +29,10 @@ state = {
 
 		buildings = {
 			infrastructure = 3
-			internet_station = 2
 			arms_factory = 1
 			dockyard = 4
 			air_base = 10
 			industrial_complex = 4
-			offices = 2
 			radar_station = 2
 			anti_air_building = 2
 			nuclear_reactor = 1
@@ -50,28 +47,9 @@ state = {
 			12246 = { naval_base = 2 }
 			7388 = { naval_base = 2 }
 			10352 = { naval_base = 5 }
-			fossil_powerplant = 3
-			composite_plant = 1
 		}
 		add_core_of = USA
-		set_variable = { productivity_state_var = 1140 }
 
-		add_province_modifier = {
-			static_modifiers = { terrain_miami }
-			province = { id = 1843 }
-		}
-		add_province_modifier = {
-			static_modifiers = { terrain_tampa }
-			province = { id = 15930 }
-		}
-		add_province_modifier = {
-			static_modifiers = { terrain_key_west }
-			province = { id = 12246 }
-		}
-		add_province_modifier = {
-			static_modifiers = { terrain_KSC }
-			province = { id = 12439 }
-		}
 	}
 
 	provinces = {

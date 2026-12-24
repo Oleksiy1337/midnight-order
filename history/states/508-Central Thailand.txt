@@ -9,7 +9,6 @@ state = {
 
 	history = {
 		owner = SIA
-		set_variable = { state_renewable_capacity_factor_modifier_var = 0.747 }
 		victory_points = {
 			7408 15
 		}
@@ -24,13 +23,10 @@ state = {
 		}
 		buildings = {
 			infrastructure = 2
-			internet_station = 2
 			industrial_complex = 8
-			offices = 3
 			dockyard = 1
 			arms_factory = 1
 			air_base = 8
-			agriculture_district = 2
 			4433 = {
 				naval_base = 8
 				naval_facility = 1
@@ -44,25 +40,10 @@ state = {
 			7408 = {
 				naval_base = 2
 			}
-			fossil_powerplant = 6
-			composite_plant = 1
 			synthetic_refinery = 1
-			rail_terminal = 1
 		}
-		set_variable = { hydroelectric_energy_production_var = 0.361 }
-		set_variable = { hydroelectric_energy_storage_var = 0 }
-		add_dynamic_modifier = { modifier = hydroelectric_infrastructure_in_state }
 		add_core_of = SIA
-		set_variable = { productivity_state_var = 727 }
 
-		add_province_modifier = {
-			static_modifiers = { terrain_bangkok }
-			province = { id = 7408 }
-		}
-		add_province_modifier = {
-			static_modifiers = { terrain_pattaya }
-			province = { id = 4433 }
-		}
 	}
 
 	provinces = {
@@ -70,5 +51,5 @@ state = {
 	}
 	manpower = 25057844
 	buildings_max_level_factor = 1.000
-	state_category = state_13
+	state_category = metropolis
 }

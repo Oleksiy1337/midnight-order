@@ -5,10 +5,8 @@ state = {
 
 	history = {
 		owner = FRA
-		set_variable = { state_renewable_capacity_factor_modifier_var = 1.707 }
 		buildings = {
 			infrastructure = 2
-			internet_station = 1
 			2165 = {
 				naval_base = 1
 
@@ -16,13 +14,7 @@ state = {
 
 		}
 		add_core_of = FRA
-		set_variable = { productivity_state_var = 725 }
 
-
-		add_province_modifier = {
-			static_modifiers = { terrain_kerguelen }
-			province = { id = 2165 }
-		}
 	}
 
 	provinces = {
@@ -30,6 +22,6 @@ state = {
 	}
 	manpower = 118
 	buildings_max_level_factor = 1.000
-	state_category = state_inhospitable
+	state_category = wasteland
 	local_supplies = 0.000
 }

@@ -2,7 +2,7 @@ state = {
 	id = 800
 	name = "STATE_800"
 	manpower = 21369137
-	state_category = state_12
+	state_category = metropolis
 
 	resources = {
 		oil = 165
@@ -51,52 +51,22 @@ state = {
 		victory_points = { 1954 1 } #Marfa
 		victory_points = { 15361 1 } #Marathon
 
-		set_variable = { state_renewable_capacity_factor_modifier_var = 1.444 }
-
 		buildings = {
 			infrastructure = 3
-			internet_station = 2
 			arms_factory = 7
 			dockyard = 2
 			air_base = 10
 			industrial_complex = 7
-			offices = 2
 			fuel_silo = 2
 			nuclear_reactor = 1
-			agriculture_district = 3
-			microchip_plant = 2
 			10337 = { naval_base = 4 }
 			2042 = { naval_base = 2 }
 			4884 = { naval_base = 1 }
-			fossil_powerplant = 5
-			composite_plant = 2
 			synthetic_refinery = 2
-			rail_terminal = 1
 		}
 		add_core_of = USA
 		add_core_of = TEX
-		set_variable = { productivity_state_var = 1160 }
 
-		add_province_modifier = {
-			static_modifiers = { terrain_austin }
-			province = { id = 15368 }
-		}
-		add_province_modifier = {
-			static_modifiers = { terrain_houston }
-			province = { id = 10337 }
-		}
-		add_province_modifier = {
-			static_modifiers = { terrain_san_antonio }
-			province = { id = 15365 }
-		}
-		add_province_modifier = {
-			static_modifiers = { terrain_dallas }
-			province = { id = 805 }
-		}
-		add_province_modifier = {
-			static_modifiers = { terrain_san_antonio }
-			province = { id = 15366 }
-		}
 	}
 
 	provinces = {

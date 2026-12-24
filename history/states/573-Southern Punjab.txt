@@ -20,16 +20,10 @@ state = {
 		}
 		buildings = {
 			infrastructure = 1
-			internet_station = 0
 			industrial_complex = 3
 			arms_factory = 2
-			offices = 1
-			agriculture_district = 2
-			fossil_powerplant = 2
 		}
 
-		set_variable = { productivity_state_var = 463 }
-		set_variable = { state_renewable_capacity_factor_modifier_var = 0.911 }
 	}
 
 	provinces = {
@@ -37,6 +31,6 @@ state = {
 	}
 	manpower = 28585833
 	buildings_max_level_factor = 1.000
-	state_category = state_14
+	state_category = megalopolis
 
 }

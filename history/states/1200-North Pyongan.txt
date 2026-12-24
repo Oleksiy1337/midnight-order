@@ -4,7 +4,6 @@ state = {
 
 	history = {
 		owner = NKO
-		set_variable = { state_renewable_capacity_factor_modifier_var = 1.279 }
 		victory_points = {
 			11835 3
 		}
@@ -13,21 +12,11 @@ state = {
 		}
 		buildings = {
 			infrastructure = 1
-			internet_station = 1
 			air_base = 5
 		}
 		add_core_of = NKO
 		add_core_of = KOR
-		set_variable = { productivity_state_var = 190 }
 
-		add_province_modifier = {
-			static_modifiers = { terrain_sinuiju }
-			province = { id = 11835 }
-		}
-		add_province_modifier = {
-			static_modifiers = { terrain_kusong }
-			province = { id = 912 }
-		}
 	}
 
 	provinces = {
@@ -35,5 +24,5 @@ state = {
 	}
 	manpower = 2741040
 	buildings_max_level_factor = 1.000
-	state_category = state_04
+	state_category = town
 }

@@ -4,7 +4,6 @@ state = {
 
 	history = {
 		owner = MAL
-		set_variable = { state_renewable_capacity_factor_modifier_var = 0.901 }
 		victory_points = {
 			10788 10
 		}
@@ -17,7 +16,6 @@ state = {
 		}
 		add_core_of = MAL
 		add_core_of = TUA
-		set_variable = { productivity_state_var = 484 }
 	}
 
 	provinces = {
@@ -25,5 +23,5 @@ state = {
 	}
 	manpower = 778101
 	buildings_max_level_factor = 1.000
-	state_category = state_01
+	state_category = pastoral
 }

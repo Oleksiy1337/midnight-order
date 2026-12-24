@@ -9,7 +9,6 @@ state = {
 
 	history = {
 		owner = SIA
-		set_variable = { state_renewable_capacity_factor_modifier_var = 0.639 }
 		victory_points = {
 			10384 5
 		}
@@ -30,30 +29,13 @@ state = {
 		}
 		buildings = {
 			infrastructure = 0
-			internet_station = 0
 			arms_factory = 1
 			industrial_complex = 6
-			offices = 2
-			renewable_energy_infra = 2
 			air_base = 4
-			fossil_powerplant = 4
 
 		}
 		add_core_of = SIA
-		set_variable = { productivity_state_var = 370 }
 
-		add_province_modifier = {
-			static_modifiers = { terrain_udon_thani }
-			province = { id = 10384 }
-		}
-		add_province_modifier = {
-			static_modifiers = { terrain_khon_kaen }
-			province = { id = 12373 }
-		}
-		add_province_modifier = {
-			static_modifiers = { terrain_nakhon_ratchasima }
-			province = { id = 12195 }
-		}
 	}
 
 	provinces = {
@@ -61,5 +43,5 @@ state = {
 	}
 	manpower = 18579547
 	buildings_max_level_factor = 1.000
-	state_category = state_11
+	state_category = large_city
 }

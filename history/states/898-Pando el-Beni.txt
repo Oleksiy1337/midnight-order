@@ -3,11 +3,10 @@ state = {
 	name = "STATE_898"
 	manpower = 491509
 	buildings_max_level_factor = 1.000
-	state_category = state_01
+	state_category = pastoral
 
 	history = {
 		owner = BOL
-		set_variable = { state_renewable_capacity_factor_modifier_var = 0.457 }
 		add_core_of = BOL
 
 		victory_points = { 10996 1 }
@@ -16,9 +15,7 @@ state = {
 
 		buildings = {
 			infrastructure = 0
-			internet_station = 0
 		}
-		set_variable = { productivity_state_var = 322 }
 	}
 
 	provinces = {

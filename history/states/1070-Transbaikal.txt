@@ -2,7 +2,7 @@ state = {
 	id = 1070
 	name = "STATE_1070"
 	manpower = 1119840
-	state_category = state_02
+	state_category = rural
 
 	resources = {
 		aluminium = 10
@@ -19,13 +19,10 @@ state = {
 
 		buildings = {
 			infrastructure = 1
-			internet_station = 1
 			air_base = 6
 			arms_factory = 1
 		}
-		set_variable = { state_renewable_capacity_factor_modifier_var = 0.786 }
 		add_core_of = SOV
-		set_variable = { productivity_state_var = 471 }
 	}
 
 	provinces = {

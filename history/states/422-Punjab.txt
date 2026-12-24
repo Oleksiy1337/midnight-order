@@ -14,9 +14,7 @@ state = {
 		}
 		buildings = {
 			infrastructure = 1
-			internet_station = 0
 			industrial_complex = 4
-			offices = 1
 			arms_factory = 2
 			air_base = 10
 			anti_air_building = 2
@@ -24,16 +22,8 @@ state = {
 			14589 = {
 				land_facility = 1
 			}
-			fossil_powerplant = 2
 		}
 
-		set_variable = { productivity_state_var = 621 }
-		set_variable = { state_renewable_capacity_factor_modifier_var = 0.696 }
-
-		add_province_modifier = {
-			static_modifiers = { terrain_islamabad }
-			province = { id = 6515 }
-		}
 	}
 
 	provinces = {
@@ -41,5 +31,5 @@ state = {
 	}
 	manpower = 19154944
 	buildings_max_level_factor = 1.000
-	state_category = state_12
+	state_category = metropolis
 }

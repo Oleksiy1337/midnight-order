@@ -12,15 +12,11 @@ state = {
 		}
 		buildings = {
 			infrastructure = 2
-			internet_station = 1
 			industrial_complex = 2
 			air_base = 2
-			fossil_powerplant = 1
 
 		}
-		set_variable = { state_renewable_capacity_factor_modifier_var = 1.440 }
 		add_core_of = MOR
-		set_variable = { productivity_state_var = 561 }
 	}
 
 	provinces = {
@@ -28,5 +24,5 @@ state = {
 	}
 	manpower = 3871380
 	buildings_max_level_factor = 1.000
-	state_category = state_05
+	state_category = town
 }

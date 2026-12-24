@@ -2,7 +2,7 @@ state = {
 	id = 784
 	name = "STATE_784"
 	manpower = 2688418
-	state_category = state_04
+	state_category = town
 
 	resources = {
 		oil = 3
@@ -28,19 +28,12 @@ state = {
 
 		buildings = {
 			infrastructure = 3
-			internet_station = 2
 			arms_factory = 1
 			industrial_complex = 1
-			offices = 2
 			air_base = 2
-			renewable_energy_infra = 1
 			nuclear_reactor = 1
-			agriculture_district = 4
-			fossil_powerplant = 1
 		}
-		set_variable = { state_renewable_capacity_factor_modifier_var = 1.188 }
 		add_core_of = USA
-		set_variable = { productivity_state_var = 1080 }
 	}
 
 	provinces = {

@@ -7,27 +7,19 @@ state = {
 
 	history = {
 		owner = FRA
-		set_variable = { state_renewable_capacity_factor_modifier_var = 0.991 }
 		victory_points = {
 			6766 4
 		}
 		buildings = {
 			infrastructure = 3
-			internet_station = 2
 			arms_factory = 1
 			industrial_complex = 1
-			offices = 1
 			air_base = 2
 			fuel_silo = 1
 			nuclear_reactor = 2
 		}
 		add_core_of = FRA
-		set_variable = { productivity_state_var = 1035 }
 
-		add_province_modifier = {
-			static_modifiers = { terrain_toulouse }
-			province = { id = 6766 }
-		}
 	}
 
 	provinces = {
@@ -35,5 +27,5 @@ state = {
 	}
 	manpower = 2792853
 	buildings_max_level_factor = 1.000
-	state_category = state_04
+	state_category = town
 }

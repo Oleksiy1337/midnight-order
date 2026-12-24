@@ -3,7 +3,7 @@ state = {
 	name = "STATE_370"
 	manpower = 1469875
 	buildings_max_level_factor = 1.000
-	state_category = state_02
+	state_category = rural
 
 	resources = {
 		oil = 4
@@ -12,15 +12,12 @@ state = {
 
 	history = {
 		owner = MAU
-		set_variable = { state_renewable_capacity_factor_modifier_var = 0.920 }
 		add_core_of = MAU
 		victory_points = { 8058 1 }
 		victory_points = { 10771 1 }
 		buildings = {
 			infrastructure = 0
-			internet_station = 0
 		}
-		set_variable = { productivity_state_var = 365 }
 	}
 
 	provinces = {

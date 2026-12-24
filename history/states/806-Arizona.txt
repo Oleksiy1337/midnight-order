@@ -2,7 +2,7 @@ state = {
 	id = 806
 	name = "STATE_806"
 	manpower = 5130632
-	state_category = state_05
+	state_category = town
 
 	resources = {
 		tungsten = 6
@@ -29,25 +29,14 @@ state = {
 
 		buildings = {
 			infrastructure = 2
-			internet_station = 2
 			arms_factory = 3
 			air_base = 10
 			industrial_complex = 5
-			offices = 2
 			nuclear_reactor = 1
-			microchip_plant = 2
-			fossil_powerplant = 2
-			composite_plant = 2
 		}
-		set_variable = { state_renewable_capacity_factor_modifier_var = 0.803 }
 		add_core_of = USA
 		add_core_of = UDT
-		set_variable = { productivity_state_var = 1080 }
 
-		add_province_modifier = {
-			static_modifiers = { terrain_phoenix }
-			province = { id = 15145 }
-		}
 	}
 
 	provinces = {

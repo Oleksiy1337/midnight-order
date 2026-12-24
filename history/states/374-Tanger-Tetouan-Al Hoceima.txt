@@ -18,7 +18,6 @@ state = {
 		}
 		buildings = {
 			infrastructure = 2
-			internet_station = 1
 			industrial_complex = 1
 			9945 = {
 				naval_base = 8
@@ -29,16 +28,9 @@ state = {
 					}
 				}
 			}
-			fossil_powerplant = 1
 		}
-		set_variable = { state_renewable_capacity_factor_modifier_var = 1.319 }
 		add_core_of = MOR
-		set_variable = { productivity_state_var = 565 }
 
-		add_province_modifier = {
-			static_modifiers = { terrain_tangier }
-			province = { id = 9945 }
-		}
 	}
 
 	provinces = {
@@ -46,5 +38,5 @@ state = {
 	}
 	manpower = 3045955
 	buildings_max_level_factor = 1.000
-	state_category = state_04
+	state_category = town
 }

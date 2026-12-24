@@ -3,11 +3,10 @@ state = {
 	name = "STATE_941"
 	manpower = 175163
 
-	state_category = state_01
+	state_category = pastoral
 
 	history = {
 		owner = PAP
-		set_variable = { state_renewable_capacity_factor_modifier_var = 0.951 }
 		victory_points = {
 			10234 1
 		}
@@ -19,7 +18,6 @@ state = {
 		}
 		add_core_of = PAP
 		add_core_of = SOL
-		set_variable = { productivity_state_var = 319 }
 	}
 
 	provinces = {

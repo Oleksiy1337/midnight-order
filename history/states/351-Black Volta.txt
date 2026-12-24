@@ -3,11 +3,10 @@ state = {
 	name = "STATE_351"
 	manpower = 5279528
 	buildings_max_level_factor = 1.000
-	state_category = state_06
+	state_category = large_town
 
 	history = {
 		owner = BFA
-		set_variable = { state_renewable_capacity_factor_modifier_var = 0.632 }
 		add_core_of = BFA
 		victory_points = { 14818 4 }
 		victory_points = { 8071 2 }
@@ -15,7 +14,6 @@ state = {
 		victory_points = { 9811 1 }
 		victory_points = { 12851 1 }
 
-		set_variable = { productivity_state_var = 674 }
 	}
 
 	provinces = {

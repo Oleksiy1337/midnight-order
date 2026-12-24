@@ -7,7 +7,7 @@ state = {
 	manpower = 9932560
 	buildings_max_level_factor = 1
 	local_supplies = 0
-	state_category = state_12
+	state_category = metropolis
 
 	resources = {
 		steel = 8
@@ -16,16 +16,13 @@ state = {
 
 	history = {
 		owner = PHI
-		set_variable = { state_renewable_capacity_factor_modifier_var = 1.083 }
 		add_core_of = PHI
 
 		victory_points = { 10265 25 } # Manila
 
 		buildings = {
 			industrial_complex = 2
-			offices = 3
 			arms_factory = 1
-			internet_station = 1
 			air_base = 6
 			10265 = {
 				naval_base = 8
@@ -35,15 +32,7 @@ state = {
 					allowed = { has_dlc = "No Compromise, No Surrender" }
 				}
 			}
-			fossil_powerplant = 2
-			composite_plant = 1
 		}
 
-		set_variable = { productivity_state_var = 746 }
-
-		add_province_modifier = {
-			static_modifiers = { terrain_manila }
-			province = { id = 10265 }
-		}
 	}
 }

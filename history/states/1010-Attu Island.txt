@@ -2,7 +2,7 @@ state = {
 	id = 1010
 	name = "STATE_1010"
 	manpower = 20
-	state_category = state_00
+	state_category = enclave
 
 	history = {
 		owner = USA
@@ -10,20 +10,13 @@ state = {
 
 		buildings = {
 			infrastructure = 0
-			internet_station = 1
 			13067 = {
 				naval_base = 1
 			}
 		}
-		set_variable = { state_renewable_capacity_factor_modifier_var = 1.621 }
 		add_core_of = USA
 		add_core_of = ASK
-		set_variable = { productivity_state_var = 290 }
 
-		add_province_modifier = {
-			static_modifiers = { terrain_attu_island }
-			province = { id = 13067 }
-		}
 	}
 
 	provinces = {

@@ -12,25 +12,11 @@ state = {
 
 		buildings = {
 			infrastructure = 3
-			internet_station = 1
 			industrial_complex = 1
 			air_base = 1
-			fossil_powerplant = 1 #Ladyzhyn PP, 1 800 MW
 			fuel_silo = 1
-			agriculture_district = 3
 		}
 
-		set_variable = { productivity_state_var = 509 }
-
-		set_variable = { state_renewable_capacity_factor_modifier_var = 0.931 }
-
-		set_variable = { hydroelectric_energy_production_var = 0.0589 }
-		add_dynamic_modifier = { modifier = hydroelectric_infrastructure_in_state }
-
-		add_province_modifier = {
-			static_modifiers = { terrain_vinnytsia }
-			province = { id = 476 }
-		}
 	}
 
 	provinces = {
@@ -39,5 +25,5 @@ state = {
 
 	manpower = 1772371
 	buildings_max_level_factor = 1.000
-	state_category = state_03
+	state_category = rural
 }

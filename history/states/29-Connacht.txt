@@ -9,18 +9,10 @@ state = {
 		}
 		buildings = {
 			infrastructure = 2
-			internet_station = 2
 			industrial_complex = 1
-			fossil_powerplant = 1
 		}
-		set_variable = { state_renewable_capacity_factor_modifier_var = 1.590 }
 		add_core_of = IRE
-		set_variable = { productivity_state_var = 694 }
 
-		add_province_modifier = {
-			static_modifiers = { terrain_galway }
-			province = { id = 9303 }
-		}
 	}
 
 	provinces = {
@@ -28,5 +20,5 @@ state = {
 	}
 	manpower = 575623
 	buildings_max_level_factor = 1.000
-	state_category = state_01
+	state_category = pastoral
 }

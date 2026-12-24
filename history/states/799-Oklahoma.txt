@@ -2,7 +2,7 @@ state = {
 	id = 799
 	name = "STATE_799"
 	manpower = 3450654
-	state_category = state_04
+	state_category = town
 
 	resources = {
 		oil = 18
@@ -26,26 +26,14 @@ state = {
 		victory_points = { 15354 1 } #Beaver
 		victory_points = { 7945 1 } #Idabel
 
-		set_variable = { state_renewable_capacity_factor_modifier_var = 1.180 }
-
 		buildings = {
 			infrastructure = 3
-			internet_station = 2
 			arms_factory = 3
 			air_base = 4
 			industrial_complex = 1
-			offices = 1
-			agriculture_district = 3
-			fossil_powerplant = 1
-			composite_plant = 1
 		}
 		add_core_of = USA
-		set_variable = { productivity_state_var = 1025 }
 
-		add_province_modifier = {
-			static_modifiers = { terrain_oklahoma_city }
-			province = { id = 5103 }
-		}
 	}
 
 	provinces = {

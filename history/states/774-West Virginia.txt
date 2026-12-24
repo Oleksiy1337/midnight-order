@@ -2,7 +2,7 @@ state = {
 	id = 774
 	name = "STATE_774"
 	manpower = 1808344
-	state_category = state_03
+	state_category = rural
 
 	resources = {
 		oil = 5
@@ -11,7 +11,6 @@ state = {
 
 	history = {
 		owner = USA
-		set_variable = { state_renewable_capacity_factor_modifier_var = 0.756 }
 		victory_points = { 16081 10 } #Charleston
 		victory_points = { 6971 5 } #Huntington
 		victory_points = { 16072 5 } #Morgantown
@@ -23,12 +22,10 @@ state = {
 
 		buildings = {
 			infrastructure = 2
-			internet_station = 2
 			industrial_complex = 1
 			air_base = 1
 		}
 		add_core_of = USA
-		set_variable = { productivity_state_var = 850 }
 	}
 
 	provinces = {

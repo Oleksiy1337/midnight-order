@@ -2,7 +2,7 @@ state = {
 	id = 37
 	name = "STATE_37"
 	manpower = 2894499
-	state_category = state_04
+	state_category = town
 
 	resources = {
 		aluminium = 22
@@ -15,11 +15,8 @@ state = {
 		victory_points = { 11331 1 } #Lübeck
 		buildings = {
 			infrastructure = 2
-			agriculture_district = 1
-			internet_station = 2
 			industrial_complex = 2
 			anti_air_building = 1
-			offices = 1
 			dockyard = 6
 			air_base = 5
 			nuclear_reactor = 2
@@ -33,20 +30,9 @@ state = {
 					}
 				}
 			}
-			fossil_powerplant = 1
 		}
-		set_variable = { state_renewable_capacity_factor_modifier_var = 1.225 }
 		add_core_of = GER
-		set_variable = { productivity_state_var = 900 }
 
-		add_province_modifier = {
-			static_modifiers = { terrain_kiel }
-			province = { id = 6389 }
-		}
-		add_province_modifier = {
-			static_modifiers = { terrain_lubeck }
-			province = { id = 11331 }
-		}
 	}
 
 	provinces = {

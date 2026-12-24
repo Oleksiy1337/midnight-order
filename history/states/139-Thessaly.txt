@@ -9,7 +9,6 @@ state = {
 
 	history = {
 		owner = GRE
-		set_variable = { state_renewable_capacity_factor_modifier_var = 0.971 }
 		victory_points = {
 			863 1
 		}
@@ -18,31 +17,14 @@ state = {
 		}
 		buildings = {
 			infrastructure = 2
-			internet_station = 1
 			industrial_complex = 1
 			arms_factory = 1
 			air_base = 7
 			9805 = {
 				naval_base = 5
 			}
-			fossil_powerplant = 1
 		}
 		add_core_of = GRE
-		set_variable = { productivity_state_var = 546 }
-
-		add_province_modifier = {
-			static_modifiers = { terrain_volos }
-			province = { id = 3973 }
-		}
-		add_province_modifier = {
-			static_modifiers = { terrain_larissa }
-			province = { id = 863 }
-		}
-
-		add_province_modifier = {
-			static_modifiers = { terrain_elbistan }
-			province = { id = 3980 }
-		}
 
 	}
 
@@ -51,5 +33,5 @@ state = {
 	}
 	manpower = 1043304
 	buildings_max_level_factor = 1.000
-	state_category = state_02
+	state_category = rural
 }

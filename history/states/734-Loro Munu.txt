@@ -2,7 +2,7 @@ state = {
 	id = 734
 	name = "STATE_734"
 	manpower = 348767
-	state_category = state_01
+	state_category = pastoral
 
 	resources = {
 		oil = 1
@@ -20,19 +20,12 @@ state = {
 
 		buildings = {
 			infrastructure = 0
-			internet_station = 0
 			12206 = {
 				naval_base = 1
 			}
 		}
-		set_variable = { state_renewable_capacity_factor_modifier_var = 0.682 }
 		add_core_of = TIM
-		set_variable = { productivity_state_var = 221 }
 
-		add_province_modifier = {
-			static_modifiers = { terrain_dili }
-			province = { id = 13001 }
-		}
 	}
 
 	provinces = {

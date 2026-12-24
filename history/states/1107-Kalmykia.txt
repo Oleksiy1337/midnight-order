@@ -2,7 +2,7 @@ state = {
 	id = 1107
 	name = "STATE_1107"
 	manpower = 297052
-	state_category = state_00
+	state_category = enclave
 
 	resources = {
 		oil = 5
@@ -14,10 +14,8 @@ state = {
 		victory_points = {
 			11724 1
 		}
-		set_variable = { state_renewable_capacity_factor_modifier_var = 1.101 }
 		add_core_of = SOV
 		add_core_of = KLM
-		set_variable = { productivity_state_var = 347 }
 	}
 
 	provinces = {

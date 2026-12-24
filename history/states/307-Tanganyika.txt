@@ -9,7 +9,6 @@ state = {
 
 	history = {
 		owner = DRC
-		set_variable = { state_renewable_capacity_factor_modifier_var = 0.673 }
 		RCD = {
 			set_province_controller = 3518
 			set_province_controller = 3554
@@ -34,13 +33,11 @@ state = {
 		}
 		buildings = {
 			infrastructure = 0
-			internet_station = 0
 
 		}
 		add_core_of = DRC
 		add_core_of = RCD
 		add_core_of = MLC
-		set_variable = { productivity_state_var = 320 }
 	}
 
 	provinces = {
@@ -48,5 +45,5 @@ state = {
 	}
 	manpower = 2053503
 	buildings_max_level_factor = 1.000
-	state_category = state_03
+	state_category = rural
 }

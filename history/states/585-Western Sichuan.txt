@@ -7,7 +7,6 @@ state = {
 
 	history = {
 		owner = CHI
-		set_variable = { state_renewable_capacity_factor_modifier_var = 0.732 }
 		victory_points = {
 			7988 2
 		}
@@ -40,13 +39,11 @@ state = {
 		}
 		buildings = {
 			infrastructure = 0
-			internet_station = 0
 
 		}
 		add_core_of = CHI
 		add_core_of = TAI
 		add_claim_by = TIB
-		set_variable = { productivity_state_var = 320 }
 	}
 
 	provinces = {
@@ -54,5 +51,5 @@ state = {
 	}
 	manpower = 3692273
 	buildings_max_level_factor = 1.000
-	state_category = state_05
+	state_category = town
 }

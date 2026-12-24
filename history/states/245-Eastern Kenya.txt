@@ -4,7 +4,6 @@ state = {
 
 	history = {
 		owner = KEN
-		set_variable = { state_renewable_capacity_factor_modifier_var = 1.232 }
 		victory_points = {
 			10761 1
 		}
@@ -13,13 +12,11 @@ state = {
 		}
 		buildings = {
 			infrastructure = 0
-			internet_station = 0
 
 		}
 		add_core_of = KEN
 		add_core_of = SOM
 		add_core_of = AIA
-		set_variable = { productivity_state_var = 422 }
 	}
 
 	provinces = {
@@ -27,5 +24,5 @@ state = {
 	}
 	manpower = 1012667
 	buildings_max_level_factor = 1.000
-	state_category = state_03
+	state_category = rural
 }

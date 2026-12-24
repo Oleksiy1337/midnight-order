@@ -10,7 +10,6 @@ state = {
 
 	history = {
 		owner = BRA
-		set_variable = { state_renewable_capacity_factor_modifier_var = 0.532 }
 		victory_points = {
 			10934 10
 		}
@@ -40,20 +39,13 @@ state = {
 		}
 		buildings = {
 			infrastructure = 1
-			internet_station = 0
-			renewable_energy_infra = 1
 			air_base = 2
 			anti_air_building = 1
 			radar_station = 2
 		}
 		add_core_of = BRA
-		set_variable = { productivity_state_var = 415 }
 		add_to_array = { BRA.amazon_states = THIS.id }
 
-		add_province_modifier = {
-			static_modifiers = { terrain_manaus }
-			province = { id = 10934 }
-		}
 	}
 
 	provinces = {
@@ -61,5 +53,5 @@ state = {
 	}
 	manpower = 6247869
 	buildings_max_level_factor = 1.000
-	state_category = state_06
+	state_category = large_town
 }

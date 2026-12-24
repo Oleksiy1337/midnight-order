@@ -2,7 +2,7 @@ state = {
 	id = 543
 	name = "STATE_543"
 	manpower = 185074
-	state_category = state_00
+	state_category = enclave
 
 	history = {
 		owner = VAN
@@ -13,7 +13,6 @@ state = {
 
 		buildings = {
 			infrastructure = 1
-			internet_station = 0
 			air_base = 1
 			industrial_complex = 1
 			12120 = {
@@ -23,15 +22,8 @@ state = {
 			4247 = {
 				naval_base = 1
 			}
-			fossil_powerplant = 2
 		}
-		set_variable = { state_renewable_capacity_factor_modifier_var = 1.478 }
-		set_variable = { productivity_state_var = 735 }
 
-		add_province_modifier = {
-			static_modifiers = { terrain_port_vila }
-			province = { id = 12120 }
-		}
 	}
 
 	provinces = {

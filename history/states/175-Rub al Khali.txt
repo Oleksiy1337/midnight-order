@@ -9,20 +9,13 @@ state = {
 
 	history = {
 		owner = SAU
-		set_variable = { state_renewable_capacity_factor_modifier_var = 0.811 }
 		buildings = {
 			infrastructure = 0
-			internet_station = 0
 		}
 		add_core_of = SAU
 		add_core_of = NEJ
 		add_core_of = QTF
-		set_variable = { productivity_state_var = 411 }
 
-		add_province_modifier = {
-			static_modifiers = { terrain_SAU_al_khali }
-			province = { id = 8118 }
-		}
 	}
 
 	provinces = {
@@ -30,5 +23,5 @@ state = {
 	}
 	manpower = 670
 	buildings_max_level_factor = 1.000
-	state_category = state_inhospitable
+	state_category = wasteland
 }

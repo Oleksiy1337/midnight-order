@@ -2,7 +2,7 @@ state = {
 	id = 1066
 	name = "STATE_1066"
 	manpower = 2761318
-	state_category = state_04
+	state_category = town
 
 	resources = {
 		steel = 35
@@ -10,7 +10,6 @@ state = {
 
 	history = {
 		owner = SOV
-		set_variable = { state_renewable_capacity_factor_modifier_var = 0.610 }
 
 		victory_points = { 7757 5 } #Kemerovo
 		victory_points = { 1369 5 } #Novokuznetsk
@@ -19,15 +18,12 @@ state = {
 		victory_points = { 4789 3 } #Anzhero-Sudzhensk
 		victory_points = { 4793 1 } #Mariinsk
 
-
 		buildings = {
 			infrastructure = 2
-			internet_station = 2
 			air_base = 2
 		}
 
 		add_core_of = SOV
-		set_variable = { productivity_state_var = 530 }
 	}
 
 	provinces = {

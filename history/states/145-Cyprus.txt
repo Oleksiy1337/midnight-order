@@ -7,11 +7,10 @@ state = {
 		oil = 3
 	}
 
-	state_category = state_01
+	state_category = pastoral
 
 	history = {
 		owner = CYP
-		set_variable = { state_renewable_capacity_factor_modifier_var = 1.239 }
 		add_core_of = CYP
 		add_core_of = NCY
 
@@ -20,21 +19,12 @@ state = {
 		}
 		buildings = {
 			infrastructure = 3
-			internet_station = 2
 			air_base = 2
-			offices = 1
 			11984 = {
 				naval_base = 4
 			}
-			fossil_powerplant = 2
 		}
 
-		set_variable = { productivity_state_var = 912 }
-
-		add_province_modifier = {
-			static_modifiers = { terrain_nicosia }
-			province = { id = 11984 }
-		}
 	}
 	provinces = { 11984 }
 }

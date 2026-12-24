@@ -4,7 +4,6 @@ state = {
 
 	history = {
 		owner = UGA
-		set_variable = { state_renewable_capacity_factor_modifier_var = 0.693 }
 		victory_points = {
 			8223 1
 		}
@@ -16,12 +15,10 @@ state = {
 		}
 		buildings = {
 			infrastructure = 0
-			internet_station = 0
 			air_base = 1
 
 		}
 		add_core_of = UGA
-		set_variable = { productivity_state_var = 789 }
 	}
 
 	provinces = {
@@ -29,5 +26,5 @@ state = {
 	}
 	manpower = 5368789
 	buildings_max_level_factor = 1.000
-	state_category = state_06
+	state_category = large_town
 }

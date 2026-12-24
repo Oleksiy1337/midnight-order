@@ -2,11 +2,10 @@ state = {
 	id = 1168
 	name = "STATE_1168"
 	manpower = 12813
-	state_category = state_00
+	state_category = enclave
 
 	history = {
 		owner = SOV
-		set_variable = { state_renewable_capacity_factor_modifier_var = 1.584 }
 		add_core_of = SOV
 		add_core_of = JAP
 		victory_points = { 14853 1 } #Kunashir
@@ -14,12 +13,10 @@ state = {
 
 		buildings = {
 			infrastructure = 1
-			internet_station = 1
 			14854 = {
 				naval_base = 2
 			}
 		}
-		set_variable = { productivity_state_var = 357 }
 	}
 
 	provinces = {

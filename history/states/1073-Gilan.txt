@@ -4,7 +4,6 @@ state = {
 
 	history = {
 		owner = PER
-		set_variable = { state_renewable_capacity_factor_modifier_var = 1.069 }
 		add_core_of = PER
 		victory_points = {
 			14619 5
@@ -14,22 +13,11 @@ state = {
 		}
 		buildings = {
 			infrastructure = 1
-			internet_station = 1
-			agriculture_district = 1
 			14619 = {
 				naval_base = 3
 			}
 		}
-		set_variable = { productivity_state_var = 321 }
 
-		add_province_modifier = {
-			static_modifiers = { terrain_rasht }
-			province = { id = 14619 }
-		}
-		add_province_modifier = {
-			static_modifiers = { terrain_lahijan }
-			province = { id = 4637 }
-		}
 	}
 
 	provinces = {
@@ -37,5 +25,5 @@ state = {
 	}
 	manpower = 2072072
 	buildings_max_level_factor = 1.000
-	state_category = state_03
+	state_category = rural
 }

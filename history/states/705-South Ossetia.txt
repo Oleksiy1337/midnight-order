@@ -4,7 +4,6 @@ state = {
 
 	history = {
 		owner = SOO
-		set_variable = { state_renewable_capacity_factor_modifier_var = 0.665 }
 		add_core_of = SOO
 		add_core_of = GEO
 
@@ -13,18 +12,10 @@ state = {
 		}
 		buildings = {
 			infrastructure = 1
-			internet_station = 0
 			air_base = 1
 			industrial_complex = 1
-			fossil_powerplant = 2
 		}
 
-		set_variable = { productivity_state_var = 861 }
-
-		add_province_modifier = {
-			static_modifiers = { terrain_tskhinvali }
-			province = { id = 11609 }
-		}
 	}
 
 	provinces = {
@@ -32,5 +23,5 @@ state = {
 	}
 	manpower = 59211
 	buildings_max_level_factor = 1.000
-	state_category = state_00
+	state_category = enclave
 }

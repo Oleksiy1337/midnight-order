@@ -4,7 +4,6 @@ state = {
 
 	history = {
 		owner = MEX
-		set_variable = { state_renewable_capacity_factor_modifier_var = 1.117 }
 		victory_points = {
 			7973 5
 		}
@@ -16,15 +15,11 @@ state = {
 		}
 		buildings = {
 			infrastructure = 2
-			internet_station = 1
 			industrial_complex = 2
-			offices = 1
-			fossil_powerplant = 1
 		}
 		add_core_of = MEX
 		add_core_of = TAM
 		add_core_of = RGD
-		set_variable = { productivity_state_var = 700 }
 	}
 
 	provinces = {
@@ -32,5 +27,5 @@ state = {
 	}
 	manpower = 2343618
 	buildings_max_level_factor = 1.000
-	state_category = state_03
+	state_category = rural
 }

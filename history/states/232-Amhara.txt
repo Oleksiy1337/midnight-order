@@ -4,7 +4,6 @@ state = {
 
 	history = {
 		owner = ETH
-		set_variable = { state_renewable_capacity_factor_modifier_var = 0.702 }
 		victory_points = {
 			1984 5
 		}
@@ -19,16 +18,10 @@ state = {
 		}
 		buildings = {
 			infrastructure = 0
-			internet_station = 0
 
 		}
 		add_core_of = ETH
-		set_variable = { productivity_state_var = 841 }
 
-		add_province_modifier = {
-			static_modifiers = { terrain_mekelle }
-			province = { id = 1984 }
-		}
 	}
 
 	provinces = {
@@ -36,5 +29,5 @@ state = {
 	}
 	manpower = 15422701
 	buildings_max_level_factor = 1.000
-	state_category = state_10
+	state_category = large_city
 }

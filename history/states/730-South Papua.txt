@@ -28,7 +28,6 @@ state = {
 		}
 		buildings = {
 			infrastructure = 1
-			internet_station = 0
 			air_base = 2
 			industrial_complex = 1
 			4329 = {
@@ -37,14 +36,8 @@ state = {
 			}
 
 		}
-		set_variable = { state_renewable_capacity_factor_modifier_var = 0.922 }
 		add_core_of = PAP
-		set_variable = { productivity_state_var = 518 }
 
-		add_province_modifier = {
-			static_modifiers = { terrain_port_moresby }
-			province = { id = 4329 }
-		}
 	}
 
 	provinces = {
@@ -52,5 +45,5 @@ state = {
 	}
 	manpower = 1045203
 	buildings_max_level_factor = 1.000
-	state_category = state_02
+	state_category = rural
 }

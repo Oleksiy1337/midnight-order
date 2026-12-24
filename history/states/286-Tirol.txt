@@ -8,7 +8,6 @@ state = {
 	}
 	history = {
 		owner = AUS
-		set_variable = { state_renewable_capacity_factor_modifier_var = 0.783 }
 		add_core_of = AUS
 
 		victory_points = { 688 1 }
@@ -16,29 +15,12 @@ state = {
 
 		buildings = {
 			infrastructure = 2
-			internet_station = 2
 			industrial_complex = 1
-			offices = 1
 			air_base = 2
 		}
 
-		set_variable = { hydroelectric_energy_production_var = 4.754 } #Might include storage
-		set_variable = { hydroelectric_energy_storage_var = 0 }
-		add_dynamic_modifier = { modifier = hydroelectric_infrastructure_in_state }
-		set_variable = { productivity_state_var = 591 }
+ #Might include storage
 
-		add_province_modifier = {
-			static_modifiers = { terrain_bregenz }
-			province = { id = 6680 }
-		}
-		add_province_modifier = {
-			static_modifiers = { terrain_innsbruck }
-			province = { id = 11618 }
-		}
-		add_province_modifier = {
-			static_modifiers = { terrain_salzburg }
-			province = { id = 688 }
-		}
 	}
 
 	provinces = {
@@ -47,5 +29,5 @@ state = {
 	}
 	manpower = 1407645
 	buildings_max_level_factor = 1.000
-	state_category = state_02
+	state_category = rural
 }

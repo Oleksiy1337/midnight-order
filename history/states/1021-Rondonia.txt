@@ -2,11 +2,10 @@ state = {
 	id = 1021
 	name = "STATE_1021"
 	manpower = 1379787
-	state_category = state_02
+	state_category = rural
 
 	history = {
 		owner = BRA
-		set_variable = { state_renewable_capacity_factor_modifier_var = 0.477 }
 
 		victory_points = {
 			12939 5
@@ -17,14 +16,9 @@ state = {
 
 		buildings = {
 			infrastructure = 0
-			internet_station = 0
 			air_base = 1
 		}
 		add_core_of = BRA
-		set_variable = { hydroelectric_energy_production_var = 2.586 }
-		set_variable = { hydroelectric_energy_storage_var = 0 }
-		add_dynamic_modifier = { modifier = hydroelectric_infrastructure_in_state }
-		set_variable = { productivity_state_var = 290 }
 		add_to_array = { BRA.amazon_states = THIS.id }
 	}
 	provinces = {

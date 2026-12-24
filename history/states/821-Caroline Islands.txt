@@ -2,11 +2,10 @@ state = {
 	id = 821
 	name = "STATE_821" #Micronesia
 	manpower = 91932
-	state_category = state_00
+	state_category = enclave
 
 	history = {
 		owner = MIC
-		set_variable = { state_renewable_capacity_factor_modifier_var = 1.101 }
 		add_core_of = MIC
 		victory_points = { 13036 5 } #Palikir
 		victory_points = { 13035 3 } #Kosrae
@@ -22,7 +21,6 @@ state = {
 
 		buildings = {
 			infrastructure = 2
-			internet_station = 1
 			air_base = 3
 			industrial_complex = 1
 			2489 = {
@@ -49,14 +47,8 @@ state = {
 			13036 = {
 				naval_base = 1
 			}
-			fossil_powerplant = 2
 		}
-		set_variable = { productivity_state_var = 340 }
 
-		add_province_modifier = {
-			static_modifiers = { terrain_palikir }
-			province = { id = 13036 }
-		}
 	}
 
 	provinces = {

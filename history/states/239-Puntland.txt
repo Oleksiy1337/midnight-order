@@ -3,7 +3,7 @@ state = {
 	name = "STATE_239"
 	manpower = 1086128
 	buildings_max_level_factor = 1.000
-	state_category = state_02
+	state_category = rural
 
 	history = {
 		owner = PUN
@@ -22,10 +22,7 @@ state = {
 			11090 = {
 				naval_base = 1
 			}
-			fossil_powerplant = 2
 		}
-		set_variable = { state_renewable_capacity_factor_modifier_var = 1.538 }
-		set_variable = { productivity_state_var = 1001 }
 	}
 
 	provinces = {

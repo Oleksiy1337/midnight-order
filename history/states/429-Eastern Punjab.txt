@@ -2,7 +2,7 @@ state = {
 	id = 429
 	name = "STATE_429"
 	manpower = 24120251
-	state_category = state_13
+	state_category = metropolis
 
 	resources = {
 		steel = 25
@@ -10,7 +10,6 @@ state = {
 
 	history = {
 		owner = RAJ
-		set_variable = { state_renewable_capacity_factor_modifier_var = 0.667 }
 		victory_points = {
 			12822 5
 		}
@@ -25,19 +24,12 @@ state = {
 		}
 		buildings = {
 			infrastructure = 1
-			internet_station = 0
 			arms_factory = 1
 			industrial_complex = 1
 			air_base = 10
-			fossil_powerplant = 2
 		}
 		add_core_of = RAJ
-		set_variable = { productivity_state_var = 403 }
 
-		add_province_modifier = {
-			static_modifiers = { terrain_ludhiana }
-			province = { id = 89 }
-		}
 	}
 
 	provinces = {

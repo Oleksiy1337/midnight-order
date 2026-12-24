@@ -2,11 +2,10 @@ state = {
 	id = 568
 	name = "STATE_568"
 	manpower = 9419
-	state_category = state_00
+	state_category = enclave
 
 	history = {
 		owner = TUL
-		set_variable = { state_renewable_capacity_factor_modifier_var = 1.296 }
 		add_core_of = TUL
 		victory_points = { 13054 1 } #Nanumea
 		victory_points = { 13055 1 } #Nukufetau
@@ -15,7 +14,6 @@ state = {
 
 		buildings = {
 			infrastructure = 1
-			internet_station = 1
 			air_base = 1
 			industrial_complex = 1
 			13056 = {
@@ -25,15 +23,8 @@ state = {
 			13054 = {
 				naval_base = 1
 			}
-			fossil_powerplant = 2
 		}
 
-		set_variable = { productivity_state_var = 752 }
-
-		add_province_modifier = {
-			static_modifiers = { terrain_funafuti }
-			province = { id = 13056 }
-		}
 	}
 
 	provinces = {

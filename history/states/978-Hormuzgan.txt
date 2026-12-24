@@ -7,7 +7,6 @@ state = {
 
 	history = {
 		owner = PER
-		set_variable = { state_renewable_capacity_factor_modifier_var = 0.955 }
 		victory_points = {
 			7982 4
 		}
@@ -23,7 +22,6 @@ state = {
 		buildings = {
 			infrastructure = 1
 			air_base = 3
-			internet_station = 1
 			fuel_silo = 1
 			dockyard = 1
 			anti_air_building = 2
@@ -45,24 +43,7 @@ state = {
 			}
 		}
 		add_core_of = PER
-		set_variable = { productivity_state_var = 367 }
 
-		add_province_modifier = {
-			static_modifiers = { terrain_bandar_abbas }
-			province = { id = 7982 }
-		}
-		add_province_modifier = {
-			static_modifiers = { terrain_jask }
-			province = { id = 1889 }
-		}
-		add_province_modifier = {
-			static_modifiers = { terrain_bandar_lengeh }
-			province = { id = 6462 }
-		}
-		add_province_modifier = {
-			static_modifiers = { terrain_qeshm }
-			province = { id = 14264 }
-		}
 	}
 
 	provinces = {
@@ -70,5 +51,5 @@ state = {
 	}
 	manpower = 1469820
 	buildings_max_level_factor = 1.000
-	state_category = state_02
+	state_category = rural
 }

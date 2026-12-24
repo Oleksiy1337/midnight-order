@@ -41,7 +41,6 @@ state = {
 
 		buildings = {
 			infrastructure = 1
-			internet_station = 0
 			industrial_complex = 4
 			arms_factory = 1
 			air_base = 4
@@ -54,23 +53,9 @@ state = {
 			1351 = {
 				naval_base = 1
 			}
-			fossil_powerplant = 2
 		}
-		set_variable = { state_renewable_capacity_factor_modifier_var = 0.587 }
-		set_variable = { hydroelectric_energy_production_var = 0.431 }
-		set_variable = { hydroelectric_energy_storage_var = 0 }
-		add_dynamic_modifier = { modifier = hydroelectric_infrastructure_in_state }
 		add_core_of = IND
-		set_variable = { productivity_state_var = 389 }
 
-		add_province_modifier = {
-			static_modifiers = { terrain_manado }
-			province = { id = 10153 }
-		}
-		add_province_modifier = {
-			static_modifiers = { terrain_makassar }
-			province = { id = 10263 }
-		}
 	}
 
 	provinces = {
@@ -78,5 +63,5 @@ state = {
 	}
 	manpower = 16396503
 	buildings_max_level_factor = 1.000
-	state_category = state_11
+	state_category = large_city
 }

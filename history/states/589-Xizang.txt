@@ -2,7 +2,7 @@ state = {
 	id = 589
 	name = "STATE_589"
 	manpower = 3043861
-	state_category = state_04
+	state_category = town
 
 	history = {
 		owner = CHI
@@ -22,29 +22,12 @@ state = {
 
 		buildings = {
 			infrastructure = 0
-			internet_station = 0
 			air_base = 8
 			anti_air_building = 1
 		}
-		set_variable = { state_renewable_capacity_factor_modifier_var = 0.965 }
-		set_variable = { geothermal_energy_production_var = 0.0283 }
-		add_dynamic_modifier = { modifier = geothermal_infrastructure_in_state }
 		add_claim_by = TAI
 		add_core_of = TIB
-		set_variable = { productivity_state_var = 408 }
 
-		add_province_modifier = {
-			static_modifiers = { terrain_lhasa }
-			province = { id = 5033 }
-		}
-		add_province_modifier = {
-			static_modifiers = { terrain_gerze }
-			province = { id = 14344 }
-		}
-		add_province_modifier = {
-			static_modifiers = { terrain_nyima }
-			province = { id = 12801 }
-		}
 	}
 
 	provinces = {

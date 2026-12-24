@@ -2,7 +2,7 @@ state = {
 	id = 552
 	name = "STATE_552"
 	manpower = 29164073
-	state_category = state_15
+	state_category = megalopolis
 
 	resources = {
 		oil = 4
@@ -13,7 +13,6 @@ state = {
 
 	history = {
 		owner = CHI
-		set_variable = { state_renewable_capacity_factor_modifier_var = 1.207 }
 		victory_points = {
 			1150 10
 		}
@@ -56,9 +55,7 @@ state = {
 
 		buildings = {
 			infrastructure = 2
-			internet_station = 1
 			industrial_complex = 4
-			offices = 1
 			arms_factory = 1
 			dockyard = 1
 			air_base = 10
@@ -75,30 +72,11 @@ state = {
 				# Shenyan
 				air_facility = 1
 			}
-			fossil_powerplant = 2
 			synthetic_refinery = 1
-			rail_terminal = 1
 		}
 		add_core_of = CHI
 		add_core_of = TAI
-		set_variable = { productivity_state_var = 632 }
 
-		add_province_modifier = {
-			static_modifiers = { terrain_shenyang }
-			province = { id = 11771 }
-		}
-		add_province_modifier = {
-			static_modifiers = { terrain_dalian }
-			province = { id = 1150 }
-		}
-		add_province_modifier = {
-			static_modifiers = { terrain_dandong }
-			province = { id = 6981 }
-		}
-		add_province_modifier = {
-			static_modifiers = { terrain_anshan }
-			province = { id = 9781 }
-		}
 	}
 
 	provinces = {

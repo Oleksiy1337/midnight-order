@@ -2,7 +2,7 @@ state = {
 	id = 510
 	name = "STATE_510"
 	manpower = 462940
-	state_category = state_05
+	state_category = town
 
 	resources = {
 		oil = 2
@@ -12,13 +12,11 @@ state = {
 
 	history = {
 		owner = SIA
-		set_variable = { state_renewable_capacity_factor_modifier_var = 0.494 }
 		victory_points = { 7236 5 } #Hat Yai
 		victory_points = { 12131 1 } #Yala
 
 		buildings = {
 			infrastructure = 1
-			internet_station = 1
 			arms_factory = 1
 			industrial_complex = 4
 			air_base = 4
@@ -26,16 +24,10 @@ state = {
 			7236 = {
 				naval_base = 6
 			}
-			fossil_powerplant = 1
 
 		}
 		add_core_of = SIA
-		set_variable = { productivity_state_var = 252 }
 
-		add_province_modifier = {
-			static_modifiers = { terrain_hat_yai }
-			province = { id = 7236 }
-		}
 	}
 
 	provinces = {

@@ -8,7 +8,6 @@ state = {
 
 	history = {
 		owner = PER
-		set_variable = { state_renewable_capacity_factor_modifier_var = 0.870 }
 		victory_points = {
 			16215 49
 		}
@@ -20,9 +19,7 @@ state = {
 		}
 		buildings = {
 			infrastructure = 2
-			internet_station = 1
 			arms_factory = 2
-			offices = 4
 			industrial_complex = 5
 			air_base = 6
 			radar_station = 2
@@ -36,25 +33,9 @@ state = {
 					level = 1
 				}
 			}
-			fossil_powerplant = 4
-			composite_plant = 1
-			rail_terminal = 1
 		}
 		add_core_of = PER
-		set_variable = { productivity_state_var = 837 }
 
-		add_province_modifier = {
-			static_modifiers = { terrain_tehran }
-			province = { id = 16215 }
-		}
-		add_province_modifier = {
-			static_modifiers = { terrain_qazvin }
-			province = { id = 7969 }
-		}
-		add_province_modifier = {
-			static_modifiers = { terrain_karaj }
-			province = { id = 14674 }
-		}
 	}
 
 	provinces = {
@@ -62,5 +43,5 @@ state = {
 	}
 	manpower = 14109784
 	buildings_max_level_factor = 1.000
-	state_category = state_10
+	state_category = large_city
 }

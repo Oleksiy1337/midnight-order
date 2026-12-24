@@ -18,8 +18,6 @@ state = {
 		}
 		buildings = {
 			infrastructure = 3
-			internet_station = 2
-			offices = 1
 			industrial_complex = 1
 			air_base = 7
 			nuclear_reactor = 3
@@ -34,23 +32,8 @@ state = {
 			synthetic_refinery = 1
 		}
 
-		set_variable = { state_renewable_capacity_factor_modifier_var = 1.310 }
 		add_core_of = FRA
-		set_variable = { productivity_state_var = 1063 }
 
-
-		add_province_modifier = {
-			static_modifiers = { terrain_rouen }
-			province = { id = 11563 }
-		}
-		add_province_modifier = {
-			static_modifiers = { terrain_caen }
-			province = { id = 11535 }
-		}
-		add_province_modifier = {
-			static_modifiers = { terrain_le_havre }
-			province = { id = 9434 }
-		}
 	}
 
 	provinces = {
@@ -58,5 +41,5 @@ state = {
 	}
 	manpower = 3214090
 	buildings_max_level_factor = 1.000
-	state_category = state_04
+	state_category = town
 }

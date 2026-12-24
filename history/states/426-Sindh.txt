@@ -8,7 +8,6 @@ state = {
 
 	history = {
 		owner = PAK
-		set_variable = { state_renewable_capacity_factor_modifier_var = 1.332 }
 		victory_points = {
 			4110 5
 		}
@@ -26,9 +25,7 @@ state = {
 		}
 		buildings = {
 			infrastructure = 1
-			internet_station = 0
 			industrial_complex = 4
-			offices = 2
 			dockyard = 1
 			arms_factory = 3
 			air_base = 6
@@ -43,18 +40,10 @@ state = {
 					}
 				}
 			}
-			fossil_powerplant = 2
-			composite_plant = 1
 			synthetic_refinery = 1
-			rail_terminal = 1
 		}
 		add_core_of = PAK
-		set_variable = { productivity_state_var = 784 }
 
-		add_province_modifier = {
-			static_modifiers = { terrain_karachi }
-			province = { id = 3866 }
-		}
 	}
 
 	provinces = {
@@ -62,5 +51,5 @@ state = {
 	}
 	manpower = 33102276
 	buildings_max_level_factor = 1.000
-	state_category = state_14
+	state_category = megalopolis
 }

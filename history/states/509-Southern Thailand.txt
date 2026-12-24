@@ -2,7 +2,7 @@ state = {
 	id = 509
 	name = "STATE_509"
 	manpower = 7639752
-	state_category = state_07
+	state_category = large_town
 
 	resources = {
 		oil = 2
@@ -12,7 +12,6 @@ state = {
 
 	history = {
 		owner = SIA
-		set_variable = { state_renewable_capacity_factor_modifier_var = 0.699 }
 		victory_points = { 12201 5 } #Surat Thani
 		victory_points = { 12122 1 } #Hua Hin
 		victory_points = { 12230 1 } #Phuket
@@ -23,26 +22,18 @@ state = {
 
 		buildings = {
 			infrastructure = 2
-			internet_station = 1
 			arms_factory = 1
 			industrial_complex = 6
-			offices = 1
 			fuel_silo = 1
 			air_base = 4
 
 			12230 = {
 				naval_base = 4
 			}
-			fossil_powerplant = 3
 
 		}
 		add_core_of = SIA
-		set_variable = { productivity_state_var = 312 }
 
-		add_province_modifier = {
-			static_modifiers = { terrain_surat_thani }
-			province = { id = 12201 }
-		}
 	}
 
 	provinces = {

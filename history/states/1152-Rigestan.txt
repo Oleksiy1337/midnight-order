@@ -2,10 +2,8 @@ state = {
 	id = 1152
 	name = "STATE_1152"
 
-
 	history = {
 		owner = TAL
-		set_variable = { state_renewable_capacity_factor_modifier_var = 0.979 }
 		victory_points = {
 			1948 1
 		}
@@ -14,20 +12,10 @@ state = {
 		}
 		buildings = {
 			infrastructure = 0
-			internet_station = 0
 		}
 		add_core_of = TAL
 		add_core_of = AFG
 		add_core_of = BLC
-		set_variable = { productivity_state_var = 351 }
-		add_province_modifier = {
-			static_modifiers = { terrain_zaranj }
-			province = { id = 1948 }
-		}
-		add_province_modifier = {
-			static_modifiers = { terrain_lashkar_gah }
-			province = { id = 4949 }
-		}
 	}
 
 	provinces = {
@@ -35,5 +23,5 @@ state = {
 	}
 	manpower = 108965
 	buildings_max_level_factor = 1.000
-	state_category = state_01
+	state_category = pastoral
 }

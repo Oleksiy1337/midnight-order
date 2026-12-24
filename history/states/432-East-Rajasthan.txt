@@ -9,7 +9,6 @@ state = {
 
 	history = {
 		owner = RAJ
-		set_variable = { state_renewable_capacity_factor_modifier_var = 0.909 }
 		victory_points = {
 			7905 5
 		}
@@ -33,17 +32,13 @@ state = {
 		}
 		buildings = {
 			infrastructure = 1
-			internet_station = 0
 			arms_factory = 2
 			industrial_complex = 6
-			offices = 1
 			air_base = 4
 			radar_station = 1
-			fossil_powerplant = 3
 		}
 
 		add_core_of = RAJ
-		set_variable = { productivity_state_var = 537 }
 	}
 
 	provinces = {
@@ -51,5 +46,5 @@ state = {
 	}
 	manpower = 45031250
 	buildings_max_level_factor = 1.000
-	state_category = state_16
+	state_category = megalopolis
 }

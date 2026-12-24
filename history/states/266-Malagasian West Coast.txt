@@ -12,16 +12,13 @@ state = {
 		}
 		buildings = {
 			infrastructure = 0
-			internet_station = 0
 			8188 = {
 				naval_base = 1
 
 			}
 
 		}
-		set_variable = { state_renewable_capacity_factor_modifier_var = 1.099 }
 		add_core_of = MAD
-		set_variable = { productivity_state_var = 497 }
 	}
 
 	provinces = {
@@ -29,5 +26,5 @@ state = {
 	}
 	manpower = 2332070
 	buildings_max_level_factor = 1.000
-	state_category = state_03
+	state_category = rural
 }

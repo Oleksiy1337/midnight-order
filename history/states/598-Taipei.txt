@@ -9,15 +9,12 @@ state = {
 		victory_points = { 14699 3 } #Taoyuan
 		buildings = {
 			infrastructure = 3
-			internet_station = 2
 			industrial_complex = 2
-			offices = 2
 			dockyard = 1
 			arms_factory = 2
 			air_base = 8
 			nuclear_reactor = 1
 			stronghold_network = 1 #Heng Shan underground base
-			microchip_plant = 3
 			14701 = {
 				naval_base = 10
 				land_facility = 1
@@ -28,26 +25,14 @@ state = {
 					}
 				}
 			}
-			fossil_powerplant = 6
-			composite_plant = 1
 		}
-		set_variable = { state_renewable_capacity_factor_modifier_var = 1.234 }
 		add_core_of = TAI
 		add_core_of = CHI
-		set_variable = { productivity_state_var = 1084 }
 
-		add_province_modifier = {
-			static_modifiers = { terrain_taibei }
-			province = { id = 7186 }
-		}
-		add_province_modifier = {
-			static_modifiers = { terrain_keelung }
-			province = { id = 14701 }
-		}
 	}
 	manpower = 8540876
 	provinces = {
 		7186 14699 14701 14702
 	}
-	state_category = state_08
+	state_category = city
 }

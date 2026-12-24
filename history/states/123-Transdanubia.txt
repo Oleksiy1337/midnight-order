@@ -7,7 +7,6 @@ state = {
 
 	history = {
 		owner = HUN
-		set_variable = { state_renewable_capacity_factor_modifier_var = 0.660 }
 		victory_points = {
 			11610 1
 		}
@@ -19,28 +18,12 @@ state = {
 		}
 		buildings = {
 			infrastructure = 2
-			internet_station = 1
 			industrial_complex = 1
-			offices = 1
 			air_base = 3
 			nuclear_reactor = 1
-			fossil_powerplant = 1
 		}
 		add_core_of = HUN
-		set_variable = { productivity_state_var = 464 }
 
-		add_province_modifier = {
-			static_modifiers = { terrain_gyor }
-			province = { id = 9676 }
-		}
-		add_province_modifier = {
-			static_modifiers = { terrain_szekesfehervar }
-			province = { id = 546 }
-		}
-		add_province_modifier = {
-			static_modifiers = { terrain_pecs }
-			province = { id = 11610 }
-		}
 	}
 
 	provinces = {
@@ -48,5 +31,5 @@ state = {
 	}
 	manpower = 3095010
 	buildings_max_level_factor = 1.000
-	state_category = state_04
+	state_category = town
 }

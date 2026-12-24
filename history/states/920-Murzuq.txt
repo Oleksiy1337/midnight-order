@@ -10,13 +10,7 @@ state = {
 		victory_points = {
 			3257 1
 		}
-		set_variable = { state_renewable_capacity_factor_modifier_var = 1.144 }
-		set_variable = { productivity_state_var = 534 }
 
-		add_province_modifier = {
-			static_modifiers = { terrain_murzuq }
-			province = { id = 3257 }
-		}
 	}
 
 	provinces = {
@@ -24,5 +18,5 @@ state = {
 	}
 	manpower = 61265
 	buildings_max_level_factor = 1.000
-	state_category = state_00
+	state_category = enclave
 }

@@ -2,7 +2,7 @@ state = {
 	id = 15
 	name = "STATE_15"
 	manpower = 7437366
-	state_category = state_07
+	state_category = large_town
 
 	resources = {
 		steel = 25.000
@@ -30,11 +30,9 @@ state = {
 		}
 		buildings = {
 			infrastructure = 2
-			internet_station = 2
 			arms_factory = 2
 			dockyard = 4
 			industrial_complex = 2
-			offices = 3
 			air_base = 10
 			anti_air_building = 2
 			3501 = {
@@ -51,37 +49,9 @@ state = {
 					}
 				}
 			}
-			fossil_powerplant = 3
-			composite_plant = 1
 		}
-		set_variable = { state_renewable_capacity_factor_modifier_var = 1.373 }
 		add_core_of = ENG
-		set_variable = { productivity_state_var = 1225 }
 
-		add_province_modifier = {
-			static_modifiers = { terrain_bournemouth }
-			province = { id = 3422 }
-		}
-		add_province_modifier = {
-			static_modifiers = { terrain_southampton }
-			province = { id = 6489 }
-		}
-		add_province_modifier = {
-			static_modifiers = { terrain_portsmouth }
-			province = { id = 9458 }
-		}
-		add_province_modifier = {
-			static_modifiers = { terrain_brighton }
-			province = { id = 11446 }
-		}
-		add_province_modifier = {
-			static_modifiers = { terrain_maidstone }
-			province = { id = 13070 }
-		}
-		add_province_modifier = {
-			static_modifiers = { terrain_gillingham }
-			province = { id = 3501 }
-		}
 	}
 
 	provinces = {

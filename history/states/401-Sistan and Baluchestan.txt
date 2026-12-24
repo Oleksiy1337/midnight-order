@@ -7,7 +7,6 @@ state = {
 
 	history = {
 		owner = PER
-		set_variable = { state_renewable_capacity_factor_modifier_var = 0.984 }
 		victory_points = {
 			12895 5
 		}
@@ -25,7 +24,6 @@ state = {
 		}
 		buildings = {
 			infrastructure = 1
-			internet_station = 0
 			air_base = 1
 			14944 = {
 				naval_base = 2
@@ -33,28 +31,7 @@ state = {
 		}
 		add_core_of = PER
 		add_core_of = BLC
-		set_variable = { productivity_state_var = 324 }
 
-		add_province_modifier = {
-			static_modifiers = { terrain_zahedan }
-			province = { id = 12895 }
-		}
-		add_province_modifier = {
-			static_modifiers = { terrain_iranshahr }
-			province = { id = 13082 }
-		}
-		add_province_modifier = {
-			static_modifiers = { terrain_chabahar }
-			province = { id = 14944 }
-		}
-		add_province_modifier = {
-			static_modifiers = { terrain_khash }
-			province = { id = 10782 }
-		}
-		add_province_modifier = {
-			static_modifiers = { terrain_zabol }
-			province = { id = 3879 }
-		}
 	}
 
 	provinces = {
@@ -62,5 +39,5 @@ state = {
 	}
 	manpower = 2260072
 	buildings_max_level_factor = 1.000
-	state_category = state_03
+	state_category = rural
 }

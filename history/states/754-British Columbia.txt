@@ -48,12 +48,9 @@ state = {
 		}
 		buildings = {
 			infrastructure = 3
-			internet_station = 2
 			air_base = 4
 			dockyard = 1
-			offices = 2
 			industrial_complex = 1
-			agriculture_district = 1
 			1408 = {
 				naval_base = 5
 
@@ -67,27 +64,11 @@ state = {
 
 			}
 
-			rail_terminal = 1
 		}
 
-		set_variable = { state_renewable_capacity_factor_modifier_var = 0.760 }
-		set_variable = { hydroelectric_energy_production_var = 12.049 }
-		set_variable = { hydroelectric_energy_storage_var = 0 }
-		add_dynamic_modifier = { modifier = hydroelectric_infrastructure_in_state }
-		set_variable = { geothermal_energy_production_var = 0.015 }
-		add_dynamic_modifier = { modifier = geothermal_infrastructure_in_state }
 		add_core_of = CAN
 		add_core_of = CAS
-		set_variable = { productivity_state_var = 870 }
 
-		add_province_modifier = {
-			static_modifiers = { terrain_vancouver }
-			province = { id = 1408 }
-		}
-		add_province_modifier = {
-			static_modifiers = { terrain_victoria }
-			province = { id = 7259 }
-		}
 	}
 
 	provinces = {
@@ -95,5 +76,5 @@ state = {
 	}
 	manpower = 4039230
 	buildings_max_level_factor = 1.000
-	state_category = state_05
+	state_category = town
 }

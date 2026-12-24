@@ -29,26 +29,16 @@ state = {
 		}
 		buildings = {
 			infrastructure = 3
-			internet_station = 2
-			offices = 3
 			air_base = 2
 			86 = {
 				land_facility = 1
 			}
-			fossil_powerplant = 2
 			synthetic_refinery = 1
-			rail_terminal = 1
 		}
-		set_variable = { state_renewable_capacity_factor_modifier_var = 1.239 }
 		add_core_of = MEX
 		add_core_of = TAM
 		add_core_of = RGD
-		set_variable = { productivity_state_var = 870 }
 
-		add_province_modifier = {
-			static_modifiers = { terrain_monterrey }
-			province = { id = 86 }
-		}
 	}
 
 	provinces = {
@@ -56,5 +46,5 @@ state = {
 	}
 	manpower = 7344466
 	buildings_max_level_factor = 1.000
-	state_category = state_08
+	state_category = city
 }

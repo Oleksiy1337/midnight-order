@@ -8,7 +8,6 @@ state = {
 
 	history = {
 		owner = TNZ
-		set_variable = { state_renewable_capacity_factor_modifier_var = 0.626 }
 		victory_points = {
 			10932 5
 		}
@@ -20,18 +19,11 @@ state = {
 		}
 		buildings = {
 			infrastructure = 0
-			internet_station = 0
 			air_base = 2
-			fossil_powerplant = 2
 
 		}
 		add_core_of = TNZ
-		set_variable = { productivity_state_var = 772 }
 
-		add_province_modifier = {
-			static_modifiers = { terrain_mwanza }
-			province = { id = 10932 }
-		}
 	}
 
 	provinces = {
@@ -39,5 +31,5 @@ state = {
 	}
 	manpower = 6437261
 	buildings_max_level_factor = 1.000
-	state_category = state_07
+	state_category = large_town
 }

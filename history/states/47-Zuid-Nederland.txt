@@ -3,7 +3,7 @@ state = {
 	name = "STATE_47" #
 	manpower = 3358005
 
-	state_category = state_04
+	state_category = town
 
 	resources = {
 		steel = 8
@@ -18,39 +18,16 @@ state = {
 		victory_points = { 11562 2 } #Maastricht
 		buildings = {
 			infrastructure = 3
-			internet_station = 2
 			arms_factory = 2
-			renewable_energy_infra = 1
-			offices = 3
 			industrial_complex = 3
 			nuclear_reactor = 1
 			air_base = 5
-			microchip_plant = 2
 			6496 = {
 				nuclear_facility = 1
 			}
-			fossil_powerplant = 4
 			synthetic_refinery = 1
 		}
 
-		set_variable = { state_renewable_capacity_factor_modifier_var = 0.953 }
-		set_variable = { hydroelectric_energy_production_var = 0.011 }
-		set_variable = { hydroelectric_energy_storage_var = 0 }
-		add_dynamic_modifier = { modifier = hydroelectric_infrastructure_in_state }
-		set_variable = { productivity_state_var = 513 }
-
-		add_province_modifier = {
-			static_modifiers = { terrain_breda }
-			province = { id = 3262 }
-		}
-		add_province_modifier = {
-			static_modifiers = { terrain_eindhoven }
-			province = { id = 6496 }
-		}
-		add_province_modifier = {
-			static_modifiers = { terrain_maastricht }
-			province = { id = 11562 }
-		}
 	}
 
 	provinces = {

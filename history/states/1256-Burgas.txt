@@ -7,11 +7,10 @@ state = {
 	manpower = 984520
 	buildings_max_level_factor = 1
 	local_supplies = 0
-	state_category = state_02
+	state_category = rural
 
 	history = {
 		owner = BUL
-		set_variable = { state_renewable_capacity_factor_modifier_var = 0.989 }
 		add_core_of = BUL
 		
 		victory_points = {
@@ -24,23 +23,12 @@ state = {
 
 		buildings = {
 			infrastructure = 1
-			internet_station = 1
-			agriculture_district = 1
 			9902 = {
 				naval_base = 1
 			}
 		}
 
-		set_variable = { productivity_state_var = 475 }
 		
-		add_province_modifier = {
-			static_modifiers = { terrain_stara_zagora }
-			province = { id = 6814 }
-		}
 		
-		add_province_modifier = {
-			static_modifiers = { terrain_burgas }
-			province = { id = 9902 }
-		}
 	}
 }

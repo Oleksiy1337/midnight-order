@@ -8,7 +8,6 @@ state = {
 
 	history = {
 		owner = KAZ
-		set_variable = { state_renewable_capacity_factor_modifier_var = 0.912 }
 		victory_points = {
 			10308 10
 		}
@@ -26,36 +25,12 @@ state = {
 		}
 		buildings = {
 			infrastructure = 2
-			internet_station = 2
 			industrial_complex = 2
-			offices = 1
 			air_base = 3
-			fossil_powerplant = 3
 
 		}
 		add_core_of = KAZ
-		set_variable = { productivity_state_var = 720 }
 
-		add_province_modifier = {
-			static_modifiers = { terrain_astana }
-			province = { id = 10308 }
-		}
-		add_province_modifier = {
-			static_modifiers = { terrain_arkalyk }
-			province = { id = 7383 }
-		}
-		add_province_modifier = {
-			static_modifiers = { terrain_atbasar }
-			province = { id = 4238 }
-		}
-		add_province_modifier = {
-			static_modifiers = { terrain_zhezkazgan }
-			province = { id = 1243 }
-		}
-		add_province_modifier = {
-			static_modifiers = { terrain_karaganda }
-			province = { id = 4333 }
-		}
 	}
 
 	provinces = {
@@ -63,5 +38,5 @@ state = {
 	}
 	manpower = 2536272
 	buildings_max_level_factor = 1.000
-	state_category = state_04
+	state_category = town
 }

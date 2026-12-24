@@ -3,7 +3,7 @@ state = {
 	name = "STATE_1025"
 	manpower = 2843278
 
-	state_category = state_04
+	state_category = town
 
 	history = {
 		owner = BRA
@@ -20,12 +20,9 @@ state = {
 
 		buildings = {
 			infrastructure = 0
-			internet_station = 0
 			air_base = 1
 		}
-		set_variable = { state_renewable_capacity_factor_modifier_var = 1.508 }
 		add_core_of = BRA
-		set_variable = { productivity_state_var = 625 }
 	}
 	provinces = {
 		2228 3923 3931 3946 5153 5204 5291 6759 10984

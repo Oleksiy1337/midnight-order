@@ -4,7 +4,6 @@ state = {
 
 	history = {
 		owner = PAR
-		set_variable = { state_renewable_capacity_factor_modifier_var = 0.589 }
 		victory_points = {
 			2152 5
 		}
@@ -22,22 +21,11 @@ state = {
 		}
 		buildings = {
 			infrastructure = 1
-			internet_station = 1
 			industrial_complex = 2
 			air_base = 4
-			fossil_powerplant = 1
-			composite_plant = 1
 		}
 		add_core_of = PAR
-		set_variable = { hydroelectric_energy_production_var = 6.000 }
-		set_variable = { hydroelectric_energy_storage_var = 0 }
-		add_dynamic_modifier = { modifier = hydroelectric_infrastructure_in_state }
-		set_variable = { productivity_state_var = 810 }
 
-		add_province_modifier = {
-			static_modifiers = { terrain_asuncion }
-			province = { id = 2152 }
-		}
 	}
 
 	provinces = {
@@ -45,5 +33,5 @@ state = {
 	}
 	manpower = 5191812
 	buildings_max_level_factor = 1.000
-	state_category = state_05
+	state_category = town
 }

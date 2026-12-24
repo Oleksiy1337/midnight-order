@@ -4,7 +4,6 @@ state = {
 
 	history = {
 		owner = MOR
-		set_variable = { state_renewable_capacity_factor_modifier_var = 1.032 }
 		victory_points = {
 			7100 8
 		}
@@ -17,12 +16,9 @@ state = {
 		add_core_of = MOR
 		buildings = {
 			infrastructure = 2
-			internet_station = 1
 			industrial_complex = 2
 			air_base = 3
-			fossil_powerplant = 1
 		}
-		set_variable = { productivity_state_var = 625 }
 	}
 
 	provinces = {
@@ -30,5 +26,5 @@ state = {
 	}
 	manpower = 3628441
 	buildings_max_level_factor = 1.000
-	state_category = state_04
+	state_category = town
 }

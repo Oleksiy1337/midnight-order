@@ -17,23 +17,11 @@ state = {
 		buildings = {
 			infrastructure = 1
 			industrial_complex = 1
-			fossil_powerplant = 1
 			synthetic_refinery = 1
 
-
 		}
-		set_variable = { state_renewable_capacity_factor_modifier_var = 0.607 }
 		add_core_of = BLR
-		set_variable = { productivity_state_var = 412 }
 
-		add_province_modifier = {
-			static_modifiers = { terrain_vitebsk }
-			province = { id = 11241 }
-		}
-		add_province_modifier = {
-			static_modifiers = { terrain_orsha }
-			province = { id = 11220 }
-		}
 	}
 
 	provinces = {
@@ -41,5 +29,5 @@ state = {
 	}
 	manpower = 1179281
 	buildings_max_level_factor = 1.000
-	state_category = state_02
+	state_category = rural
 }

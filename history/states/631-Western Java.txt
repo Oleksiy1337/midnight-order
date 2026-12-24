@@ -2,7 +2,7 @@ state = {
 	id = 631
 	name = "STATE_631"
 	manpower = 35729537
-	state_category = state_15
+	state_category = megalopolis
 
 	resources = {
 		oil = 18
@@ -12,7 +12,6 @@ state = {
 
 	history = {
 		owner = IND
-		set_variable = { state_renewable_capacity_factor_modifier_var = 1.218 }
 		victory_points = { 7381 20 } #Jakarta
 		victory_points = { 4406 5 } #Bogor
 		victory_points = { 1425 10 } #Bandung
@@ -22,13 +21,10 @@ state = {
 		victory_points = { 7421 1 } #Purwakarta
 		buildings = {
 			infrastructure = 2
-			internet_station = 1
 			industrial_complex = 10
-			offices = 3
 			dockyard = 1
 			arms_factory = 3
 			air_base = 5
-			agriculture_district = 2
 
 			7381 = {
 				naval_base = 10
@@ -43,46 +39,9 @@ state = {
 				# Pindad
 				land_facility = 1
 			}
-			fossil_powerplant = 5
-			composite_plant = 1
-			rail_terminal = 1
 		}
-		set_variable = { hydroelectric_energy_production_var = 1.896 }
-		set_variable = { hydroelectric_energy_storage_var = 0 }
-		add_dynamic_modifier = { modifier = hydroelectric_infrastructure_in_state }
-		set_variable = { geothermal_energy_production_var = 1.109 }
-		add_dynamic_modifier = { modifier = geothermal_infrastructure_in_state }
 		add_core_of = IND
-		set_variable = { productivity_state_var = 749 }
 
-		add_province_modifier = {
-			static_modifiers = { terrain_cirebon }
-			province = { id = 1386 }
-		}
-		add_province_modifier = {
-			static_modifiers = { terrain_jakarta }
-			province = { id = 7381 }
-		}
-		add_province_modifier = {
-			static_modifiers = { terrain_bogor }
-			province = { id = 4406 }
-		}
-		add_province_modifier = {
-			static_modifiers = { terrain_tasikmalaya }
-			province = { id = 4434 }
-		}
-		add_province_modifier = {
-			static_modifiers = { terrain_bandung }
-			province = { id = 1425 }
-		}
-		add_province_modifier = {
-			static_modifiers = { terrain_sukabumi }
-			province = { id = 10307 }
-		}
-		add_province_modifier = {
-			static_modifiers = { terrain_purwakarta }
-			province = { id = 7421 }
-		}
 	}
 
 	provinces = {

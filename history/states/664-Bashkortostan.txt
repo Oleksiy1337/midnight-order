@@ -2,7 +2,7 @@ state = {
 	id = 664
 	name = "STATE_664"
 	manpower = 4071596
-	state_category = state_05
+	state_category = town
 
 	resources = {
 		oil = 13
@@ -11,7 +11,6 @@ state = {
 
 	history = {
 		owner = SOV
-		set_variable = { state_renewable_capacity_factor_modifier_var = 1.024 }
 		victory_points = {
 			1278 5
 		}
@@ -36,18 +35,14 @@ state = {
 
 		buildings = {
 			infrastructure = 2
-			internet_station = 2
 			arms_factory = 1
-			offices = 1
 			air_base = 2
 			industrial_complex = 1
-			fossil_powerplant = 2
 			synthetic_refinery = 1
 		}
 
 		add_core_of = SOV
 		add_core_of = BSH
-		set_variable = { productivity_state_var = 583 }
 	}
 
 	provinces = {

@@ -2,7 +2,7 @@ state = {
 	id = 213
 	name = "STATE_213"
 	manpower = 491952
-	state_category = state_01
+	state_category = pastoral
 
 	resources = {
 		oil = 2
@@ -15,21 +15,13 @@ state = {
 		}
 		buildings = {
 			infrastructure = 0
-			internet_station = 0
-			offices = 1
 			10099 = {
 				naval_base = 1
 			}
 		}
-		set_variable = { state_renewable_capacity_factor_modifier_var = 1.354 }
 		add_core_of = EGY
 		set_demilitarized_zone = yes
-		set_variable = { productivity_state_var = 202 }
 
-		add_province_modifier = {
-			static_modifiers = { terrain_el_arish }
-			province = { id = 4161 }
-		}
 	}
 
 	provinces = {

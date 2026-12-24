@@ -23,7 +23,6 @@ state = {
 			industrial_complex = 1
 			air_base = 1
 			anti_air_building = 1
-			fossil_powerplant = 2
 
 			6420 = {
 				naval_base = 4
@@ -31,22 +30,6 @@ state = {
 			}
 		}
 
-		set_variable = { productivity_state_var = 734 }
-
-		set_variable = { state_renewable_capacity_factor_modifier_var = 1.208 }
-
-		add_province_modifier = {
-			static_modifiers = { terrain_kramatorsk }
-			province = { id = 502 }
-		}
-		add_province_modifier = {
-			static_modifiers = { terrain_mariupol }
-			province = { id = 6420 }
-		}
-		add_province_modifier = {
-			static_modifiers = { terrain_bakhmut }
-			province = { id = 16479 }
-		}
 	}
 
 	provinces = {
@@ -55,5 +38,5 @@ state = {
 
 	manpower = 2139755
 	buildings_max_level_factor = 1.000
-	state_category = state_03
+	state_category = rural
 }

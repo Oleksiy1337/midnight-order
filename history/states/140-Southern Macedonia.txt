@@ -8,28 +8,19 @@ state = {
 
 	history = {
 		owner = GRE
-		set_variable = { state_renewable_capacity_factor_modifier_var = 0.927 }
 		victory_points = {
 			11818 5
 		}
 		buildings = {
 			infrastructure = 2
-			internet_station = 1
 			arms_factory = 1
-			offices = 1
 			air_base = 2
 			11818 = {
 				naval_base = 3
 			}
-			fossil_powerplant = 1
 		}
 		add_core_of = GRE
-		set_variable = { productivity_state_var = 905 }
 
-		add_province_modifier = {
-			static_modifiers = { terrain_thessaloniki }
-			province = { id = 11818 }
-		}
 	}
 
 	provinces = {
@@ -37,5 +28,5 @@ state = {
 	}
 	manpower = 2320994
 	buildings_max_level_factor = 1.000
-	state_category = state_03
+	state_category = rural
 }

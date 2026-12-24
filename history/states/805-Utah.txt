@@ -2,7 +2,7 @@ state = {
 	id = 805
 	name = "STATE_805"
 	manpower = 2233169
-	state_category = state_03
+	state_category = rural
 
 	resources = {
 		oil = 65
@@ -13,7 +13,6 @@ state = {
 
 	history = {
 		owner = USA
-		set_variable = { state_renewable_capacity_factor_modifier_var = 0.797 }
 		victory_points = { 4865 10 } #Salt Lake City
 		victory_points = { 12699 7 } #St. George
 		victory_points = { 15216 5 } #Ogden
@@ -32,14 +31,10 @@ state = {
 
 		buildings = {
 			infrastructure = 2
-			internet_station = 2
 			air_base = 4
-			offices = 2
-			fossil_powerplant = 1
 		}
 		add_core_of = USA
 		add_core_of = UDT
-		set_variable = { productivity_state_var = 1185 }
 	}
 
 	provinces = {

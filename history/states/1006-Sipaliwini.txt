@@ -4,7 +4,6 @@ state = {
 
 	history = {
 		owner = SUR
-		set_variable = { state_renewable_capacity_factor_modifier_var = 0.983 }
 		add_core_of = SUR
 		victory_points = {
 			10912 3
@@ -12,7 +11,6 @@ state = {
 		buildings = {
 			infrastructure = 0
 		}
-		set_variable = { productivity_state_var = 469 }
 	}
 
 	provinces = {
@@ -20,5 +18,5 @@ state = {
 	}
 	manpower = 24098
 	buildings_max_level_factor = 1.000
-	state_category = state_00
+	state_category = enclave
 }

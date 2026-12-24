@@ -9,7 +9,6 @@ state = {
 
 	history = {
 		owner = RAJ
-		set_variable = { state_renewable_capacity_factor_modifier_var = 1.221 }
 		victory_points = {
 			8011 10
 		}
@@ -36,9 +35,7 @@ state = {
 		}
 		buildings = {
 			infrastructure = 1
-			internet_station = 1
 			arms_factory = 2
-			offices = 1
 			fuel_silo = 1
 			air_base = 10
 			10190 = {
@@ -48,19 +45,9 @@ state = {
 				# Aerospace
 				air_facility = 1
 			}
-			fossil_powerplant = 2
-			enrichment_facility = 1
 		}
-		set_variable = { hydroelectric_energy_production_var = 1.047 }
-		set_variable = { hydroelectric_energy_storage_var = 0 }
-		add_dynamic_modifier = { modifier = hydroelectric_infrastructure_in_state }
 		add_core_of = RAJ
-		set_variable = { productivity_state_var = 492 }
 
-		add_province_modifier = {
-			static_modifiers = { terrain_bengaluru }
-			province = { id = 8011 }
-		}
 	}
 
 	provinces = {
@@ -68,5 +55,5 @@ state = {
 	}
 	manpower = 29606453
 	buildings_max_level_factor = 1
-	state_category = state_14
+	state_category = megalopolis
 }

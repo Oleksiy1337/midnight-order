@@ -2,7 +2,7 @@ state = {
 	id = 1210
 	name = "STATE_1210"
 	manpower = 94523
-	state_category = state_00
+	state_category = enclave
 
 	history = {
 		owner = ANT
@@ -11,18 +11,14 @@ state = {
 
 		buildings = {
 			infrastructure = 2
-			internet_station = 2
 			air_base = 1
 			industrial_complex = 1
 
 			16284 = {
 				naval_base = 1
 			}
-			fossil_powerplant = 2
 
 		}
-		set_variable = { state_renewable_capacity_factor_modifier_var = 1.404 }
-		set_variable = { productivity_state_var = 639 }
 	}
 
 	provinces = {

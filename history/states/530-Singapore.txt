@@ -2,20 +2,17 @@ state = {
 	id = 530
 	name = "STATE_530"
 	manpower = 4028000
-	state_category = state_06
+	state_category = large_town
 
 	history = {
 		owner = SIN
-		set_variable = { state_renewable_capacity_factor_modifier_var = 0.659 }
 		add_core_of = SIN
 		add_claim_by = MAY
 		victory_points = { 12299 30 } #Singapore
 
 		buildings = {
 			infrastructure = 3
-			internet_station = 2
 			industrial_complex = 2
-			offices = 4
 			arms_factory = 1
 			dockyard = 2
 			fuel_silo = 2
@@ -26,18 +23,9 @@ state = {
 				naval_base = 4
 				naval_facility = 1
 			}
-			fossil_powerplant = 6
-			composite_plant = 1
 			synthetic_refinery = 2
 		}
 
-		add_dynamic_modifier = { modifier = SIN_singapore_problem }
-		set_variable = { productivity_state_var = 1135 }
-
-		add_province_modifier = {
-			static_modifiers = { terrain_singapore }
-			province = { id = 12299 }
-		}
 	}
 
 	provinces = {

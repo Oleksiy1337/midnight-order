@@ -7,7 +7,6 @@ state = {
 
 	history = {
 		owner = PAP
-		set_variable = { state_renewable_capacity_factor_modifier_var = 0.779 }
 		victory_points = {
 			12428 2
 		}
@@ -19,11 +18,8 @@ state = {
 		}
 		buildings = {
 			infrastructure = 0
-			internet_station = 0
-			fossil_powerplant = 2
 		}
 		add_core_of = PAP
-		set_variable = { productivity_state_var = 345 }
 	}
 
 	provinces = {
@@ -31,5 +27,5 @@ state = {
 	}
 	manpower = 2161477
 	buildings_max_level_factor = 1.000
-	state_category = state_03
+	state_category = rural
 }

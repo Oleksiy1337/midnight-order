@@ -16,7 +16,6 @@ state = {
 		}
 		buildings = {
 			infrastructure = 3
-			internet_station = 2
 			air_base = 3
 			9151 = {
 				naval_base = 1
@@ -25,17 +24,8 @@ state = {
 				land_facility = 1
 			}
 		}
-		set_variable = { state_renewable_capacity_factor_modifier_var = 1.229 }
 		add_core_of = SWE
-		set_variable = { hydroelectric_energy_production_var = 1.962 }
-		set_variable = { hydroelectric_energy_storage_var = 0 }
-		add_dynamic_modifier = { modifier = hydroelectric_infrastructure_in_state }
-		set_variable = { productivity_state_var = 683 }
 
-		add_province_modifier = {
-			static_modifiers = { terrain_sundsvall }
-			province = { id = 9151 }
-		}
 	}
 
 	provinces = {
@@ -43,6 +33,6 @@ state = {
 	}
 	manpower = 592552
 	buildings_max_level_factor = 1.000
-	state_category = state_01
+	state_category = pastoral
 	local_supplies = 0.000
 }

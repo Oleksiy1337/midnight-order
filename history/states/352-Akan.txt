@@ -10,7 +10,6 @@ state = {
 
 	history = {
 		owner = CDI
-		set_variable = { state_renewable_capacity_factor_modifier_var = 0.687 }
 		victory_points = {
 			10803 10
 		}
@@ -19,7 +18,6 @@ state = {
 		}
 		buildings = {
 			infrastructure = 1
-			internet_station = 0
 			air_base = 2
 			10803 = {
 				naval_base = 4
@@ -27,19 +25,9 @@ state = {
 			}
 			arms_factory = 1
 			industrial_complex = 2
-			fossil_powerplant = 2
 		}
 		add_core_of = CDI
-		set_variable = { productivity_state_var = 548 }
 
-		add_province_modifier = {
-			static_modifiers = { terrain_abidjan }
-			province = { id = 10803 }
-		}
-		add_province_modifier = {
-			static_modifiers = { terrain_yamoussoukro }
-			province = { id = 9398 }
-		}
 	}
 
 	provinces = {
@@ -47,5 +35,5 @@ state = {
 	}
 	manpower = 8248207
 	buildings_max_level_factor = 1.000
-	state_category = state_08
+	state_category = city
 }

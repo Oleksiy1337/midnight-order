@@ -4,7 +4,6 @@ state = {
 
 	history = {
 		owner = BLR
-		set_variable = { state_renewable_capacity_factor_modifier_var = 0.887 }
 		victory_points = {
 			3393 2
 		}
@@ -17,16 +16,7 @@ state = {
 			air_base = 6
 		}
 		add_core_of = BLR
-		set_variable = { productivity_state_var = 412 }
 
-		add_province_modifier = {
-			static_modifiers = { terrain_grodno }
-			province = { id = 3393 }
-		}
-		add_province_modifier = {
-			static_modifiers = { terrain_BLR_lida }
-			province = { id = 6413 }
-		}
 	}
 
 	provinces = {
@@ -34,5 +24,5 @@ state = {
 	}
 	manpower = 1081884
 	buildings_max_level_factor = 1.000
-	state_category = state_02
+	state_category = rural
 }

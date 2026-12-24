@@ -2,7 +2,7 @@ state = {
 	id = 461
 	name = "STATE_461"
 	manpower = 12552072
-	state_category = state_09
+	state_category = city
 
 	resources = {
 		chromium = 82
@@ -10,7 +10,6 @@ state = {
 
 	history = {
 		owner = RAJ
-		set_variable = { state_renewable_capacity_factor_modifier_var = 1.042 }
 		victory_points = { 10756 5 } #Kurnool
 		victory_points = { 1344 5 } #Tirupati
 		victory_points = { 7310 1 } #Kadapa
@@ -19,13 +18,10 @@ state = {
 
 		buildings = {
 			infrastructure = 1
-			internet_station = 1
 			arms_factory = 1
 			industrial_complex = 2
-			fossil_powerplant = 1
 		}
 		add_core_of = RAJ
-		set_variable = { productivity_state_var = 393 }
 	}
 
 	provinces = {

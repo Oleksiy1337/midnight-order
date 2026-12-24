@@ -2,7 +2,7 @@ state = {
 	id = 789
 	name = "STATE_789"
 	manpower = 493782
-	state_category = state_01
+	state_category = pastoral
 
 	resources = {
 		oil = 45
@@ -10,7 +10,6 @@ state = {
 
 	history = {
 		owner = USA
-		set_variable = { state_renewable_capacity_factor_modifier_var = 1.023 }
 
 		victory_points = { 15091 5 } #Casper
 		victory_points = { 4723 10 } #Cheyenne
@@ -33,12 +32,10 @@ state = {
 
 		buildings = {
 			infrastructure = 2
-			internet_station = 2
 			industrial_complex = 1
 			air_base = 1
 		}
 		add_core_of = USA
-		set_variable = { productivity_state_var = 1040 }
 	}
 
 	provinces = {

@@ -17,7 +17,6 @@ state = {
 		}
 		buildings = {
 			infrastructure = 3
-			internet_station = 2
 			11707 = {
 				naval_base = 2
 			}
@@ -25,14 +24,8 @@ state = {
 				naval_base = 1
 			}
 		}
-		set_variable = { state_renewable_capacity_factor_modifier_var = 1.274 }
 		add_core_of = SPR
-		set_variable = { productivity_state_var = 639 }
 
-		add_province_modifier = {
-			static_modifiers = { terrain_gijon }
-			province = { id = 6749 }
-		}
 	}
 
 	provinces = {
@@ -40,5 +33,5 @@ state = {
 	}
 	manpower = 848428
 	buildings_max_level_factor = 1.000
-	state_category = state_02
+	state_category = rural
 }

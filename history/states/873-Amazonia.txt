@@ -3,11 +3,10 @@ state = {
 	name = "STATE_873"
 	manpower = 897677
 	buildings_max_level_factor = 1.000
-	state_category = state_02
+	state_category = rural
 
 	history = {
 		owner = COL
-		set_variable = { state_renewable_capacity_factor_modifier_var = 0.617 }
 		add_core_of = COL
 		victory_points = { 2007 3 }
 		victory_points = { 10251 1 }
@@ -16,9 +15,7 @@ state = {
 		victory_points = { 10253 1 }
 		buildings = {
 			infrastructure = 1
-			internet_station = 0
 		}
-		set_variable = { productivity_state_var = 295 }
 	}
 
 	provinces = {

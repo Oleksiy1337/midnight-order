@@ -2,7 +2,7 @@ state = {
 	id = 502
 	name = "STATE_502"
 	manpower = 1600213
-	state_category = state_03
+	state_category = rural
 
 	resources = {
 		oil = 4
@@ -10,12 +10,10 @@ state = {
 
 	history = {
 		owner = BRM
-		set_variable = { state_renewable_capacity_factor_modifier_var = 0.843 }
 		victory_points = { 3651 1 } #Toungup
 
 		buildings = {
 			infrastructure = 0
-			internet_station = 0
 			air_base = 1
 
 			3651 = {
@@ -25,7 +23,6 @@ state = {
 		}
 		add_core_of = ARK
 		add_core_of = BRM
-		set_variable = { productivity_state_var = 473 }
 	}
 
 	provinces = {

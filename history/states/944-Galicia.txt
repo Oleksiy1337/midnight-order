@@ -21,9 +21,7 @@ state = {
 		}
 		buildings = {
 			infrastructure = 2
-			internet_station = 2
 			dockyard = 5
-			offices = 2
 			industrial_complex = 1
 			air_base = 2
 			758 = {
@@ -31,29 +29,10 @@ state = {
 				# Navantal
 				naval_facility = 1
 			}
-			fossil_powerplant = 1
 		}
-		set_variable = { state_renewable_capacity_factor_modifier_var = 1.383 }
 		add_core_of = SPR
 		add_core_of = GAL
-		set_variable = { productivity_state_var = 942 }
 
-		add_province_modifier = {
-			static_modifiers = { terrain_vigo }
-			province = { id = 6734 }
-		}
-		add_province_modifier = {
-			static_modifiers = { terrain_ourense }
-			province = { id = 9686 }
-		}
-		add_province_modifier = {
-			static_modifiers = { terrain_santiago_de_compostela }
-			province = { id = 9689 }
-		}
-		add_province_modifier = {
-			static_modifiers = { terrain_la_coruna }
-			province = { id = 758 }
-		}
 	}
 
 	provinces = {
@@ -61,5 +40,5 @@ state = {
 	}
 	manpower = 2275875
 	buildings_max_level_factor = 1.000
-	state_category = state_03
+	state_category = rural
 }

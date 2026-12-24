@@ -2,7 +2,7 @@ state = {
 	id = 686
 	name = "STATE_686"
 	manpower = 979840
-	state_category = state_03
+	state_category = rural
 
 	resources = {
 		tungsten = 10
@@ -10,7 +10,6 @@ state = {
 
 	history = {
 		owner = SOV
-		set_variable = { state_renewable_capacity_factor_modifier_var = 0.853 }
 
 		victory_points = { 7816 5 } #Ulan-Ude
 		victory_points = { 10524 3 } #Severobaykalsk
@@ -18,13 +17,11 @@ state = {
 
 		buildings = {
 			infrastructure = 1
-			internet_station = 1
 			air_base = 2
 			industrial_complex = 1
 		}
 		add_core_of = SOV
 		add_core_of = BRY
-		set_variable = { productivity_state_var = 441 }
 	}
 
 	provinces = {

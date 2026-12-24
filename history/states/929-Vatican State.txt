@@ -4,7 +4,6 @@ state = {
 
 	history = {
 		owner = HLS
-		set_variable = { state_renewable_capacity_factor_modifier_var = 0.843 }
 		add_core_of = HLS
 
 		victory_points = {
@@ -12,17 +11,8 @@ state = {
 		}
 		buildings = {
 			infrastructure = 4
-			internet_station = 2
-			offices = 1
-			fossil_powerplant = 2
 		}
 
-		set_variable = { productivity_state_var = 1000 }
-
-		add_province_modifier = {
-			static_modifiers = { terrain_vatican }
-			province = { id = 13276 }
-		}
 	}
 
 	provinces = {
@@ -30,5 +20,5 @@ state = {
 	}
 	manpower = 793
 	buildings_max_level_factor = 1.000
-	state_category = state_00
+	state_category = enclave
 }

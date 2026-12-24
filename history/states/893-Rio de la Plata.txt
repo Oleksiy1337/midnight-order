@@ -2,7 +2,7 @@ state = {
 	id = 893
 	name = "STATE_893"
 	manpower = 2608455
-	state_category = state_04
+	state_category = town
 
 	history = {
 		owner = URG
@@ -14,27 +14,14 @@ state = {
 
 		buildings = {
 			infrastructure = 2
-			internet_station = 2
 			industrial_complex = 1
-			offices = 1
 			air_base = 3
 			arms_factory = 1
 			10362 = {
 				naval_base = 4
 			}
-			fossil_powerplant = 3
-			composite_plant = 1
 		}
-		set_variable = { state_renewable_capacity_factor_modifier_var = 0.996 }
-		set_variable = { hydroelectric_energy_production_var = 0.606 }
-		set_variable = { hydroelectric_energy_storage_var = 0 }
-		add_dynamic_modifier = { modifier = hydroelectric_infrastructure_in_state }
-		set_variable = { productivity_state_var = 580 }
 
-		add_province_modifier = {
-			static_modifiers = { terrain_montevideo }
-			province = { id = 10362 }
-		}
 	}
 
 	provinces = {

@@ -2,7 +2,7 @@ state = {
 	id = 682
 	name = "STATE_682"
 	manpower = 2581677
-	state_category = state_02
+	state_category = rural
 
 	resources = {
 		tungsten = 30
@@ -11,7 +11,6 @@ state = {
 
 	history = {
 		owner = SOV
-		set_variable = { state_renewable_capacity_factor_modifier_var = 0.599 }
 		victory_points = { 4724 5 } #Krasnoyarsk
 		victory_points = { 7815 3 } #Achinsk
 		victory_points = { 12691 3 } #Zheleznogorsk
@@ -27,28 +26,13 @@ state = {
 
 		buildings = {
 			infrastructure = 2
-			internet_station = 2
 			arms_factory = 1
 			air_base = 2
 			industrial_complex = 1
-			enrichment_facility = 1
-			rail_terminal = 1
 		}
 
 		add_core_of = SOV
-		set_variable = { hydroelectric_energy_production_var = 5.555 }
-		set_variable = { hydroelectric_energy_storage_var = 0 }
-		add_dynamic_modifier = { modifier = hydroelectric_infrastructure_in_state }
-		set_variable = { productivity_state_var = 625 }
 
-		add_province_modifier = {
-			static_modifiers = { terrain_krasnoyarsk }
-			province = { id = 4724 }
-		}
-		add_province_modifier = {
-			static_modifiers = { terrain_svetlogorsk }
-			province = { id = 13064 }
-		}
 	}
 
 	provinces = {

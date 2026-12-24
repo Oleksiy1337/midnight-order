@@ -2,7 +2,7 @@ state = {
 	id = 993
 	name = "STATE_993"
 	manpower = 236289
-	state_category = state_01
+	state_category = pastoral
 
 	history = {
 		owner = RAJ
@@ -14,7 +14,6 @@ state = {
 		}
 		buildings = {
 			infrastructure = 0
-			internet_station = 0
 			industrial_complex = 1
 			air_base = 0
 		}
@@ -23,8 +22,6 @@ state = {
 		add_core_of = LAD
 		add_core_of = KAS
 
-		set_variable = { state_renewable_capacity_factor_modifier_var = 0.784 }
-		set_variable = { productivity_state_var = 282 }
 	}
 
 	provinces = {

@@ -7,19 +7,16 @@ state = {
 
 	history = {
 		owner = SSU
-		set_variable = { state_renewable_capacity_factor_modifier_var = 0.693 }
 		controller = SUD
 		victory_points = {
 			13218 1
 		}
 		buildings = {
 			infrastructure = 0
-			internet_station = 0
 
 		}
 		add_core_of = SSU
 		add_claim_by = SUD
-		set_variable = { productivity_state_var = 644 }
 	}
 
 	provinces = {
@@ -27,5 +24,5 @@ state = {
 	}
 	manpower = 741560
 	buildings_max_level_factor = 1.000
-	state_category = state_01
+	state_category = pastoral
 }

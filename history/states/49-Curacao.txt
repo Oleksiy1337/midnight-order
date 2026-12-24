@@ -3,7 +3,7 @@ state = {
 	name = "STATE_49"
 	manpower = 238326	#Aruba + Curacao + Bonaire + Sint Eustatius + Saba
 
-	state_category = state_00
+	state_category = enclave
 
 	resources = {
 		oil = 55
@@ -15,17 +15,9 @@ state = {
 		victory_points = { 153 1 } #Willemstad
 		buildings = {
 			infrastructure = 3
-			internet_station = 2
 			153 = {
 				naval_base = 1
 			}
-		}
-		set_variable = { state_renewable_capacity_factor_modifier_var = 1.417 }
-		set_variable = { productivity_state_var = 367 }
-
-		add_province_modifier = {
-			static_modifiers = { terrain_willemstad }
-			province = { id = 153 }
 		}
 
 	}

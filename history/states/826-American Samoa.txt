@@ -2,16 +2,14 @@ state = {
 	id = 826
 	name = "STATE_826"
 	manpower = 47085
-	state_category = state_00
+	state_category = enclave
 
 	history = {
 		owner = USA
-		set_variable = { state_renewable_capacity_factor_modifier_var = 1.410 }
 		victory_points = { 13080 1 } #Pago Pago
 
 		buildings = {
 			infrastructure = 2
-			internet_station = 1
 			air_base = 1
 			13080 = {
 				naval_base = 2
@@ -19,7 +17,6 @@ state = {
 		}
 		add_core_of = USA
 		add_core_of = SAM
-		set_variable = { productivity_state_var = 435 }
 	}
 
 	provinces = {

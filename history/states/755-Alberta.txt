@@ -37,27 +37,12 @@ state = {
 		}
 		buildings = {
 			infrastructure = 3
-			internet_station = 2
 			air_base = 4
-			offices = 1
-			renewable_energy_infra = 1
 			synthetic_refinery = 1
 
 		}
-		set_variable = { state_renewable_capacity_factor_modifier_var = 0.609 }
-		set_variable = { geothermal_energy_production_var = 0.005 }
-		add_dynamic_modifier = { modifier = geothermal_infrastructure_in_state }
 		add_core_of = CAN
-		set_variable = { productivity_state_var = 985 }
 
-		add_province_modifier = {
-			static_modifiers = { terrain_edmonton }
-			province = { id = 3010 }
-		}
-		add_province_modifier = {
-			static_modifiers = { terrain_calgary }
-			province = { id = 3706 }
-		}
 	}
 
 	provinces = {
@@ -65,5 +50,5 @@ state = {
 	}
 	manpower = 3004198
 	buildings_max_level_factor = 1.000
-	state_category = state_04
+	state_category = town
 }

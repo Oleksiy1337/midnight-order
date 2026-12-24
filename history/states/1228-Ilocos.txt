@@ -7,7 +7,7 @@ state = {
 	manpower = 4200478
 	buildings_max_level_factor = 1
 	local_supplies = 0
-	state_category = state_06
+	state_category = large_town
 
 	resources = {
 		steel = 10
@@ -16,7 +16,6 @@ state = {
 
 	history = {
 		owner = PHI
-		set_variable = { state_renewable_capacity_factor_modifier_var = 1.092 }
 		add_core_of = PHI
 
 		victory_points = { 1415 8 } # Dagupan
@@ -24,26 +23,7 @@ state = {
 
 		buildings = {
 			industrial_complex = 2
-			internet_station = 1
 			air_base = 2
-			agriculture_district = 1
-			fossil_powerplant = 1
-		}
-
-		set_variable = { hydroelectric_energy_production_var = 0.1 }
-		set_variable = { hydroelectric_energy_storage_var = 0 }
-		add_dynamic_modifier = { modifier = hydroelectric_infrastructure_in_state }
-		set_variable = { productivity_state_var = 418 }
-
-		add_province_modifier = {
-			static_modifiers = { terrain_dagupan }
-			province = { id = 1415 }
-		}
-
-
-		add_province_modifier = {
-			static_modifiers = { terrain_baguio }
-			province = { id = 12253 }
 		}
 
 	}

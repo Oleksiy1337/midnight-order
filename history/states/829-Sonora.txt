@@ -2,7 +2,7 @@ state = {
 	id = 829
 	name = "STATE_829"
 	manpower = 2397878
-	state_category = state_03
+	state_category = rural
 
 	resources = {
 		tungsten = 9
@@ -21,24 +21,14 @@ state = {
 
 		buildings = {
 			infrastructure = 2
-			internet_station = 1
 			industrial_complex = 2
-			offices = 2
 			air_base = 3
 			4908 = {
 				naval_base = 3
 			}
-			fossil_powerplant = 1
 		}
-		set_variable = { state_renewable_capacity_factor_modifier_var = 1.019 }
-		set_variable = { hydroelectric_energy_production_var = 0.133 }
-		set_variable = { hydroelectric_energy_storage_var = 0 }
-		add_dynamic_modifier = { modifier = hydroelectric_infrastructure_in_state }
-		set_variable = { geothermal_energy_production_var = 0.734 }
-		add_dynamic_modifier = { modifier = geothermal_infrastructure_in_state }
 		add_core_of = MEX
 		add_core_of = SLA
-		set_variable = { productivity_state_var = 660 }
 	}
 
 	provinces = {

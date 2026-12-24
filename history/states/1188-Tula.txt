@@ -4,7 +4,6 @@ state = {
 
 	history = {
 		owner = SOV
-		set_variable = { state_renewable_capacity_factor_modifier_var = 1.063 }
 		add_core_of = SOV
 		victory_points = {
 			6262 5
@@ -23,13 +22,9 @@ state = {
 		}
 		buildings = {
 			infrastructure = 2
-			internet_station = 1
 			arms_factory = 1
-			offices = 1
 			industrial_complex = 1
-			fossil_powerplant = 1
 		}
-		set_variable = { productivity_state_var = 497 }
 	}
 
 	provinces = {
@@ -37,5 +32,5 @@ state = {
 	}
 	manpower = 1604765
 	buildings_max_level_factor = 1.000
-	state_category = state_02
+	state_category = rural
 }

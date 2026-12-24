@@ -2,7 +2,7 @@ state = {
 	id = 555
 	name = "STATE_555"
 	manpower = 12618324
-	state_category = state_09
+	state_category = city
 
 	resources = {
 		oil = 30
@@ -10,7 +10,6 @@ state = {
 
 	history = {
 		owner = CHI
-		set_variable = { state_renewable_capacity_factor_modifier_var = 0.755 }
 		victory_points = {
 			1645 5
 		}
@@ -47,22 +46,13 @@ state = {
 
 		buildings = {
 			infrastructure = 1
-			internet_station = 1
-			offices = 1
 			industrial_complex = 5
 			arms_factory = 1
 			air_base = 6
-			agriculture_district = 1
-			fossil_powerplant = 2
 		}
 		add_core_of = CHI
 		add_core_of = TAI
-		set_variable = { productivity_state_var = 539 }
 
-		add_province_modifier = {
-			static_modifiers = { terrain_qiqihar }
-			province = { id = 4506 }
-		}
 	}
 
 	provinces = {

@@ -2,11 +2,10 @@ state = {
 	id = 792
 	name = "STATE_792"
 	manpower = 8186453
-	state_category = state_07
+	state_category = large_town
 
 	history = {
 		owner = USA
-		set_variable = { state_renewable_capacity_factor_modifier_var = 1.269 }
 		victory_points = { 12384 15 } #Atlanta
 		victory_points = { 11975 10 } #Savannah
 		victory_points = { 7118 5 } #Augusta
@@ -27,11 +26,9 @@ state = {
 
 		buildings = {
 			infrastructure = 3
-			internet_station = 2
 			arms_factory = 1
 			air_base = 5
 			industrial_complex = 6
-			offices = 2
 			nuclear_reactor = 1
 			1480 = {
 				naval_base = 10
@@ -42,17 +39,9 @@ state = {
 					}
 				}
 			}
-			fossil_powerplant = 2
-			composite_plant = 1
-			rail_terminal = 1
 		}
 		add_core_of = USA
-		set_variable = { productivity_state_var = 1130 }
 
-		add_province_modifier = {
-			static_modifiers = { terrain_atlanta }
-			province = { id = 12384 }
-		}
 	}
 
 	provinces = {

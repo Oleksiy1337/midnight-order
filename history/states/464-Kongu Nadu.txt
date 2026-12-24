@@ -2,7 +2,7 @@ state = {
 	id = 464
 	name = "STATE_464"
 	manpower = 15301352
-	state_category = state_11
+	state_category = large_city
 
 	resources = {
 		rubber = 24
@@ -15,15 +15,10 @@ state = {
 
 		buildings = {
 			infrastructure = 1
-			internet_station = 1
 			arms_factory = 1
-			renewable_energy_infra = 1
-			fossil_powerplant = 1
 			air_base = 1
 		}
-		set_variable = { state_renewable_capacity_factor_modifier_var = 1.013 }
 		add_core_of = RAJ
-		set_variable = { productivity_state_var = 342 }
 	}
 
 	provinces = {

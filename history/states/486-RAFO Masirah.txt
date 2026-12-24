@@ -9,16 +9,9 @@ state = {
 		}
 		buildings = {
 			infrastructure = 2
-			internet_station = 2
 			air_base = 4
 		}
-		set_variable = { state_renewable_capacity_factor_modifier_var = 1.345 }
 		add_core_of = OMA
-		set_variable = { productivity_state_var = 349 }
-		add_province_modifier = {
-			static_modifiers = { terrain_ras_hilf }
-			province = { id = 11179 }
-		}
 	}
 
 	provinces = {
@@ -26,5 +19,5 @@ state = {
 	}
 	manpower = 6147
 	buildings_max_level_factor = 1.000
-	state_category = state_00
+	state_category = enclave
 }

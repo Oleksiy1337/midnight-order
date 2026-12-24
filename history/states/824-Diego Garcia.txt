@@ -2,16 +2,14 @@ state = {
 	id = 824
 	name = "STATE_824"
 	manpower = 2856
-	state_category = state_military_base
+	state_category = enclave
 
 	history = {
 		owner = USA
-		set_variable = { state_renewable_capacity_factor_modifier_var = 1.569 }
 		victory_points = { 13019 3 } #Diego Garcia
 
 		buildings = {
 			infrastructure = 2
-			internet_station = 1
 			air_base = 6
 			radar_station = 1
 			13019 = {
@@ -26,12 +24,7 @@ state = {
 			}
 		}
 		add_core_of = ENG
-		set_variable = { productivity_state_var = 290 }
 
-		add_province_modifier = {
-			static_modifiers = { terrain_diego_garcia }
-			province = { id = 13019 }
-		}
 	}
 
 	provinces = {

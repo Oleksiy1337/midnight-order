@@ -3,7 +3,7 @@ state = {
 	name = "STATE_379"
 	manpower = 1406192
 	buildings_max_level_factor = 1.000
-	state_category = state_02
+	state_category = rural
 
 	resources = {
 		oil = 20
@@ -19,14 +19,7 @@ state = {
 		victory_points = { 5035 1 }
 		buildings = {
 			infrastructure = 1
-			internet_station = 1
 			air_base = 4
-		}
-		set_variable = { state_renewable_capacity_factor_modifier_var = 1.034 }
-		set_variable = { productivity_state_var = 561 }
-		add_province_modifier = {
-			static_modifiers = { terrain_mzab }
-			province = { id = 4903 }
 		}
 	}
 

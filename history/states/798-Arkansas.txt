@@ -2,7 +2,7 @@ state = {
 	id = 798
 	name = "STATE_798"
 	manpower = 2673400
-	state_category = state_04
+	state_category = town
 
 	resources = {
 		oil = 4
@@ -10,7 +10,6 @@ state = {
 
 	history = {
 		owner = USA
-		set_variable = { state_renewable_capacity_factor_modifier_var = 1.001 }
 		victory_points = { 12489 10 } #Little Rock
 		victory_points = { 15633 5 } #Fayetteville
 		victory_points = { 12778 5 } #Fort Smith
@@ -29,18 +28,12 @@ state = {
 
 		buildings = {
 			infrastructure = 2
-			internet_station = 2
 			arms_factory = 3
 			air_base = 2
 			industrial_complex = 1
-			offices = 1
 			nuclear_reactor = 1
-			agriculture_district = 2
-			fossil_powerplant = 1
-			composite_plant = 1
 		}
 		add_core_of = USA
-		set_variable = { productivity_state_var = 905 }
 	}
 
 	provinces = {

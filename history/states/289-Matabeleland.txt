@@ -10,7 +10,6 @@ state = {
 
 	history = {
 		owner = ZIM
-		set_variable = { state_renewable_capacity_factor_modifier_var = 0.771 }
 		victory_points = {
 			4851 5
 		}
@@ -22,17 +21,11 @@ state = {
 		}
 		buildings = {
 			infrastructure = 0
-			internet_station = 0
 			air_base = 3
 
 		}
 		add_core_of = ZIM
-		set_variable = { productivity_state_var = 468 }
 
-		add_province_modifier = {
-			static_modifiers = { terrain_bulawayo }
-			province = { id = 4851 }
-		}
 	}
 
 	provinces = {
@@ -40,5 +33,5 @@ state = {
 	}
 	manpower = 3547437
 	buildings_max_level_factor = 1.000
-	state_category = state_04
+	state_category = town
 }

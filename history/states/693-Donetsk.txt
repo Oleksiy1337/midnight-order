@@ -21,19 +21,8 @@ state = {
 			anti_air_building = 1 # S-75 regiment
 			industrial_complex = 1
 			air_base = 1
-			fossil_powerplant = 2
-			offices = 1
-			rail_terminal = 1
 		}
 
-		set_variable = { productivity_state_var = 791 }
-
-		set_variable = { state_renewable_capacity_factor_modifier_var = 1.184 }
-
-		add_province_modifier = {
-			static_modifiers = { terrain_donetsk }
-			province = { id = 6474 }
-		}
 	}
 
 	provinces = {
@@ -42,5 +31,5 @@ state = {
 
 	manpower = 2701319
 	buildings_max_level_factor = 1.000
-	state_category = state_04
+	state_category = town
 }

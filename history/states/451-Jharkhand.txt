@@ -2,7 +2,7 @@ state = {
 	id = 451
 	name = "STATE_451"
 	manpower = 28967268
-	state_category = state_14
+	state_category = megalopolis
 
 	resources = {
 
@@ -13,7 +13,6 @@ state = {
 
 	history = {
 		owner = RAJ
-		set_variable = { state_renewable_capacity_factor_modifier_var = 0.610 }
 		victory_points = {
 			1444 3
 		}
@@ -33,11 +32,8 @@ state = {
 			infrastructure = 0
 			arms_factory = 1
 			industrial_complex = 4
-			internet_station = 0
-			fossil_powerplant = 2
 		}
 		add_core_of = RAJ
-		set_variable = { productivity_state_var = 439 }
 	}
 
 	provinces = {

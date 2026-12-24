@@ -8,10 +8,7 @@ state = {
 		victory_points = { 14178 1 } #Phu Quoc
 		buildings = {
 			infrastructure = 1
-			internet_station = 1
 		}
-		set_variable = { state_renewable_capacity_factor_modifier_var = 1.332 }
-		set_variable = { productivity_state_var = 490 }
 	}
 
 	provinces = {
@@ -19,5 +16,5 @@ state = {
 	}
 	manpower = 76000
 	buildings_max_level_factor = 1.000
-	state_category = state_00
+	state_category = enclave
 }

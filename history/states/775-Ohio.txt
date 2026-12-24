@@ -2,7 +2,7 @@ state = {
 	id = 775
 	name = "STATE_775"
 	manpower = 11353140
-	state_category = state_09
+	state_category = city
 
 	resources = {
 		steel = 17
@@ -25,35 +25,15 @@ state = {
 
 		buildings = {
 			infrastructure = 3
-			internet_station = 2
 			arms_factory = 2
 			air_base = 5
 			industrial_complex = 3
-			offices = 1
-			renewable_energy_infra = 2
 			nuclear_reactor = 1
-			fossil_powerplant = 2
-			composite_plant = 1
-			enrichment_facility = 1
 			synthetic_refinery = 1
 		}
-		set_variable = { state_renewable_capacity_factor_modifier_var = 0.726 }
 		add_core_of = USA
 		add_core_of = GLC
-		set_variable = { productivity_state_var = 1100 }
 
-		add_province_modifier = {
-			static_modifiers = { terrain_cleveland }
-			province = { id = 9825 }
-		}
-		add_province_modifier = {
-			static_modifiers = { terrain_columbus }
-			province = { id = 6855 }
-		}
-		add_province_modifier = {
-			static_modifiers = { terrain_toledo }
-			province = { id = 15763 }
-		}
 	}
 
 	provinces = {

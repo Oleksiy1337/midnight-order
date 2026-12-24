@@ -32,7 +32,6 @@ state = {
 		}
 		buildings = {
 			infrastructure = 2
-			internet_station = 1
 			fuel_silo = 1
 			air_base = 2
 			industrial_complex = 1
@@ -43,16 +42,7 @@ state = {
 				naval_facility = 1
 			}
 		}
-		set_variable = { state_renewable_capacity_factor_modifier_var = 1.379 }
-		set_variable = { hydroelectric_energy_production_var = 0.311 }
-		set_variable = { hydroelectric_energy_storage_var = 0 }
-		add_dynamic_modifier = { modifier = hydroelectric_infrastructure_in_state }
-		set_variable = { productivity_state_var = 561 }
 
-		add_province_modifier = {
-			static_modifiers = { terrain_maracaibo }
-			province = { id = 12285 }
-		}
 	}
 
 	provinces = {
@@ -60,5 +50,5 @@ state = {
 	}
 	manpower = 8550207
 	buildings_max_level_factor = 1.000
-	state_category = state_08
+	state_category = city
 }

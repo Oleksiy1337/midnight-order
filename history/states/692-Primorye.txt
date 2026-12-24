@@ -2,7 +2,7 @@ state = {
 	id = 692
 	name = "STATE_692"
 	manpower = 1994672
-	state_category = state_03
+	state_category = rural
 
 	resources = {
 		steel = 10
@@ -41,9 +41,7 @@ state = {
 		}
 		buildings = {
 			infrastructure = 2
-			internet_station = 1
 			dockyard = 3
-			offices = 1
 			air_base = 10
 			arms_factory = 1
 			957 = {
@@ -55,17 +53,8 @@ state = {
 					}
 				}
 			}
-			fossil_powerplant = 1
-			rail_terminal = 1
 		}
 
-		set_variable = { state_renewable_capacity_factor_modifier_var = 1.309 }
-		set_variable = { productivity_state_var = 768 }
-
-		add_province_modifier = {
-			static_modifiers = { terrain_vladivostok }
-			province = { id = 957 }
-		}
 	}
 
 	provinces = {

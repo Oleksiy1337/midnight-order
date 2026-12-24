@@ -8,7 +8,6 @@ state = {
 
 	history = {
 		owner = EGY
-		set_variable = { state_renewable_capacity_factor_modifier_var = 1.165 }
 		victory_points = {
 			4143 22
 		}
@@ -23,13 +22,10 @@ state = {
 		}
 		buildings = {
 			infrastructure = 2
-			internet_station = 1
 			air_base = 8
 			arms_factory = 2
 			industrial_complex = 5
-			offices = 2
 			radar_station = 2
-			agriculture_district = 2
 			4143 = {
 				land_facility = 1
 			}
@@ -38,27 +34,9 @@ state = {
 					level = 1
 				}
 			}
-			fossil_powerplant = 3
-			rail_terminal = 1
 		}
 		add_core_of = EGY
-		set_variable = { hydroelectric_energy_production_var = 0.493 }
-		set_variable = { hydroelectric_energy_storage_var = 0 }
-		add_dynamic_modifier = { modifier = hydroelectric_infrastructure_in_state }
-		set_variable = { productivity_state_var = 785 }
 
-		add_province_modifier = {
-			static_modifiers = { terrain_cairo }
-			province = { id = 4143 }
-		}
-		add_province_modifier = {
-			static_modifiers = { terrain_giza }
-			province = { id = 7011 }
-		}
-		add_province_modifier = {
-			static_modifiers = { terrain_al_fayoum }
-			province = { id = 1068 }
-		}
 	}
 
 	provinces = {
@@ -66,5 +44,5 @@ state = {
 	}
 	manpower = 15933292
 	buildings_max_level_factor = 1.000
-	state_category = state_10
+	state_category = large_city
 }

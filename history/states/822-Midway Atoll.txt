@@ -2,16 +2,14 @@ state = {
 	id = 822
 	name = "STATE_822"
 	manpower = 60
-	state_category = state_00
+	state_category = enclave
 
 	history = {
 		owner = USA
-		set_variable = { state_renewable_capacity_factor_modifier_var = 1.473 }
 		victory_points = { 13052 1 } #Midway
 
 		buildings = {
 			infrastructure = 2
-			internet_station = 1
 			air_base = 1
 
 			13052 = {
@@ -21,12 +19,7 @@ state = {
 		}
 		add_core_of = USA
 		add_core_of = HWI
-		set_variable = { productivity_state_var = 290 }
 
-		add_province_modifier = {
-			static_modifiers = { terrain_midway_atoll }
-			province = { id = 13052 }
-		}
 	}
 
 	provinces = {

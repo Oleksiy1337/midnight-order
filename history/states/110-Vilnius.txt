@@ -4,27 +4,18 @@ state = {
 
 	history = {
 		owner = LIT
-		set_variable = { state_renewable_capacity_factor_modifier_var = 0.902 }
 		victory_points = {
 			3320 4
 		}
 
-
 		buildings = {
 			infrastructure = 2
-			internet_station = 1
 			industrial_complex = 2
 			air_base = 4
-			fossil_powerplant = 1
 
 		}
 		add_core_of = LIT
-		set_variable = { productivity_state_var = 1028 }
 
-		add_province_modifier = {
-			static_modifiers = { terrain_vilnius }
-			province = { id = 3320 }
-		}
 	}
 
 	provinces = {
@@ -32,5 +23,5 @@ state = {
 	}
 	manpower = 1048780
 	buildings_max_level_factor = 1.000
-	state_category = state_02
+	state_category = rural
 }

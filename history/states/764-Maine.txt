@@ -2,11 +2,10 @@ state = {
 	id = 764
 	name = "STATE_764"
 	manpower = 1274923
-	state_category = state_02
+	state_category = rural
 
 	history = {
 		owner = USA
-		set_variable = { state_renewable_capacity_factor_modifier_var = 1.250 }
 		victory_points = { 16109 5 } #Portland
 		victory_points = { 12459 1 } #Bangor
 		victory_points = { 4287 1 } #Fort Fairfield
@@ -22,10 +21,8 @@ state = {
 
 		buildings = {
 			infrastructure = 3
-			internet_station = 2
 			dockyard = 2
 			industrial_complex = 2
-			offices = 1
 			air_base = 2
 			3732 = {
 				naval_base = 4
@@ -34,10 +31,8 @@ state = {
 				# bath iron
 				naval_facility = 1
 			}
-			fossil_powerplant = 1
 		}
 		add_core_of = USA
-		set_variable = { productivity_state_var = 1025 }
 	}
 
 	provinces = {

@@ -9,7 +9,6 @@ state = {
 
 	history = {
 		owner = BOT
-		set_variable = { state_renewable_capacity_factor_modifier_var = 0.919 }
 		victory_points = {
 			336 5
 		}
@@ -21,19 +20,12 @@ state = {
 		}
 		buildings = {
 			infrastructure = 2
-			internet_station = 2
 			air_base = 4
 			industrial_complex = 1
-			fossil_powerplant = 2
 
 		}
 		add_core_of = BOT
-		set_variable = { productivity_state_var = 439 }
 
-		add_province_modifier = {
-			static_modifiers = { terrain_gaborone }
-			province = { id = 336 }
-		}
 	}
 
 	provinces = {
@@ -41,5 +33,5 @@ state = {
 	}
 	manpower = 1489700
 	buildings_max_level_factor = 1.000
-	state_category = state_02
+	state_category = rural
 }

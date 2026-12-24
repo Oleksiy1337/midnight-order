@@ -2,11 +2,10 @@ state = {
 	id = 1023
 	name = "STATE_1023"
 	manpower = 324397
-	state_category = state_01
+	state_category = pastoral
 
 	history = {
 		owner = BRA
-		set_variable = { state_renewable_capacity_factor_modifier_var = 0.749 }
 
 		victory_points = {
 			5214 3
@@ -14,11 +13,9 @@ state = {
 
 		buildings = {
 			infrastructure = 0
-			internet_station = 0
 			air_base = 1
 		}
 		add_core_of = BRA
-		set_variable = { productivity_state_var = 310 }
 		add_to_array = { BRA.amazon_states = THIS.id }
 	}
 	provinces = {

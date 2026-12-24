@@ -2,11 +2,10 @@ state = {
 	id = 791
 	name = "STATE_791"
 	manpower = 4012012
-	state_category = state_05
+	state_category = town
 
 	history = {
 		owner = USA
-		set_variable = { state_renewable_capacity_factor_modifier_var = 1.151 }
 		victory_points = { 16006 10 } #Columbia
 		victory_points = { 7202 5 } #Charleston
 		victory_points = { 16012 1 } #Travelers Rest
@@ -21,13 +20,10 @@ state = {
 
 		buildings = {
 			infrastructure = 3
-			internet_station = 2
 			dockyard = 3
 			air_base = 10
 			industrial_complex = 2
-			offices = 2
 			nuclear_reactor = 1
-			agriculture_district = 1
 			7202 = {
 				naval_base = 10
 				naval_supply_hub = {
@@ -37,11 +33,8 @@ state = {
 					}
 				}
 			}
-			fossil_powerplant = 1
-			composite_plant = 1
 		}
 		add_core_of = USA
-		set_variable = { productivity_state_var = 1015 }
 	}
 
 	provinces = {

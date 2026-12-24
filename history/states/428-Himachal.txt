@@ -19,18 +19,10 @@ state = {
 
 		buildings = {
 			infrastructure = 0
-			internet_station = 0
 			arms_factory = 1
 			industrial_complex = 2
-			offices = 1
-			fossil_powerplant = 1
 		}
 		add_core_of = RAJ
-		set_variable = { state_renewable_capacity_factor_modifier_var = 0.739 }
-		set_variable = { hydroelectric_energy_production_var = 1.753 }
-		set_variable = { hydroelectric_energy_storage_var = 0 }
-		add_dynamic_modifier = { modifier = hydroelectric_infrastructure_in_state }
-		set_variable = { productivity_state_var = 331 }
 	}
 
 	provinces = {
@@ -38,5 +30,5 @@ state = {
 	}
 	manpower = 5738052
 	buildings_max_level_factor = 0.500
-	state_category = state_06
+	state_category = large_town
 }

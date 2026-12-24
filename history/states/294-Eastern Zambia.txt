@@ -19,12 +19,9 @@ state = {
 		}
 		buildings = {
 			infrastructure = 0
-			internet_station = 0
 
 		}
-		set_variable = { state_renewable_capacity_factor_modifier_var = 0.708 }
 		add_core_of = ZAM
-		set_variable = { productivity_state_var = 365 }
 	}
 
 	provinces = {
@@ -32,5 +29,5 @@ state = {
 	}
 	manpower = 3237590
 	buildings_max_level_factor = 1.000
-	state_category = state_04
+	state_category = town
 }

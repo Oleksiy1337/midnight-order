@@ -2,7 +2,7 @@ state = {
 	id = 562
 	name = "STATE_562"
 	manpower = 41908747
-	state_category = state_15
+	state_category = megalopolis
 
 	resources = {
 		oil = 27
@@ -11,7 +11,6 @@ state = {
 	}
 	history = {
 		owner = CHI
-		set_variable = { state_renewable_capacity_factor_modifier_var = 0.434 }
 		victory_points = {
 			3992 5
 		}
@@ -62,20 +61,13 @@ state = {
 		}
 		buildings = {
 			infrastructure = 1
-			internet_station = 0
 			industrial_complex = 6
 			arms_factory = 2
 			air_base = 3
-			fossil_powerplant = 3
 		}
 		add_core_of = CHI
 		add_core_of = TAI
-		set_variable = { productivity_state_var = 539 }
 
-		add_province_modifier = {
-			static_modifiers = { terrain_nanchang }
-			province = { id = 3992 }
-		}
 	}
 
 	provinces = {

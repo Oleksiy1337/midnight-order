@@ -2,7 +2,7 @@ state = {
 	id = 1195
 	name = "STATE_1195"
 	manpower = 841800
-	state_category = state_02
+	state_category = rural
 
 	resources = {
 		aluminium = 5.000
@@ -22,30 +22,14 @@ state = {
 		buildings = {
 			air_base = 3
 			infrastructure = 3
-			internet_station = 2
 			industrial_complex = 2
 			11136 = {
 				naval_base = 3
 			}
-			fossil_powerplant = 1
 		}
-		set_variable = { state_renewable_capacity_factor_modifier_var = 1.422 }
 		add_core_of = ENG
 		add_core_of = SCO
-		set_variable = { productivity_state_var = 726 }
 
-		add_province_modifier = {
-			static_modifiers = { terrain_inverness }
-			province = { id = 9161 }
-		}
-		add_province_modifier = {
-			static_modifiers = { terrain_aberdeen }
-			province = { id = 11136 }
-		}
-		add_province_modifier = {
-			static_modifiers = { terrain_dundee }
-			province = { id = 3150 }
-		}
 	}
 
 	provinces = {

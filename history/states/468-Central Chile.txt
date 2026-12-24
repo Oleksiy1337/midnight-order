@@ -18,18 +18,13 @@ state = {
 		}
 		buildings = {
 			infrastructure = 6
-			internet_station = 4
-			offices = 1
 			arms_factory = 1
 			industrial_complex = 2
 			dockyard = 2
 			air_base = 4
 			radar_station = 2
 			anti_air_building = 2
-			fossil_powerplant = 1
 			fuel_silo = 1
-			renewable_energy_infra = 2
-			rail_terminal = 2
 			650 = {
 				air_facility = 1
 			}
@@ -38,17 +33,8 @@ state = {
 				naval_headquarters = 1
 			}
 		}
-		set_variable = { state_renewable_capacity_factor_modifier_var = 1.206 }
 		add_core_of = CHL
-		set_variable = { hydroelectric_energy_production_var = 2.117 }
-		set_variable = { hydroelectric_energy_storage_var = 0 }
-		add_dynamic_modifier = { modifier = hydroelectric_infrastructure_in_state }
-		set_variable = { productivity_state_var = 640 }
 
-		add_province_modifier = {
-			static_modifiers = { terrain_santiago }
-			province = { id = 650 }
-		}
 	}
 
 	provinces = {
@@ -56,5 +42,5 @@ state = {
 	}
 	manpower = 7748677
 	buildings_max_level_factor = 1.000
-	state_category = state_07
+	state_category = large_town
 }

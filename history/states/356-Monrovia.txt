@@ -8,7 +8,6 @@ state = {
 
 	history = {
 		owner = LUR
-		set_variable = { state_renewable_capacity_factor_modifier_var = 0.630 }
 		add_core_of = LIB
 		add_core_of = LUR
 		victory_points = {
@@ -19,29 +18,18 @@ state = {
 		}
 		buildings = {
 			infrastructure = 0
-			internet_station = 0
 			air_base = 1
 			7959 = {
 				naval_base = 1
 			}
 			industrial_complex = 1
-			fossil_powerplant = 2
 		}
 		LIB = {
 			set_province_controller = 13240
 			set_province_controller = 7959
 			set_province_controller = 13239
 		}
-		set_variable = { productivity_state_var = 471 }
 
-		add_province_modifier = {
-			static_modifiers = { terrain_monrovia }
-			province = { id = 7959 }
-		}
-		add_province_modifier = {
-			static_modifiers = { terrain_zorzor }
-			province = { id = 13241 }
-		}
 	}
 
 	provinces = {
@@ -49,5 +37,5 @@ state = {
 	}
 	manpower = 2016087
 	buildings_max_level_factor = 1.000
-	state_category = state_03
+	state_category = rural
 }

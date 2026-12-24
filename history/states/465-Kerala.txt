@@ -2,7 +2,7 @@ state = {
 	id = 465
 	name = "STATE_465"
 	manpower = 26762977
-	state_category = state_13
+	state_category = metropolis
 
 	resources = {
 		rubber = 24
@@ -18,7 +18,6 @@ state = {
 
 		buildings = {
 			infrastructure = 1
-			internet_station = 1
 			dockyard = 1
 			arms_factory = 2
 			air_base = 2
@@ -34,16 +33,9 @@ state = {
 					}
 				}
 			}
-			fossil_powerplant = 2
 		}
-		set_variable = { state_renewable_capacity_factor_modifier_var = 1.178 }
 		add_core_of = RAJ
-		set_variable = { productivity_state_var = 593 }
 
-		add_province_modifier = {
-			static_modifiers = { terrain_kochi }
-			province = { id = 1238 }
-		}
 	}
 
 	provinces = {

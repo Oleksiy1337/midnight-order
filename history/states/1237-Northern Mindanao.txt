@@ -7,7 +7,7 @@ state = {
 	manpower = 3505708
 	buildings_max_level_factor = 1
 	local_supplies = 0
-	state_category = state_06
+	state_category = large_town
 
 	resources = {
 		steel = 8
@@ -16,20 +16,13 @@ state = {
 
 	history = {
 		owner = PHI
-		set_variable = { state_renewable_capacity_factor_modifier_var = 0.683 }
 		add_core_of = PHI
 
 		victory_points = { 10243 10 } # Cagayan De Oro
 		victory_points = { 12217 5 } # Malaybalay
 
 		buildings = {
-			agriculture_district = 1
-			fossil_powerplant = 1
 		}
 
-		set_variable = { hydroelectric_energy_production_var = 0.155 }
-		set_variable = { hydroelectric_energy_storage_var = 0 }
-		add_dynamic_modifier = { modifier = hydroelectric_infrastructure_in_state }
-		set_variable = { productivity_state_var = 404 }
 	}
 }

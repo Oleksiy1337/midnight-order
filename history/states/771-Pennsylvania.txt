@@ -2,7 +2,7 @@ state = {
 	id = 771
 	name = "STATE_771"
 	manpower = 12281054
-	state_category = state_09
+	state_category = city
 
 	resources = {
 		steel = 9
@@ -10,7 +10,6 @@ state = {
 
 	history = {
 		owner = USA
-		set_variable = { state_renewable_capacity_factor_modifier_var = 0.978 }
 		victory_points = { 6845 10 } #Philadelphia
 		victory_points = { 11800 5 } #Pittsburgh
 		victory_points = { 11799 1 } #Allentown
@@ -31,12 +30,10 @@ state = {
 
 		buildings = {
 			infrastructure = 3
-			internet_station = 2
 			arms_factory = 3
 			dockyard = 1
 			air_base = 4
 			industrial_complex = 1
-			offices = 1
 			nuclear_reactor = 3
 			6845 = {
 				naval_base = 6
@@ -45,20 +42,9 @@ state = {
 				# Boeing
 				air_facility = 1
 			}
-			fossil_powerplant = 2
-			composite_plant = 1
 		}
 		add_core_of = USA
-		set_variable = { productivity_state_var = 1195 }
 
-		add_province_modifier = {
-			static_modifiers = { terrain_philadelphia }
-			province = { id = 6845 }
-		}
-		add_province_modifier = {
-			static_modifiers = { terrain_pittsburgh }
-			province = { id = 11800 }
-		}
 	}
 
 	provinces = {

@@ -11,13 +11,11 @@ state = {
 			infrastructure = 0
 
 		}
-		set_variable = { state_renewable_capacity_factor_modifier_var = 1.358 }
 		add_core_of = SML
 		add_core_of = SOM
 		add_claim_by = PUN
 		add_core_of = SNA
 		add_core_of = AIA
-		set_variable = { productivity_state_var = 360 }
 	}
 
 	provinces = {
@@ -25,5 +23,5 @@ state = {
 	}
 	manpower = 277187
 	buildings_max_level_factor = 1.000
-	state_category = state_01
+	state_category = pastoral
 }

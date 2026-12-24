@@ -23,13 +23,10 @@ state = {
 		}
 		buildings = {
 			infrastructure = 2
-			internet_station = 2
-			offices = 12
 			fuel_silo = 2
 			dockyard = 3
 			air_base = 8
 			nuclear_reactor = 1
-			agriculture_district = 1
 			10980 = {
 				naval_base = 10
 				naval_headquarters = {
@@ -47,18 +44,11 @@ state = {
 				# Embrayer - incorrect location
 				air_facility = 1
 			}
-			fossil_powerplant = 1
 			synthetic_refinery = 1
 
 		}
-		set_variable = { state_renewable_capacity_factor_modifier_var = 0.995 }
 		add_core_of = BRA
-		set_variable = { productivity_state_var = 845 }
 
-		add_province_modifier = {
-			static_modifiers = { terrain_rio_de_janiero }
-			province = { id = 10980 }
-		}
 	}
 
 	provinces = {
@@ -66,5 +56,5 @@ state = {
 	}
 	manpower = 14391282 #was 17366593
 	buildings_max_level_factor = 1.000
-	state_category = state_10
+	state_category = large_city
 }

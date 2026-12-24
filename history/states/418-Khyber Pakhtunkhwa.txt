@@ -8,7 +8,6 @@ state = {
 
 	history = {
 		owner = PAK
-		set_variable = { state_renewable_capacity_factor_modifier_var = 0.740 }
 		add_claim_by = AFG
 		add_claim_by = TAL
 		victory_points = {
@@ -22,23 +21,13 @@ state = {
 		}
 		buildings = {
 			infrastructure = 0
-			internet_station = 0
 			industrial_complex = 1
 			arms_factory = 2
-			fossil_powerplant = 1
 			air_base = 4
 		}
 
 		add_core_of = PAK
-		set_variable = { hydroelectric_energy_production_var = 1.644 }
-		set_variable = { hydroelectric_energy_storage_var = 0 }
-		add_dynamic_modifier = { modifier = hydroelectric_infrastructure_in_state }
-		set_variable = { productivity_state_var = 351 }
 
-		add_province_modifier = {
-			static_modifiers = { terrain_peshawar }
-			province = { id = 14484 }
-		}
 	}
 
 	provinces = {
@@ -46,5 +35,5 @@ state = {
 	}
 	manpower = 18614774
 	buildings_max_level_factor = 1.000
-	state_category = state_11
+	state_category = large_city
 }

@@ -11,7 +11,6 @@ state = {
 
 	history = {
 		owner = BRA
-		set_variable = { state_renewable_capacity_factor_modifier_var = 0.916 }
 		victory_points = {
 			12853 10
 		}
@@ -35,19 +34,12 @@ state = {
 		}
 		buildings = {
 			infrastructure = 1
-			internet_station = 1
-			renewable_energy_infra = 2
 			air_base = 3
 			12853 = {
 				naval_base = 6
 			}
-			rail_terminal = 1
 		}
 		add_core_of = BRA
-		set_variable = { hydroelectric_energy_production_var = 8.116 }
-		set_variable = { hydroelectric_energy_storage_var = 0 }
-		add_dynamic_modifier = { modifier = hydroelectric_infrastructure_in_state }
-		set_variable = { productivity_state_var = 335 }
 		add_to_array = { BRA.amazon_states = THIS.id }
 	}
 
@@ -56,5 +48,5 @@ state = {
 	}
 	manpower = 6192307
 	buildings_max_level_factor = 1.000
-	state_category = state_06
+	state_category = large_town
 }

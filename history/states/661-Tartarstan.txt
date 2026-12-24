@@ -4,7 +4,6 @@ state = {
 
 	history = {
 		owner = SOV
-		set_variable = { state_renewable_capacity_factor_modifier_var = 0.844 }
 		victory_points = {
 			6338 5
 		}
@@ -29,33 +28,22 @@ state = {
 
 		buildings = {
 			infrastructure = 3
-			internet_station = 2
 			arms_factory = 2
-			offices = 1
 			air_base = 2
 			industrial_complex = 1
-			fossil_powerplant = 3
 			synthetic_refinery = 1
 		}
 
 		add_core_of = SOV
 		add_core_of = TAT
-		set_variable = { hydroelectric_energy_production_var = 0.776 }
-		set_variable = { hydroelectric_energy_storage_var = 0 }
-		add_dynamic_modifier = { modifier = hydroelectric_infrastructure_in_state }
-		set_variable = { productivity_state_var = 649 }
 
-		add_province_modifier = {
-			static_modifiers = { terrain_kazan }
-			province = { id = 6338 }
-		}
 	}
 
 	provinces = {
 		228 355 372 403 404 3348 6323 6338 6368 9385 9401 10301 11243 11339 11389 11496
 	}
 	manpower = 3577607
-	state_category = state_04
+	state_category = town
 	resources = {
 		oil = 14
 	}

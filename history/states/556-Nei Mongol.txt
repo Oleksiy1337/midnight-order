@@ -2,7 +2,7 @@ state = {
 	id = 556
 	name = "STATE_556"
 	manpower = 21052021
-	state_category = state_13
+	state_category = metropolis
 
 	resources = {
 		oil = 12
@@ -75,7 +75,6 @@ state = {
 		}
 		buildings = {
 			infrastructure = 1
-			internet_station = 0
 			industrial_complex = 2
 			air_base = 2
 			arms_factory = 1
@@ -83,25 +82,10 @@ state = {
 				# Inner mongolia armor
 				land_facility = 1
 			}
-			fossil_powerplant = 2
 		}
-		set_variable = { state_renewable_capacity_factor_modifier_var = 0.926 }
 		add_core_of = OMG
 		add_claim_by = TAI
-		set_variable = { productivity_state_var = 457 }
 
-		add_province_modifier = {
-			static_modifiers = { terrain_xilinghot }
-			province = { id = 12348 }
-		}
-		add_province_modifier = {
-			static_modifiers = { terrain_hohhot }
-			province = { id = 10424 }
-		}
-		add_province_modifier = {
-			static_modifiers = { terrain_ordos }
-			province = { id = 3427 }
-		}
 	}
 
 	provinces = {

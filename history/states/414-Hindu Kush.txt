@@ -7,7 +7,6 @@ state = {
 
 	history = {
 		owner = TAL
-		set_variable = { state_renewable_capacity_factor_modifier_var = 0.888 }
 		victory_points = {
 			12769 5 #Ghazni
 		}
@@ -16,22 +15,11 @@ state = {
 		}
 		buildings = {
 			infrastructure = 1
-			internet_station = 0
 			air_base = 6
-			fossil_powerplant = 2
 		}
 		add_core_of = AFG
 		add_core_of = TAL
-		set_variable = { productivity_state_var = 237 }
 
-		add_province_modifier = {
-			static_modifiers = { terrain_kabul }
-			province = { id = 10737 }
-		}
-		add_province_modifier = {
-			static_modifiers = { terrain_ghanzi }
-			province = { id = 12769 }
-		}
 	}
 
 	provinces = {
@@ -39,5 +27,5 @@ state = {
 	}
 	manpower = 9213280
 	buildings_max_level_factor = 1.000
-	state_category = state_08
+	state_category = city
 }
