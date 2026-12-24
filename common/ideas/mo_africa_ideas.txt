@@ -690,5 +690,15 @@ ideas = {
 				dig_in_speed_factor = 0.30
 			}
 		}
+		mo_eth_tigray_road = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_supply_lines
+			modifier = {
+				supply_consumption_factor = 0.15
+				army_attack_factor = -0.10
+				army_org_factor = -0.05
+			}
+		}
 	}
 }

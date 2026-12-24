@@ -441,3 +441,53 @@ mo_afr_aia_sws_hold = {
 	}
 }
 
+# Эфиопия: рывок к морю в первые недели, потом передышка на сезон дождей, потом снова наступление
+mo_afr_eth_pause = {
+	allowed = {
+		tag = ETH
+	}
+	enable = {
+		has_war_with = ERI
+		date > 2028.3.10
+		date < 2028.11.1
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = front_control
+		tag = ERI
+		ratio = 0.0
+		priority = 100
+		ordertype = front
+		execution_type = careful
+		execute_order = no
+		manual_attack = no
+	}
+}
+
+# Эритрея сидит в окопах и наружу не идёт
+mo_afr_eri_hold = {
+	allowed = {
+		tag = ERI
+	}
+	enable = {
+		has_war_with = ETH
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = front_control
+		tag = ETH
+		ratio = 0.0
+		priority = 100
+		ordertype = front
+		execution_type = careful
+		execute_order = no
+		manual_attack = no
+	}
+	ai_strategy = {
+		type = front_unit_request
+		tag = ETH
+		value = 200
+	}
+}

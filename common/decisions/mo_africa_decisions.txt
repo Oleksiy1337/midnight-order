@@ -47,6 +47,14 @@ mo_africa_category = {
 				add = 2
 				date > 2028.7.1
 			}
+			modifier = {
+				factor = 0
+				OR = {
+					tag = ETH
+					tag = ERI
+				}
+				date < 2029.3.1
+			}
 		}
 	}
 

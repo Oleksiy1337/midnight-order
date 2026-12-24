@@ -465,9 +465,11 @@ country_event = {
 		name = mo_africa.17.b
 		ai_chance = { factor = 40 }
 		add_political_power = -50
+		add_manpower = 20000
 		ETH = {
-			add_stability = -0.08
-			add_war_support = -0.04
+			add_stability = -0.10
+			add_war_support = -0.05
+			add_timed_idea = { idea = mo_eth_tigray_road days = 365 }
 		}
 	}
 }
@@ -574,6 +576,15 @@ country_event = {
 				add = 25
 				has_war_support < 0.35
 			}
+			# Война у Красного моря только началась, до весны 2029 года о мире не договорятся
+			modifier = {
+				factor = 0.1
+				OR = {
+					tag = ETH
+					tag = ERI
+				}
+				date < 2029.3.1
+			}
 		}
 		white_peace = FROM
 		# Бурунди воюет на стороне Киншасы и останавливается вместе с ней
@@ -591,6 +602,31 @@ country_event = {
 				white_peace = FRN
 				remove_ideas = mo_afr_long_front
 			}
+		}
+		# Нигер и Буркина-Фасо воюют на стороне Бамако и останавливаются вместе с ним
+		if = {
+			limit = {
+				OR = {
+					tag = TUA
+					FROM = { tag = TUA }
+				}
+				country_exists = NGR
+				country_exists = TUA
+				NGR = { has_war_with = TUA }
+			}
+			NGR = { white_peace = TUA }
+		}
+		if = {
+			limit = {
+				OR = {
+					tag = TUA
+					FROM = { tag = TUA }
+				}
+				country_exists = BFA
+				country_exists = TUA
+				BFA = { has_war_with = TUA }
+			}
+			BFA = { white_peace = TUA }
 		}
 		# Затяжной фронт уходит вместе с последней войной
 		if = {
