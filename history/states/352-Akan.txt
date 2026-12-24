@@ -24,7 +24,7 @@ state = {
 
 			}
 			arms_factory = 1
-			industrial_complex = 2
+			industrial_complex = 3
 		}
 		add_core_of = CDI
 
@@ -33,7 +33,7 @@ state = {
 	provinces = {
 		10803 9327 9341 9357 9386 9398
 	}
-	manpower = 8248207
+	manpower = 17062100
 	buildings_max_level_factor = 1.000
 	state_category = city
 }

@@ -1,23 +1,51 @@
-set_research_slots = 3
-set_stability = 0.50
-set_war_support = 0.50
+# Азавад (ФОА): положение на 1 января 2027 года. Источники и допущения: docs/AFRICA.md
+capital = 1163
+
+set_oob = "MO_TUA_2027"
+
+set_research_slots = 2
+set_stability = 0.70
+set_war_support = 0.87
 
 set_politics = {
 	ruling_party = neutrality
-	last_election = "2024.1.1"
+	last_election = "2024.11.30"
 	election_frequency = 48
 	elections_allowed = no
 }
 
 set_popularities = {
-	democratic = 25
-	neutrality = 50
-	communism = 15
-	fascism = 10
+	democratic = 15
+	neutrality = 70
+	communism = 2
+	fascism = 13
 }
 
 add_ideas = {
-	civilian_economy
+	low_economic_mobilisation
 	export_focus
-	volunteer_only
+	extensive_conscription
+	mo_tua_desert
+	mo_afr_long_front
 }
+
+set_technology = {
+	infantry_weapons = 1
+	infantry_weapons1 = 1
+	gw_artillery = 1
+	tech_support = 1
+	tech_engineers = 1
+	tech_trucks = 1
+	mo_inf_small_arms_1960 = 1
+	mo_inf_small_arms_1980 = 1
+	mo_arty_towed_1960 = 1
+	mo_fpv_drones_2023 = 1
+}
+
+recruit_character = TUA_alghabass_ag_intalla
+
+declare_war_on = {
+	target = MAL
+	type = annex_everything
+}
+add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 2500 producer = TUA }

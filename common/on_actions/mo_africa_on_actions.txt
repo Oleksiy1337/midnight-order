@@ -1,0 +1,58 @@
+# Midnight Order: Африка. Срабатывает один раз при старте кампании, без ежедневных и ежемесячных циклов.
+on_actions = {
+	on_startup = {
+		effect = {
+			if = {
+				limit = { NOT = { has_global_flag = mo_africa_setup_done } }
+				set_global_flag = mo_africa_setup_done
+
+				# --- Линии контроля внутри штатов на 1 января 2027 года ---
+				# Мали: Кидаль и дорога к нему у армии с октября 2026-го, остальной север у Фронта освобождения Азавада
+				MAL = {
+					set_province_controller = 14775
+					set_province_controller = 14774
+				}
+				# Судан: Кадугли, Диллинг и восток Южного Кордофана у армии, Эн-Нухуд у Сил быстрой поддержки
+				SUD = {
+					set_province_controller = 10851
+					set_province_controller = 11054
+					set_province_controller = 11061
+				}
+				DAR = {
+					set_province_controller = 10827
+				}
+				# Восток ДР Конго: Увира, Бени, Бутембо, Валикале и Шабунда у правительства
+				DRC = {
+					set_province_controller = 13512
+					set_province_controller = 13513
+					set_province_controller = 13514
+					set_province_controller = 1181
+					set_province_controller = 13518
+					set_province_controller = 13520
+					set_province_controller = 6417
+					set_province_controller = 13519
+				}
+
+				# --- Календарь листов ---
+				NIG = { country_event = { id = mo_africa.1 days = 15 } }
+				DRC = { country_event = { id = mo_africa.2 days = 25 } }
+				SOM = { country_event = { id = mo_africa.3 days = 33 } }
+				SSU = { country_event = { id = mo_africa.4 days = 36 } }
+				MAL = { country_event = { id = mo_africa.5 days = 70 } }
+				SML = { country_event = { id = mo_africa.6 days = 82 } }
+				SUD = { country_event = { id = mo_africa.7 days = 100 } }
+				MOZ = { country_event = { id = mo_africa.9 days = 128 } }
+				SAF = { country_event = { id = mo_africa.10 days = 140 } }
+				EGY = { country_event = { id = mo_africa.11 days = 196 } }
+				KEN = { country_event = { id = mo_africa.12 days = 223 } }
+				NGR = { country_event = { id = mo_africa.13 days = 285 } }
+				ALG = { country_event = { id = mo_africa.14 days = 340 } }
+				EGY = { country_event = { id = mo_africa.15 days = 372 } }
+				TUN = { country_event = { id = mo_africa.15 days = 376 } }
+				SEN = { country_event = { id = mo_africa.15 days = 380 } }
+				ETH = { country_event = { id = mo_africa.16 days = 390 } }
+				LBA = { country_event = { id = mo_africa.18 days = 590 } }
+			}
+		}
+	}
+}

@@ -1,19 +1,22 @@
+# Ливия (Триполи): положение на 1 января 2027 года. Источники и допущения: docs/AFRICA.md
 capital = 391
 
+set_oob = "MO_LBA_2027"
+
 set_research_slots = 3
-set_stability = 0.50
-set_war_support = 0.50
+set_stability = 0.35
+set_war_support = 0.35
 
 set_politics = {
 	ruling_party = neutrality
-	last_election = "2024.1.1"
+	last_election = "2021.2.5"
 	election_frequency = 48
 	elections_allowed = no
 }
 
 set_popularities = {
-	democratic = 20
-	neutrality = 70
+	democratic = 30
+	neutrality = 60
 	communism = 2
 	fascism = 8
 }
@@ -22,6 +25,36 @@ add_ideas = {
 	civilian_economy
 	export_focus
 	volunteer_only
+	mo_lba_two_governments
+	mo_afr_import_bread
+}
+
+set_technology = {
+	infantry_weapons = 1
+	infantry_weapons1 = 1
+	gw_artillery = 1
+	tech_support = 1
+	tech_engineers = 1
+	tech_trucks = 1
+	mo_inf_small_arms_1960 = 1
+	mo_inf_small_arms_1980 = 1
+	mo_arty_towed_1960 = 1
+	infantry_weapons2 = 1
+	support_weapons = 1
+	interwar_artillery = 1
+	tech_recon = 1
+	interwar_antiair = 1
+	interwar_antitank = 1
+	motorised_infantry = 1
+	armored_car1 = 1
+	mo_inf_atgm_1990 = 1
+	mo_uav_recon_2020 = 1
 }
 
 recruit_character = LBA_mohamed_al_menfi
+
+diplomatic_relation = {
+	country = CYR
+	relation = non_aggression_pact
+	active = yes
+}

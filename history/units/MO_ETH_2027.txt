@@ -1,0 +1,125 @@
+# Эфиопия: сухопутные силы на 1 января 2027 года. Одна дивизия игры соответствует примерно 10–12 тысячам человек в строю.
+division_template = {
+	name = "Пехотная бригада"
+
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+		infantry = { x = 2 y = 0 }
+		infantry = { x = 2 y = 1 }
+		infantry = { x = 2 y = 2 }
+		artillery_brigade = { x = 3 y = 0 }
+		artillery_brigade = { x = 3 y = 1 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+	}
+}
+
+division_template = {
+	name = "Моторизованная бригада"
+
+	regiments = {
+		motorized = { x = 0 y = 0 }
+		motorized = { x = 0 y = 1 }
+		motorized = { x = 0 y = 2 }
+		motorized = { x = 1 y = 0 }
+		motorized = { x = 1 y = 1 }
+		motorized = { x = 1 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+	}
+}
+
+units = {
+	division = {
+		name = "1-я моторизованная бригада"
+		location = 520
+		division_template = "Моторизованная бригада"
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.9
+	}
+	division = {
+		name = "2-я моторизованная бригада"
+		location = 533
+		division_template = "Моторизованная бригада"
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.9
+	}
+	division = {
+		name = "3-я пехотная дивизия"
+		location = 13801
+		division_template = "Пехотная бригада"
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.9
+	}
+	division = {
+		name = "4-я пехотная дивизия"
+		location = 2072
+		division_template = "Пехотная бригада"
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.9
+	}
+	division = {
+		name = "5-я пехотная дивизия"
+		location = 13803
+		division_template = "Пехотная бригада"
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.9
+	}
+	division = {
+		name = "6-я пехотная дивизия"
+		location = 374
+		division_template = "Пехотная бригада"
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.9
+	}
+	division = {
+		name = "7-я пехотная дивизия"
+		location = 1984
+		division_template = "Пехотная бригада"
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.9
+	}
+	division = {
+		name = "8-я пехотная дивизия"
+		location = 1984
+		division_template = "Пехотная бригада"
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.9
+	}
+	division = {
+		name = "9-я пехотная дивизия"
+		location = 5010
+		division_template = "Пехотная бригада"
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.9
+	}
+	division = {
+		name = "10-я пехотная дивизия"
+		location = 5010
+		division_template = "Пехотная бригада"
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.9
+	}
+	division = {
+		name = "11-я пехотная дивизия"
+		location = 345
+		division_template = "Пехотная бригада"
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.9
+	}
+	division = {
+		name = "12-я пехотная дивизия"
+		location = 7980
+		division_template = "Пехотная бригада"
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.9
+	}
+}

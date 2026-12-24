@@ -3,7 +3,7 @@ state = {
 	name = "STATE_395"
 
 	history = {
-		owner = LBA
+		owner = CYR
 		victory_points = {
 			11954 6
 		}
@@ -28,7 +28,7 @@ state = {
 	provinces = {
 		1062 4063 4120 4151 10049 10123 11954
 	}
-	manpower = 1479045
+	manpower = 2181500
 	buildings_max_level_factor = 1.000
 	state_category = rural
 }

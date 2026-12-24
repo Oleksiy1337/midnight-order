@@ -1,0 +1,310 @@
+# Midnight Order: решения африканских стран.
+# В visible и available только прямые проверки флагов, идей и войны, без перебора стран и штатов.
+mo_africa_category = {
+
+	# Прекращение огня по линии фронта для идущих войн. Ответ даёт событие mo_africa.20
+	mo_afr_offer_ceasefire = {
+		icon = generic_political_discourse
+		cost = 75
+		days_re_enable = 180
+		targets = { SUD DAR MAL TUA DRC FRN ETH ERI }
+
+		allowed = {
+			OR = {
+				tag = SUD
+				tag = DAR
+				tag = MAL
+				tag = TUA
+				tag = DRC
+				tag = FRN
+				tag = ETH
+				tag = ERI
+			}
+		}
+		target_trigger = {
+			has_war_with = FROM
+		}
+		available = {
+			date > 2027.7.1
+			has_war_with = FROM
+		}
+		complete_effect = {
+			custom_effect_tooltip = mo_afr_offer_ceasefire_tt
+			hidden_effect = {
+				FROM = {
+					country_event = { id = mo_africa.20 days = 5 }
+				}
+			}
+		}
+		ai_will_do = {
+			base = 0
+			modifier = {
+				add = 1
+				date > 2028.1.1
+				has_war_support < 0.40
+			}
+			modifier = {
+				add = 2
+				date > 2028.7.1
+			}
+		}
+	}
+
+	# Мали
+	mo_mal_fuel_convoy = {
+		icon = generic_trucks
+		cost = 35
+		days_remove = 45
+		days_re_enable = 90
+		allowed = {
+			tag = MAL
+		}
+		visible = {
+			OR = {
+				has_idea = mo_mal_roads_to_bamako
+				has_idea = mo_mal_escorted_roads
+			}
+		}
+		complete_effect = {
+			add_manpower = -600
+		}
+		modifier = {
+			stability_factor = 0.05
+			production_speed_buildings_factor = 0.10
+			supply_consumption_factor = -0.05
+		}
+		ai_will_do = {
+			base = 10
+		}
+	}
+
+	# Судан, обе стороны
+	mo_sud_food_corridor = {
+		icon = generic_civil_support
+		cost = 50
+		days_remove = 60
+		days_re_enable = 120
+		allowed = {
+			OR = {
+				tag = SUD
+				tag = DAR
+			}
+		}
+		visible = {
+			has_idea = mo_sud_hunger
+		}
+		modifier = {
+			stability_factor = 0.06
+			monthly_population = 0.10
+			army_attack_factor = -0.05
+		}
+		remove_effect = {
+			add_political_power = 15
+		}
+		ai_will_do = {
+			base = 3
+		}
+	}
+
+	# ДР Конго
+	mo_drc_ebola_teams = {
+		icon = generic_research
+		cost = 75
+		days_remove = 120
+		fire_only_once = yes
+		allowed = {
+			tag = DRC
+		}
+		visible = {
+			has_idea = mo_drc_ebola
+		}
+		remove_effect = {
+			remove_ideas = mo_drc_ebola
+			add_stability = 0.03
+		}
+		ai_will_do = {
+			base = 12
+		}
+	}
+
+	# Сомали
+	mo_som_table_with_states = {
+		icon = generic_political_address
+		cost = 75
+		days_remove = 45
+		fire_only_once = yes
+		allowed = {
+			tag = SOM
+		}
+		visible = {
+			has_idea = mo_som_expired_mandate
+		}
+		remove_effect = {
+			remove_ideas = mo_som_expired_mandate
+			set_country_flag = mo_som_joined_garowe
+			PUN = {
+				add_opinion_modifier = { target = SOM modifier = mo_afr_shared_table }
+			}
+			JUB = {
+				add_opinion_modifier = { target = SOM modifier = mo_afr_shared_table }
+			}
+			SWS = {
+				add_opinion_modifier = { target = SOM modifier = mo_afr_shared_table }
+			}
+		}
+		ai_will_do = {
+			base = 4
+		}
+	}
+
+	# Эфиопия
+	mo_eth_local_truces = {
+		icon = generic_disband_irregulars
+		cost = 100
+		days_remove = 180
+		fire_only_once = yes
+		allowed = {
+			tag = ETH
+		}
+		visible = {
+			has_idea = mo_eth_five_fronts
+		}
+		modifier = {
+			political_power_factor = -0.10
+		}
+		remove_effect = {
+			remove_ideas = mo_eth_five_fronts
+			add_stability = 0.04
+		}
+		ai_will_do = {
+			base = 2
+		}
+	}
+
+	# Нигерия
+	mo_nig_state_police_bill = {
+		icon = generic_police_action
+		cost = 60
+		days_remove = 90
+		fire_only_once = yes
+		allowed = {
+			tag = NIG
+		}
+		remove_effect = {
+			add_ideas = mo_nig_state_police
+			add_manpower = 15000
+		}
+		ai_will_do = {
+			base = 6
+		}
+	}
+
+	# Руанда
+	mo_rwa_quiet_supply = {
+		icon = generic_trucks
+		cost = 40
+		days_re_enable = 120
+		allowed = {
+			tag = RWA
+		}
+		visible = {
+			country_exists = FRN
+		}
+		available = {
+			FRN = {
+				has_war_with = DRC
+			}
+			has_equipment = { infantry_equipment > 1000 }
+		}
+		complete_effect = {
+			send_equipment = {
+				type = infantry_equipment
+				amount = 800
+				target = FRN
+			}
+			DRC = {
+				add_opinion_modifier = { target = ROOT modifier = mo_afr_border_raid }
+			}
+		}
+		ai_will_do = {
+			base = 5
+		}
+	}
+
+	# Марокко
+	mo_mor_spanish_gas = {
+		icon = generic_electricity
+		cost = 60
+		allowed = {
+			tag = MOR
+		}
+		visible = {
+			has_idea = mo_mor_cold_kitchens
+		}
+		complete_effect = {
+			remove_ideas = mo_mor_cold_kitchens
+		}
+		ai_will_do = {
+			base = 10
+		}
+	}
+
+	# Чад
+	mo_cha_adre_crossing = {
+		icon = generic_welfare
+		cost = 40
+		days_remove = 90
+		days_re_enable = 60
+		allowed = {
+			tag = CHA
+		}
+		visible = {
+			has_idea = mo_cha_adre_camps
+		}
+		modifier = {
+			stability_factor = -0.03
+			political_power_factor = 0.10
+			monthly_population = 0.05
+		}
+		ai_will_do = {
+			base = 4
+		}
+	}
+
+	# Импортёры хлеба
+	mo_afr_wheat_tender = {
+		icon = generic_merge_plant_ship
+		cost = 60
+		days_remove = 180
+		days_re_enable = 120
+		allowed = {
+			OR = {
+				tag = EGY
+				tag = TUN
+				tag = SEN
+				tag = GAM
+				tag = MRT
+			}
+		}
+		visible = {
+			OR = {
+				has_idea = mo_afr_import_bread
+				has_idea = mo_afr_thin_bread
+			}
+		}
+		complete_effect = {
+			remove_ideas = mo_afr_thin_bread
+		}
+		modifier = {
+			stability_factor = 0.05
+			consumer_goods_expected_value = 0.02
+		}
+		ai_will_do = {
+			base = 2
+			modifier = {
+				add = 8
+				has_idea = mo_afr_thin_bread
+			}
+		}
+	}
+}

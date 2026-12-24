@@ -16,7 +16,7 @@ state = {
 		buildings = {
 			infrastructure = 0
 			air_base = 2
-			industrial_complex = 2
+			industrial_complex = 3
 		}
 		add_core_of = NIG
 
@@ -25,7 +25,7 @@ state = {
 	provinces = {
 		1969 4938 4972 11263 11267 13269 13321
 	}
-	manpower = 21458768
+	manpower = 42595400
 	buildings_max_level_factor = 1.000
 	state_category = metropolis
 }

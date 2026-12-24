@@ -1,7 +1,7 @@
 state = {
 	id = 382
 	name = "STATE_382"
-	manpower = 272458
+	manpower = 434100
 	buildings_max_level_factor = 1.000
 	state_category = enclave
 

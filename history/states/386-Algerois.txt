@@ -1,7 +1,7 @@
 state = {
 	id = 386
 	name = "STATE_386" #Algérois
-	manpower = 6687032
+	manpower = 10655000
 	state_category = large_town
 
 	resources = {
@@ -17,8 +17,8 @@ state = {
 		victory_points = { 4146 1 } #Médéa
 		buildings = {
 			infrastructure = 2
-			arms_factory = 1
-			industrial_complex = 1
+			arms_factory = 2
+			industrial_complex = 2
 			air_base = 10
 			1145 = {
 				naval_base = 6

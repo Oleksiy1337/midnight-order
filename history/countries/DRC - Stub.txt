@@ -1,31 +1,49 @@
+# ДР Конго: положение на 1 января 2027 года. Источники и допущения: docs/AFRICA.md
 capital = 302
 
-set_research_slots = 3
-set_stability = 0.50
-set_war_support = 0.50
+set_oob = "MO_DRC_2027"
+
+set_research_slots = 2
+set_stability = 0.42
+set_war_support = 0.45
 
 set_politics = {
 	ruling_party = neutrality
-	last_election = "2024.1.1"
-	election_frequency = 48
+	last_election = "2023.12.20"
+	election_frequency = 60
 	elections_allowed = no
 }
 
 set_popularities = {
-	democratic = 32
-	neutrality = 58
+	democratic = 34
+	neutrality = 54
 	communism = 4
-	fascism = 6
+	fascism = 8
 }
 
 add_ideas = {
-	civilian_economy
+	partial_economic_mobilisation
 	export_focus
-	volunteer_only
+	limited_conscription
+	mo_drc_eastern_war
+	mo_drc_ebola
+	mo_afr_battery_metals
+	mo_afr_long_front
+}
+
+set_technology = {
+	infantry_weapons = 1
+	infantry_weapons1 = 1
+	gw_artillery = 1
+	tech_support = 1
+	tech_engineers = 1
+	tech_trucks = 1
+	mo_inf_small_arms_1960 = 1
+	mo_inf_small_arms_1980 = 1
+	mo_arty_towed_1960 = 1
 }
 
 recruit_character = DRC_felix_tshisekedi
-declare_war_on = {
-	target = RWA
-	type = annex_everything
-}
+
+add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 5000 producer = DRC }
+give_military_access = BUR

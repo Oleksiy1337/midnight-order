@@ -1,0 +1,66 @@
+# Восточное Конго (ФВН): положение на 1 января 2027 года. Источники и допущения: docs/AFRICA.md
+capital = 309
+
+set_oob = "MO_FRN_2027"
+
+set_research_slots = 3
+set_stability = 0.54
+set_war_support = 0.77
+
+set_politics = {
+	ruling_party = neutrality
+	last_election = "2026.10.12"
+	election_frequency = 60
+	elections_allowed = no
+}
+
+set_popularities = {
+	democratic = 20
+	neutrality = 66
+	communism = 2
+	fascism = 12
+}
+
+add_ideas = {
+	low_economic_mobilisation
+	free_trade
+	extensive_conscription
+	mo_frn_lake_front
+	mo_afr_long_front
+}
+
+set_technology = {
+	infantry_weapons = 1
+	infantry_weapons1 = 1
+	gw_artillery = 1
+	tech_support = 1
+	tech_engineers = 1
+	tech_trucks = 1
+	mo_inf_small_arms_1960 = 1
+	mo_inf_small_arms_1980 = 1
+	mo_arty_towed_1960 = 1
+	infantry_weapons2 = 1
+	support_weapons = 1
+	interwar_artillery = 1
+	tech_recon = 1
+	interwar_antiair = 1
+	interwar_antitank = 1
+	motorised_infantry = 1
+	armored_car1 = 1
+	mo_inf_atgm_1990 = 1
+	mo_fpv_drones_2023 = 1
+}
+
+recruit_character = FRN_joseph_kabila
+
+declare_war_on = {
+	target = BUR
+	type = annex_everything
+}
+declare_war_on = {
+	target = DRC
+	type = annex_everything
+}
+add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 4000 producer = FRN }
+add_equipment_to_stockpile = { type = support_equipment_1 amount = 200 producer = FRN }
+add_equipment_to_stockpile = { type = artillery_equipment_1 amount = 100 producer = FRN }

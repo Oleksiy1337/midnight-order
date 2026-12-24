@@ -1,0 +1,37 @@
+# «Аш-Шабаб»: сухопутные силы на 1 января 2027 года. Одна дивизия игры соответствует примерно 10–12 тысячам человек в строю.
+division_template = {
+	name = "Катиба"
+
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+	}
+}
+
+units = {
+	division = {
+		name = "1-й отряд"
+		location = 13876
+		division_template = "Катиба"
+		start_experience_factor = 0.4
+		start_equipment_factor = 0.6
+	}
+	division = {
+		name = "2-й отряд"
+		location = 16310
+		division_template = "Катиба"
+		start_experience_factor = 0.4
+		start_equipment_factor = 0.6
+	}
+	division = {
+		name = "3-й отряд"
+		location = 11079
+		division_template = "Катиба"
+		start_experience_factor = 0.4
+		start_equipment_factor = 0.6
+	}
+}

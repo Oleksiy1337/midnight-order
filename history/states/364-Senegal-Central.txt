@@ -20,7 +20,7 @@ state = {
 				naval_base = 4
 
 			}
-			industrial_complex = 1
+			industrial_complex = 2
 
 		}
 		add_core_of = SEN
@@ -30,7 +30,7 @@ state = {
 	provinces = {
 		4948 7972 6771
 	}
-	manpower = 6716407
+	manpower = 13880200
 	buildings_max_level_factor = 1.000
 	state_category = large_town
 }

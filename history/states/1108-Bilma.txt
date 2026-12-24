@@ -1,7 +1,7 @@
 state = {
 	id = 1108
 	name = "STATE_1108"
-	manpower = 66234
+	manpower = 168700
 	state_category = enclave
 
 	history = {

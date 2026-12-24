@@ -17,7 +17,7 @@ state = {
 			infrastructure = 1
 			air_base = 4
 			arms_factory = 1
-			industrial_complex = 2
+			industrial_complex = 3
 
 		}
 		add_core_of = KEN
@@ -27,7 +27,7 @@ state = {
 	provinces = {
 		1939 6020 6739 2066 5079 9172 13691 13692 13693 13694 13695 13714
 	}
-	manpower = 10519192
+	manpower = 21771000
 	buildings_max_level_factor = 1.000
 	state_category = city
 }

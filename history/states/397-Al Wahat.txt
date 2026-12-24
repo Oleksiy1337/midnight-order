@@ -6,7 +6,7 @@ state = {
 	}
 
 	history = {
-		owner = LBA
+		owner = CYR
 		victory_points = {
 			1127 3
 		}
@@ -23,7 +23,7 @@ state = {
 	provinces = {
 		1127 4057 4200 6341 7063 7076 8069 10785 12079 14504
 	}
-	manpower = 128764
+	manpower = 189900
 	buildings_max_level_factor = 1.000
 	state_category = enclave
 }

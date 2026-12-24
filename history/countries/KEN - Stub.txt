@@ -1,27 +1,53 @@
+# Кения: положение на 1 января 2027 года. Источники и допущения: docs/AFRICA.md
 capital = 242
 
+set_oob = "MO_KEN_2027"
+
 set_research_slots = 3
-set_stability = 0.50
-set_war_support = 0.50
+set_stability = 0.48
+set_war_support = 0.30
 
 set_politics = {
 	ruling_party = democratic
-	last_election = "2024.1.1"
-	election_frequency = 48
+	last_election = "2022.8.9"
+	election_frequency = 60
 	elections_allowed = no
 }
 
 set_popularities = {
-	democratic = 64
-	neutrality = 28
-	communism = 3
-	fascism = 5
+	democratic = 68
+	neutrality = 24
+	communism = 4
+	fascism = 4
 }
 
 add_ideas = {
 	civilian_economy
 	export_focus
 	volunteer_only
+	mo_ken_election_year
+	mo_afr_fast_growth
+}
+
+set_technology = {
+	infantry_weapons = 1
+	infantry_weapons1 = 1
+	gw_artillery = 1
+	tech_support = 1
+	tech_engineers = 1
+	tech_trucks = 1
+	mo_inf_small_arms_1960 = 1
+	mo_inf_small_arms_1980 = 1
+	mo_arty_towed_1960 = 1
+	infantry_weapons2 = 1
+	support_weapons = 1
+	interwar_artillery = 1
+	tech_recon = 1
+	interwar_antiair = 1
+	interwar_antitank = 1
+	motorised_infantry = 1
+	armored_car1 = 1
+	mo_inf_atgm_1990 = 1
 }
 
 recruit_character = KEN_william_ruto

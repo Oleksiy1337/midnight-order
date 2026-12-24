@@ -1,23 +1,64 @@
+# Дарфур (СБП): положение на 1 января 2027 года. Источники и допущения: docs/AFRICA.md
+capital = 224
+
+set_oob = "MO_DAR_2027"
+
 set_research_slots = 3
-set_stability = 0.50
-set_war_support = 0.50
+set_stability = 0.45
+set_war_support = 0.77
 
 set_politics = {
 	ruling_party = neutrality
-	last_election = "2024.1.1"
+	last_election = "2025.4.15"
 	election_frequency = 48
 	elections_allowed = no
 }
 
 set_popularities = {
-	democratic = 25
-	neutrality = 50
-	communism = 15
-	fascism = 10
+	democratic = 10
+	neutrality = 70
+	communism = 2
+	fascism = 18
 }
 
 add_ideas = {
-	civilian_economy
-	export_focus
-	volunteer_only
+	war_economy
+	free_trade
+	extensive_conscription
+	mo_dar_gold_road
+	mo_sud_hunger
+	mo_afr_long_front
 }
+
+set_technology = {
+	infantry_weapons = 1
+	infantry_weapons1 = 1
+	gw_artillery = 1
+	tech_support = 1
+	tech_engineers = 1
+	tech_trucks = 1
+	mo_inf_small_arms_1960 = 1
+	mo_inf_small_arms_1980 = 1
+	mo_arty_towed_1960 = 1
+	infantry_weapons2 = 1
+	support_weapons = 1
+	interwar_artillery = 1
+	tech_recon = 1
+	interwar_antiair = 1
+	interwar_antitank = 1
+	motorised_infantry = 1
+	armored_car1 = 1
+	mo_inf_atgm_1990 = 1
+	mo_uav_recon_2020 = 1
+	mo_fpv_drones_2023 = 1
+}
+
+recruit_character = DAR_mohamed_hamdan_dagalo
+
+declare_war_on = {
+	target = SUD
+	type = annex_everything
+}
+add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 7000 producer = DAR }
+add_equipment_to_stockpile = { type = support_equipment_1 amount = 300 producer = DAR }
+add_equipment_to_stockpile = { type = artillery_equipment_1 amount = 150 producer = DAR }

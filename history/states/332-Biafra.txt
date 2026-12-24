@@ -23,9 +23,10 @@ state = {
 			11065 5
 		}
 		buildings = {
+			arms_factory = 1
 			infrastructure = 1
 			air_base = 2
-			industrial_complex = 2
+			industrial_complex = 3
 			8034 = {
 				naval_base = 6
 
@@ -39,7 +40,7 @@ state = {
 	provinces = {
 		8034 11051 11065 11070 11135 11175 11184
 	}
-	manpower = 23595472
+	manpower = 46836700
 	buildings_max_level_factor = 1.000
 	state_category = metropolis
 }

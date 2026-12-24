@@ -1,27 +1,62 @@
-capital = 366
+# Мали: положение на 1 января 2027 года. Источники и допущения: docs/AFRICA.md
+capital = 368
+
+set_oob = "MO_MAL_2027"
 
 set_research_slots = 3
-set_stability = 0.50
+set_stability = 0.42
 set_war_support = 0.50
 
 set_politics = {
-	ruling_party = democratic
-	last_election = "2024.1.1"
-	election_frequency = 48
+	ruling_party = neutrality
+	last_election = "2020.4.19"
+	election_frequency = 60
 	elections_allowed = no
 }
 
 set_popularities = {
-	democratic = 62
-	neutrality = 28
+	democratic = 18
+	neutrality = 66
 	communism = 4
-	fascism = 6
+	fascism = 12
 }
 
 add_ideas = {
-	civilian_economy
-	export_focus
-	volunteer_only
+	partial_economic_mobilisation
+	limited_exports
+	limited_conscription
+	mo_mal_roads_to_bamako
+	mo_aes_confederation
+	mo_afr_africa_corps
+	mo_afr_military_rule
+	mo_afr_long_front
 }
 
-recruit_character = MAL_anwar_ibrahim
+set_technology = {
+	infantry_weapons = 1
+	infantry_weapons1 = 1
+	gw_artillery = 1
+	tech_support = 1
+	tech_engineers = 1
+	tech_trucks = 1
+	mo_inf_small_arms_1960 = 1
+	mo_inf_small_arms_1980 = 1
+	mo_arty_towed_1960 = 1
+	infantry_weapons2 = 1
+	support_weapons = 1
+	interwar_artillery = 1
+	tech_recon = 1
+	interwar_antiair = 1
+	interwar_antitank = 1
+	motorised_infantry = 1
+	armored_car1 = 1
+	mo_inf_atgm_1990 = 1
+	mo_uav_recon_2020 = 1
+	mo_fpv_drones_2023 = 1
+}
+
+recruit_character = MAL_assimi_goita
+
+add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 2500 producer = MAL }
+give_military_access = BFA
+give_military_access = NGR

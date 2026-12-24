@@ -1,0 +1,692 @@
+# Midnight Order: правители Африки на 1 января 2027 года (портретов пока нет, стоит силуэт)
+characters = {
+	CYR_saddam_haftar = {
+		name = CYR_saddam_haftar
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/leader_unknown.dds"
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			expire = "2045.1.1.1"
+			id = -1
+		}
+	}
+	MAU_mohamed_ould_ghazouani = {
+		name = MAU_mohamed_ould_ghazouani
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/leader_unknown.dds"
+			}
+		}
+		country_leader = {
+			ideology = oligarchism
+			expire = "2045.1.1.1"
+			id = -1
+		}
+	}
+	MAL_assimi_goita = {
+		name = MAL_assimi_goita
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/leader_unknown.dds"
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			expire = "2045.1.1.1"
+			id = -1
+		}
+	}
+	TUA_alghabass_ag_intalla = {
+		name = TUA_alghabass_ag_intalla
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/leader_unknown.dds"
+			}
+		}
+		country_leader = {
+			ideology = moderatism
+			expire = "2045.1.1.1"
+			id = -1
+		}
+	}
+	BFA_ibrahim_traore = {
+		name = BFA_ibrahim_traore
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/leader_unknown.dds"
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			expire = "2045.1.1.1"
+			id = -1
+		}
+	}
+	NGR_abdourahamane_tiani = {
+		name = NGR_abdourahamane_tiani
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/leader_unknown.dds"
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			expire = "2045.1.1.1"
+			id = -1
+		}
+	}
+	CHA_mahamat_deby = {
+		name = CHA_mahamat_deby
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/leader_unknown.dds"
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			expire = "2045.1.1.1"
+			id = -1
+		}
+	}
+	SUD_abdel_fattah_al_burhan = {
+		name = SUD_abdel_fattah_al_burhan
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/leader_unknown.dds"
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			expire = "2045.1.1.1"
+			id = -1
+		}
+	}
+	DAR_mohamed_hamdan_dagalo = {
+		name = DAR_mohamed_hamdan_dagalo
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/leader_unknown.dds"
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			expire = "2045.1.1.1"
+			id = -1
+		}
+	}
+	SSU_salva_kiir = {
+		name = SSU_salva_kiir
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/leader_unknown.dds"
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			expire = "2045.1.1.1"
+			id = -1
+		}
+	}
+	ERI_isaias_afwerki = {
+		name = ERI_isaias_afwerki
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/leader_unknown.dds"
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			expire = "2045.1.1.1"
+			id = -1
+		}
+	}
+	DJI_ismail_omar_guelleh = {
+		name = DJI_ismail_omar_guelleh
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/leader_unknown.dds"
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			expire = "2045.1.1.1"
+			id = -1
+		}
+	}
+	SOM_hassan_sheikh_mohamud = {
+		name = SOM_hassan_sheikh_mohamud
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/leader_unknown.dds"
+			}
+		}
+		country_leader = {
+			ideology = moderatism
+			expire = "2045.1.1.1"
+			id = -1
+		}
+	}
+	SWS_abdiaziz_laftagareen = {
+		name = SWS_abdiaziz_laftagareen
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/leader_unknown.dds"
+			}
+		}
+		country_leader = {
+			ideology = moderatism
+			expire = "2045.1.1.1"
+			id = -1
+		}
+	}
+	JUB_ahmed_madobe = {
+		name = JUB_ahmed_madobe
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/leader_unknown.dds"
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			expire = "2045.1.1.1"
+			id = -1
+		}
+	}
+	PUN_said_abdullahi_deni = {
+		name = PUN_said_abdullahi_deni
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/leader_unknown.dds"
+			}
+		}
+		country_leader = {
+			ideology = moderatism
+			expire = "2045.1.1.1"
+			id = -1
+		}
+	}
+	SML_abdirahman_irro = {
+		name = SML_abdirahman_irro
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/leader_unknown.dds"
+			}
+		}
+		country_leader = {
+			ideology = conservatism
+			expire = "2045.1.1.1"
+			id = -1
+		}
+	}
+	AIA_ahmed_diriye = {
+		name = AIA_ahmed_diriye
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/leader_unknown.dds"
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			expire = "2045.1.1.1"
+			id = -1
+		}
+	}
+	UGA_yoweri_museveni = {
+		name = UGA_yoweri_museveni
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/leader_unknown.dds"
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			expire = "2045.1.1.1"
+			id = -1
+		}
+	}
+	BUR_evariste_ndayishimiye = {
+		name = BUR_evariste_ndayishimiye
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/leader_unknown.dds"
+			}
+		}
+		country_leader = {
+			ideology = oligarchism
+			expire = "2045.1.1.1"
+			id = -1
+		}
+	}
+	TNZ_samia_suluhu_hassan = {
+		name = TNZ_samia_suluhu_hassan
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/leader_unknown_female.dds"
+			}
+		}
+		country_leader = {
+			ideology = oligarchism
+			expire = "2045.1.1.1"
+			id = -1
+		}
+	}
+	FRN_joseph_kabila = {
+		name = FRN_joseph_kabila
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/leader_unknown.dds"
+			}
+		}
+		country_leader = {
+			ideology = oligarchism
+			expire = "2045.1.1.1"
+			id = -1
+		}
+	}
+	CNG_denis_sassou_nguesso = {
+		name = CNG_denis_sassou_nguesso
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/leader_unknown.dds"
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			expire = "2045.1.1.1"
+			id = -1
+		}
+	}
+	GAB_brice_oligui_nguema = {
+		name = GAB_brice_oligui_nguema
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/leader_unknown.dds"
+			}
+		}
+		country_leader = {
+			ideology = moderatism
+			expire = "2045.1.1.1"
+			id = -1
+		}
+	}
+	EGU_teodoro_obiang = {
+		name = EGU_teodoro_obiang
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/leader_unknown.dds"
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			expire = "2045.1.1.1"
+			id = -1
+		}
+	}
+	CAM_paul_biya = {
+		name = CAM_paul_biya
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/leader_unknown.dds"
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			expire = "2045.1.1.1"
+			id = -1
+		}
+	}
+	CAR_faustin_archange_touadera = {
+		name = CAR_faustin_archange_touadera
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/leader_unknown.dds"
+			}
+		}
+		country_leader = {
+			ideology = oligarchism
+			expire = "2045.1.1.1"
+			id = -1
+		}
+	}
+	BEN_romuald_wadagni = {
+		name = BEN_romuald_wadagni
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/leader_unknown.dds"
+			}
+		}
+		country_leader = {
+			ideology = conservatism
+			expire = "2045.1.1.1"
+			id = -1
+		}
+	}
+	TOG_faure_gnassingbe = {
+		name = TOG_faure_gnassingbe
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/leader_unknown.dds"
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			expire = "2045.1.1.1"
+			id = -1
+		}
+	}
+	GAH_john_mahama = {
+		name = GAH_john_mahama
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/leader_unknown.dds"
+			}
+		}
+		country_leader = {
+			ideology = socialism
+			expire = "2045.1.1.1"
+			id = -1
+		}
+	}
+	CDI_alassane_ouattara = {
+		name = CDI_alassane_ouattara
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/leader_unknown.dds"
+			}
+		}
+		country_leader = {
+			ideology = liberalism
+			expire = "2045.1.1.1"
+			id = -1
+		}
+	}
+	LIB_joseph_boakai = {
+		name = LIB_joseph_boakai
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/leader_unknown.dds"
+			}
+		}
+		country_leader = {
+			ideology = conservatism
+			expire = "2045.1.1.1"
+			id = -1
+		}
+	}
+	SIE_julius_maada_bio = {
+		name = SIE_julius_maada_bio
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/leader_unknown.dds"
+			}
+		}
+		country_leader = {
+			ideology = socialism
+			expire = "2045.1.1.1"
+			id = -1
+		}
+	}
+	GUI_mamadi_doumbouya = {
+		name = GUI_mamadi_doumbouya
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/leader_unknown.dds"
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			expire = "2045.1.1.1"
+			id = -1
+		}
+	}
+	GUB_horta_inta_a = {
+		name = GUB_horta_inta_a
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/leader_unknown.dds"
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			expire = "2045.1.1.1"
+			id = -1
+		}
+	}
+	SEN_bassirou_diomaye_faye = {
+		name = SEN_bassirou_diomaye_faye
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/leader_unknown.dds"
+			}
+		}
+		country_leader = {
+			ideology = socialism
+			expire = "2045.1.1.1"
+			id = -1
+		}
+	}
+	GAM_adama_barrow = {
+		name = GAM_adama_barrow
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/leader_unknown.dds"
+			}
+		}
+		country_leader = {
+			ideology = conservatism
+			expire = "2045.1.1.1"
+			id = -1
+		}
+	}
+	NAM_netumbo_nandi_ndaitwah = {
+		name = NAM_netumbo_nandi_ndaitwah
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/leader_unknown_female.dds"
+			}
+		}
+		country_leader = {
+			ideology = socialism
+			expire = "2045.1.1.1"
+			id = -1
+		}
+	}
+	BOT_duma_boko = {
+		name = BOT_duma_boko
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/leader_unknown.dds"
+			}
+		}
+		country_leader = {
+			ideology = socialism
+			expire = "2045.1.1.1"
+			id = -1
+		}
+	}
+	ZIM_emmerson_mnangagwa = {
+		name = ZIM_emmerson_mnangagwa
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/leader_unknown.dds"
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			expire = "2045.1.1.1"
+			id = -1
+		}
+	}
+	ZAM_hakainde_hichilema = {
+		name = ZAM_hakainde_hichilema
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/leader_unknown.dds"
+			}
+		}
+		country_leader = {
+			ideology = liberalism
+			expire = "2045.1.1.1"
+			id = -1
+		}
+	}
+	MOZ_daniel_chapo = {
+		name = MOZ_daniel_chapo
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/leader_unknown.dds"
+			}
+		}
+		country_leader = {
+			ideology = oligarchism
+			expire = "2045.1.1.1"
+			id = -1
+		}
+	}
+	MLW_peter_mutharika = {
+		name = MLW_peter_mutharika
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/leader_unknown.dds"
+			}
+		}
+		country_leader = {
+			ideology = conservatism
+			expire = "2045.1.1.1"
+			id = -1
+		}
+	}
+	AGL_joao_lourenco = {
+		name = AGL_joao_lourenco
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/leader_unknown.dds"
+			}
+		}
+		country_leader = {
+			ideology = oligarchism
+			expire = "2045.1.1.1"
+			id = -1
+		}
+	}
+	MAD_michael_randrianirina = {
+		name = MAD_michael_randrianirina
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/leader_unknown.dds"
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			expire = "2045.1.1.1"
+			id = -1
+		}
+	}
+	LES_sam_matekane = {
+		name = LES_sam_matekane
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/leader_unknown.dds"
+			}
+		}
+		country_leader = {
+			ideology = liberalism
+			expire = "2045.1.1.1"
+			id = -1
+		}
+	}
+	SWA_mswati_iii = {
+		name = SWA_mswati_iii
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/leader_unknown.dds"
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			expire = "2045.1.1.1"
+			id = -1
+		}
+	}
+	MRT_navin_ramgoolam = {
+		name = MRT_navin_ramgoolam
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/leader_unknown.dds"
+			}
+		}
+		country_leader = {
+			ideology = socialism
+			expire = "2045.1.1.1"
+			id = -1
+		}
+	}
+	COM_azali_assoumani = {
+		name = COM_azali_assoumani
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/leader_unknown.dds"
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			expire = "2045.1.1.1"
+			id = -1
+		}
+	}
+	SEY_patrick_herminie = {
+		name = SEY_patrick_herminie
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/leader_unknown.dds"
+			}
+		}
+		country_leader = {
+			ideology = socialism
+			expire = "2045.1.1.1"
+			id = -1
+		}
+	}
+	SAO_carlos_vila_nova = {
+		name = SAO_carlos_vila_nova
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/leader_unknown.dds"
+			}
+		}
+		country_leader = {
+			ideology = conservatism
+			expire = "2045.1.1.1"
+			id = -1
+		}
+	}
+	VER_jose_maria_neves = {
+		name = VER_jose_maria_neves
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/leader_unknown.dds"
+			}
+		}
+		country_leader = {
+			ideology = socialism
+			expire = "2045.1.1.1"
+			id = -1
+		}
+	}
+	SHA_brahim_ghali = {
+		name = SHA_brahim_ghali
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/leader_unknown.dds"
+			}
+		}
+		country_leader = {
+			ideology = moderatism
+			expire = "2045.1.1.1"
+			id = -1
+		}
+	}
+}

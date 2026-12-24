@@ -1,7 +1,7 @@
 state = {
 	id = 394
 	name = "STATE_394"
-	manpower = 48459
+	manpower = 77200
 	buildings_max_level_factor = 1.000
 	state_category = wasteland
 

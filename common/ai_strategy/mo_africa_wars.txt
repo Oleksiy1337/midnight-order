@@ -1,0 +1,443 @@
+# Midnight Order: как ИИ ведёт африканские войны.
+# Без этого файла ИИ занимает половину чужой страны за месяц. Здесь фронт стоит, а наступления идут по сезонам.
+# На игрока не влияет: его сдерживает дух mo_afr_long_front.
+
+# Судан: до сухого сезона армия держит линию
+mo_afr_sud_hold = {
+	allowed = {
+		tag = SUD
+	}
+	enable = {
+		has_war_with = DAR
+		date < 2027.11.15
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = front_control
+		tag = DAR
+		ratio = 0.0
+		priority = 100
+		ordertype = front
+		execution_type = careful
+		execute_order = no
+		manual_attack = no
+	}
+	ai_strategy = {
+		type = front_unit_request
+		tag = DAR
+		value = 100
+	}
+}
+
+# Судан: с ноября 2027-го осторожное наступление на запад
+mo_afr_sud_push = {
+	allowed = {
+		tag = SUD
+	}
+	enable = {
+		has_war_with = DAR
+		date > 2027.11.15
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = front_control
+		tag = DAR
+		ratio = 0.0
+		priority = 100
+		ordertype = front
+		execution_type = careful
+		execute_order = yes
+		manual_attack = no
+	}
+	ai_strategy = {
+		type = front_unit_request
+		tag = DAR
+		value = 100
+	}
+}
+
+# СБП удерживают Дарфур и не рвутся на Хартум
+mo_afr_dar_hold = {
+	allowed = {
+		tag = DAR
+	}
+	enable = {
+		has_war_with = SUD
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = front_control
+		tag = SUD
+		ratio = 0.0
+		priority = 100
+		ordertype = front
+		execution_type = careful
+		execute_order = no
+		manual_attack = no
+	}
+	ai_strategy = {
+		type = front_unit_request
+		tag = SUD
+		value = 100
+	}
+}
+
+# Фронт воссоздания нации идёт на Увиру
+mo_afr_frn_push = {
+	allowed = {
+		tag = FRN
+	}
+	enable = {
+		has_war_with = DRC
+		date < 2027.4.1
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = front_control
+		tag = DRC
+		ratio = 0.0
+		priority = 100
+		ordertype = front
+		execution_type = careful
+		execute_order = yes
+		manual_attack = no
+	}
+	ai_strategy = {
+		type = front_unit_request
+		tag = DRC
+		value = 100
+	}
+}
+
+# после Увиры Фронт закрепляется
+mo_afr_frn_hold = {
+	allowed = {
+		tag = FRN
+	}
+	enable = {
+		has_war_with = DRC
+		date > 2027.4.1
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = front_control
+		tag = DRC
+		ratio = 0.0
+		priority = 100
+		ordertype = front
+		execution_type = careful
+		execute_order = no
+		manual_attack = no
+	}
+	ai_strategy = {
+		type = front_unit_request
+		tag = DRC
+		value = 100
+	}
+}
+
+# на границу Бурунди Фронт не наступает
+mo_afr_frn_bur_hold = {
+	allowed = {
+		tag = FRN
+	}
+	enable = {
+		has_war_with = BUR
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = front_control
+		tag = BUR
+		ratio = 0.0
+		priority = 100
+		ordertype = front
+		execution_type = careful
+		execute_order = no
+		manual_attack = no
+	}
+	ai_strategy = {
+		type = front_unit_request
+		tag = BUR
+		value = 100
+	}
+}
+
+# ФАРДК держит оборону
+mo_afr_drc_hold = {
+	allowed = {
+		tag = DRC
+	}
+	enable = {
+		has_war_with = FRN
+		date < 2027.12.1
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = front_control
+		tag = FRN
+		ratio = 0.0
+		priority = 100
+		ordertype = front
+		execution_type = careful
+		execute_order = no
+		manual_attack = no
+	}
+	ai_strategy = {
+		type = front_unit_request
+		tag = FRN
+		value = 100
+	}
+}
+
+# бурундийцы прикрывают свою границу
+mo_afr_bur_hold = {
+	allowed = {
+		tag = BUR
+	}
+	enable = {
+		has_war_with = FRN
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = front_control
+		tag = FRN
+		ratio = 0.0
+		priority = 100
+		ordertype = front
+		execution_type = careful
+		execute_order = no
+		manual_attack = no
+	}
+	ai_strategy = {
+		type = front_unit_request
+		tag = FRN
+		value = 100
+	}
+}
+
+# Мали держит Кидаль и дороги
+mo_afr_mal_hold = {
+	allowed = {
+		tag = MAL
+	}
+	enable = {
+		has_war_with = TUA
+		date < 2027.11.1
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = front_control
+		tag = TUA
+		ratio = 0.0
+		priority = 100
+		ordertype = front
+		execution_type = careful
+		execute_order = no
+		manual_attack = no
+	}
+	ai_strategy = {
+		type = front_unit_request
+		tag = TUA
+		value = 100
+	}
+}
+
+# Азавад держит пустыню
+mo_afr_tua_hold = {
+	allowed = {
+		tag = TUA
+	}
+	enable = {
+		has_war_with = MAL
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = front_control
+		tag = MAL
+		ratio = 0.0
+		priority = 100
+		ordertype = front
+		execution_type = careful
+		execute_order = no
+		manual_attack = no
+	}
+	ai_strategy = {
+		type = front_unit_request
+		tag = MAL
+		value = 100
+	}
+}
+
+# Сомалийская армия держит города
+mo_afr_som_hold = {
+	allowed = {
+		tag = SOM
+	}
+	enable = {
+		has_war_with = AIA
+		date < 2027.10.1
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = front_control
+		tag = AIA
+		ratio = 0.0
+		priority = 100
+		ordertype = front
+		execution_type = careful
+		execute_order = no
+		manual_attack = no
+	}
+	ai_strategy = {
+		type = front_unit_request
+		tag = AIA
+		value = 100
+	}
+}
+
+# Джубаленд держит Кисмайо
+mo_afr_jub_hold = {
+	allowed = {
+		tag = JUB
+	}
+	enable = {
+		has_war_with = AIA
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = front_control
+		tag = AIA
+		ratio = 0.0
+		priority = 100
+		ordertype = front
+		execution_type = careful
+		execute_order = no
+		manual_attack = no
+	}
+	ai_strategy = {
+		type = front_unit_request
+		tag = AIA
+		value = 100
+	}
+}
+
+# Юго-Западный штат держит Байдабо
+mo_afr_sws_hold = {
+	allowed = {
+		tag = SWS
+	}
+	enable = {
+		has_war_with = AIA
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = front_control
+		tag = AIA
+		ratio = 0.0
+		priority = 100
+		ordertype = front
+		execution_type = careful
+		execute_order = no
+		manual_attack = no
+	}
+	ai_strategy = {
+		type = front_unit_request
+		tag = AIA
+		value = 100
+	}
+}
+
+# «Аш-Шабаб» держит сельскую местность
+mo_afr_aia_som_hold = {
+	allowed = {
+		tag = AIA
+	}
+	enable = {
+		has_war_with = SOM
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = front_control
+		tag = SOM
+		ratio = 0.0
+		priority = 100
+		ordertype = front
+		execution_type = careful
+		execute_order = no
+		manual_attack = no
+	}
+	ai_strategy = {
+		type = front_unit_request
+		tag = SOM
+		value = 100
+	}
+}
+
+# «Аш-Шабаб» держит сельскую местность
+mo_afr_aia_jub_hold = {
+	allowed = {
+		tag = AIA
+	}
+	enable = {
+		has_war_with = JUB
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = front_control
+		tag = JUB
+		ratio = 0.0
+		priority = 100
+		ordertype = front
+		execution_type = careful
+		execute_order = no
+		manual_attack = no
+	}
+	ai_strategy = {
+		type = front_unit_request
+		tag = JUB
+		value = 100
+	}
+}
+
+# «Аш-Шабаб» держит сельскую местность
+mo_afr_aia_sws_hold = {
+	allowed = {
+		tag = AIA
+	}
+	enable = {
+		has_war_with = SWS
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = front_control
+		tag = SWS
+		ratio = 0.0
+		priority = 100
+		ordertype = front
+		execution_type = careful
+		execute_order = no
+		manual_attack = no
+	}
+	ai_strategy = {
+		type = front_unit_request
+		tag = SWS
+		value = 100
+	}
+}
+
