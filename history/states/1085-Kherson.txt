@@ -12,7 +12,9 @@ state = {
 
 		RUS = {
 			set_province_controller = 568
+			set_province_controller = 721
 			set_province_controller = 737
+			set_province_controller = 6704
 			set_province_controller = 9712
 			set_province_controller = 14435
 			set_province_controller = 16526
