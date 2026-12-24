@@ -17,3 +17,14 @@ mo_overstretched_war = {
 	supply_consumption_factor = 0.05
 	production_factory_max_efficiency_factor = -0.05
 }
+
+# «Позиционная война» — общий дебафф для всех армий на территории Украины.
+# При тесте в HOI4 1.20 проверить поддержку army_attack_factor / breakthrough_factor в state-области.
+mo_positional_war = {
+	enable = {
+		always = yes
+	}
+	army_speed_factor_for_controller = -0.25
+	local_org_regain = -0.20
+	attrition = 0.15
+}
