@@ -1,3 +1,23 @@
+entity = {
+	name = "mo_infantry_weapon_assault_right_entity"
+	pdxmesh = "GER_infantry_weapon_mg_2_mesh"
+	scale = 1.0
+	get_state_from_parent = yes
+	default_state = "idle"
+	state = { name = "idle" }
+	state = { name = "move" }
+	state = { name = "retreat" }
+	state = { name = "death" }
+	state = { name = "attack"
+		event = { time = 0.5 node = "muzzle" particle = "mg_muzzle_particle" keep_particle = yes light = "mg_muzzle_flash" sound = { soundeffect = infantry_mg_attack } }
+	}
+	state = { name = "defend"
+		event = { time = 0.5 node = "muzzle" particle = "mg_muzzle_particle" keep_particle = yes light = "mg_muzzle_flash" sound = { soundeffect = infantry_mg_attack } }
+	}
+	state = { name = "support_attack"
+		event = { time = 0.5 node = "muzzle" particle = "mg_muzzle_particle" keep_particle = yes light = "mg_muzzle_flash" sound = { soundeffect = infantry_mg_attack } }
+	}
+}
 # Привязки 3D-моделей Midnight Order к стандартным entity HOI4 1.20.* (CC BY-SA 4.0)
 entity = {
 	name = "train_equipment_1_entity"
@@ -34,6 +54,7 @@ entity = {
 	state = { name = "defend"         animation = "attack"         animation_blend_time = 0.2 }
 	state = { name = "support_attack" animation = "support_attack" animation_blend_time = 0.2 }
 	state = { name = "death"          animation = "death"          animation_blend_time = 0.2 }
+	attach = { name = "rifle1" Right_Hand_node = "mo_infantry_weapon_assault_right_entity" }
 	scale = 0.9
 }
 entity = {
@@ -205,6 +226,7 @@ entity = {
 	state = { name = "defend"         animation = "attack"         animation_blend_time = 0.2 }
 	state = { name = "support_attack" animation = "support_attack" animation_blend_time = 0.2 }
 	state = { name = "death"          animation = "death"          animation_blend_time = 0.2 }
+	attach = { name = "rifle1" Right_Hand_node = "mo_infantry_weapon_assault_right_entity" }
 	scale = 0.9
 }
 entity = {
@@ -365,6 +387,7 @@ entity = {
 	state = { name = "defend"         animation = "attack"         animation_blend_time = 0.2 }
 	state = { name = "support_attack" animation = "support_attack" animation_blend_time = 0.2 }
 	state = { name = "death"          animation = "death"          animation_blend_time = 0.2 }
+	attach = { name = "rifle1" Right_Hand_node = "mo_infantry_weapon_assault_right_entity" }
 	scale = 0.9
 }
 entity = {
@@ -525,6 +548,7 @@ entity = {
 	state = { name = "defend"         animation = "attack"         animation_blend_time = 0.2 }
 	state = { name = "support_attack" animation = "support_attack" animation_blend_time = 0.2 }
 	state = { name = "death"          animation = "death"          animation_blend_time = 0.2 }
+	attach = { name = "rifle1" Right_Hand_node = "mo_infantry_weapon_assault_right_entity" }
 	scale = 0.9
 }
 entity = {
@@ -685,6 +709,7 @@ entity = {
 	state = { name = "defend"         animation = "attack"         animation_blend_time = 0.2 }
 	state = { name = "support_attack" animation = "support_attack" animation_blend_time = 0.2 }
 	state = { name = "death"          animation = "death"          animation_blend_time = 0.2 }
+	attach = { name = "rifle1" Right_Hand_node = "mo_infantry_weapon_assault_right_entity" }
 	scale = 0.9
 }
 entity = {
@@ -845,6 +870,7 @@ entity = {
 	state = { name = "defend"         animation = "attack"         animation_blend_time = 0.2 }
 	state = { name = "support_attack" animation = "support_attack" animation_blend_time = 0.2 }
 	state = { name = "death"          animation = "death"          animation_blend_time = 0.2 }
+	attach = { name = "rifle1" Right_Hand_node = "mo_infantry_weapon_assault_right_entity" }
 	scale = 0.9
 }
 entity = {
@@ -1005,6 +1031,7 @@ entity = {
 	state = { name = "defend"         animation = "attack"         animation_blend_time = 0.2 }
 	state = { name = "support_attack" animation = "support_attack" animation_blend_time = 0.2 }
 	state = { name = "death"          animation = "death"          animation_blend_time = 0.2 }
+	attach = { name = "rifle1" Right_Hand_node = "mo_infantry_weapon_assault_right_entity" }
 	scale = 0.9
 }
 entity = {
@@ -1165,6 +1192,7 @@ entity = {
 	state = { name = "defend"         animation = "attack"         animation_blend_time = 0.2 }
 	state = { name = "support_attack" animation = "support_attack" animation_blend_time = 0.2 }
 	state = { name = "death"          animation = "death"          animation_blend_time = 0.2 }
+	attach = { name = "rifle1" Right_Hand_node = "mo_infantry_weapon_assault_right_entity" }
 	scale = 0.9
 }
 entity = {
@@ -1325,6 +1353,7 @@ entity = {
 	state = { name = "defend"         animation = "attack"         animation_blend_time = 0.2 }
 	state = { name = "support_attack" animation = "support_attack" animation_blend_time = 0.2 }
 	state = { name = "death"          animation = "death"          animation_blend_time = 0.2 }
+	attach = { name = "rifle1" Right_Hand_node = "mo_infantry_weapon_assault_right_entity" }
 	scale = 0.9
 }
 entity = {
@@ -1485,6 +1514,7 @@ entity = {
 	state = { name = "defend"         animation = "attack"         animation_blend_time = 0.2 }
 	state = { name = "support_attack" animation = "support_attack" animation_blend_time = 0.2 }
 	state = { name = "death"          animation = "death"          animation_blend_time = 0.2 }
+	attach = { name = "rifle1" Right_Hand_node = "mo_infantry_weapon_assault_right_entity" }
 	scale = 0.9
 }
 entity = {
@@ -1645,6 +1675,7 @@ entity = {
 	state = { name = "defend"         animation = "attack"         animation_blend_time = 0.2 }
 	state = { name = "support_attack" animation = "support_attack" animation_blend_time = 0.2 }
 	state = { name = "death"          animation = "death"          animation_blend_time = 0.2 }
+	attach = { name = "rifle1" Right_Hand_node = "mo_infantry_weapon_assault_right_entity" }
 	scale = 0.9
 }
 entity = {
@@ -1805,6 +1836,7 @@ entity = {
 	state = { name = "defend"         animation = "attack"         animation_blend_time = 0.2 }
 	state = { name = "support_attack" animation = "support_attack" animation_blend_time = 0.2 }
 	state = { name = "death"          animation = "death"          animation_blend_time = 0.2 }
+	attach = { name = "rifle1" Right_Hand_node = "mo_infantry_weapon_assault_right_entity" }
 	scale = 0.9
 }
 entity = {
@@ -1965,6 +1997,7 @@ entity = {
 	state = { name = "defend"         animation = "attack"         animation_blend_time = 0.2 }
 	state = { name = "support_attack" animation = "support_attack" animation_blend_time = 0.2 }
 	state = { name = "death"          animation = "death"          animation_blend_time = 0.2 }
+	attach = { name = "rifle1" Right_Hand_node = "mo_infantry_weapon_assault_right_entity" }
 	scale = 0.9
 }
 entity = {
@@ -2125,6 +2158,7 @@ entity = {
 	state = { name = "defend"         animation = "attack"         animation_blend_time = 0.2 }
 	state = { name = "support_attack" animation = "support_attack" animation_blend_time = 0.2 }
 	state = { name = "death"          animation = "death"          animation_blend_time = 0.2 }
+	attach = { name = "rifle1" Right_Hand_node = "mo_infantry_weapon_assault_right_entity" }
 	scale = 0.9
 }
 entity = {
@@ -2285,6 +2319,7 @@ entity = {
 	state = { name = "defend"         animation = "attack"         animation_blend_time = 0.2 }
 	state = { name = "support_attack" animation = "support_attack" animation_blend_time = 0.2 }
 	state = { name = "death"          animation = "death"          animation_blend_time = 0.2 }
+	attach = { name = "rifle1" Right_Hand_node = "mo_infantry_weapon_assault_right_entity" }
 	scale = 0.9
 }
 entity = {
@@ -2445,6 +2480,7 @@ entity = {
 	state = { name = "defend"         animation = "attack"         animation_blend_time = 0.2 }
 	state = { name = "support_attack" animation = "support_attack" animation_blend_time = 0.2 }
 	state = { name = "death"          animation = "death"          animation_blend_time = 0.2 }
+	attach = { name = "rifle1" Right_Hand_node = "mo_infantry_weapon_assault_right_entity" }
 	scale = 0.9
 }
 entity = {
@@ -2605,6 +2641,7 @@ entity = {
 	state = { name = "defend"         animation = "attack"         animation_blend_time = 0.2 }
 	state = { name = "support_attack" animation = "support_attack" animation_blend_time = 0.2 }
 	state = { name = "death"          animation = "death"          animation_blend_time = 0.2 }
+	attach = { name = "rifle1" Right_Hand_node = "mo_infantry_weapon_assault_right_entity" }
 	scale = 0.9
 }
 entity = {
@@ -2765,6 +2802,7 @@ entity = {
 	state = { name = "defend"         animation = "attack"         animation_blend_time = 0.2 }
 	state = { name = "support_attack" animation = "support_attack" animation_blend_time = 0.2 }
 	state = { name = "death"          animation = "death"          animation_blend_time = 0.2 }
+	attach = { name = "rifle1" Right_Hand_node = "mo_infantry_weapon_assault_right_entity" }
 	scale = 0.9
 }
 entity = {
@@ -2925,6 +2963,7 @@ entity = {
 	state = { name = "defend"         animation = "attack"         animation_blend_time = 0.2 }
 	state = { name = "support_attack" animation = "support_attack" animation_blend_time = 0.2 }
 	state = { name = "death"          animation = "death"          animation_blend_time = 0.2 }
+	attach = { name = "rifle1" Right_Hand_node = "mo_infantry_weapon_assault_right_entity" }
 	scale = 0.9
 }
 entity = {
@@ -3085,6 +3124,7 @@ entity = {
 	state = { name = "defend"         animation = "attack"         animation_blend_time = 0.2 }
 	state = { name = "support_attack" animation = "support_attack" animation_blend_time = 0.2 }
 	state = { name = "death"          animation = "death"          animation_blend_time = 0.2 }
+	attach = { name = "rifle1" Right_Hand_node = "mo_infantry_weapon_assault_right_entity" }
 	scale = 0.9
 }
 entity = {
@@ -3245,6 +3285,7 @@ entity = {
 	state = { name = "defend"         animation = "attack"         animation_blend_time = 0.2 }
 	state = { name = "support_attack" animation = "support_attack" animation_blend_time = 0.2 }
 	state = { name = "death"          animation = "death"          animation_blend_time = 0.2 }
+	attach = { name = "rifle1" Right_Hand_node = "mo_infantry_weapon_assault_right_entity" }
 	scale = 0.9
 }
 entity = {
@@ -3405,6 +3446,7 @@ entity = {
 	state = { name = "defend"         animation = "attack"         animation_blend_time = 0.2 }
 	state = { name = "support_attack" animation = "support_attack" animation_blend_time = 0.2 }
 	state = { name = "death"          animation = "death"          animation_blend_time = 0.2 }
+	attach = { name = "rifle1" Right_Hand_node = "mo_infantry_weapon_assault_right_entity" }
 	scale = 0.9
 }
 entity = {
@@ -3565,6 +3607,7 @@ entity = {
 	state = { name = "defend"         animation = "attack"         animation_blend_time = 0.2 }
 	state = { name = "support_attack" animation = "support_attack" animation_blend_time = 0.2 }
 	state = { name = "death"          animation = "death"          animation_blend_time = 0.2 }
+	attach = { name = "rifle1" Right_Hand_node = "mo_infantry_weapon_assault_right_entity" }
 	scale = 0.9
 }
 entity = {
@@ -3725,6 +3768,7 @@ entity = {
 	state = { name = "defend"         animation = "attack"         animation_blend_time = 0.2 }
 	state = { name = "support_attack" animation = "support_attack" animation_blend_time = 0.2 }
 	state = { name = "death"          animation = "death"          animation_blend_time = 0.2 }
+	attach = { name = "rifle1" Right_Hand_node = "mo_infantry_weapon_assault_right_entity" }
 	scale = 0.9
 }
 entity = {
