@@ -20,8 +20,12 @@
 
 ## Правила проверки (не только синтаксис)
 - **Контракты движка при `replace_path`:** недостаточно, чтобы папка (`common/scripted_triggers`, `common/scripted_effects`, `common/dynamic_modifiers`, `common/ideas`) была непустой — обязательно сохранять имена, которые вызывает сам движок HOI4 1.20 (например, `should_initiate_resistance`, `should_activate_active_crypto_bonuses`, `sabotaged_resources`, `clear_sabotaged_resources_if_necesary`). Без `should_initiate_resistance` движок считает оккупированным каждый регион мира.
+- **Обязательные базовые файлы при `replace_path`:** для `common/ideas` всегда нужны законы `economy`, `trade_laws`, `mobilization_laws` с `default = yes`; для сценариев вне 1936–1949 обязателен `common/defines/mo_defines.lua` (`START_DATE`, `END_DATE`, `TENSION_TIME_SCALE_START_DATE`). Не создавать `replace_path` на системные папки, которых нет в моде.
 - **Семантический аудит `history/states/` и тегов:** проверять не только существование `owner` и `capital`, но и наличие `add_core_of` у владельца на своих регионах, а также отсутствие подменённых названий тегов в локализации (сверять имя тега с реальной страной).
 - **Область видимости (`scope`) на старте:** в `on_startup` и эффектах проверять, что страновые переменные, духи и баланс власти выставляются внутри области конкретной страны.
+- **Локализация и UI:** в `localisation/russian/` русская/украинская/белорусская/китайская техника пишется кириллицей (без `Msta-S`, `Tigr-M`, `BTR-82A`); базовые (глобальные) ключи техники — нейтральные, без названий США для всех стран.
+- **Палитра карты:** в `common/countries/colors.txt` держать приглушённые цвета (`S <= 0.48`, `V <= 0.66`).
+- **Лаунчер Paradox:** никогда не править внешний `.mod` файл — лаунчер перезаписывает его из `descriptor.mod` внутри папки мода.
 
 ## Документация проекта
 - [docs/GDD.md](docs/GDD.md) — общий дизайн-документ и дорожная карта.
