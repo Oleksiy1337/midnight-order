@@ -393,14 +393,6 @@ technologies = {
 	
 	modern_small_airframe = {
 
-		allow = { 	 		
-			ROOT = {
-				is_special_project_completed = sp:sp_air_axial_jet_engine
-			} 
-		}
-
-		is_special_project_tech = yes
-
 		enable_equipments = {
 			small_plane_airframe_4
 			small_plane_cas_airframe_4
@@ -694,14 +686,6 @@ technologies = {
 	
 	modern_medium_airframe = {
 
-		allow = { 	 		
-			ROOT = {
-				is_special_project_completed = sp:sp_air_axial_jet_engine
-			} 
-		}
-
-		is_special_project_tech = yes
-
 		enable_equipments = {
 			medium_plane_airframe_4
 			medium_plane_fighter_airframe_4
@@ -939,14 +923,6 @@ technologies = {
 	
 	modern_large_airframe = {
 
-		allow = { 	 		
-			ROOT = {
-				is_special_project_completed = sp:sp_air_axial_jet_engine
-			} 
-		}
-
-		is_special_project_tech = yes
-
 		enable_equipments = {
 			large_plane_airframe_4
 			large_plane_maritime_patrol_plane_airframe_4
@@ -1108,7 +1084,7 @@ technologies = {
 				factor = 5
 			}
 			modifier = {
-				tag = SOV
+				tag = RUS
 				factor = 0.5
 			}
 		}
@@ -1368,7 +1344,7 @@ technologies = {
 				OR = {
 					tag = USA
 					tag = GER
-					tag = SOV
+					tag = RUS
 					tag = ENG
 				}
 				factor = 4
@@ -1412,7 +1388,7 @@ technologies = {
 				OR = {
 					tag = USA
 					tag = GER
-					tag = SOV
+					tag = RUS
 				}
 				factor = 5
 			}
@@ -1464,7 +1440,7 @@ technologies = {
 			modifier = {
 				OR = {
 					tag = GER
-					tag = SOV
+					tag = RUS
 					tag = ENG
 				}
 				factor = 3
@@ -1508,7 +1484,7 @@ technologies = {
 			modifier = {
 				OR = {
 					tag = GER
-					tag = SOV
+					tag = RUS
 					tag = ENG
 				}
 				factor = 3
@@ -1552,7 +1528,7 @@ technologies = {
 			modifier = {
 				OR = {
 					tag = GER
-					tag = SOV
+					tag = RUS
 					tag = ENG
 				}
 				factor = 3

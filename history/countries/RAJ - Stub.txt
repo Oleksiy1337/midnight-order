@@ -27,6 +27,8 @@ add_ideas = {
 recruit_character = RAJ_narendra_modi
 
 set_technology = {
+	mo_integrated_bmd_2028 = 1
+	mo_fpv_drones_2023 = 1
 	engines_1 = 1
 	engines_2 = 1
 	engines_3 = 1
@@ -227,7 +229,6 @@ if = {
 		improved_medium_airframe = 1
 		improved_small_airframe = 1
 		survivability_studies = 1
-		advanced_small_airframe = 1
 	}
 	else = {
 		set_technology = {
@@ -254,8 +255,6 @@ if = {
 			cv_fighter2 = 1
 			fighter2 = 1
 			tactical_bomber2 = 1
-			cv_fighter3 = 1
-			fighter3 = 1
 			cv_naval_bomber2 = 1
 			heavy_fighter2 = 1
 			improved_transport_plane = 1
@@ -360,13 +359,12 @@ if = {
 	limit = { has_dlc = "By Blood Alone" }
 	create_equipment_variant = {
 		name = "Rafale F4"
-		type = small_plane_airframe_3
+		type = small_plane_airframe_2
 		parent_version = 0
 		modules = {
 			fixed_main_weapon_slot = mo_aam_bvr_3
 			fixed_auxiliary_weapon_slot_1 = mo_agm_2
 			fixed_auxiliary_weapon_slot_2 = mo_kab_1
-			fixed_auxiliary_weapon_slot_3 = empty
 			engine_type_slot = mo_jet_engine_4_2x
 		}
 	}

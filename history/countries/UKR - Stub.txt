@@ -50,6 +50,8 @@ recruit_character = UKR_oleksiy_neizhpapa
 # --- Командующие: конец ---
 
 set_technology = {
+	mo_glide_bombs_2024 = 1
+	mo_naval_mines_mcm_2018 = 1
 	engines_1 = 1
 	engines_2 = 1
 	engines_3 = 1

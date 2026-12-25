@@ -9,7 +9,7 @@ air_wings = {
 	}
 	623 = { # Northern Sumatra
 		small_plane_airframe_2 = { owner = "IND" amount = 12 version_name = "F-16C" }
-		small_plane_airframe_3 = { owner = "IND" amount = 6 version_name = "Rafale F4" }
+		small_plane_airframe_2 = { owner = "IND" amount = 6 version_name = "Rafale F4" }
 		small_plane_cas_airframe_1 = { owner = "IND" amount = 12 version_name = "Hawk 200" }
 	}
 	640 = { # Kalimantan

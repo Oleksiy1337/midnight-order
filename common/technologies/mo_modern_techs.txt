@@ -329,7 +329,7 @@ technologies = {
 		research_cost = 1.4
 		start_year = 1970
 		categories = { mo_bmd_tech cat_anti_air }
-		static_anti_air_damage_factor = 0.10
+		static_anti_air_damage_factor = 0.08
 		ai_will_do = { factor = 5 }
 			folder = { name = artillery_folder position = { x = 0 y = 2 } }
 		path = { leads_to_tech = mo_sam_long_range_2024 research_cost_coeff = 1 }
@@ -340,7 +340,8 @@ technologies = {
 		research_cost = 1.7
 		start_year = 1980
 		categories = { mo_bmd_tech cat_anti_air }
-		industry_air_damage_factor = -0.08
+		static_anti_air_damage_factor = 0.08
+		industry_air_damage_factor = -0.05
 		ai_will_do = { factor = 5 }
 			folder = { name = artillery_folder position = { x = 0 y = 4 } }
 		path = { leads_to_tech = mo_integrated_bmd_2028 research_cost_coeff = 1 }
@@ -352,7 +353,8 @@ technologies = {
 		research_cost = 2.0
 		start_year = 2010
 		categories = { mo_bmd_tech cat_anti_air }
-		industry_air_damage_factor = -0.14
+		static_anti_air_damage_factor = 0.10
+		industry_air_damage_factor = -0.08
 		on_research_complete = { add_to_variable = { survival_bmd = 10 } }
 		ai_will_do = { factor = 5 }
 			folder = { name = artillery_folder position = { x = 0 y = 10 } }
@@ -364,7 +366,8 @@ technologies = {
 		research_cost = 2.3
 		start_year = 2027
 		categories = { mo_bmd_tech cat_anti_air }
-		industry_air_damage_factor = -0.18
+		static_anti_air_damage_factor = 0.10
+		industry_air_damage_factor = -0.10
 		on_research_complete = { add_to_variable = { survival_bmd = 15 } }
 		ai_will_do = { factor = 4 }
 			folder = { name = artillery_folder position = { x = 0 y = 14 } }
@@ -468,7 +471,8 @@ technologies = {
 		folder = { name = electronics_folder position = { x = 0 y = 2 } }
 		categories = { mo_ew_tech electronics }
 		path = { leads_to_tech = mo_satcom_grid_2023 research_cost_coeff = 1 }
-		army_defence_factor = 0.05
+		army_defence_factor = 0.03
+		recon_factor = 0.06
 		ai_will_do = { factor = 5 }
 	}
 
@@ -478,8 +482,8 @@ technologies = {
 		folder = { name = electronics_folder position = { x = 0 y = 6 } }
 		categories = { mo_ew_tech electronics }
 		path = { leads_to_tech = mo_dome_ew_2025 research_cost_coeff = 1 }
-		coordination_bonus = 0.05
-		planning_speed = 0.08
+		coordination_bonus = 0.04
+		planning_speed = 0.06
 		ai_will_do = { factor = 5 }
 	}
 
@@ -489,8 +493,8 @@ technologies = {
 		folder = { name = electronics_folder position = { x = 0 y = 10 } }
 		categories = { mo_ew_tech electronics }
 		path = { leads_to_tech = mo_network_ew_2029 research_cost_coeff = 1 }
-		army_defence_factor = 0.07
-		max_dig_in_factor = 0.08
+		army_defence_factor = 0.04
+		max_dig_in_factor = 0.06
 		ai_will_do = { factor = 5 }
 	}
 
@@ -499,8 +503,9 @@ technologies = {
 		start_year = 2035
 		folder = { name = electronics_folder position = { x = 0 y = 14 } }
 		categories = { mo_ew_tech electronics }
-		crypto_strength = 1
-		army_defence_factor = 0.07
+		recon_factor = 0.10
+		initiative_factor = 0.04
+		army_defence_factor = 0.04
 		ai_will_do = { factor = 4 }
 	}
 
@@ -687,66 +692,96 @@ technologies = {
 		enable_subunits = { mo_heli_attack_company }
 		research_cost = 1.3
 		start_year = 1967
-		categories = { cas_bomber air_equipment }
+		categories = { cas_bomber air_equipment helicopter_tech }
 		enable_equipments = { mo_heli_atk_eq_1967 }
 		path = { leads_to_tech = mo_heli_atk_1980 research_cost_coeff = 1 }
-		air_cas_present_factor = 0.04
-		ai_will_do = { factor = 4 }
-			folder = { name = bba_air_techs_folder position = { x = 0 y = 2 } }
+		air_cas_present_factor = 0.03
+		ai_will_do = {
+			factor = 2
+			modifier = { factor = 0.2 num_of_military_factories < 8 }
+			modifier = { factor = 1.5 is_major = yes }
+			modifier = { factor = 1.4 has_war = yes }
+		}
+		folder = { name = bba_air_techs_folder position = { x = 0 y = 2 } }
 		folder = { name = air_techs_folder position = { x = 0 y = 2 } }
 	}
 	mo_heli_atk_1980 = {
 		research_cost = 1.5
 		start_year = 1980
-		categories = { cas_bomber air_equipment }
+		categories = { cas_bomber air_equipment helicopter_tech }
 		enable_equipments = { mo_heli_atk_eq_1980 }
 		path = { leads_to_tech = mo_heli_atk_1995 research_cost_coeff = 1 }
-		air_cas_present_factor = 0.05
-		ai_will_do = { factor = 4 }
-			folder = { name = bba_air_techs_folder position = { x = 0 y = 4 } }
+		mo_heli_attack_company = { soft_attack = 0.05 hard_attack = 0.08 }
+		ai_will_do = {
+			factor = 2
+			modifier = { factor = 0.2 num_of_military_factories < 8 }
+			modifier = { factor = 1.5 is_major = yes }
+			modifier = { factor = 1.4 has_war = yes }
+		}
+		folder = { name = bba_air_techs_folder position = { x = 0 y = 4 } }
 		folder = { name = air_techs_folder position = { x = 0 y = 4 } }
 	}
 	mo_heli_atk_1995 = {
 		research_cost = 1.7
 		start_year = 1995
-		categories = { cas_bomber air_equipment }
+		categories = { cas_bomber air_equipment helicopter_tech }
 		enable_equipments = { mo_heli_atk_eq_1995 }
 		path = { leads_to_tech = mo_heli_atk_2010 research_cost_coeff = 1 }
-		army_attack_factor = 0.03
-		ai_will_do = { factor = 5 }
-			folder = { name = bba_air_techs_folder position = { x = 0 y = 6 } }
+		mo_heli_attack_company = { breakthrough = 0.06 hard_attack = 0.08 }
+		ai_will_do = {
+			factor = 2.5
+			modifier = { factor = 0.2 num_of_military_factories < 10 }
+			modifier = { factor = 1.5 is_major = yes }
+			modifier = { factor = 1.4 has_war = yes }
+		}
+		folder = { name = bba_air_techs_folder position = { x = 0 y = 6 } }
 		folder = { name = air_techs_folder position = { x = 0 y = 6 } }
 	}
 	mo_heli_atk_2010 = {
 		research_cost = 1.9
 		start_year = 2010
-		categories = { cas_bomber air_equipment }
+		categories = { cas_bomber air_equipment helicopter_tech }
 		enable_equipments = { mo_heli_atk_eq_2010 }
 		path = { leads_to_tech = mo_heli_atk_2024 research_cost_coeff = 1 }
-		army_attack_factor = 0.04
-		ai_will_do = { factor = 5 }
-			folder = { name = bba_air_techs_folder position = { x = 0 y = 8 } }
+		mo_heli_attack_company = { soft_attack = 0.08 hard_attack = 0.10 initiative = 0.03 }
+		ai_will_do = {
+			factor = 2.5
+			modifier = { factor = 0.2 num_of_military_factories < 12 }
+			modifier = { factor = 1.5 is_major = yes }
+			modifier = { factor = 1.4 has_war = yes }
+		}
+		folder = { name = bba_air_techs_folder position = { x = 0 y = 8 } }
 		folder = { name = air_techs_folder position = { x = 0 y = 8 } }
 	}
 	mo_heli_atk_2024 = {
 		research_cost = 2.0
 		start_year = 2024
-		categories = { cas_bomber mo_ew_tech }
+		categories = { cas_bomber mo_ew_tech helicopter_tech }
 		enable_equipments = { mo_heli_atk_eq_2024 }
 		path = { leads_to_tech = mo_heli_atk_2032 research_cost_coeff = 1 }
-		air_cas_present_factor = 0.06
-		ai_will_do = { factor = 5 }
-			folder = { name = bba_air_techs_folder position = { x = 0 y = 12 } }
+		air_cas_present_factor = 0.04
+		mo_heli_attack_company = { defense = 0.08 breakthrough = 0.06 }
+		ai_will_do = {
+			factor = 2.5
+			modifier = { factor = 0.2 num_of_military_factories < 15 }
+			modifier = { factor = 1.5 is_major = yes }
+			modifier = { factor = 1.4 has_war = yes }
+		}
+		folder = { name = bba_air_techs_folder position = { x = 0 y = 12 } }
 		folder = { name = air_techs_folder position = { x = 0 y = 12 } }
 	}
 	mo_heli_atk_2032 = {
 		research_cost = 2.1
 		start_year = 2032
-		categories = { cas_bomber mo_ew_tech }
+		categories = { cas_bomber mo_ew_tech helicopter_tech }
 		enable_equipments = { mo_heli_atk_eq_2032 }
-		breakthrough_factor = 0.04
-		ai_will_do = { factor = 4 }
-			folder = { name = bba_air_techs_folder position = { x = 0 y = 14 } }
+		mo_heli_attack_company = { soft_attack = 0.08 breakthrough = 0.08 reliability_factor = 0.05 }
+		ai_will_do = {
+			factor = 2
+			modifier = { factor = 0.2 num_of_military_factories < 15 }
+			modifier = { factor = 1.5 is_major = yes }
+		}
+		folder = { name = bba_air_techs_folder position = { x = 0 y = 14 } }
 		folder = { name = air_techs_folder position = { x = 0 y = 14 } }
 	}
 
@@ -757,66 +792,90 @@ technologies = {
 		enable_subunits = { mo_heli_transport_company }
 		research_cost = 1.1
 		start_year = 1960
-		categories = { logistics_tech air_equipment }
+		categories = { logistics_tech air_equipment helicopter_tech }
 		enable_equipments = { mo_heli_util_eq_1960 }
 		path = { leads_to_tech = mo_heli_util_1978 research_cost_coeff = 1 }
-		supply_consumption_factor = -0.02
-		ai_will_do = { factor = 3 }
-			folder = { name = bba_air_techs_folder position = { x = 0 y = 2 } }
+		mo_heli_transport_company = { supply_consumption_factor = -0.02 }
+		ai_will_do = {
+			factor = 2
+			modifier = { factor = 0.2 num_of_military_factories < 6 }
+			modifier = { factor = 1.4 is_major = yes }
+		}
+		folder = { name = bba_air_techs_folder position = { x = 0 y = 2 } }
 		folder = { name = air_techs_folder position = { x = 0 y = 2 } }
 	}
 	mo_heli_util_1978 = {
 		research_cost = 1.3
 		start_year = 1978
-		categories = { logistics_tech air_equipment }
+		categories = { logistics_tech air_equipment helicopter_tech }
 		enable_equipments = { mo_heli_util_eq_1978 }
 		path = { leads_to_tech = mo_heli_util_1995 research_cost_coeff = 1 }
-		attrition = -0.03
-		ai_will_do = { factor = 3 }
-			folder = { name = bba_air_techs_folder position = { x = 0 y = 4 } }
+		mo_heli_transport_company = { casualty_trickleback = 0.03 }
+		ai_will_do = {
+			factor = 2
+			modifier = { factor = 0.2 num_of_military_factories < 6 }
+			modifier = { factor = 1.4 is_major = yes }
+		}
+		folder = { name = bba_air_techs_folder position = { x = 0 y = 4 } }
 		folder = { name = air_techs_folder position = { x = 0 y = 4 } }
 	}
 	mo_heli_util_1995 = {
 		research_cost = 1.5
 		start_year = 1995
-		categories = { logistics_tech air_equipment }
+		categories = { logistics_tech air_equipment helicopter_tech }
 		enable_equipments = { mo_heli_util_eq_1995 }
 		path = { leads_to_tech = mo_heli_util_2015 research_cost_coeff = 1 }
-		supply_consumption_factor = -0.03
-		ai_will_do = { factor = 4 }
-			folder = { name = bba_air_techs_folder position = { x = 0 y = 6 } }
+		mo_heli_transport_company = { supply_consumption_factor = -0.03 recon = 0.5 }
+		ai_will_do = {
+			factor = 2
+			modifier = { factor = 0.2 num_of_military_factories < 8 }
+			modifier = { factor = 1.4 is_major = yes }
+		}
+		folder = { name = bba_air_techs_folder position = { x = 0 y = 6 } }
 		folder = { name = air_techs_folder position = { x = 0 y = 6 } }
 	}
 	mo_heli_util_2015 = {
 		research_cost = 1.7
 		start_year = 2015
-		categories = { logistics_tech air_equipment }
+		categories = { logistics_tech air_equipment helicopter_tech }
 		enable_equipments = { mo_heli_util_eq_2015 }
 		path = { leads_to_tech = mo_heli_util_2027 research_cost_coeff = 1 }
-		attrition = -0.04
-		ai_will_do = { factor = 4 }
-			folder = { name = bba_air_techs_folder position = { x = 0 y = 8 } }
+		mo_heli_transport_company = { casualty_trickleback = 0.04 defense = 0.06 }
+		ai_will_do = {
+			factor = 2
+			modifier = { factor = 0.2 num_of_military_factories < 10 }
+			modifier = { factor = 1.4 is_major = yes }
+		}
+		folder = { name = bba_air_techs_folder position = { x = 0 y = 8 } }
 		folder = { name = air_techs_folder position = { x = 0 y = 8 } }
 	}
 	mo_heli_util_2027 = {
 		research_cost = 1.9
 		start_year = 2027
-		categories = { logistics_tech mo_ew_tech }
+		categories = { logistics_tech mo_ew_tech helicopter_tech }
 		enable_equipments = { mo_heli_util_eq_2027 }
 		path = { leads_to_tech = mo_heli_util_2035 research_cost_coeff = 1 }
-		supply_consumption_factor = -0.04
-		ai_will_do = { factor = 4 }
-			folder = { name = bba_air_techs_folder position = { x = 0 y = 12 } }
+		mo_heli_transport_company = { supply_consumption_factor = -0.04 defense = 0.08 }
+		ai_will_do = {
+			factor = 2
+			modifier = { factor = 0.2 num_of_military_factories < 12 }
+			modifier = { factor = 1.4 is_major = yes }
+		}
+		folder = { name = bba_air_techs_folder position = { x = 0 y = 12 } }
 		folder = { name = air_techs_folder position = { x = 0 y = 12 } }
 	}
 	mo_heli_util_2035 = {
 		research_cost = 2.0
 		start_year = 2035
-		categories = { logistics_tech mo_ew_tech }
+		categories = { logistics_tech mo_ew_tech helicopter_tech }
 		enable_equipments = { mo_heli_util_eq_2035 }
-		attrition = -0.04
-		ai_will_do = { factor = 3 }
-			folder = { name = bba_air_techs_folder position = { x = 0 y = 14 } }
+		mo_heli_transport_company = { casualty_trickleback = 0.04 reliability_factor = 0.05 }
+		ai_will_do = {
+			factor = 1.5
+			modifier = { factor = 0.2 num_of_military_factories < 12 }
+			modifier = { factor = 1.4 is_major = yes }
+		}
+		folder = { name = bba_air_techs_folder position = { x = 0 y = 14 } }
 		folder = { name = air_techs_folder position = { x = 0 y = 14 } }
 	}
 

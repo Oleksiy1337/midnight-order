@@ -899,7 +899,7 @@ sub_units = {
 		can_be_parachuted = no
 
 		initiative = 0.05
-		breakthrough = 0.2
+		breakthrough = 0.20
 
 		essential = {
 			mo_heli_atk_eq
@@ -907,6 +907,22 @@ sub_units = {
 		need = {
 			mo_heli_atk_eq = 12
 			support_equipment = 10
+		}
+
+		plains = {
+			attack = 0.10
+		}
+		desert = {
+			attack = 0.10
+		}
+		hills = {
+			attack = 0.08
+		}
+		urban = {
+			attack = -0.10
+		}
+		jungle = {
+			attack = -0.10
 		}
 
 		same_support_type = helicopter_recon
@@ -949,7 +965,7 @@ sub_units = {
 		recon = 0.5
 		casualty_trickleback = 0.15
 		experience_loss_factor = -0.05
-		supply_consumption_factor = -0.05
+		supply_consumption_factor = -0.06
 
 		essential = {
 			mo_heli_util_eq
@@ -957,6 +973,16 @@ sub_units = {
 		need = {
 			mo_heli_util_eq = 12
 			support_equipment = 10
+		}
+
+		river = {
+			movement = 0.10
+		}
+		hills = {
+			movement = 0.05
+		}
+		mountain = {
+			movement = 0.05
 		}
 
 		same_support_type = helicopter_transport

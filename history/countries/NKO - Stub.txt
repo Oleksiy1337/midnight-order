@@ -28,6 +28,8 @@ set_popularities = {
 recruit_character = NKO_kim_jong_un
 
 set_technology = {
+	mo_cruise_missiles_2025 = 1
+	experimental_rockets = 1
 	engines_1 = 1
 	engines_2 = 1
 	aa_lmg = 1

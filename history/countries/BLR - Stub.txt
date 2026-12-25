@@ -127,7 +127,6 @@ set_technology = {
 	mo_precision_mlrs_2021 = 1
 	mo_heli_atk_1995 = 1
 	mo_heli_util_1995 = 1
-	mo_heli_atk_2010 = 1
 	mo_inf_manpads_2010 = 1
 	mo_uav_recon_2020 = 1
 	mo_mot_log_2015 = 1

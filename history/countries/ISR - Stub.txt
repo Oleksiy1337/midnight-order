@@ -32,6 +32,8 @@ declare_war_on = {
 }
 
 set_technology = {
+	mo_armor_cages_2027 = 1
+	mo_inf_antidrone_shotguns_2027 = 1
 	engines_1 = 1
 	engines_2 = 1
 	engines_3 = 1

@@ -28,6 +28,7 @@ set_popularities = {
 recruit_character = PAK_shehbaz_sharif
 
 set_technology = {
+	mo_cruise_missiles_2025 = 1
 	engines_1 = 1
 	engines_2 = 1
 	engines_3 = 1

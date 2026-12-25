@@ -29,6 +29,8 @@ set_popularities = {
 recruit_character = CHI_xi_jinping
 
 set_technology = {
+	mo_fiber_swarm_2026 = 1
+	mo_inf_antidrone_shotguns_2027 = 1
 	engines_1 = 1
 	engines_2 = 1
 	engines_3 = 1

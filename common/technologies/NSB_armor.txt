@@ -213,7 +213,7 @@ technologies = {
 				factor = 10 #you are embarassing yourself
 			}
 			modifier = {
-				tag = SOV
+				tag = RUS
 				factor = 3
 			}
 			modifier = {
@@ -538,7 +538,7 @@ technologies = {
 
 			modifier = {
 				factor = 1.5
-				tag = SOV
+				tag = RUS
 			}
 
 			modifier = {
@@ -618,7 +618,7 @@ technologies = {
 
 			modifier = {
 				factor = 3
-				tag = SOV
+				tag = RUS
 				date > 1940.3.1
 			}
 
@@ -844,7 +844,7 @@ technologies = {
 				factor = 3
 			}
 			modifier = {
-				tag = SOV
+				tag = RUS
 				factor = 5
 			}
 			modifier = {
@@ -913,7 +913,7 @@ technologies = {
 				date > "1944.1.1"
 			}
 			modifier = {
-				tag = SOV
+				tag = RUS
 				factor = 5
 			}
 			modifier = {
@@ -978,7 +978,7 @@ technologies = {
 				date > "1946.1.1"
 			}
 			modifier = {
-				tag = SOV
+				tag = RUS
 				factor = 5
 			}
 
@@ -1058,7 +1058,6 @@ technologies = {
 					name = "O-I"
 					type = super_heavy_tank_chassis_1
 					parent_version = 0
-					design_team = mio:JAP_mitsubishi_heavy_industries_organization
 					modules = {
 						main_armament_slot = tank_super_heavy_cannon
 						turret_type_slot = tank_super_heavy_four_man_tank_turret
@@ -1102,7 +1101,7 @@ technologies = {
 				date > 1944.5.1
 				surrender_progress < 0.1
 				has_government = fascism
-				has_war_with = SOV
+				has_war_with = RUS
 			}
 			modifier = {
 				factor = 10

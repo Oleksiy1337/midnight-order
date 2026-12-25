@@ -1229,7 +1229,7 @@ technologies = {
 			}
 			modifier = {
 				factor = 0
-				original_tag = SOV
+				original_tag = RUS
 				NOT = { has_completed_focus = SOV_expand_the_red_fleet }
 			}
 		}
@@ -1411,7 +1411,7 @@ technologies = {
 			
 			modifier = {
 				factor = 0
-				original_tag = SOV
+				original_tag = RUS
 				NOT = { has_completed_focus = SOV_expand_the_red_fleet }
 			}
 
@@ -1611,7 +1611,7 @@ technologies = {
 					tag = GER
 					tag = USA
 					tag = ENG
-					tag = SOV
+					tag = RUS
 				}
 				factor = 6
 			}
@@ -1663,7 +1663,7 @@ technologies = {
 					tag = GER
 					tag = USA
 					tag = ENG
-					tag = SOV
+					tag = RUS
 				}
 				factor = 6
 			}
@@ -1701,7 +1701,7 @@ technologies = {
 					tag = GER
 					tag = USA
 					tag = ENG
-					tag = SOV
+					tag = RUS
 				}
 				factor = 6
 			}
@@ -1748,7 +1748,7 @@ technologies = {
 					tag = GER
 					tag = USA
 					tag = ENG
-					tag = SOV
+					tag = RUS
 				}
 				factor = 4
 			}
@@ -1804,7 +1804,7 @@ technologies = {
 					tag = GER
 					tag = USA
 					tag = ENG
-					tag = SOV
+					tag = RUS
 				}
 				factor = 5
 			}

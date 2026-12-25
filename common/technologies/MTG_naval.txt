@@ -242,7 +242,7 @@ technologies = {
 
 			modifier = {
 				factor = 0
-				original_tag = SOV
+				original_tag = RUS
 				NOT = { has_completed_focus = SOV_expand_the_red_fleet }
 			}
 
@@ -985,7 +985,7 @@ technologies = {
 
 			modifier = {
 				factor = 0
-				original_tag = SOV
+				original_tag = RUS
 				NOT = { has_completed_focus = SOV_expand_the_red_fleet }
 			}
 		}
@@ -1341,6 +1341,8 @@ technologies = {
 		xp_boost_cost = 50
 		xp_research_bonus = 1.25
 		research_cost = 1.25
+
+		start_year = 2005
 
 		folder = {
 			name = mtgnavalfolder

@@ -13,9 +13,9 @@ air_wings = {
 	}
 	932 = { # North Hejaz
 		small_plane_airframe_2 = { owner = "SAU" amount = 24 version_name = "F-15K / F-15SA" }
-		small_plane_airframe_3 = { owner = "SAU" amount = 24 version_name = "Typhoon" }
+		small_plane_airframe_2 = { owner = "SAU" amount = 24 version_name = "Typhoon" }
 	}
 	177 = { # Hejaz
-		small_plane_airframe_3 = { owner = "SAU" amount = 48 version_name = "Typhoon" }
+		small_plane_airframe_2 = { owner = "SAU" amount = 48 version_name = "Typhoon" }
 	}
 }
