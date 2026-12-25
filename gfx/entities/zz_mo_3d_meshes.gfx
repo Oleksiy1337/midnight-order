@@ -395,61 +395,89 @@ objectTypes = {
 	}
 	pdxmesh = {
 		name = "mo_air_su57_mesh"
-		file = "gfx/models/units/planes/SOV/Su57.mesh"
+		file = "gfx/models/units/planes/RUS/Su57.mesh"
 		animation = { id = "idle" type = "fighter_default_idle_animation" }
 		meshsettings = {
 			index = 0
-			texture_diffuse = "su57GEN_diffuse.dds"
-			texture_normal = "SOV__plane_normal_texture.dds"
-			texture_specular = "SOV__plane_specular_texture.dds"
+			texture_diffuse = "su57gen_diffuse.dds"
+			texture_normal = "RUS__plane_normal_texture.dds"
+			texture_specular = "RUS__plane_specular_texture.dds"
 			shader = "PdxMeshAdvanced"
-		}	
+		}
 	}
 	pdxmesh = {
 		name = "mo_air_su34_mesh"
-		file = "gfx/models/units/planes/SOV/su34.mesh"
-		animation = { id = "idle" type = "fighter_default_idle_animation" }
-	}
-	pdxmesh = {
-		name = "mo_air_su30_mesh"
-		file = "gfx/models/units/planes/SOV/su30.mesh"
+		file = "gfx/models/units/planes/RUS/su34.mesh"
 		animation = { id = "idle" type = "fighter_default_idle_animation" }
 		meshsettings = {
 			index = 0
-			texture_diffuse = "su30GEN_diffuse.dds"
-			texture_normal = "SOV__plane_normal_texture.dds"
-			texture_specular = "SOV__plane_specular_texture.dds"
+			texture_diffuse = "su34_diffuse.dds"
+			texture_normal = "RUS__plane_normal_texture.dds"
+			texture_specular = "RUS__plane_specular_texture.dds"
 			shader = "PdxMeshAdvanced"
-		}	
+		}
+	}
+	pdxmesh = {
+		name = "mo_air_su30_mesh"
+		file = "gfx/models/units/planes/RUS/su30.mesh"
+		animation = { id = "idle" type = "fighter_default_idle_animation" }
+		meshsettings = {
+			index = 0
+			texture_diffuse = "su30gen_diffuse.dds"
+			texture_normal = "RUS__plane_normal_texture.dds"
+			texture_specular = "RUS__plane_specular_texture.dds"
+			shader = "PdxMeshAdvanced"
+		}
 	}
 	pdxmesh = {
 		name = "mo_air_su25_mesh"
-		file = "gfx/models/units/planes/SOV/su25.mesh"
+		file = "gfx/models/units/planes/RUS/su25.mesh"
 		animation = { id = "idle" type = "fighter_default_idle_animation" }
+		meshsettings = {
+			index = 0
+			texture_diffuse = "su25_diffuse.dds"
+			texture_normal = "RUS__plane_normal_texture.dds"
+			texture_specular = "RUS__plane_specular_texture.dds"
+			shader = "PdxMeshAdvanced"
+		}
 	}
 	pdxmesh = {
 		name = "mo_air_mig29_mesh"
-		file = "gfx/models/units/planes/SOV/mig29.mesh"
+		file = "gfx/models/units/planes/RUS/mig29.mesh"
 		animation = { id = "idle" type = "fighter_default_idle_animation" }
 		animation = { id = "aileron_roll" type = "aileron_roll_animation" }
 		animation = { id = "jet_acceleration" type = "jet_acceleration_animation" }
 		meshsettings = {
 			index = 0
-			texture_diffuse = "mig29GEN_diffuse.dds"
-			texture_normal = "SOV__plane_normal_texture.dds"
-			texture_specular = "SOV__plane_specular_texture.dds"
+			texture_diffuse = "mig29gen_diffuse.dds"
+			texture_normal = "RUS__plane_normal_texture.dds"
+			texture_specular = "RUS__plane_specular_texture.dds"
 			shader = "PdxMeshAdvanced"
-		}	
+		}
 	}
 	pdxmesh = {
 		name = "mo_air_tu160_mesh"
-		file = "gfx/models/units/planes/SOV/tu160.mesh"
+		file = "gfx/models/units/planes/RUS/tu160.mesh"
 		animation = { id = "idle" type = "bomber_default_idle_animation" }
+		meshsettings = {
+			index = 0
+			texture_diffuse = "tu160_diffuse.dds"
+			texture_normal = "RUS__plane_normal_texture.dds"
+			texture_specular = "RUS__plane_specular_texture.dds"
+			shader = "PdxMeshAdvanced"
+		}
 	}
 	pdxmesh = {
 		name = "mo_air_il76_mesh"
-		file = "gfx/models/units/planes/SOV/IL76.mesh"
+		file = "gfx/models/units/planes/RUS/IL76.mesh"
 		animation = { id = "idle" type = "bomber_default_idle_animation" }
+		meshsettings = {
+			index = 0
+			texture_diffuse = "IL76_diffuse.dds"
+			texture_normal = "RUS__plane_normal_texture.dds"
+			texture_specular = "RUS__plane_specular_texture.dds"
+			shader = "PdxMeshAdvanced"
+		}
 	}
 	pdxmesh = {
 		name = "mo_air_f35_mesh"
