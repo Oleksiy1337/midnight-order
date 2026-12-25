@@ -151,6 +151,13 @@ objectTypes = {
 		animation = { id = "attack"			type = "FRA_medium_tank_AMX_56_Leclerc_attack_animation" }
 		animation = { id = "idle"			type = "FRA_medium_tank_AMX_56_Leclerc_idle_animation" }
 		animation = { id = "move"			type = "FRA_medium_tank_AMX_56_Leclerc_moving_animation" }
+		meshsettings = {
+			index = 0
+			texture_diffuse = "leclerc_diffuse.dds"
+			texture_normal = "FRA__tank_normal_texture.dds"
+			texture_specular = "FRA__tank_specular_texture.dds"
+			shader = "PdxMeshAdvanced"
+		}
 	}
 	pdxmesh = {
 		name = "mo_mbt_merkava4_mesh"
@@ -210,6 +217,13 @@ objectTypes = {
 		animation = { id = "attack"			type = "RAJ_medium_tank_Arjun_attack_animation" }
 		animation = { id = "idle"			type = "RAJ_medium_tank_Arjun_idle_animation" }
 		animation = { id = "move"			type = "RAJ_medium_tank_Arjun_moving_animation" }
+		meshsettings = {
+			index = 0
+			texture_diffuse = "RAJ_medium_tank_Arjun.dds"
+			texture_normal = "RAJ__tank_normal_texture.dds"
+			texture_specular = "RAJ__tank_specular_texture.dds"
+			shader = "PdxMeshAdvanced"
+		}
 	}
 	pdxmesh = {
 		name = "mo_mbt_cm11_mesh"
@@ -259,10 +273,17 @@ objectTypes = {
 	}
 	pdxmesh = {
 		name = "mo_truck_ural_mesh"
-		file = "gfx/models/units/vehicles/SOV/ural.mesh"
-		
-		animation = { id = "idle"			type = "SOV_ural_idle_animation" }
-		animation = { id = "move"			type = "SOV_ural_moving_animation" }
+		file = "gfx/models/units/vehicles/USA/M35.mesh"
+
+		animation = { id = "idle"			type = "generic_motorized_01_idle_animation" }
+		animation = { id = "move"			type = "generic_motorized_01_move_animation" }
+		meshsettings = {
+			index = 0
+			texture_diffuse = "M35_diffuse.dds"
+			texture_normal = "USA_vehicle_normaltex.dds"
+			texture_specular = "USA_vehicle_speculartex.dds"
+			shader = "PdxMeshAdvanced"
+		}
 	}
 	pdxmesh = {
 		name = "mo_ifv_bradley_mesh"
