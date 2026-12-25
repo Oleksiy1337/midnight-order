@@ -399,7 +399,7 @@ add_equipment_to_stockpile = { type = infantry_equipment_3 amount = 1700 produce
 add_equipment_to_stockpile = { type = mechanized_equipment_2 amount = 8 producer = PHI }
 add_equipment_to_stockpile = { type = mo_apc_eq_1990 amount = 8 producer = PHI }
 add_equipment_to_stockpile = { type = mo_arty_1990 amount = 4 producer = PHI }
-add_equipment_to_stockpile = { type = mo_mbt_2000 amount = 32 producer = PHI }
+add_equipment_to_stockpile = { type = mo_mbt_1980 amount = 32 producer = PHI }
 add_equipment_to_stockpile = { type = mo_mrap_eq_1990 amount = 96 producer = PHI }
 add_equipment_to_stockpile = { type = motorized_equipment_1 amount = 4 producer = PHI }
 add_equipment_to_stockpile = { type = support_equipment_1 amount = 130 producer = PHI }

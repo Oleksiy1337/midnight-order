@@ -1225,12 +1225,12 @@ technologies = {
 			modifier = {
 				factor = 0
 				original_tag = GER
-				NOT = { has_completed_focus = GER_plan_z }
+				NOT = { always = no }
 			}
 			modifier = {
 				factor = 0
 				original_tag = RUS
-				NOT = { has_completed_focus = SOV_expand_the_red_fleet }
+				NOT = { always = no }
 			}
 		}
 
@@ -1406,13 +1406,13 @@ technologies = {
 			modifier = {
 				factor = 0
 				original_tag = GER
-				NOT = { has_completed_focus = GER_plan_z }
+				NOT = { always = no }
 			}
 			
 			modifier = {
 				factor = 0
 				original_tag = RUS
-				NOT = { has_completed_focus = SOV_expand_the_red_fleet }
+				NOT = { always = no }
 			}
 
 			modifier = {

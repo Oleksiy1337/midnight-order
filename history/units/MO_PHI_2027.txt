@@ -224,7 +224,7 @@ instant_effect = {
 	}
 	add_equipment_production = {
 		equipment = {
-			type = mo_mbt_2000
+			type = mo_mbt_1980
 			creator = "PHI"
 		}
 		requested_factories = 1

@@ -179,9 +179,9 @@ objectTypes = {
 		animation = { id = "move"			type = "geo_type90_move_animation" }
 		meshsettings = {
 			index = 0
-			texture_diffuse = "Type10JAP_diffuse.dds"
-			texture_normal = "JAP__tank_normal_texture.dds"
-			texture_specular = "JAP__tank_specular_texture.dds"
+			texture_diffuse = "type10jap_diffuse.dds"
+			texture_normal = "jap__tank_normal_texture.dds"
+			texture_specular = "jap__tank_specular_texture.dds"
 			shader = "PdxMeshAdvanced"
 		}	
 	}
@@ -487,9 +487,9 @@ objectTypes = {
 		animation = { id = "jet_acceleration" type = "jet_acceleration_animation" }
 		meshsettings = {
 			index = 0
-			texture_diffuse = "GEN_F35A_diffuse.dds"
-			texture_normal = "USA__plane_normal_texture.dds"
-			texture_specular = "USA__plane_specular_texture.dds"
+			texture_diffuse = "gen_f35a_diffuse.dds"
+			texture_normal = "usa__plane_normal_texture.dds"
+			texture_specular = "usa__plane_specular_texture.dds"
 			shader = "PdxMeshAdvanced"
 		}
 	}
@@ -510,9 +510,9 @@ objectTypes = {
 		animation = { id = "jet_acceleration" type = "jet_acceleration_animation" }
 		meshsettings = {
 			index = 0
-			texture_diffuse = "F16A_diffuse.dds"
-			texture_normal = "USA__plane_normal_texture.dds"
-			texture_specular = "USA__plane_specular_texture.dds"
+			texture_diffuse = "f16a_diffuse.dds"
+			texture_normal = "usa__plane_normal_texture.dds"
+			texture_specular = "usa__plane_specular_texture.dds"
 			shader = "PdxMeshAdvanced"
 		}
 	}
@@ -535,9 +535,9 @@ objectTypes = {
 		animation = { id = "idle" type = "bomber_default_idle_animation" }
 		meshsettings = {
 			index = 0
-			texture_diffuse = "B2_GEN_diffuse.dds"
-			texture_normal = "USA__plane_normal_texture.dds"
-			texture_specular = "USA__plane_specular_texture.dds"
+			texture_diffuse = "b2_gen_diffuse.dds"
+			texture_normal = "usa__plane_normal_texture.dds"
+			texture_specular = "usa__plane_specular_texture.dds"
 			shader = "PdxMeshAdvanced"
 		}
 	}
@@ -590,9 +590,9 @@ objectTypes = {
 		animation = { id = "jet_acceleration" type = "jet_acceleration_animation" }
 		meshsettings = {
 			index = 0
-			texture_diffuse = "rafaleGEN_diffuse.dds"
-			texture_normal = "FRA__plane_normal_texture.dds"
-			texture_specular = "FRA__plane_specular_texture.dds"
+			texture_diffuse = "rafalegen_diffuse.dds"
+			texture_normal = "fra__plane_normal_texture.dds"
+			texture_specular = "fra__plane_specular_texture.dds"
 			shader = "PdxMeshAdvanced"
 		}
 	}
@@ -1066,9 +1066,9 @@ objectTypes = {
 		animation = { id = "aim_exercise"	type = "GER_infantry_aim_exercise_mg_animation" }
 		meshsettings = {
 			index = 0
-			texture_diffuse = "AZE_MDinfantry_4_diffuse.dds"
-			texture_normal = "TUR_infantry_normaltex.dds"
-			texture_specular = "TUR_infantry_speculartex.dds"
+			texture_diffuse = "aze_mdinfantry_4_diffuse.dds"
+			texture_normal = "tur_infantry_normaltex.dds"
+			texture_specular = "tur_infantry_speculartex.dds"
 			shader = "PdxMeshAdvanced"
 		}
 	}
@@ -1203,9 +1203,9 @@ objectTypes = {
 		animation = { id = "aim_exercise"	type = "GER_infantry_aim_exercise_mg_animation" }
 		meshsettings = {
 			index = 0
-			texture_diffuse = "RAJ_MDinfantry_4_diffuse.dds"
-			texture_normal = "RAJ_infantry_normaltex.dds"
-			texture_specular = "RAJ_infantry_speculartex.dds"
+			texture_diffuse = "raj_mdinfantry_4_diffuse.dds"
+			texture_normal = "raj_infantry_normaltex.dds"
+			texture_specular = "raj_infantry_speculartex.dds"
 			shader = "PdxMeshAdvanced"
 		}
 	}

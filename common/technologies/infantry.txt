@@ -483,7 +483,7 @@ technologies = {
 			modifier = { #Sokolov Raid prep
 				factor = 20
 				tag = GER
-				has_completed_focus = GER_anschluss
+				always = no
 				CZE = { 
 					is_ai = no
 				}
@@ -492,7 +492,7 @@ technologies = {
 			modifier = {
 				factor = 5
 				tag = GER
-				has_completed_focus = GER_fallschirmjager
+				always = no
 			}
 		}
 			folder = { name = infantry_folder position = { x = 0 y = 4 } }

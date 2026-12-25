@@ -132,7 +132,7 @@ technologies = {
 				if = { #Italian templates
 					limit = {
 						original_tag = ITA
-						has_completed_focus = ITA_italian_tankettes
+						always = no
 					}
 					ITA_add_improved_light_tank_templates = yes
 				}
@@ -249,14 +249,14 @@ technologies = {
 			if = { #Italian templates
 				limit = {
 					original_tag = ITA
-					has_completed_focus = ITA_italian_tankettes
+					always = no
 				}
 				ITA_add_improved_light_tank_templates = yes
 			}
 			IF = { #Hungarian templates
 				limit = {
 					original_tag = HUN
-					has_completed_focus = wuw_HUN_the_toldi
+					always = no
 				}
 				#38M Toldi
 				create_equipment_variant = {
@@ -551,7 +551,7 @@ technologies = {
 			modifier = {
 				factor = 15.0
 				tag = GER
-				has_completed_focus = GER_advanced_panzer_research
+				always = no
 				has_tech_bonus = {
 				    category = cat_medium_armor
 				}
@@ -561,7 +561,7 @@ technologies = {
 				factor = 0.5
 				tag = GER
 				NOT = {
-					has_completed_focus = GER_advanced_panzer_research
+					always = no
 				}
 			}
 
@@ -701,7 +701,7 @@ technologies = {
 				factor = 5.0
 				tag = GER
 				date > "1942.6.1"
-				has_completed_focus = GER_expand_kummersdorfs_capacity
+				always = no
 				has_tech_bonus = {
 				    category = cat_medium_armor
 				}
@@ -883,8 +883,8 @@ technologies = {
 				limit = {
 					original_tag = ITA
 					OR = {
-						has_completed_focus = ITA_end_fiat_ansaldo_duopoly
-						has_completed_focus = ITA_modernize_ansaldo_facilities
+						always = no
+						always = no
 					}
 				}
 				ITA_add_improved_heavy_tank_templates = yes
@@ -919,7 +919,7 @@ technologies = {
 			modifier = {
 				factor = 5.0
 				tag = GER
-				has_completed_focus = GER_expand_kummersdorfs_capacity
+				always = no
 				has_tech_bonus = {
 				    category = cat_heavy_armor
 				}
@@ -954,7 +954,7 @@ technologies = {
 			if = { #Italian templates
 				limit = {
 					original_tag = ITA
-					has_completed_focus = ITA_ferrea_mole_ferreo_cuore
+					always = no
 				}
 				ITA_add_advanced_heavy_tank_templates = yes
 			}
@@ -1030,19 +1030,19 @@ technologies = {
 				}
 				if = {
 					limit = {
-						has_completed_focus = ITA_capo_supremo
+						always = no
 					}
 					ITA_add_il_duce_sh_tank_template_and_production = yes
 				}
 				else_if = {
 					limit = {
-						has_completed_focus = ITA_modern_musculus
+						always = no
 					}
 					ITA_add_modern_musculus_sh_tank_template_and_production = yes
 				}
 				else_if = {
 					limit = {
-						has_completed_focus = ITA_a_time_for_war
+						always = no
 					}
 					ITA_add_hand_of_god_sh_tank_template_and_production = yes
 				}
@@ -1051,7 +1051,7 @@ technologies = {
 			IF = { #Japanese templates
 				limit = {
 					original_tag = JAP
-					has_completed_focus = JAP_the_ultimate_tank
+					always = no
 				}
 				#O-I
 				create_equipment_variant = {
