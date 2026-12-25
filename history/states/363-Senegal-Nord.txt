@@ -9,6 +9,7 @@ state = {
 		}
 		buildings = {
 			infrastructure = 0
+			mo_power_plant = 1
 
 		}
 		add_core_of = SEN

@@ -6,7 +6,7 @@ state = {
 	state_category = enclave
 
 	resources = {
-		oil = 1
+		oil = 2
 		coal = 1
 	}
 

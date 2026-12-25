@@ -4,7 +4,6 @@ state = {
 
 	resources = {
 		oil = 1
-		coal = 1
 	}
 
 	history = {
@@ -12,6 +11,7 @@ state = {
 		victory_points = { 9203 1 } #Ma'rib
 		buildings = {
 			infrastructure = 0
+			mo_power_plant = 1
 		}
 		add_core_of = YEM
 	}

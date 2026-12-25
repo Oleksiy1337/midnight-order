@@ -2,10 +2,6 @@ state = {
 	id = 251
 	name = "STATE_251"
 
-	resources = {
-		tungsten = 1
-	}
-
 	history = {
 		owner = BUR
 		add_core_of = BUR
@@ -17,8 +13,8 @@ state = {
 		}
 		buildings = {
 			infrastructure = 0
-			air_base = 1
 			industrial_complex = 1
+			air_base = 1
 		}
 
 	}

@@ -5,8 +5,8 @@ state = {
 	state_category = rural
 
 	resources = {
-		oil = 60
-		coal = 7
+		oil = 58
+		coal = 6
 	}
 
 	history = {
@@ -29,8 +29,10 @@ state = {
 
 		buildings = {
 			infrastructure = 3
-			air_base = 10
 			mo_chip_plant = 1
+			mo_power_plant = 2
+			mo_renewable_plant = 2
+			air_base = 10
 		}
 		add_core_of = USA
 		add_core_of = UDT

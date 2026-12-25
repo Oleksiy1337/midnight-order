@@ -5,7 +5,7 @@ state = {
 	state_category = pastoral
 
 	resources = {
-		oil = 20
+		oil = 19
 	}
 
 	history = {

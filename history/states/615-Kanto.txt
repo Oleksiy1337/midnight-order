@@ -4,13 +4,13 @@ state = {
 	manpower = 45722732
 	state_category = megalopolis
 	resources = {
-		steel = 27
-		aluminium = 9
-		chromium = 17
+		steel = 42
+		chromium = 11
 	}
 
 	history = {
 		owner = JAP
+		add_extra_state_shared_building_slots = 20
 		victory_points = { 1182 25 } #Tokyo
 		victory_points = { 9998 10 } #Yokohama
 		victory_points = { 4188 3 } #Chiba
@@ -21,12 +21,17 @@ state = {
 		victory_points = { 4184 1 } #Kisarazu
 		victory_points = { 7016 1 } #Mito
 		victory_points = { 11908 1 } #Takasaki
-		add_extra_state_shared_building_slots = 5
 		buildings = {
 			infrastructure = 5
-			industrial_complex = 11
-			arms_factory = 3
-			dockyard = 2
+			industrial_complex = 17
+			arms_factory = 2
+			dockyard = 1
+			synthetic_refinery = 8
+			mo_chip_plant = 3
+			mo_data_center = 1
+			mo_power_plant = 21
+			mo_hydro_plant = 1
+			mo_renewable_plant = 2
 			air_base = 10
 			9998 = {
 				naval_base = 10
@@ -47,13 +52,9 @@ state = {
 					level = 1
 				}
 			}
-			synthetic_refinery = 2
 			anti_air_building = 3
 			radar_station = 1
 			fuel_silo = 3
-			mo_chip_plant = 1
-			mo_data_center = 2
-			mo_power_plant = 3
 			mo_command_bunker = 1
 		}
 		add_core_of = JAP

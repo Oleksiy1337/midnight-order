@@ -64,7 +64,7 @@ buildings = {
 		infrastructure_construction_effect = yes
 		level_cap = {
 			shares_slots = yes
-			state_max = 20
+			state_max = 30 # Midnight Order: раскладка по статистике, см. tools/economy
 		}
 	}
 
@@ -78,7 +78,7 @@ buildings = {
 		infrastructure_construction_effect = yes
 		level_cap = {
 			shares_slots = yes
-			state_max = 20
+			state_max = 30 # Midnight Order
 		}
 	}
 
@@ -277,7 +277,7 @@ buildings = {
 
 		level_cap = {
 			shares_slots = yes
-			state_max = 4
+			state_max = 10 # Midnight Order
 		}
 	}
 
@@ -298,6 +298,7 @@ buildings = {
 		
 		level_cap = {
 			shares_slots = yes
+			state_max = 15
 		}
 	}
 
@@ -411,18 +412,22 @@ buildings = {
 		}
 		spawn_point = nuclear_reactor_spawn
 		show_on_map = 1
-		base_cost = 30000
+		base_cost = 6300
 		icon_frame = 27
 		damage_factor = 0
 		affects_energy = yes
-		local_resources_coal = 2
 		value = 10
 		infrastructure_construction_effect = yes
 		show_modifier = yes
 
+		country_modifiers = {
+			modifiers = {
+				mo_power_output = 10
+			}
+		}
+
 		level_cap = {
-			state_max = 3
-			shares_slots = yes
+			state_max = 20
 		}
 	}
 
@@ -476,6 +481,7 @@ buildings = {
 			modifiers = {
 				nuclear_production_factor = 3
 				thermonuclear_production_factor = 2
+				mo_power_output = 10 # Midnight Order: считается станцией в mo_power_count
 			}
 		}
 
@@ -483,7 +489,6 @@ buildings = {
 			state_production_speed_buildings_factor = 0.15
 			local_building_slots_factor = 0.15
 			state_resources_factor = 0.1
-			local_factory_energy_consumption = -0.50
 		}
 
 		level_cap = {
@@ -722,7 +727,7 @@ buildings = {
 			group_by = infrastructure_keystone
 		}
 		state_modifiers = {
-			local_factory_energy_consumption_per_infrastructure = -0.075
+			local_factory_energy_consumption_per_infrastructure = -0.03 # Midnight Order: до 15 % потерь в сетях
 		}
 	}
 	

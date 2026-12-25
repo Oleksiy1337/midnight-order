@@ -128,11 +128,20 @@ mo_ukr_dispatch_category = {
 			hidden_effect = {
 				mo_ur_clamp = yes
 			}
+			custom_effect_tooltip = mo_tt_pw_mode_works
 			hidden_effect = {
 				set_country_flag = { flag = mo_ukr_schedule_set value = 1 days = 90 }
+				set_variable = { mo_pw_mode = 1 }
+				mo_power_update = yes
 			}
 		}
-		modifier = { industrial_capacity_factory = 0.10 }
+		remove_effect = {
+			custom_effect_tooltip = mo_tt_pw_mode_even
+			hidden_effect = {
+				set_variable = { mo_pw_mode = 0 }
+				mo_power_update = yes
+			}
+		}
 		ai_will_do = { base = 1 modifier = { factor = 0 NOT = { has_political_power > 40 } } }
 	}
 	mo_ukr_light_homes = {
@@ -150,11 +159,20 @@ mo_ukr_dispatch_category = {
 			hidden_effect = {
 				mo_ur_clamp = yes
 			}
+			custom_effect_tooltip = mo_tt_pw_mode_homes
 			hidden_effect = {
 				set_country_flag = { flag = mo_ukr_schedule_set value = 1 days = 90 }
+				set_variable = { mo_pw_mode = 2 }
+				mo_power_update = yes
 			}
 		}
-		modifier = { industrial_capacity_factory = -0.05 }
+		remove_effect = {
+			custom_effect_tooltip = mo_tt_pw_mode_even
+			hidden_effect = {
+				set_variable = { mo_pw_mode = 0 }
+				mo_power_update = yes
+			}
+		}
 		ai_will_do = { base = 1 modifier = { factor = 0 NOT = { has_political_power > 40 } } }
 	}
 	mo_ukr_light_hospitals = {

@@ -3,8 +3,7 @@ state = {
 	name = "STATE_80"
 
 	resources = {
-		steel = 14
-		aluminium = 12
+		steel = 17
 	}
 
 	history = {
@@ -16,13 +15,14 @@ state = {
 
 		buildings = {
 			infrastructure = 4
-			arms_factory = 5
 			industrial_complex = 4
-			air_base = 10
-			anti_air_building = 3
+			arms_factory = 4
 			mo_chip_plant = 1
 			mo_data_center = 1
-			mo_power_plant = 2
+			mo_power_plant = 1
+			mo_hydro_plant = 1
+			air_base = 10
+			anti_air_building = 3
 		}
  #average power output in gw of all hydropower infrastructure in the state (you can convert it from annual twh if you have that data)
  #this is the storage capacity of the dam in gwh				   #divide the number of annual twh produced by 8.760 to obtain the average power in gw

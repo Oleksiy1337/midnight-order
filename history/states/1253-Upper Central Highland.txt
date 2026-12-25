@@ -8,6 +8,7 @@ state = {
 		victory_points = { 4363 1 } #Pleiku
 		buildings = {
 			infrastructure = 1
+			mo_hydro_plant = 1
 		}
 	}
 

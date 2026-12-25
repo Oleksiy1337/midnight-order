@@ -6,6 +6,7 @@ state = {
 
 	history = {
 		owner = CHI
+		add_extra_state_shared_building_slots = 9
 		victory_points = {
 			6999 10
 		}
@@ -32,10 +33,11 @@ state = {
 		}
 		buildings = {
 			infrastructure = 3
-			industrial_complex = 6
-			arms_factory = 6
+			industrial_complex = 15
+			arms_factory = 10
+			mo_power_plant = 7
+			mo_hydro_plant = 1
 			air_base = 4
-			mo_power_plant = 3
 			mo_shelter = 2
 			mo_underground_works = 1
 		}

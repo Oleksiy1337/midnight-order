@@ -4,6 +4,7 @@ state = {
 
 	history = {
 		owner = RUS
+		add_extra_state_shared_building_slots = 4
 		victory_points = {
 			6338 5
 		}
@@ -28,14 +29,15 @@ state = {
 
 		buildings = {
 			infrastructure = 4
-			arms_factory = 3
+			industrial_complex = 2
+			arms_factory = 7
+			synthetic_refinery = 3
+			mo_explosives_plant = 1
+			mo_power_plant = 3
+			mo_hydro_plant = 1
 			air_base = 2
-			industrial_complex = 3
-			synthetic_refinery = 2
 			anti_air_building = 2
 			fuel_silo = 1
-			mo_explosives_plant = 1
-			mo_power_plant = 1
 		}
 
 		add_core_of = RUS
@@ -49,6 +51,6 @@ state = {
 	manpower = 3577607
 	state_category = large_city
 	resources = {
-		oil = 19
+		oil = 18
 	}
 }

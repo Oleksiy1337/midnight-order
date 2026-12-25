@@ -227,6 +227,12 @@ focus_tree = {
 			add_to_variable = { global.mo_ukr_light = 10 tooltip = mo_tt_light }
 			add_to_variable = { survival_industry = 5 tooltip = mo_tt_ind }
 			add_timed_idea = { idea = mo_ukr_grid_crews days = 180 }
+			698 = {
+				if = {
+					limit = { is_controlled_by = UKR }
+					add_building_construction = { type = mo_power_plant level = 1 instant_build = yes }
+				}
+			}
 			hidden_effect = {
 				mo_ur_clamp = yes
 			}
@@ -326,7 +332,10 @@ focus_tree = {
 			add_to_variable = { global.mo_ukr_money = 5 tooltip = mo_tt_money }
 			add_to_variable = { global.mo_fear_rus = 3 tooltip = mo_tt_fearr }
 			add_equipment_to_stockpile = { type = mo_arty_1990 amount = 60 producer = UKR }
+			add_equipment_to_stockpile = { type = mo_shell_eq_1 amount = 100 producer = UKR }
+			custom_effect_tooltip = mo_tt_sh_bridge
 			hidden_effect = {
+				set_country_flag = mo_ukr_shell_bridge
 				mo_ur_clamp = yes
 			}
 		}

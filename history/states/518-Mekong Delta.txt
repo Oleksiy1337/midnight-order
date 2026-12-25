@@ -6,8 +6,8 @@ state = {
 
 	resources = {
 		oil = 5
-		coal = 2
-		rubber = 6
+		rubber = 3
+		coal = 1
 	}
 
 	history = {
@@ -21,14 +21,15 @@ state = {
 
 		buildings = {
 			infrastructure = 2
+			industrial_complex = 4
+			arms_factory = 1
+			dockyard = 1
+			mo_power_plant = 3
+			mo_renewable_plant = 1
 			4284 = {
 				naval_base = 4
 			}
-			industrial_complex = 2
-			arms_factory = 1
-			dockyard = 1
 			radar_station = 1
-			mo_power_plant = 1
 		}
 		add_core_of = VIE
 

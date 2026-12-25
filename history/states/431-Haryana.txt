@@ -18,8 +18,9 @@ state = {
 		}
 		buildings = {
 			infrastructure = 2
-			industrial_complex = 4
+			industrial_complex = 5
 			arms_factory = 1
+			mo_power_plant = 6
 			air_base = 8
 			anti_air_building = 3
 			2086 = {
@@ -27,7 +28,6 @@ state = {
 			}
 			radar_station = 1
 			fuel_silo = 1
-			mo_power_plant = 1
 			mo_bmd_site = 1
 			mo_command_bunker = 1
 		}

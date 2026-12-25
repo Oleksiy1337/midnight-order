@@ -6,13 +6,14 @@ state = {
 
 	history = {
 		owner = DMI
+		add_extra_state_shared_building_slots = 1
 		add_core_of = DMI
 		victory_points = { 7123 1 } #Roseau
 
 		buildings = {
 			infrastructure = 2
-			air_base = 1
 			industrial_complex = 1
+			air_base = 1
 
 			7123 = {
 				naval_base = 1

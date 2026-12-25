@@ -19,6 +19,7 @@ state = {
 
 		buildings = {
 			infrastructure = 1
+			mo_power_plant = 1
 			air_base = 6
 		}
 		add_core_of = RUS

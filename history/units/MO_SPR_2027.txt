@@ -235,7 +235,7 @@ instant_effect = {
 			type = mo_mbt_2024
 			creator = "SPR"
 		}
-		requested_factories = 2
+		requested_factories = 1
 		progress = 0.2
 		efficiency = 60
 	}
@@ -265,5 +265,14 @@ instant_effect = {
 		requested_factories = 1
 		progress = 0.2
 		efficiency = 60
+	}
+	add_equipment_production = {
+		equipment = {
+			type = mo_shell_eq_1
+			creator = "SPR"
+		}
+		requested_factories = 1
+		progress = 0.2
+		efficiency = 80
 	}
 }

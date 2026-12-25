@@ -5,10 +5,9 @@ state = {
 	state_category = metropolis
 
 	resources = {
-		coal = 3
-		steel = 34
-		aluminium = 14
-		chromium = 2
+		aluminium = 1
+		steel = 43
+		coal = 1
 	}
 
 	history = {
@@ -36,18 +35,19 @@ state = {
 		}
 		buildings = {
 			infrastructure = 4
+			industrial_complex = 6
 			arms_factory = 2
-			industrial_complex = 7
+			synthetic_refinery = 3
+			mo_data_center = 1
+			mo_power_plant = 3
+			mo_renewable_plant = 1
 			air_base = 3
 			anti_air_building = 1
 			6469 = {
 				#Rheinmetall
 				land_facility = 1
 			}
-			synthetic_refinery = 2
 			fuel_silo = 2
-			mo_data_center = 1
-			mo_power_plant = 2
 		}
 		add_core_of = GER
 

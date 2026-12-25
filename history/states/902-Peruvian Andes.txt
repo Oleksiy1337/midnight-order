@@ -6,8 +6,8 @@ state = {
 	state_category = large_town
 
 	resources = {
-		coal = 3
-		tungsten = 4
+		tungsten = 14
+		coal = 2
 	}
 
 	history = {
@@ -22,6 +22,7 @@ state = {
 		buildings = {
 			infrastructure = 1
 			industrial_complex = 1
+			mo_hydro_plant = 1
 		}
 	}
 

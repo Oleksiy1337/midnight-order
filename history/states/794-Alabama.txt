@@ -5,8 +5,8 @@ state = {
 	state_category = metropolis
 
 	resources = {
-		steel = 13
-		aluminium = 5
+		aluminium = 1
+		steel = 17
 	}
 
 	history = {
@@ -29,16 +29,18 @@ state = {
 
 		buildings = {
 			infrastructure = 3
-			arms_factory = 4
+			industrial_complex = 3
+			arms_factory = 8
+			dockyard = 1
+			mo_power_plant = 8
+			nuclear_reactor = 3
+			mo_hydro_plant = 1
+			mo_renewable_plant = 1
 			fuel_silo = 2
 			air_base = 1
-			industrial_complex = 3
-			nuclear_reactor = 1
 			7480 = {
 				naval_base = 1
 			}
-			dockyard = 1
-			mo_power_plant = 2
 		}
 		add_core_of = USA
 	}

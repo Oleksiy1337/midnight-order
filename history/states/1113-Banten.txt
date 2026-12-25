@@ -5,7 +5,7 @@ state = {
 	state_category = city
 
 	resources = {
-		steel = 15
+		steel = 21
 	}
 
 	history = {
@@ -16,14 +16,12 @@ state = {
 		buildings = {
 			infrastructure = 3
 			industrial_complex = 2
-			dockyard = 1
+			mo_power_plant = 5
 			air_base = 6
 
 			10279 = { # Serang Port
 				naval_base = 5
 			}
-			synthetic_refinery = 1
-			mo_power_plant = 1
 		}
 
 	}

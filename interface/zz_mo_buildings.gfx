@@ -1,10 +1,10 @@
-# Midnight Order: полосы иконок построек (42 кадра) и ресурсов (9 кадров)
-# Кадры 32–42 и 8–9 добавлены модом, остальные взяты из игры без изменений.
+# Midnight Order: полосы иконок построек (43 кадра) и ресурсов (9 кадров)
+# Кадры 32–43 и 8–9 добавлены модом, остальные взяты из игры без изменений. Кадр 26 (плотина) взяли гидростанции.
 spriteTypes = {
 	spriteType = {
 		name = "GFX_buildings_strip"
 		textureFile = "gfx/interface/buildings/building_icon_strip.dds"
-		noOfFrames = 42
+		noOfFrames = 43
 	}
 
 	spriteType = {

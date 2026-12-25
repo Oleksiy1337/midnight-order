@@ -5,13 +5,14 @@ state = {
 	state_category = megalopolis
 
 	resources = {
-		oil = 13
-		steel = 25
-		aluminium = 22
+		oil = 12
+		aluminium = 28
+		steel = 85
 	}
 
 	history = {
 		owner = CHI
+		add_extra_state_shared_building_slots = 18
 		victory_points = { 10000 10 } #Qingdao
 		victory_points = { 1200 5 } #Yantai
 		victory_points = { 4071 5 } #Zibo
@@ -24,7 +25,12 @@ state = {
 
 		buildings = {
 			infrastructure = 4
-			dockyard = 4
+			industrial_complex = 12
+			dockyard = 11
+			synthetic_refinery = 8
+			mo_power_plant = 13
+			nuclear_reactor = 4
+			mo_renewable_plant = 8
 			air_base = 10
 			10000 = {
 				naval_base = 10
@@ -38,12 +44,8 @@ state = {
 			1200 = {
 				naval_base = 6
 			}
-			industrial_complex = 4
 			radar_station = 1
-			nuclear_reactor = 1
-			synthetic_refinery = 2
 			fuel_silo = 2
-			mo_power_plant = 2
 			mo_strategic_reserve = 1
 		}
 		add_core_of = CHI

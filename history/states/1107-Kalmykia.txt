@@ -11,6 +11,9 @@ state = {
 		}
 		add_core_of = RUS
 		add_core_of = KLM
+		buildings = {
+			mo_hydro_plant = 1
+		}
 	}
 
 	provinces = {

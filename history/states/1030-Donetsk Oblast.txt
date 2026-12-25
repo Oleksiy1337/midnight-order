@@ -2,10 +2,6 @@ state = {
 	id = 1030
 	name = "STATE_1030"
 
-	resources = {
-		coal = 1
-	}
-
 	history = {
 		owner = UKR
 		add_claim_by = RUS

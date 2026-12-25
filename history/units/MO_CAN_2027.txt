@@ -211,7 +211,7 @@ instant_effect = {
 			type = mo_apc_eq_2015
 			creator = "CAN"
 		}
-		requested_factories = 1
+		requested_factories = 2
 		progress = 0.2
 		efficiency = 60
 	}

@@ -6,7 +6,7 @@ set_war_support = 0.80
 
 add_ideas = {
 	war_economy
-	export_focus
+	limited_exports
 	extensive_conscription
 	mo_isr_iron_shield
 }

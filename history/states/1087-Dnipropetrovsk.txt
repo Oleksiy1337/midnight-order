@@ -3,9 +3,9 @@ state = {
 	name = "STATE_1087"
 
 	resources = {
-		coal = 2
-		steel = 12
-		chromium = 6
+		steel = 11
+		chromium = 2
+		coal = 1
 	}
 
 	history = {
@@ -21,8 +21,10 @@ state = {
 
 		buildings = {
 			infrastructure = 2
-			industrial_complex = 3
+			industrial_complex = 1
 			arms_factory = 3
+			mo_explosives_plant = 1
+			mo_power_plant = 1
 			air_base = 1
 			anti_air_building = 2
 			fuel_silo = 1
@@ -31,8 +33,6 @@ state = {
 				# KB Pivdenne
 				air_facility = 1
 			}
-			mo_explosives_plant = 1
-			mo_power_plant = 1
 			mo_ew_center = 1
 			mo_shelter = 1
 		}

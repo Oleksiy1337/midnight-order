@@ -281,3 +281,5 @@ add_equipment_to_stockpile = { type = mo_mrap_eq_1990 amount = 48 producer = BLR
 add_equipment_to_stockpile = { type = motorized_equipment_1 amount = 88 producer = BLR }
 add_equipment_to_stockpile = { type = support_equipment_1 amount = 260 producer = BLR }
 # --- Армия на 1 января 2027 года: конец ---
+# Топливо для электростанций, записывает tools/economy/economy.py
+create_import = { resource = coal factories = 1 exporter = RUS }

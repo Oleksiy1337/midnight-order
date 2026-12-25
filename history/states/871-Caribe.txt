@@ -6,7 +6,7 @@ state = {
 	state_category = city
 
 	resources = {
-		coal = 12
+		coal = 7
 	}
 
 	history = {
@@ -20,13 +20,11 @@ state = {
 		buildings = {
 			infrastructure = 1
 			industrial_complex = 3
-			dockyard = 1
+			mo_power_plant = 1
 			air_base = 4
 			12703 = {
 				naval_base = 4
 			}
-			synthetic_refinery = 1
-			mo_power_plant = 1
 		}
 
 	}

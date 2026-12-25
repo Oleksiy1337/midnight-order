@@ -12,8 +12,8 @@ state = {
 		}
 		buildings = {
 			infrastructure = 2
-			industrial_complex = 1
-			arms_factory = 1
+			mo_power_plant = 1
+			mo_renewable_plant = 1
 			air_base = 4
 			11965 = {
 				naval_base = 1

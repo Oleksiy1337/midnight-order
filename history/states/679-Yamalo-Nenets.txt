@@ -5,9 +5,9 @@ state = {
 	state_category = pastoral
 
 	resources = {
-		oil = 24
-		coal = 34
-		chromium = 8
+		oil = 22
+		chromium = 2
+		coal = 44
 	}
 
 	history = {
@@ -30,6 +30,7 @@ state = {
 
 		buildings = {
 			infrastructure = 1
+			mo_power_plant = 1
 			air_base = 4
 		}
 		add_core_of = YAM

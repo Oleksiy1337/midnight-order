@@ -6,8 +6,7 @@ state = {
 	state_category = town
 
 	resources = {
-		coal = 2
-		aluminium = 3
+		coal = 1
 	}
 
 	history = {
@@ -18,13 +17,13 @@ state = {
 		victory_points = { 9309 1 } #Emmen
 		buildings = {
 			infrastructure = 3
+			industrial_complex = 1
+			mo_power_plant = 3
+			mo_renewable_plant = 3
 			air_base = 3
 			14631 = {
 				naval_base = 2
 			}
-			dockyard = 2
-			industrial_complex = 1
-			mo_power_plant = 1
 		}
 
 	}

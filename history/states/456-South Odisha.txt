@@ -20,6 +20,7 @@ state = {
 		}
 		buildings = {
 			infrastructure = 2
+			mo_hydro_plant = 1
 			air_base = 4
 			10116 = {
 				naval_base = 4

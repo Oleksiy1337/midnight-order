@@ -289,7 +289,7 @@ instant_effect = {
 			type = mo_mbt_2024
 			creator = "TAI"
 		}
-		requested_factories = 2
+		requested_factories = 1
 		progress = 0.2
 		efficiency = 60
 	}
@@ -314,15 +314,6 @@ instant_effect = {
 	add_equipment_production = {
 		equipment = {
 			type = support_equipment_1
-			creator = "TAI"
-		}
-		requested_factories = 1
-		progress = 0.2
-		efficiency = 60
-	}
-	add_equipment_production = {
-		equipment = {
-			type = artillery_equipment_3
 			creator = "TAI"
 		}
 		requested_factories = 1

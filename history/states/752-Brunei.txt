@@ -2,18 +2,21 @@ state = {
 	id = 752
 	name = "STATE_752"
 	resources = {
-		oil = 3
-		coal = 2
+		oil = 2
+		coal = 1
 	}
 
 	history = {
 		owner = BRU
+		add_extra_state_shared_building_slots = 1
 		add_core_of = BRU
 		victory_points = {
 			6034 2
 		}
 		buildings = {
 			infrastructure = 3
+			industrial_complex = 1
+			mo_power_plant = 1
 			air_base = 6
 			6034 = {
 				naval_base = 4

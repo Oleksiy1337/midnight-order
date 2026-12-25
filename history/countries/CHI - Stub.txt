@@ -6,7 +6,7 @@ set_war_support = 0.55
 
 add_ideas = {
 	partial_economic_mobilisation
-	export_focus
+	limited_exports
 	limited_conscription
 	mo_chi_pla_modernization
 	mo_chi_malacca_dilemma

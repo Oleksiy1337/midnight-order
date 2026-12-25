@@ -2,7 +2,7 @@ state = {
 	id = 738
 	name = "STATE_738"
 	resources = {
-		rubber = 5
+		rubber = 2
 	}
 	provinces = {
 		4427 6046 6055 16326 16334
@@ -21,7 +21,6 @@ state = {
 		victory_points = { 4427 2 } # Marawi
 
 		buildings = {
-			industrial_complex = 1
 		}
 
 	}

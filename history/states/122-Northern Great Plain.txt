@@ -4,7 +4,6 @@ state = {
 
 	resources = {
 		oil = 1
-		coal = 1
 	}
 
 	history = {
@@ -17,10 +16,8 @@ state = {
 		}
 		buildings = {
 			infrastructure = 1
-			industrial_complex = 2
-			arms_factory = 1
+			industrial_complex = 1
 			synthetic_refinery = 1
-			mo_power_plant = 1
 		}
 		add_core_of = HUN
 

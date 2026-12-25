@@ -7,7 +7,7 @@ state = {
 
 	resources = {
 		oil = 8
-		steel = 10
+		steel = 16
 	}
 
 	history = {
@@ -25,6 +25,7 @@ state = {
 
 		buildings = {
 			infrastructure = 2
+			mo_power_plant = 1
 			air_base = 1
 			10999 = {
 				naval_base = 2

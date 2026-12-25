@@ -243,7 +243,7 @@ instant_effect = {
 			type = mo_infantry_eq_2027
 			creator = "ENG"
 		}
-		requested_factories = 2
+		requested_factories = 3
 		progress = 0.2
 		efficiency = 60
 	}
@@ -252,7 +252,7 @@ instant_effect = {
 			type = mo_mbt_2024
 			creator = "ENG"
 		}
-		requested_factories = 2
+		requested_factories = 3
 		progress = 0.2
 		efficiency = 60
 	}
@@ -261,7 +261,7 @@ instant_effect = {
 			type = support_equipment_1
 			creator = "ENG"
 		}
-		requested_factories = 1
+		requested_factories = 2
 		progress = 0.2
 		efficiency = 60
 	}
@@ -270,7 +270,7 @@ instant_effect = {
 			type = mechanized_equipment_3
 			creator = "ENG"
 		}
-		requested_factories = 1
+		requested_factories = 2
 		progress = 0.2
 		efficiency = 60
 	}
@@ -279,7 +279,7 @@ instant_effect = {
 			type = mo_apc_eq_2015
 			creator = "ENG"
 		}
-		requested_factories = 1
+		requested_factories = 2
 		progress = 0.2
 		efficiency = 60
 	}
@@ -288,7 +288,7 @@ instant_effect = {
 			type = mo_mrap_eq_2015
 			creator = "ENG"
 		}
-		requested_factories = 1
+		requested_factories = 2
 		progress = 0.2
 		efficiency = 60
 	}
@@ -297,7 +297,7 @@ instant_effect = {
 			type = mo_drone_fpv_2024
 			creator = "ENG"
 		}
-		requested_factories = 1
+		requested_factories = 2
 		progress = 0.2
 		efficiency = 60
 	}
@@ -306,8 +306,17 @@ instant_effect = {
 			type = artillery_equipment_3
 			creator = "ENG"
 		}
-		requested_factories = 1
+		requested_factories = 2
 		progress = 0.2
 		efficiency = 60
+	}
+	add_equipment_production = {
+		equipment = {
+			type = mo_shell_eq_1
+			creator = "ENG"
+		}
+		requested_factories = 1
+		progress = 0.2
+		efficiency = 80
 	}
 }

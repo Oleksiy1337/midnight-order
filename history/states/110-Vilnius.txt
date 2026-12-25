@@ -10,9 +10,8 @@ state = {
 
 		buildings = {
 			infrastructure = 2
-			industrial_complex = 3
+			industrial_complex = 2
 			air_base = 4
-			mo_power_plant = 1
 			mo_shelter = 1
 		}
 		add_core_of = LIT

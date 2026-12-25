@@ -3,7 +3,7 @@ state = {
 	name = "STATE_694"
 
 	resources = {
-		steel = 10
+		steel = 9
 	}
 
 	history = {
@@ -29,10 +29,8 @@ state = {
 
 		buildings = {
 			infrastructure = 2
-			industrial_complex = 1
 			air_base = 2
 			anti_air_building = 2
-			nuclear_reactor = 1
 			fuel_silo = 1
 
 			9571 = { #Berdiansk

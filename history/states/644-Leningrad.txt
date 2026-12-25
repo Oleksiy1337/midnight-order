@@ -19,10 +19,13 @@ state = {
 		victory_points = { 6095 1 }
 		buildings = {
 			infrastructure = 4
-			industrial_complex = 4
-			dockyard = 4
+			industrial_complex = 3
+			arms_factory = 5
+			dockyard = 2
+			synthetic_refinery = 1
+			mo_power_plant = 4
+			nuclear_reactor = 3
 			air_base = 10
-			nuclear_reactor = 2
 			3151 = {
 				naval_base = 10
 				#naval_facility = 1
@@ -33,12 +36,9 @@ state = {
 					}
 				}
 			}
-			arms_factory = 2
 			anti_air_building = 3
 			radar_station = 2
-			synthetic_refinery = 1
 			fuel_silo = 1
-			mo_power_plant = 2
 			mo_ew_center = 1
 			mo_shelter = 2
 		}

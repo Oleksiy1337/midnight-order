@@ -35,9 +35,10 @@ state = {
 
 		buildings = {
 			infrastructure = 1
-			arms_factory = 1
-			air_base = 7
 			industrial_complex = 1
+			arms_factory = 2
+			mo_power_plant = 1
+			air_base = 7
 			9604 = {
 				naval_base = 4
 			}
@@ -47,9 +48,7 @@ state = {
 			12518 = {
 				naval_base = 1
 			}
-			dockyard = 1
 			radar_station = 1
-			mo_power_plant = 1
 		}
 
 		add_core_of = RUS

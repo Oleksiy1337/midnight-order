@@ -2,6 +2,10 @@ state = {
 	id = 211
 	name = "STATE_211"
 
+	resources = {
+		steel = 1
+	}
+
 	history = {
 		owner = JOR
 		victory_points = {
@@ -9,6 +13,7 @@ state = {
 		}
 		buildings = {
 			infrastructure = 1
+			mo_power_plant = 1
 			air_base = 4
 		}
 		add_core_of = JOR

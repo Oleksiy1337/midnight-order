@@ -6,11 +6,12 @@ state = {
 	state_category = rural
 
 	resources = {
-		steel = 20
+		steel = 30
 	}
 
 	history = {
 		owner = TUR
+		add_extra_state_shared_building_slots = 1
 		victory_points = {
 			14051 1
 		}
@@ -19,8 +20,9 @@ state = {
 		}
 		buildings = {
 			infrastructure = 3
-			arms_factory = 1
 			industrial_complex = 1
+			arms_factory = 1
+			mo_power_plant = 1
 			12029 = {
 				naval_base = 3
 			}

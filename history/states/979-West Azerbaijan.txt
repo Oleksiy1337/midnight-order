@@ -19,6 +19,7 @@ state = {
 		buildings = {
 			infrastructure = 1
 			industrial_complex = 1
+			mo_power_plant = 1
 		}
 		add_core_of = PER
 		add_core_of = IKR

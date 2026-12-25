@@ -1134,7 +1134,7 @@ technologies = {
 
 		enable_building = {
 			building = synthetic_refinery
-			level = 4
+			level = 10
 		}
 				
 		path = {

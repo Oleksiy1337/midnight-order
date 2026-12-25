@@ -216,6 +216,12 @@ focus_tree = {
 			add_to_variable = { global.mo_ukr_shield = 15 tooltip = mo_tt_shield }
 			add_to_variable = { global.mo_fear_ukr = -3 tooltip = mo_tt_fearu }
 			custom_effect_tooltip = mo_ut_082
+			700 = {
+				if = {
+					limit = { is_controlled_by = UKR }
+					add_building_construction = { type = mo_renewable_plant level = 1 instant_build = yes }
+				}
+			}
 			hidden_effect = {
 				set_country_flag = mo_ukr_power_islands
 				mo_ur_clamp = yes

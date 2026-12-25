@@ -6,13 +6,14 @@ state = {
 
 	history = {
 		owner = COM
+		add_extra_state_shared_building_slots = 1
 		victory_points = { 13072 3 } #Moroni
 		victory_points = { 13283 1 } #Fomboni
 
 		buildings = {
 			infrastructure = 1
-			air_base = 1
 			industrial_complex = 1
+			air_base = 1
 			13072 = {
 				naval_base = 1
 			}

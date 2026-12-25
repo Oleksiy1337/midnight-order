@@ -3,9 +3,9 @@ state = {
 	name = "STATE_716"
 	resources = {
 		oil = 2
-		coal = 11
-		steel = 14
-		tungsten = 3
+		tungsten = 1
+		steel = 11
+		coal = 7
 	}
 
 	history = {
@@ -27,9 +27,10 @@ state = {
 		}
 		buildings = {
 			infrastructure = 2
-			industrial_complex = 3
+			industrial_complex = 2
+			mo_power_plant = 2
+			mo_renewable_plant = 1
 			air_base = 3
-			mo_power_plant = 1
 		}
 		add_core_of = KAZ
 

@@ -3,9 +3,9 @@ state = {
 	name = "STATE_883"
 
 	resources = {
-		oil = 83
-		coal = 3
-		steel = 18
+		oil = 80
+		steel = 29
+		coal = 2
 	}
 
 	history = {
@@ -24,10 +24,12 @@ state = {
 		}
 		buildings = {
 			infrastructure = 2
+			industrial_complex = 2
+			mo_power_plant = 1
+			mo_hydro_plant = 1
+			mo_renewable_plant = 1
 			fuel_silo = 2
-			dockyard = 3
 			air_base = 8
-			nuclear_reactor = 1
 			10980 = {
 				naval_base = 10
 				naval_headquarters = {
@@ -45,8 +47,6 @@ state = {
 				# Embrayer - incorrect location
 				air_facility = 1
 			}
-			industrial_complex = 1
-			mo_power_plant = 1
 		}
 		add_core_of = BRA
 

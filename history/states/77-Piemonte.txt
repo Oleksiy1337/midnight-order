@@ -3,7 +3,7 @@ state = {
 	name = "STATE_77"
 
 	resources = {
-		steel = 3
+		steel = 4
 	}
 	history = {
 		owner = ITA
@@ -15,13 +15,15 @@ state = {
 		}
 		buildings = {
 			infrastructure = 4
+			industrial_complex = 1
 			arms_factory = 1
+			mo_power_plant = 1
+			mo_hydro_plant = 1
 			air_base = 4
 			6780 = {
 				# Alenia
 				air_facility = 1
 			}
-			industrial_complex = 1
 		}
 		add_core_of = ITA
 

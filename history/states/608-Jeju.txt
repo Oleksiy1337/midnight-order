@@ -9,13 +9,13 @@ state = {
 		victory_points = { 1177 4 } #Jeju
 		buildings = {
 			infrastructure = 4
+			industrial_complex = 2
+			mo_renewable_plant = 1
 			air_base = 2
 			radar_station = 1
 			1177 = {
 				naval_base = 2
 			}
-			industrial_complex = 7
-			mo_power_plant = 2
 		}
 		add_core_of = NKO
 		add_core_of = KOR

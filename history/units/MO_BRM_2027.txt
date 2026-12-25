@@ -233,20 +233,11 @@ units = {
 instant_effect = {
 	add_equipment_production = {
 		equipment = {
-			type = infantry_equipment_2
+			type = mo_shell_eq_1
 			creator = "BRM"
 		}
 		requested_factories = 1
 		progress = 0.2
-		efficiency = 60
-	}
-	add_equipment_production = {
-		equipment = {
-			type = artillery_equipment_2
-			creator = "BRM"
-		}
-		requested_factories = 1
-		progress = 0.2
-		efficiency = 60
+		efficiency = 80
 	}
 }

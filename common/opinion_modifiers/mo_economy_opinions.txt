@@ -1,0 +1,7 @@
+# Midnight Order: отношения после передачи снарядов
+opinion_modifiers = {
+	mo_shell_gift = {
+		value = 15
+		decay = 1
+	}
+}

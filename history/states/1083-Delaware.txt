@@ -10,6 +10,7 @@ state = {
 		victory_points = { 14057 1 } #Ellendale
 		buildings = {
 			infrastructure = 3
+			mo_power_plant = 1
 			air_base = 4
 		}
 		add_core_of = USA

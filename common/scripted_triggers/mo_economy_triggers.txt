@@ -1,0 +1,138 @@
+# Midnight Order: электроэнергия и снаряды. docs/ECONOMY.md
+
+# Дотянется ли страна до чужой энергосистемы: соседи, авианосцы или столицы ближе 3000 км (дальние дроны и ракеты).
+# Область: страна, которая бьёт. FROM: цель
+mo_power_in_reach = {
+	OR = {
+		is_neighbor_of = FROM
+		has_navy_size = { size > 0 unit = carrier }
+		capital_scope = {
+			FROM = {
+				capital_scope = {
+					distance_to = {
+						target = PREV.PREV
+						value < 3000
+					}
+				}
+			}
+		}
+	}
+}
+
+# Кто возит снаряды воюющему без долгих уговоров: союзники, хозяева и сателлиты, нынешние поставщики.
+# Нужен только ИИ, игрок решает сам. Область: страна, которая даёт. FROM: страна, которая получает
+mo_shell_patron = {
+	OR = {
+		is_in_faction_with = FROM
+		is_subject_of = FROM
+		FROM = { is_subject_of = ROOT }
+		# Украина: страны ЕС и НАТО, пока держится опора «Деньги»
+		AND = {
+			FROM = { tag = UKR }
+			check_variable = { global.mo_ukr_money > 30 }
+			OR = {
+				tag = USA
+				tag = CAN
+				tag = ENG
+				tag = GER
+				tag = FRA
+				tag = ITA
+				tag = SPR
+				tag = POR
+				tag = POL
+				tag = CZE
+				tag = ROM
+				tag = BUL
+				tag = GRE
+				tag = CRO
+				tag = HOL
+				tag = BEL
+				tag = DEN
+				tag = NRY
+				tag = SWE
+				tag = FIN
+				tag = EST
+				tag = LAT
+				tag = LIT
+			}
+		}
+		AND = {
+			FROM = { tag = RUS }
+			OR = {
+				tag = NKO
+				tag = BLR
+			}
+		}
+		AND = {
+			FROM = { tag = ISR }
+			OR = {
+				tag = USA
+				tag = GER
+			}
+		}
+		AND = {
+			FROM = {
+				OR = {
+					tag = TAI
+					tag = KOR
+					tag = JAP
+				}
+			}
+			tag = USA
+		}
+		AND = {
+			FROM = { tag = NKO }
+			OR = {
+				tag = RUS
+				tag = CHI
+			}
+		}
+		AND = {
+			FROM = {
+				OR = {
+					tag = HEZ
+					tag = YEM
+				}
+			}
+			tag = PER
+		}
+		AND = {
+			FROM = { tag = BRM }
+			OR = {
+				tag = CHI
+				tag = RUS
+			}
+		}
+		# Африка
+		AND = {
+			FROM = { tag = SUD }
+			OR = {
+				tag = EGY
+				tag = TUR
+			}
+		}
+		AND = {
+			FROM = { tag = DAR }
+			tag = UAE
+		}
+		AND = {
+			FROM = { tag = FRN }
+			tag = RWA
+		}
+		AND = {
+			FROM = { tag = SOM }
+			OR = {
+				tag = TUR
+				tag = EGY
+			}
+		}
+		AND = {
+			FROM = { tag = MAL }
+			OR = {
+				tag = RUS
+				tag = BFA
+				tag = NGR
+			}
+		}
+	}
+}

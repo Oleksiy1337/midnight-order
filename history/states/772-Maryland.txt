@@ -6,6 +6,7 @@ state = {
 
 	history = {
 		owner = USA
+		add_extra_state_shared_building_slots = 2
 		victory_points = { 3957 11 } #Annapolis
 		victory_points = { 16087 10 } #Baltimore
 		victory_points = { 9758 5 } #Georgetown
@@ -16,12 +17,14 @@ state = {
 
 		buildings = {
 			infrastructure = 4
-			arms_factory = 2
+			industrial_complex = 3
+			arms_factory = 4
+			mo_power_plant = 12
+			nuclear_reactor = 2
+			mo_renewable_plant = 1
 			air_base = 5
-			industrial_complex = 2
 			anti_air_building = 1
 			radar_station = 2
-			nuclear_reactor = 1
 			16087 = {
 				naval_base = 1
 			}
@@ -32,7 +35,6 @@ state = {
 				# Lockheed
 				air_facility = 1
 			}
-			mo_power_plant = 1
 		}
 		add_core_of = USA
 

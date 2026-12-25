@@ -2,10 +2,6 @@ state = {
 	id = 288
 	name = "STATE_288"
 
-	resources = {
-		coal = 1
-	}
-
 	history = {
 		owner = BOT
 

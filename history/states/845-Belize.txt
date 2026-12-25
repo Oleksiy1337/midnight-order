@@ -4,6 +4,7 @@ state = {
 
 	history = {
 		owner = BLZ
+		add_extra_state_shared_building_slots = 1
 		add_core_of = BLZ
 		victory_points = {
 			2077 1

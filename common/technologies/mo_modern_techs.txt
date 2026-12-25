@@ -524,7 +524,7 @@ technologies = {
 	}
 
 	mo_semicon_local_2027 = {
-		enable_building = { building = mo_chip_plant level = 5 }
+		enable_building = { building = mo_chip_plant level = 15 }
 		research_cost = 2.0
 		start_year = 2027
 		folder = { name = industry_folder position = { x = 2 y = 6 } }

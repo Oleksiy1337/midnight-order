@@ -20,11 +20,11 @@ state = {
 			anti_air_building = 1
 			infrastructure = 4
 			industrial_complex = 3
+			mo_renewable_plant = 1
 			11560 = {
 				# TRIGA-Mainz
 				nuclear_facility = 1
 			}
-			mo_power_plant = 1
 		}
 		add_core_of = GER
 

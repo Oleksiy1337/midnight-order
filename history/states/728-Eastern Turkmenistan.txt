@@ -6,8 +6,7 @@ state = {
 	state_category = rural
 
 	resources = {
-		coal = 14
-		steel = 1
+		coal = 7
 	}
 
 	history = {
@@ -19,8 +18,8 @@ state = {
 		victory_points = { 7491 1 }
 		buildings = {
 			infrastructure = 2
+			mo_power_plant = 1
 			air_base = 4
-			industrial_complex = 1
 		}
 	}
 

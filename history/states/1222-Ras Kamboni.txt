@@ -3,7 +3,9 @@ state = {
 	name = "STATE_1222"
 	history = {
 		owner = AIA
+		add_extra_state_shared_building_slots = 1
 		buildings = {
+			industrial_complex = 1
 		}
 		add_core_of = SOM
 		add_core_of = JUB

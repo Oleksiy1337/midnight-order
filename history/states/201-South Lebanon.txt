@@ -11,10 +11,9 @@ state = {
 		victory_points = { 11919 1 } #Tyre
 		buildings = {
 			infrastructure = 2
+			industrial_complex = 1
 			air_base = 1
 			stronghold_network = 1
-			industrial_complex = 1
-			arms_factory = 1
 			mo_underground_works = 1
 		}
 

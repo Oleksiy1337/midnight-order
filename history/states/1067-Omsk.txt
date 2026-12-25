@@ -6,6 +6,7 @@ state = {
 
 	history = {
 		owner = RUS
+		add_extra_state_shared_building_slots = 2
 
 		victory_points = { 10696 5 } #Omsk
 		victory_points = { 4700 1 } #Tara
@@ -13,12 +14,11 @@ state = {
 
 		buildings = {
 			infrastructure = 2
-			air_base = 2
-			synthetic_refinery = 1
 			industrial_complex = 1
-			arms_factory = 2
+			arms_factory = 4
+			synthetic_refinery = 1
+			air_base = 2
 			fuel_silo = 1
-			mo_power_plant = 1
 		}
 
 		add_core_of = RUS

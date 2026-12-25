@@ -5,13 +5,14 @@ state = {
 	state_category = large_city
 
 	resources = {
-		steel = 16
-		aluminium = 4
-		chromium = 40
+		aluminium = 3
+		steel = 20
+		chromium = 7
 	}
 
 	history = {
 		owner = RUS
+		add_extra_state_shared_building_slots = 4
 		victory_points = {
 			1821 10
 		}
@@ -51,13 +52,13 @@ state = {
 
 		buildings = {
 			infrastructure = 3
-			arms_factory = 5
-			air_base = 4
+			industrial_complex = 2
+			arms_factory = 11
+			mo_power_plant = 5
 			nuclear_reactor = 1
-			industrial_complex = 3
+			air_base = 4
 			anti_air_building = 1
 			rocket_site = 1
-			mo_power_plant = 2
 			mo_strategic_reserve = 1
 			mo_shelter = 1
 			mo_command_bunker = 1

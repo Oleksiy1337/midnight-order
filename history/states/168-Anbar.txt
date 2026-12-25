@@ -12,7 +12,7 @@ state = {
 		}
 		buildings = {
 			infrastructure = 1
-			industrial_complex = 1
+			mo_power_plant = 2
 			12046 = {
 				land_facility = 1
 			}

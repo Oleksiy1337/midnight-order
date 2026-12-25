@@ -1,0 +1,36 @@
+# Midnight Order: электроэнергия и снаряды. docs/ECONOMY.md
+on_actions = {
+	on_startup = {
+		effect = {
+			mo_aid_start = yes
+			mo_power_init = yes
+			mo_shell_init = yes
+		}
+	}
+	# Раз в месяц: электроэнергия (страна перебирает только свои регионы) и норма запаса снарядов (без перебора)
+	on_monthly = {
+		effect = {
+			if = {
+				limit = { has_global_flag = mo_power_initialised }
+				mo_power_month = yes
+			}
+			mo_shell_month = yes
+		}
+	}
+	# Раз в неделю: расход снарядов, только у воюющих стран с артиллерией
+	on_weekly = {
+		effect = {
+			if = {
+				limit = {
+					has_war = yes
+					check_variable = { mo_sh_norm > 0 }
+				}
+				mo_shell_week = yes
+			}
+			else_if = {
+				limit = { has_dynamic_modifier = { modifier = mo_shell_state } }
+				mo_shell_peace = yes
+			}
+		}
+	}
+}

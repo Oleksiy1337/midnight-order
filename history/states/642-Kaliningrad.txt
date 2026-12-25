@@ -10,8 +10,8 @@ state = {
 
 		buildings = {
 			infrastructure = 3
-			dockyard = 2
 			industrial_complex = 1
+			dockyard = 1
 			air_base = 8
 			anti_air_building = 3
 			radar_station = 2
@@ -24,7 +24,6 @@ state = {
 					}
 				}
 			}
-			mo_power_plant = 1
 			mo_ew_center = 1
 		}
 

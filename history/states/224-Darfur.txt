@@ -30,7 +30,6 @@ state = {
 			11075 1
 		}
 		buildings = {
-			arms_factory = 1
 			infrastructure = 0
 			industrial_complex = 1
 

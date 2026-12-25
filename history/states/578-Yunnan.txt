@@ -5,9 +5,9 @@ state = {
 	state_category = megalopolis
 
 	resources = {
-		aluminium = 52
-		rubber = 24
-		tungsten = 12
+		aluminium = 66
+		rubber = 11
+		tungsten = 9
 	}
 
 	history = {
@@ -92,7 +92,10 @@ state = {
 		}
 		buildings = {
 			infrastructure = 3
-			industrial_complex = 2
+			industrial_complex = 10
+			mo_power_plant = 6
+			mo_hydro_plant = 38
+			mo_renewable_plant = 5
 			air_base = 10
 			radar_station = 1
 		}

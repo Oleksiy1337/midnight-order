@@ -2,7 +2,7 @@ state = {
 	id = 739
 	name = "STATE_739"
 	resources = {
-		rubber = 5
+		rubber = 1
 	}
 	provinces = {
 		1407 4241 6035 7284 10328 16335 16339 16391
@@ -22,6 +22,7 @@ state = {
 		victory_points = { 7284 1 } # Mati
 
 		buildings = {
+			mo_power_plant = 1
 			air_base = 2
 			4241 = {
 				naval_base = 2

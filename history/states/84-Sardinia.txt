@@ -4,10 +4,6 @@ state = {
 	manpower = 1523898
 	state_category = rural
 
-	resources = {
-		aluminium = 2
-	}
-
 	history = {
 		owner = ITA
 		victory_points = {
@@ -19,6 +15,8 @@ state = {
 		buildings = {
 			infrastructure = 3
 			industrial_complex = 1
+			mo_power_plant = 1
+			mo_renewable_plant = 1
 			air_base = 5
 			radar_station = 2
 			902 = {

@@ -234,13 +234,4 @@ instant_effect = {
 		progress = 0.2
 		efficiency = 60
 	}
-	add_equipment_production = {
-		equipment = {
-			type = support_equipment_1
-			creator = "COL"
-		}
-		requested_factories = 1
-		progress = 0.2
-		efficiency = 60
-	}
 }

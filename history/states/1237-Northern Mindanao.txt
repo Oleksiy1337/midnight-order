@@ -10,7 +10,7 @@ state = {
 	state_category = large_town
 
 	resources = {
-		rubber = 5
+		rubber = 1
 	}
 
 	history = {
@@ -21,6 +21,8 @@ state = {
 		victory_points = { 12217 5 } # Malaybalay
 
 		buildings = {
+			mo_power_plant = 1
+			mo_hydro_plant = 1
 		}
 
 	}

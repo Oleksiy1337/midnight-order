@@ -6,7 +6,6 @@ state = {
 
 	resources = {
 		oil = 1
-		aluminium = 2
 	}
 
 	history = {
@@ -15,9 +14,10 @@ state = {
 		victory_points = { 11331 1 } #Lübeck
 		buildings = {
 			infrastructure = 3
-			industrial_complex = 3
+			industrial_complex = 2
+			dockyard = 1
+			mo_renewable_plant = 5
 			anti_air_building = 1
-			dockyard = 3
 			air_base = 5
 			6389 = {
 				naval_base = 8
@@ -28,7 +28,6 @@ state = {
 					}
 				}
 			}
-			mo_power_plant = 1
 		}
 		add_core_of = GER
 

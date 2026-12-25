@@ -5,14 +5,15 @@ state = {
 	state_category = metropolis
 
 	resources = {
-		oil = 20
-		coal = 15
-		aluminium = 64
-		chromium = 11
+		oil = 18
+		aluminium = 82
+		chromium = 16
+		coal = 36
 	}
 
 	history = {
 		owner = CHI
+		add_extra_state_shared_building_slots = 1
 		add_core_of = CHI
 
 		victory_points = { 2015 5 } #Kashgar
@@ -62,12 +63,15 @@ state = {
 
 		buildings = {
 			infrastructure = 3
-			industrial_complex = 2
+			industrial_complex = 8
+			synthetic_refinery = 4
+			mo_power_plant = 32
+			mo_hydro_plant = 2
+			mo_renewable_plant = 25
 			air_base = 10
 			fuel_silo = 2
 			anti_air_building = 1
 			radar_station = 1
-			synthetic_refinery = 1
 			rocket_site = 1
 			mo_bmd_site = 1
 			mo_ew_center = 1

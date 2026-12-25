@@ -6,6 +6,7 @@ state = {
 
 	history = {
 		owner = MIC
+		add_extra_state_shared_building_slots = 1
 		add_core_of = MIC
 		victory_points = { 13036 5 } #Palikir
 		victory_points = { 13035 3 } #Kosrae
@@ -21,8 +22,8 @@ state = {
 
 		buildings = {
 			infrastructure = 2
-			air_base = 3
 			industrial_complex = 1
+			air_base = 3
 			2489 = {
 				naval_base = 2
 			}

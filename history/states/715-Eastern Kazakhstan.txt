@@ -2,12 +2,13 @@ state = {
 	id = 715
 	name = "STATE_715"
 	resources = {
-		tungsten = 5
-		chromium = 23
+		tungsten = 1
+		chromium = 13
 	}
 
 	history = {
 		owner = KAZ
+		add_extra_state_shared_building_slots = 1
 		victory_points = {
 			1864 5
 		}
@@ -27,6 +28,8 @@ state = {
 			infrastructure = 2
 			industrial_complex = 1
 			arms_factory = 1
+			mo_power_plant = 7
+			mo_hydro_plant = 1
 			air_base = 2
 
 		}

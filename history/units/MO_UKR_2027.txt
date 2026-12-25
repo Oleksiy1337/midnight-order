@@ -1087,7 +1087,7 @@ instant_effect = {
 			type = mo_drone_fiber_2027
 			creator = "UKR"
 		}
-		requested_factories = 2
+		requested_factories = 3
 		progress = 0.2
 		efficiency = 75
 	}
@@ -1096,7 +1096,7 @@ instant_effect = {
 			type = infantry_equipment_2
 			creator = "UKR"
 		}
-		requested_factories = 2
+		requested_factories = 3
 		progress = 0.2
 		efficiency = 75
 	}
@@ -1105,7 +1105,7 @@ instant_effect = {
 			type = support_equipment_1
 			creator = "UKR"
 		}
-		requested_factories = 2
+		requested_factories = 3
 		progress = 0.2
 		efficiency = 75
 	}
@@ -1114,7 +1114,7 @@ instant_effect = {
 			type = mo_apc_eq_2015
 			creator = "UKR"
 		}
-		requested_factories = 1
+		requested_factories = 3
 		progress = 0.2
 		efficiency = 75
 	}
@@ -1123,7 +1123,7 @@ instant_effect = {
 			type = mechanized_equipment_2
 			creator = "UKR"
 		}
-		requested_factories = 1
+		requested_factories = 3
 		progress = 0.2
 		efficiency = 75
 	}
@@ -1132,7 +1132,7 @@ instant_effect = {
 			type = mo_mbt_2027_cages
 			creator = "UKR"
 		}
-		requested_factories = 1
+		requested_factories = 2
 		progress = 0.2
 		efficiency = 75
 	}
@@ -1141,7 +1141,7 @@ instant_effect = {
 			type = motorized_equipment_1
 			creator = "UKR"
 		}
-		requested_factories = 1
+		requested_factories = 2
 		progress = 0.2
 		efficiency = 75
 	}
@@ -1150,7 +1150,7 @@ instant_effect = {
 			type = mo_mrap_eq_2015
 			creator = "UKR"
 		}
-		requested_factories = 1
+		requested_factories = 2
 		progress = 0.2
 		efficiency = 75
 	}
@@ -1159,7 +1159,7 @@ instant_effect = {
 			type = mo_arty_2024_gmlrs
 			creator = "UKR"
 		}
-		requested_factories = 1
+		requested_factories = 2
 		progress = 0.2
 		efficiency = 75
 	}
@@ -1168,7 +1168,7 @@ instant_effect = {
 			type = artillery_equipment_3
 			creator = "UKR"
 		}
-		requested_factories = 1
+		requested_factories = 2
 		progress = 0.2
 		efficiency = 75
 	}
@@ -1177,8 +1177,17 @@ instant_effect = {
 			type = mo_sam_2000
 			creator = "UKR"
 		}
-		requested_factories = 1
+		requested_factories = 2
 		progress = 0.2
 		efficiency = 75
+	}
+	add_equipment_production = {
+		equipment = {
+			type = mo_shell_eq_1
+			creator = "UKR"
+		}
+		requested_factories = 4
+		progress = 0.2
+		efficiency = 80
 	}
 }

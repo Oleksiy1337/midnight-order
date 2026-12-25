@@ -6,13 +6,14 @@ state = {
 
 	history = {
 		owner = STK
+		add_extra_state_shared_building_slots = 1
 		add_core_of = STK
 		victory_points = { 13243 1 } #Basseterre
 
 		buildings = {
 			infrastructure = 2
-			air_base = 1
 			industrial_complex = 1
+			air_base = 1
 
 			13243 = {
 				naval_base = 1

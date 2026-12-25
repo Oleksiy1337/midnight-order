@@ -2,10 +2,6 @@ state = {
 	id = 1201
 	name = "STATE_1201"
 
-	resources = {
-		steel = 3
-	}
-
 	history = {
 		owner = NKO
 		victory_points = {
@@ -19,10 +15,8 @@ state = {
 		}
 		buildings = {
 			infrastructure = 1
+			arms_factory = 2
 			air_base = 3
-			arms_factory = 5
-			mo_explosives_plant = 1
-			mo_power_plant = 1
 			mo_strategic_reserve = 1
 			mo_shelter = 3
 			mo_underground_works = 1

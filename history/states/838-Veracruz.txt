@@ -6,9 +6,9 @@ state = {
 
 	resources = {
 		oil = 12
-		coal = 2
+		rubber = 1
 		steel = 4
-		rubber = 3
+		coal = 3
 	}
 
 	history = {
@@ -21,14 +21,13 @@ state = {
 		buildings = {
 			infrastructure = 1
 			industrial_complex = 2
-			arms_factory = 2
-			fuel_silo = 1
+			synthetic_refinery = 2
+			mo_power_plant = 4
 			nuclear_reactor = 1
+			fuel_silo = 1
 			12810 = {
 				naval_base = 4
 			}
-			synthetic_refinery = 2
-			mo_power_plant = 1
 		}
 		add_core_of = MEX
 		add_core_of = TRC

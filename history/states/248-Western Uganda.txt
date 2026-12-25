@@ -2,10 +2,6 @@ state = {
 	id = 248
 	name = "STATE_248"
 
-	resources = {
-		oil = 4
-	}
-
 	history = {
 		owner = UGA
 		victory_points = {

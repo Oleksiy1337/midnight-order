@@ -6,6 +6,7 @@ state = {
 
 	history = {
 		owner = RUS
+		add_extra_state_shared_building_slots = 3
 
 		victory_points = { 7274 10 } #Novosibirsk
 		victory_points = { 4734 3 } #Iskitim
@@ -15,15 +16,15 @@ state = {
 
 		buildings = {
 			infrastructure = 2
-			arms_factory = 2
+			industrial_complex = 1
+			arms_factory = 4
+			mo_power_plant = 1
 			air_base = 4
 			7274 = {
 				# Sukhoi?
 				air_facility = 1
 			}
-			industrial_complex = 1
 			rocket_site = 1
-			mo_power_plant = 1
 			mo_shelter = 1
 		}
 

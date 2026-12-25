@@ -4,6 +4,7 @@ state = {
 
 	history = {
 		owner = SUR
+		add_extra_state_shared_building_slots = 1
 		add_core_of = SUR
 		victory_points = {
 			10906 3
@@ -13,8 +14,8 @@ state = {
 		}
 		buildings = {
 			infrastructure = 2
-			air_base = 2
 			industrial_complex = 1
+			air_base = 2
 			10906 = {
 				naval_base = 2
 			}

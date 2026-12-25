@@ -21,16 +21,16 @@ state = {
 		}
 		buildings = {
 			infrastructure = 3
-			arms_factory = 3
 			industrial_complex = 4
+			arms_factory = 4
+			mo_explosives_plant = 1
+			mo_power_plant = 1
 			air_base = 9
 			11747 = {
 				land_facility = 1
 			}
 			anti_air_building = 2
 			fuel_silo = 1
-			mo_explosives_plant = 1
-			mo_power_plant = 2
 			mo_ew_center = 1
 			mo_strategic_reserve = 1
 			mo_command_bunker = 1

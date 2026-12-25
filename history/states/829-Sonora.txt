@@ -4,6 +4,10 @@ state = {
 	manpower = 2397878
 	state_category = rural
 
+	resources = {
+		tungsten = 6
+	}
+
 	history = {
 		owner = MEX
 		victory_points = { 8012 3 } #Nogales
@@ -18,6 +22,8 @@ state = {
 		buildings = {
 			infrastructure = 2
 			industrial_complex = 1
+			mo_power_plant = 1
+			mo_renewable_plant = 1
 			air_base = 3
 			4908 = {
 				naval_base = 3

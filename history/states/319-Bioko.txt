@@ -5,18 +5,18 @@ state = {
 	state_category = pastoral
 
 	resources = {
-		oil = 3
-		coal = 1
+		oil = 2
 	}
 
 	history = {
 		owner = EGU
+		add_extra_state_shared_building_slots = 1
 		victory_points = { 1903 5 } #Malabo
 
 		buildings = {
 			infrastructure = 2
-			air_base = 2
 			industrial_complex = 1
+			air_base = 2
 			1903 = {
 				naval_base = 2
 			}

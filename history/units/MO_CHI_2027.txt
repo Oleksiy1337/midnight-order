@@ -801,7 +801,7 @@ instant_effect = {
 			type = mo_mbt_2024
 			creator = "CHI"
 		}
-		requested_factories = 10
+		requested_factories = 15
 		progress = 0.2
 		efficiency = 80
 	}
@@ -810,7 +810,7 @@ instant_effect = {
 			type = mechanized_equipment_3
 			creator = "CHI"
 		}
-		requested_factories = 10
+		requested_factories = 15
 		progress = 0.2
 		efficiency = 80
 	}
@@ -819,7 +819,7 @@ instant_effect = {
 			type = mo_apc_eq_2015
 			creator = "CHI"
 		}
-		requested_factories = 8
+		requested_factories = 12
 		progress = 0.2
 		efficiency = 80
 	}
@@ -828,7 +828,7 @@ instant_effect = {
 			type = mo_infantry_eq_2027
 			creator = "CHI"
 		}
-		requested_factories = 7
+		requested_factories = 11
 		progress = 0.2
 		efficiency = 80
 	}
@@ -837,7 +837,7 @@ instant_effect = {
 			type = support_equipment_1
 			creator = "CHI"
 		}
-		requested_factories = 5
+		requested_factories = 9
 		progress = 0.2
 		efficiency = 80
 	}
@@ -846,7 +846,7 @@ instant_effect = {
 			type = mo_arty_2024_gmlrs
 			creator = "CHI"
 		}
-		requested_factories = 3
+		requested_factories = 6
 		progress = 0.2
 		efficiency = 80
 	}
@@ -855,7 +855,7 @@ instant_effect = {
 			type = mo_drone_fpv_2024
 			creator = "CHI"
 		}
-		requested_factories = 2
+		requested_factories = 5
 		progress = 0.2
 		efficiency = 80
 	}
@@ -864,7 +864,7 @@ instant_effect = {
 			type = motorized_equipment_1
 			creator = "CHI"
 		}
-		requested_factories = 2
+		requested_factories = 4
 		progress = 0.2
 		efficiency = 80
 	}
@@ -873,7 +873,7 @@ instant_effect = {
 			type = mo_sam_2027
 			creator = "CHI"
 		}
-		requested_factories = 2
+		requested_factories = 4
 		progress = 0.2
 		efficiency = 80
 	}
@@ -882,7 +882,7 @@ instant_effect = {
 			type = mo_mrap_eq_2015
 			creator = "CHI"
 		}
-		requested_factories = 2
+		requested_factories = 4
 		progress = 0.2
 		efficiency = 80
 	}
@@ -891,7 +891,7 @@ instant_effect = {
 			type = artillery_equipment_3
 			creator = "CHI"
 		}
-		requested_factories = 2
+		requested_factories = 4
 		progress = 0.2
 		efficiency = 80
 	}
@@ -900,13 +900,22 @@ instant_effect = {
 			type = mo_heli_util_eq_2015
 			creator = "CHI"
 		}
-		requested_factories = 1
+		requested_factories = 4
 		progress = 0.2
 		efficiency = 80
 	}
 	add_equipment_production = {
 		equipment = {
 			type = mo_usv_2018
+			creator = "CHI"
+		}
+		requested_factories = 4
+		progress = 0.2
+		efficiency = 80
+	}
+	add_equipment_production = {
+		equipment = {
+			type = mo_shell_eq_1
 			creator = "CHI"
 		}
 		requested_factories = 1

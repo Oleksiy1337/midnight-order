@@ -5,15 +5,16 @@ state = {
 	state_category = metropolis
 
 	resources = {
-		coal = 32
-		steel = 18
-		aluminium = 64
-		tungsten = 120
-		chromium = 6
+		aluminium = 82
+		tungsten = 85
+		steel = 61
+		chromium = 9
+		coal = 78
 	}
 
 	history = {
 		owner = CHI
+		add_extra_state_shared_building_slots = 3
 		add_core_of = CHI
 		victory_points = {
 			10424 10
@@ -77,16 +78,18 @@ state = {
 		}
 		buildings = {
 			infrastructure = 3
-			industrial_complex = 3
+			industrial_complex = 9
+			arms_factory = 5
+			mo_data_center = 1
+			mo_power_plant = 41
+			mo_hydro_plant = 1
+			mo_renewable_plant = 45
 			air_base = 2
-			arms_factory = 3
 			2087 = {
 				# Inner mongolia armor
 				land_facility = 1
 			}
 			rocket_site = 1
-			mo_data_center = 1
-			mo_power_plant = 1
 		}
 		add_core_of = OMG
 		add_claim_by = TAI

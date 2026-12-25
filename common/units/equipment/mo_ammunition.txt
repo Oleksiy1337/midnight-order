@@ -1,0 +1,34 @@
+# Midnight Order: артиллерийские снаряды. Одна единица это 1000 выстрелов: гаубичные, реактивные и миномётные вместе.
+# В дивизии не входят и лежат на складе страны. Расход, паёк и передача союзникам: common/scripted_effects/mo_shell_effects.txt
+equipments = {
+	mo_shell_eq = {
+		year = 1960
+
+		is_archetype = yes
+		picture = archetype_mo_shell_eq
+		is_buildable = no
+		type = support
+		group_by = archetype
+		interface_category = interface_category_land
+
+		reliability = 1
+
+		# место в транспорте: вагон снарядов весит больше вагона винтовок
+		lend_lease_cost = 3
+
+		# завод (4,5 единицы производства в день) точит около 11 тыс. выстрелов в неделю
+		build_cost_ic = 2.5
+		resources = {
+			steel = 1
+			mo_explosives = 1
+		}
+	}
+
+	mo_shell_eq_1 = {
+		year = 1960
+
+		archetype = mo_shell_eq
+		active = yes
+		priority = 10
+	}
+}

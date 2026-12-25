@@ -263,13 +263,4 @@ instant_effect = {
 		progress = 0.2
 		efficiency = 60
 	}
-	add_equipment_production = {
-		equipment = {
-			type = mo_apc_eq_2015
-			creator = "FIN"
-		}
-		requested_factories = 1
-		progress = 0.2
-		efficiency = 60
-	}
 }

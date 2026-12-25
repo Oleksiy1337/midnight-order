@@ -4,6 +4,7 @@ state = {
 	resources = {
 		steel = 1
 	}
+
 	history = {
 		owner = FRA
 		add_core_of = FRA
@@ -15,9 +16,10 @@ state = {
 		}
 		buildings = {
 			infrastructure = 4
-			nuclear_reactor = 2
-			air_base = 9
 			industrial_complex = 1
+			nuclear_reactor = 2
+			mo_renewable_plant = 1
+			air_base = 9
 		}
 
  #bit sus as it might be storage

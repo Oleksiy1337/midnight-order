@@ -5,7 +5,7 @@ state = {
 	state_category = large_town
 
 	resources = {
-		aluminium = 21
+		aluminium = 27
 	}
 
 	history = {
@@ -39,6 +39,9 @@ state = {
 		}
 		buildings = {
 			infrastructure = 3
+			mo_power_plant = 3
+			mo_hydro_plant = 6
+			mo_renewable_plant = 16
 		}
 		add_core_of = CHI
 		add_core_of = TAI

@@ -15,8 +15,8 @@ state = {
 
 		buildings = {
 			infrastructure = 3
-			industrial_complex = 3
-			arms_factory = 3
+			industrial_complex = 2
+			arms_factory = 4
 			air_base = 5
 			radar_station = 2
 			anti_air_building = 3
@@ -30,7 +30,6 @@ state = {
 				# NAN of Ukraine
 				nuclear_facility = 1
 			}
-			mo_power_plant = 1
 			mo_ew_center = 1
 			mo_shelter = 3
 			mo_command_bunker = 1

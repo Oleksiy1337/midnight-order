@@ -6,13 +6,14 @@ state = {
 
 	resources = {
 		oil = 4
+		tungsten = 2
+		steel = 4
 		coal = 2
-		steel = 3
-		tungsten = 4
 	}
 
 	history = {
 		owner = USA
+		add_extra_state_shared_building_slots = 2
 		victory_points = { 4865 10 } #Salt Lake City
 		victory_points = { 12699 7 } #St. George
 		victory_points = { 15216 5 } #Ogden
@@ -31,9 +32,11 @@ state = {
 
 		buildings = {
 			infrastructure = 3
-			air_base = 4
 			industrial_complex = 1
-			arms_factory = 1
+			arms_factory = 2
+			mo_power_plant = 2
+			mo_renewable_plant = 1
+			air_base = 4
 		}
 		add_core_of = USA
 		add_core_of = UDT

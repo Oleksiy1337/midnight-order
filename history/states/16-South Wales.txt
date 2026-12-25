@@ -5,23 +5,25 @@ state = {
 	state_category = town
 
 	resources = {
-		steel = 5
+		steel = 2
 	}
 
 	history = {
 		owner = ENG
+		add_extra_state_shared_building_slots = 1
 		victory_points = { 377 3 } #Cardiff
 		victory_points = { 407 1 } #Swansea
 		buildings = {
 			infrastructure = 3
 			industrial_complex = 1
-			arms_factory = 1
+			arms_factory = 2
+			mo_explosives_plant = 1
+			mo_power_plant = 1
+			mo_renewable_plant = 1
 			377 = {
 				naval_base = 3
 				nuclear_facility = 1
 			}
-			mo_chip_plant = 1
-			mo_explosives_plant = 1
 		}
  #excluding the massive storage!
 		add_core_of = ENG

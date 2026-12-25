@@ -10,7 +10,7 @@ state = {
 	state_category = city
 
 	resources = {
-		coal = 2
+		coal = 1
 	}
 
 	history = {
@@ -22,8 +22,8 @@ state = {
 		victory_points = { 16328 1 } # Roxas
 
 		buildings = {
-			industrial_complex = 1
 			infrastructure = 1
+			industrial_complex = 1
 		}
 
 	}

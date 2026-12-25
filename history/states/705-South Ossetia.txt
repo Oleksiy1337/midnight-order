@@ -4,6 +4,7 @@ state = {
 
 	history = {
 		owner = SOO
+		add_extra_state_shared_building_slots = 1
 		add_core_of = SOO
 		add_core_of = GEO
 
@@ -12,8 +13,8 @@ state = {
 		}
 		buildings = {
 			infrastructure = 1
-			air_base = 1
 			industrial_complex = 1
+			air_base = 1
 		}
 
 	}

@@ -6,12 +6,14 @@ state = {
 
 	history = {
 		owner = MAC
+		add_extra_state_shared_building_slots = 1
 		add_core_of = MAC
 		add_core_of = TAI
 		victory_points = { 14388 5 } #Macau
 
 		buildings = {
 			infrastructure = 3
+			industrial_complex = 1
 			air_base = 1
 		}
 

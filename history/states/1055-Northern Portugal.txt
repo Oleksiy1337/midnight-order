@@ -14,11 +14,12 @@ state = {
 
 		buildings = {
 			infrastructure = 2
-			industrial_complex = 3
+			industrial_complex = 2
+			mo_hydro_plant = 1
+			mo_renewable_plant = 1
 			9817 = {
 				naval_base = 3
 			}
-			mo_power_plant = 1
 		}
 
 	}

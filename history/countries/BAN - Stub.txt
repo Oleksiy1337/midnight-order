@@ -20,7 +20,7 @@ set_popularities = {
 
 add_ideas = {
 	civilian_economy
-	export_focus
+	limited_exports
 	volunteer_only
 }
 
@@ -336,3 +336,5 @@ add_equipment_to_stockpile = { type = artillery_equipment_3 amount = 150 produce
 add_equipment_to_stockpile = { type = infantry_equipment_2 amount = 2700 producer = BAN }
 add_equipment_to_stockpile = { type = support_equipment_1 amount = 130 producer = BAN }
 # --- Армия на 1 января 2027 года: конец ---
+# Топливо для электростанций, записывает tools/economy/economy.py
+create_import = { resource = coal factories = 1 exporter = QAT }

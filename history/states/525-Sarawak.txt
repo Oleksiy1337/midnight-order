@@ -3,13 +3,14 @@ state = {
 	name = "STATE_525"
 	resources = {
 		oil = 6
-		coal = 8
-		aluminium = 24
-		rubber = 5
+		aluminium = 16
+		rubber = 2
+		coal = 6
 	}
 
 	history = {
 		owner = MAY
+		add_extra_state_shared_building_slots = 1
 		victory_points = {
 			1208 5
 		}
@@ -22,11 +23,12 @@ state = {
 		buildings = {
 			infrastructure = 1
 			industrial_complex = 1
+			mo_lng_terminal = 1
+			mo_power_plant = 1
 			air_base = 4
 			1208 = {
 				naval_base = 3
 			}
-			mo_lng_terminal = 1
 		}
 		add_core_of = MAY
 

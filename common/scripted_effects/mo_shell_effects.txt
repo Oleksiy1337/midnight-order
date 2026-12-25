@@ -1,0 +1,395 @@
+# Midnight Order: артиллерийские снаряды. Замысел, формулы и примеры: docs/ECONOMY.md, раздел «Снаряды».
+#
+# Снаряды это обычное снаряжение mo_shell_eq_1, одна единица = 1000 выстрелов. Их точат военные заводы, передают по ленд-лизу
+# и продают на рынке. В дивизиях снарядов нет: раз в неделю воюющая страна списывает со склада столько, сколько выпустила артиллерия.
+# Расход одного ствола в сутки: 0,2 выстрела в тылу, от 1 до 7 в армии, которая ведёт бои (наступление дороже обороны).
+# Запас меньше четырёх недель раздают пайком: фронт получает долю нужного, и артиллерия слабеет на ту же долю.
+# Мирные страны в расчёте не участвуют, у них раз в месяц обновляется только норма запаса.
+#
+# Переменные страны:
+#   mo_sh_use    расход в неделю, тыс. выстрелов, сглаженный     mo_sh_stock  запас, тыс. выстрелов
+#   mo_sh_weeks  на сколько недель хватит запаса                 mo_sh_ratio  какую долю нужного получает фронт, 0,1–1
+#   mo_sh_mode   0 обычный расход, 1 экономия, 2 огневой вал     mo_sh_need   сколько военных заводов закроют расход
+#   mo_sh_norm   норма мирного времени                           mo_sh_send   размер одной передачи союзнику
+#   mo_sh_in     сколько пришло на склад за неделю               mo_sh_spare  сколько можно отдать, оставив половину нормы
+#   mo_sh_buy    гражданские заводы, занятые закупкой за границей
+#   mo_sh_m_*    значения для динамического модификатора mo_shell_state
+# Флаги: mo_sh_refill (мир, запас ниже нормы), mo_sh_hungry (война, запаса меньше 12 недель), mo_sh_empty (фронт получает меньше половины)
+# Глобальный массив mo_shell_front: воюющие страны, у которых снарядов меньше чем на полгода
+
+# Норма мирного времени: 300 выстрелов на ствол
+@SH_NORM = 0.3
+# Военный завод даёт около 11 тыс. выстрелов в неделю (4,5 единицы производства в день, снаряд стоит 2,5 за тысячу)
+@SH_FACTORY = 11
+
+# Старт кампании. Область: любая
+mo_shell_init = {
+	if = {
+		limit = { NOT = { has_global_flag = mo_shell_initialised } }
+		set_global_flag = mo_shell_initialised
+		# Запасы складывает tools/economy/economy.py: common/scripted_effects/mo_economy_start.txt
+		mo_shell_start_stock = yes
+		every_country = { mo_shell_month = yes }
+	}
+}
+
+# Раз в месяц у каждой страны: норма, размер передачи и флаг пополнения для ИИ. Область: страна
+mo_shell_month = {
+	set_variable = { mo_sh_norm = num_equipment_in_armies@artillery_equipment }
+	add_to_variable = { mo_sh_norm = num_equipment_in_armies@mo_arty_eq }
+	add_to_variable = { mo_sh_norm = num_equipment_in_armies@mo_mlrs_eq }
+	multiply_variable = { mo_sh_norm = @SH_NORM }
+	round_variable = mo_sh_norm
+	mo_shell_parcel = yes
+	if = {
+		limit = {
+			is_ai = yes
+			check_variable = { mo_sh_stock < mo_sh_norm }
+			num_of_military_factories > 1
+		}
+		set_country_flag = mo_sh_refill
+	}
+	else = { clr_country_flag = mo_sh_refill }
+}
+
+# Запас, размер одной передачи (15 % запаса, от 5 до 150 тыс. выстрелов) и излишек сверх половины нормы. Область: страна
+mo_shell_parcel = {
+	set_variable = { mo_sh_stock = num_equipment@mo_shell_eq }
+	set_variable = { mo_sh_spare = mo_sh_norm }
+	multiply_variable = { mo_sh_spare = -0.5 }
+	add_to_variable = { mo_sh_spare = mo_sh_stock }
+	set_variable = { mo_sh_send = mo_sh_stock }
+	multiply_variable = { mo_sh_send = 0.15 }
+	clamp_variable = { var = mo_sh_send min = 5 max = 150 }
+	round_variable = mo_sh_send
+}
+
+# Раз в неделю у воюющей страны. Область: страна
+mo_shell_week = {
+	if = {
+		limit = { NOT = { has_dynamic_modifier = { modifier = mo_shell_state } } }
+		set_variable = { mo_sh_use = 0 }
+		set_variable = { mo_sh_debt = 0 }
+		set_variable = { mo_sh_mode = 0 }
+		set_variable = { mo_sh_made = 0 }
+		set_variable = { mo_sh_ratio = 1 }
+		set_variable = { mo_sh_m_out = 0 }
+		set_variable = { mo_sh_extra = 0 }
+		set_variable = { mo_sh_prev = num_equipment@mo_shell_eq }
+		add_dynamic_modifier = { modifier = mo_shell_state }
+	}
+
+	# Стволы во всех дивизиях
+	set_temp_variable = { sh_all = num_equipment_in_armies@artillery_equipment }
+	add_to_temp_variable = { sh_all = num_equipment_in_armies@mo_arty_eq }
+	add_to_temp_variable = { sh_all = num_equipment_in_armies@mo_mlrs_eq }
+
+	# Армии с командующими: чем больше дивизий в бою, тем выше расход
+	set_temp_variable = { sh_led = 0 }
+	set_temp_variable = { sh_fire = 0 }
+	set_temp_variable = { sh_g = 0 }
+	set_temp_variable = { sh_r = 0 }
+	every_army_leader = {
+		limit = { is_leading_army = yes }
+		set_temp_variable = { sh_g = num_equipment@artillery_equipment }
+		add_to_temp_variable = { sh_g = num_equipment@mo_arty_eq }
+		add_to_temp_variable = { sh_g = num_equipment@mo_mlrs_eq }
+		if = {
+			limit = { check_variable = { sh_g > 0 } }
+			add_to_temp_variable = { sh_led = sh_g }
+			set_temp_variable = { sh_r = 0.2 }
+			if = {
+				limit = {
+					check_variable = { num_units > 0 }
+					check_variable = { num_units_in_combat > 0 }
+				}
+				# 1 + (6 × наступают + 4 × обороняются) / все дивизии армии
+				set_temp_variable = { sh_r = num_units_offensive_combats }
+				multiply_temp_variable = { sh_r = 1.5 }
+				add_to_temp_variable = { sh_r = num_units_defensive_combats }
+				multiply_temp_variable = { sh_r = 4 }
+				divide_temp_variable = { sh_r = num_units }
+				add_to_temp_variable = { sh_r = 1 }
+				clamp_temp_variable = { var = sh_r max = 7 }
+			}
+			multiply_temp_variable = { sh_r = sh_g }
+			add_to_temp_variable = { sh_fire = sh_r }
+		}
+	}
+	# Стволы без командующего: по одному выстрелу в сутки
+	subtract_from_temp_variable = { sh_all = sh_led }
+	clamp_temp_variable = { var = sh_all min = 0 }
+	add_to_temp_variable = { sh_fire = sh_all }
+
+	# Тысяч выстрелов в неделю с поправкой на режим огня
+	multiply_temp_variable = { sh_fire = 0.007 }
+	if = {
+		limit = { check_variable = { mo_sh_mode = 1 } }
+		multiply_temp_variable = { sh_fire = 0.6 }
+	}
+	else_if = {
+		limit = { check_variable = { mo_sh_mode = 2 } }
+		multiply_temp_variable = { sh_fire = 1.5 }
+	}
+	# Одна тихая или одна страшная неделя не меняет картину целиком
+	if = {
+		limit = { check_variable = { mo_sh_use > 0 } }
+		multiply_variable = { mo_sh_use = 0.6 }
+		multiply_temp_variable = { sh_fire = 0.4 }
+	}
+	add_to_variable = { mo_sh_use = sh_fire }
+
+	# Помощь по сюжету: «Снарядный мост с ЕС и НАТО»
+	if = {
+		limit = { has_country_flag = mo_ukr_shell_bridge }
+		add_equipment_to_stockpile = { type = mo_shell_eq_1 amount = 10 producer = UKR }
+	}
+
+	# Запас и то, что пришло за неделю: свои линии, союзники, закупки
+	set_variable = { mo_sh_stock = num_equipment@mo_shell_eq }
+	set_variable = { mo_sh_in = mo_sh_stock }
+	subtract_from_variable = { mo_sh_in = mo_sh_prev }
+	clamp_variable = { var = mo_sh_in min = 0 }
+
+	# Паёк
+	set_temp_variable = { sh_x = mo_sh_use }
+	clamp_temp_variable = { var = sh_x min = 0.05 }
+	set_variable = { mo_sh_weeks = mo_sh_stock }
+	divide_variable = { mo_sh_weeks = sh_x }
+	clamp_variable = { var = mo_sh_weeks min = 0 max = 99 }
+	set_variable = { mo_sh_ratio = mo_sh_weeks }
+	divide_variable = { mo_sh_ratio = 4 }
+	clamp_variable = { var = mo_sh_ratio min = 0.1 max = 1 }
+	# Артиллерии нет, и голодать нечему
+	if = {
+		limit = { check_variable = { mo_sh_use < 0.05 } }
+		set_variable = { mo_sh_ratio = 1 }
+	}
+
+	# Списание со склада целыми тысячами, остаток переходит на следующую неделю
+	set_temp_variable = { sh_x = mo_sh_use }
+	multiply_temp_variable = { sh_x = mo_sh_ratio }
+	add_to_variable = { mo_sh_debt = sh_x }
+	set_temp_variable = { sh_x = mo_sh_debt }
+	round_temp_variable = sh_x
+	clamp_temp_variable = { var = sh_x min = 0 max = mo_sh_stock }
+	set_temp_variable = { sh_y = mo_sh_stock }
+	if = {
+		limit = { check_variable = { sh_x > 0 } }
+		subtract_from_variable = { mo_sh_debt = sh_x }
+		subtract_from_temp_variable = { sh_y = sh_x }
+		multiply_temp_variable = { sh_x = -1 }
+		add_equipment_to_stockpile = { type = mo_shell_eq amount = sh_x }
+	}
+	clamp_variable = { var = mo_sh_debt min = -1 max = 5 }
+
+	# Сколько заводов закроют расход. Пустой склад просит больше, полный меньше
+	set_variable = { mo_sh_need = mo_sh_use }
+	divide_variable = { mo_sh_need = @SH_FACTORY }
+	if = {
+		limit = { check_variable = { mo_sh_weeks < 12 } }
+		multiply_variable = { mo_sh_need = 1.3 }
+	}
+	else_if = {
+		limit = { check_variable = { mo_sh_weeks > 40 } }
+		set_variable = { mo_sh_need = 0 }
+	}
+	else_if = {
+		limit = { check_variable = { mo_sh_weeks > 25 } }
+		multiply_variable = { mo_sh_need = 0.5 }
+	}
+
+	if = {
+		limit = { is_ai = yes }
+		mo_shell_ai = yes
+	}
+	else = { set_variable = { mo_sh_m_out = 0 } }
+	# Сколько снарядов осталось после недели: по этому числу видно, сколько пришло за следующую
+	set_variable = { mo_sh_prev = sh_y }
+	if = {
+		limit = { check_variable = { mo_sh_m_out < 0 } }
+		add_to_variable = { mo_sh_prev = mo_sh_extra }
+	}
+
+	# Кому нужна помощь: ИИ-союзники отвечают, когда запаса меньше 12 недель, игрок видит всех, у кого меньше полугода
+	if = {
+		limit = {
+			check_variable = { mo_sh_weeks < 12 }
+			check_variable = { mo_sh_use > 0.2 }
+		}
+		set_country_flag = mo_sh_hungry
+	}
+	else = { clr_country_flag = mo_sh_hungry }
+	if = {
+		limit = {
+			check_variable = { mo_sh_weeks < 26 }
+			check_variable = { mo_sh_use > 0.2 }
+		}
+		if = {
+			limit = { NOT = { is_in_array = { global.mo_shell_front = THIS } } }
+			add_to_array = { global.mo_shell_front = THIS }
+		}
+	}
+	else_if = {
+		limit = { is_in_array = { global.mo_shell_front = THIS } }
+		remove_from_array = { global.mo_shell_front = THIS }
+	}
+	# Наступать без снарядов ИИ не будет: common/ai_strategy/mo_economy.txt
+	if = {
+		limit = { check_variable = { mo_sh_ratio < 0.5 } }
+		set_country_flag = mo_sh_empty
+	}
+	else = { clr_country_flag = mo_sh_empty }
+
+	mo_shell_parcel = yes
+	# Закупка за границей: сколько заводов займёт и сколько тысяч выстрелов даст
+	set_variable = { mo_sh_s_buy = mo_sh_use }
+	divide_variable = { mo_sh_s_buy = 9 }
+	round_variable = mo_sh_s_buy
+	clamp_variable = { var = mo_sh_s_buy min = 1 max = 8 }
+	set_variable = { mo_sh_s_get = mo_sh_s_buy }
+	multiply_variable = { mo_sh_s_get = 40 }
+	mo_shell_update = yes
+	if = {
+		limit = {
+			is_ai = no
+			check_variable = { mo_sh_ratio < 0.99 }
+			NOT = { has_country_flag = mo_sh_warned }
+		}
+		set_country_flag = { flag = mo_sh_warned value = 1 days = 360 }
+		country_event = { id = mo_shell.1 hours = 6 }
+	}
+	mo_shell_log = yes
+}
+
+# Режим огня и паёк превращаются в модификаторы. Область: страна
+mo_shell_update = {
+	set_temp_variable = { sh_x = 1 }
+	subtract_from_temp_variable = { sh_x = mo_sh_ratio }
+	set_variable = { mo_sh_m_att = sh_x }
+	multiply_variable = { mo_sh_m_att = -0.5 }
+	set_variable = { mo_sh_m_def = sh_x }
+	multiply_variable = { mo_sh_m_def = -0.35 }
+	set_variable = { mo_sh_m_all = sh_x }
+	multiply_variable = { mo_sh_m_all = -0.1 }
+	if = {
+		limit = { check_variable = { mo_sh_mode = 1 } }
+		add_to_variable = { mo_sh_m_att = -0.15 }
+		add_to_variable = { mo_sh_m_def = -0.1 }
+	}
+	else_if = {
+		limit = { check_variable = { mo_sh_mode = 2 } }
+		add_to_variable = { mo_sh_m_att = 0.15 }
+		add_to_variable = { mo_sh_m_def = 0.1 }
+	}
+	set_variable = { mo_sh_s_ratio = mo_sh_ratio }
+	multiply_variable = { mo_sh_s_ratio = 100 }
+}
+
+# ИИ: режим огня и срочные заказы. Бесплатных снарядов нет, срочный заказ занимает свои же военные заводы. Область: страна
+mo_shell_ai = {
+	if = {
+		limit = { check_variable = { mo_sh_weeks < 5 } }
+		set_variable = { mo_sh_mode = 1 }
+	}
+	else_if = {
+		limit = { check_variable = { mo_sh_weeks > 20 } }
+		set_variable = { mo_sh_mode = 2 }
+	}
+	else_if = {
+		limit = {
+			check_variable = { mo_sh_weeks > 7 }
+			check_variable = { mo_sh_weeks < 16 }
+		}
+		set_variable = { mo_sh_mode = 0 }
+	}
+	# Средний приход за последние недели
+	set_temp_variable = { sh_z = mo_sh_in }
+	multiply_temp_variable = { sh_z = 0.5 }
+	multiply_variable = { mo_sh_made = 0.5 }
+	add_to_variable = { mo_sh_made = sh_z }
+	# Линии стратегий ИИ не берут больше 30 % военных заводов
+	set_temp_variable = { sh_m = num_of_military_factories }
+	multiply_temp_variable = { sh_m = 0.3 }
+	clamp_variable = { var = mo_sh_need max = sh_m }
+	# Линий не хватает, а запас тает: срочный заказ на остаток
+	set_variable = { mo_sh_m_out = 0 }
+	set_variable = { mo_sh_extra = 0 }
+	if = {
+		limit = {
+			check_variable = { mo_sh_weeks < 12 }
+			check_variable = { sh_m > 0 }
+		}
+		set_temp_variable = { sh_z = mo_sh_use }
+		multiply_temp_variable = { sh_z = 1.1 }
+		subtract_from_temp_variable = { sh_z = mo_sh_made }
+		divide_temp_variable = { sh_z = @SH_FACTORY }
+		clamp_temp_variable = { var = sh_z min = 0 max = sh_m }
+		if = {
+			limit = { check_variable = { sh_z > 0.1 } }
+			set_variable = { mo_sh_extra = sh_z }
+			multiply_variable = { mo_sh_extra = @SH_FACTORY }
+			round_variable = mo_sh_extra
+			set_variable = { mo_sh_m_out = sh_z }
+			divide_variable = { mo_sh_m_out = num_of_military_factories }
+			multiply_variable = { mo_sh_m_out = -1 }
+			add_equipment_to_stockpile = { type = mo_shell_eq_1 amount = mo_sh_extra }
+		}
+	}
+}
+
+# Война закончилась. Область: страна
+mo_shell_peace = {
+	remove_dynamic_modifier = { modifier = mo_shell_state }
+	clr_country_flag = mo_sh_empty
+	clr_country_flag = mo_sh_hungry
+	set_variable = { mo_sh_mode = 0 }
+	set_variable = { mo_sh_use = 0 }
+	set_variable = { mo_sh_need = 0 }
+	if = {
+		limit = { is_in_array = { global.mo_shell_front = THIS } }
+		remove_from_array = { global.mo_shell_front = THIS }
+	}
+}
+
+# Передача снарядов. Область: страна, которая даёт. FROM получает
+mo_shell_give = {
+	set_temp_variable = { sh_x = mo_sh_send }
+	FROM = {
+		add_equipment_to_stockpile = { type = mo_shell_eq_1 amount = sh_x producer = ROOT }
+		add_opinion_modifier = { target = ROOT modifier = mo_shell_gift }
+	}
+	multiply_temp_variable = { sh_x = -1 }
+	add_equipment_to_stockpile = { type = mo_shell_eq amount = sh_x }
+	# Отданное не считается расходом фронта
+	add_to_variable = { mo_sh_prev = sh_x }
+	mo_shell_parcel = yes
+}
+
+# Закупка за границей: гражданские заводы на 60 дней, 40 тыс. выстрелов за каждый, вместе примерно половина расхода. Область: страна
+mo_shell_buy_start = { set_variable = { mo_sh_buy = mo_sh_s_buy } }
+mo_shell_buy_end = {
+	set_temp_variable = { sh_x = mo_sh_buy }
+	multiply_temp_variable = { sh_x = 40 }
+	add_equipment_to_stockpile = { type = mo_shell_eq_1 amount = sh_x }
+	set_variable = { mo_sh_buy = 0 }
+}
+
+# Проверочные строки в game.log: первые недели войны у крупных стран. Область: страна
+mo_shell_log = {
+	if = {
+		limit = {
+			check_variable = { global.mo_power_log_left > 0 }
+			OR = {
+				tag = UKR
+				tag = RUS
+				tag = ISR
+				tag = SUD
+				tag = BRM
+				tag = PER
+				tag = USA
+			}
+		}
+		log = "MO_SHELL [THIS.GetTag]: guns [?mo_sh_norm|0]x3.3 use [?mo_sh_use|1] stock [?mo_sh_stock|0] weeks [?mo_sh_weeks|1] ratio [?mo_sh_ratio|2] mode [?mo_sh_mode|0] need [?mo_sh_need|1] made [?mo_sh_made|1] extra [?mo_sh_extra|0] out [?mo_sh_m_out|2]"
+	}
+}

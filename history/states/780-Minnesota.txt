@@ -21,10 +21,11 @@ state = {
 
 		buildings = {
 			infrastructure = 4
-			air_base = 4
 			industrial_complex = 3
+			mo_power_plant = 3
 			nuclear_reactor = 1
-			mo_power_plant = 1
+			mo_renewable_plant = 2
+			air_base = 4
 		}
 		add_core_of = USA
 		add_core_of = GLC

@@ -2,8 +2,7 @@ state = {
 	id = 264
 	name = "STATE_264"
 	resources = {
-		steel = 1
-		aluminium = 16
+		aluminium = 9
 	}
 
 	history = {
@@ -19,12 +18,12 @@ state = {
 		}
 		buildings = {
 			infrastructure = 0
+			industrial_complex = 1
 			air_base = 2
 			8245 = {
 				naval_base = 4
 
 			}
-			industrial_complex = 1
 		}
 		add_core_of = MOZ
 

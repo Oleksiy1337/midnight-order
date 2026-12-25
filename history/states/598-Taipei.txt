@@ -8,14 +8,15 @@ state = {
 
 	history = {
 		owner = TAI
+		add_extra_state_shared_building_slots = 3
 		victory_points = { 7186 10 } #Taipei
 		victory_points = { 14701 5 } #Keelung
 		victory_points = { 14699 3 } #Taoyuan
 		buildings = {
 			infrastructure = 4
-			industrial_complex = 6
-			dockyard = 1
+			industrial_complex = 11
 			arms_factory = 1
+			mo_power_plant = 6
 			air_base = 8
 			stronghold_network = 1 #Heng Shan underground base
 			14701 = {
@@ -30,8 +31,6 @@ state = {
 			}
 			anti_air_building = 4
 			radar_station = 3
-			mo_data_center = 1
-			mo_power_plant = 2
 			mo_ew_center = 1
 			mo_shelter = 3
 			mo_command_bunker = 1

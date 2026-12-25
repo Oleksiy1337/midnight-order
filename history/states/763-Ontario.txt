@@ -2,7 +2,7 @@ state = {
 	id = 763
 	name = "STATE_763"
 	resources = {
-		steel = 22
+		steel = 24
 	}
 
 	history = {
@@ -75,18 +75,19 @@ state = {
 		}
 		buildings = {
 			infrastructure = 3
+			industrial_complex = 7
 			arms_factory = 2
-			industrial_complex = 9
+			mo_power_plant = 4
+			nuclear_reactor = 9
+			mo_hydro_plant = 6
+			mo_renewable_plant = 3
 			air_base = 8
-			nuclear_reactor = 3
 			10621 = {
 				naval_base = 2
 			}
 			3763 = {
 				nuclear_facility = 1
 			}
-			synthetic_refinery = 1
-			mo_power_plant = 2
 		}
 		add_core_of = CAN
 

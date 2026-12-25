@@ -4,10 +4,6 @@ state = {
 	manpower = 2455308
 	state_category = city
 
-	resources = {
-		aluminium = 3
-	}
-
 	history = {
 		owner = SLO
 		add_core_of = SLO
@@ -15,14 +11,13 @@ state = {
 
 		buildings = {
 			infrastructure = 2
-			industrial_complex = 4
+			industrial_complex = 2
+			mo_power_plant = 1
+			nuclear_reactor = 2
 			air_base = 3
-			nuclear_reactor = 1
 			9692 = {
 				land_facility = 1
 			}
-			synthetic_refinery = 1
-			mo_power_plant = 1
 		}
 
 	}

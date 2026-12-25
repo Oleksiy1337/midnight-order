@@ -3,7 +3,7 @@ state = {
 	name = "STATE_347"
 
 	resources = {
-		rubber = 5
+		rubber = 3
 	}
 
 	history = {
@@ -12,8 +12,8 @@ state = {
 			9562 5
 		}
 		buildings = {
-			industrial_complex = 1
 			infrastructure = 1
+			industrial_complex = 1
 			air_base = 2
 		}
 		add_core_of = GAH

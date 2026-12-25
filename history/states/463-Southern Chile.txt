@@ -18,7 +18,6 @@ state = {
 			# Regional economic redesign: livestock, fishing and oil (Tierra del Fuego).
 			# Resource nerf and power generation restored.
 			infrastructure = 1
-			dockyard = 1
 			air_base = 3
 			fuel_silo = 1
 			5201 = {

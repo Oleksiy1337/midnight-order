@@ -521,7 +521,7 @@ instant_effect = {
 			type = infantry_equipment_2
 			creator = "NKO"
 		}
-		requested_factories = 2
+		requested_factories = 1
 		progress = 0.2
 		efficiency = 50
 	}
@@ -530,7 +530,7 @@ instant_effect = {
 			type = mo_mbt_2000
 			creator = "NKO"
 		}
-		requested_factories = 2
+		requested_factories = 1
 		progress = 0.2
 		efficiency = 50
 	}
@@ -539,7 +539,7 @@ instant_effect = {
 			type = mo_apc_eq_1990
 			creator = "NKO"
 		}
-		requested_factories = 2
+		requested_factories = 1
 		progress = 0.2
 		efficiency = 50
 	}
@@ -548,7 +548,7 @@ instant_effect = {
 			type = support_equipment_1
 			creator = "NKO"
 		}
-		requested_factories = 2
+		requested_factories = 1
 		progress = 0.2
 		efficiency = 50
 	}
@@ -563,47 +563,11 @@ instant_effect = {
 	}
 	add_equipment_production = {
 		equipment = {
-			type = mo_arty_1990
+			type = mo_shell_eq_1
 			creator = "NKO"
 		}
 		requested_factories = 1
 		progress = 0.2
-		efficiency = 50
-	}
-	add_equipment_production = {
-		equipment = {
-			type = motorized_equipment_1
-			creator = "NKO"
-		}
-		requested_factories = 1
-		progress = 0.2
-		efficiency = 50
-	}
-	add_equipment_production = {
-		equipment = {
-			type = mechanized_equipment_2
-			creator = "NKO"
-		}
-		requested_factories = 1
-		progress = 0.2
-		efficiency = 50
-	}
-	add_equipment_production = {
-		equipment = {
-			type = mo_drone_fpv_2024
-			creator = "NKO"
-		}
-		requested_factories = 1
-		progress = 0.2
-		efficiency = 50
-	}
-	add_equipment_production = {
-		equipment = {
-			type = mo_mlrs_2020
-			creator = "NKO"
-		}
-		requested_factories = 1
-		progress = 0.2
-		efficiency = 50
+		efficiency = 80
 	}
 }

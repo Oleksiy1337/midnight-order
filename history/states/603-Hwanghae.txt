@@ -3,8 +3,8 @@ state = {
 	name = "STATE_603"
 
 	resources = {
-		steel = 4
-		tungsten = 8
+		tungsten = 2
+		steel = 1
 	}
 
 	history = {
@@ -28,7 +28,6 @@ state = {
 			1003 = {
 				bunker = 2
 			}
-			arms_factory = 1
 			anti_air_building = 2
 			mo_shelter = 2
 		}

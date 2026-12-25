@@ -19,9 +19,13 @@ state = {
 		victory_points = { 7421 1 } #Purwakarta
 		buildings = {
 			infrastructure = 3
-			industrial_complex = 8
-			dockyard = 2
-			arms_factory = 2
+			industrial_complex = 10
+			arms_factory = 1
+			dockyard = 1
+			mo_explosives_plant = 2
+			mo_power_plant = 6
+			mo_hydro_plant = 1
+			mo_renewable_plant = 3
 			air_base = 5
 
 			7381 = {
@@ -37,9 +41,6 @@ state = {
 				# Pindad
 				land_facility = 1
 			}
-			mo_explosives_plant = 1
-			mo_data_center = 1
-			mo_power_plant = 3
 		}
 		add_core_of = IND
 

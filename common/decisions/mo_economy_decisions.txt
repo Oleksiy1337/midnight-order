@@ -1,0 +1,294 @@
+# Midnight Order: электроэнергия и снаряды.
+# Расчёт: common/scripted_effects/mo_power_effects.txt и mo_shell_effects.txt. Замысел: docs/ECONOMY.md
+mo_power_category = {
+	# Порядок отключений. ИИ выбирает его в mo_power_ai, у Украины свои решения в mo_ukr_decisions.txt
+	mo_power_works_first = {
+		icon = generic_factory
+		cost = 10
+		days_re_enable = 30
+		visible = {
+			check_variable = { mo_pw_short > 0 }
+			NOT = { check_variable = { mo_pw_mode = 1 } }
+			NOT = { tag = UKR }
+		}
+		complete_effect = {
+			custom_effect_tooltip = mo_tt_pw_mode_works
+			hidden_effect = {
+				set_variable = { mo_pw_mode = 1 }
+				mo_power_update = yes
+			}
+		}
+		ai_will_do = { base = 0 }
+	}
+	mo_power_homes_first = {
+		icon = generic_welfare
+		cost = 10
+		days_re_enable = 30
+		visible = {
+			check_variable = { mo_pw_short > 0 }
+			NOT = { check_variable = { mo_pw_mode = 2 } }
+			NOT = { tag = UKR }
+		}
+		complete_effect = {
+			custom_effect_tooltip = mo_tt_pw_mode_homes
+			hidden_effect = {
+				set_variable = { mo_pw_mode = 2 }
+				mo_power_update = yes
+			}
+		}
+		ai_will_do = { base = 0 }
+	}
+	mo_power_evenly = {
+		icon = generic_electricity
+		cost = 10
+		days_re_enable = 30
+		visible = {
+			check_variable = { mo_pw_short > 0 }
+			NOT = { check_variable = { mo_pw_mode = 0 } }
+			NOT = { tag = UKR }
+		}
+		complete_effect = {
+			custom_effect_tooltip = mo_tt_pw_mode_even
+			hidden_effect = {
+				set_variable = { mo_pw_mode = 0 }
+				mo_power_update = yes
+			}
+		}
+		ai_will_do = { base = 0 }
+	}
+
+	# Десятая часть спроса на 90 дней, если у кого-то из мирных соседей есть лишний ток
+	mo_power_buy = {
+		icon = generic_electricity
+		cost = 15
+		days_remove = 90
+		visible = { check_variable = { mo_pw_short > 0 } }
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = mo_tt_pw_can_buy
+				has_country_flag = mo_pw_can_buy
+			}
+		}
+		complete_effect = {
+			custom_effect_tooltip = mo_tt_pw_buy
+			hidden_effect = { mo_power_buy_start = yes }
+		}
+		remove_effect = {
+			hidden_effect = { mo_power_buy_end = yes }
+		}
+		ai_will_do = {
+			base = 0
+			modifier = { add = 10 check_variable = { mo_pw_short > 0.05 } }
+			modifier = { factor = 0 num_of_available_civilian_factories < 2 }
+		}
+	}
+
+	# Сети Украины чинит опора «Свет», поэтому у неё этого решения нет
+	mo_power_fix = {
+		icon = generic_construction
+		cost = 25
+		days_remove = 45
+		visible = {
+			check_variable = { mo_pw_grid < 0.95 }
+			NOT = { tag = UKR }
+		}
+		complete_effect = {
+			custom_effect_tooltip = mo_tt_pw_fix
+			hidden_effect = { mo_power_fix_start = yes }
+		}
+		remove_effect = {
+			custom_effect_tooltip = mo_tt_pw_fix_end
+			hidden_effect = { mo_power_fix_end = yes }
+		}
+		ai_will_do = {
+			base = 0
+			modifier = { add = 10 check_variable = { mo_pw_grid < 0.9 } }
+			modifier = { factor = 0 num_of_available_civilian_factories < 2 }
+		}
+	}
+
+	# Залп дальних дронов по подстанциям и ТЭС противника
+	mo_power_strike = {
+		icon = generic_air
+		target_array = enemies
+		target_root_trigger = { has_war = yes }
+		target_trigger = {
+			FROM = {
+				exists = yes
+				check_variable = { mo_pw_on = 1 }
+			}
+			mo_power_in_reach = yes
+			# Россия и Украина бьют по энергетике друг друга решениями своего сюжета
+			NOT = {
+				AND = {
+					tag = RUS
+					FROM = { tag = UKR }
+				}
+			}
+			NOT = {
+				AND = {
+					tag = UKR
+					FROM = { tag = RUS }
+				}
+			}
+		}
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = mo_tt_pw_target_ready
+				FROM = { NOT = { has_country_flag = mo_pw_hit_recent } }
+			}
+		}
+		custom_cost_trigger = {
+			command_power > 19
+			has_equipment = { mo_drone_eq > 299 }
+		}
+		custom_cost_text = mo_pw_strike_cost
+		days_re_enable = 60
+		complete_effect = {
+			custom_effect_tooltip = mo_tt_pw_strike
+			hidden_effect = {
+				add_command_power = -20
+				add_equipment_to_stockpile = { type = mo_drone_eq amount = -300 }
+				FROM = {
+					set_country_flag = { flag = mo_pw_hit_recent value = 1 days = 20 }
+					mo_power_hit = yes
+					if = {
+						limit = { is_ai = no }
+						country_event = { id = mo_power.2 hours = 6 }
+					}
+				}
+			}
+		}
+		ai_will_do = {
+			base = 0
+			modifier = {
+				add = 5
+				has_equipment = { mo_drone_eq > 900 }
+				command_power > 39
+				FROM = {
+					check_variable = { mo_pw_grid > 0.6 }
+					num_of_factories > 5
+				}
+			}
+			modifier = {
+				factor = 3
+				FROM = { check_variable = { mo_pw_rsv < 0.1 } }
+			}
+		}
+	}
+}
+
+mo_shell_category = {
+	# Режим огня. ИИ выбирает его в mo_shell_ai по запасу
+	mo_shell_fire_normal = {
+		icon = generic_military
+		days_re_enable = 14
+		visible = {
+			check_variable = { mo_sh_use > 0 }
+			NOT = { check_variable = { mo_sh_mode = 0 } }
+		}
+		complete_effect = {
+			custom_effect_tooltip = mo_tt_sh_mode_normal
+			hidden_effect = {
+				set_variable = { mo_sh_mode = 0 }
+				mo_shell_update = yes
+			}
+		}
+		ai_will_do = { base = 0 }
+	}
+	mo_shell_fire_save = {
+		icon = generic_protection
+		days_re_enable = 14
+		visible = {
+			check_variable = { mo_sh_use > 0 }
+			NOT = { check_variable = { mo_sh_mode = 1 } }
+		}
+		complete_effect = {
+			custom_effect_tooltip = mo_tt_sh_mode_save
+			hidden_effect = {
+				set_variable = { mo_sh_mode = 1 }
+				mo_shell_update = yes
+			}
+		}
+		ai_will_do = { base = 0 }
+	}
+	mo_shell_fire_barrage = {
+		icon = generic_operation
+		days_re_enable = 14
+		visible = {
+			check_variable = { mo_sh_use > 0 }
+			NOT = { check_variable = { mo_sh_mode = 2 } }
+		}
+		complete_effect = {
+			custom_effect_tooltip = mo_tt_sh_mode_barrage
+			hidden_effect = {
+				set_variable = { mo_sh_mode = 2 }
+				mo_shell_update = yes
+			}
+		}
+		ai_will_do = { base = 0 }
+	}
+
+	# Посредники собирают снаряды по чужим складам: дороже своих, зато не нужны военные заводы
+	mo_shell_buy = {
+		icon = generic_consumer_goods
+		cost = 25
+		days_remove = 60
+		visible = { check_variable = { mo_sh_use > 0 } }
+		available = { num_of_available_civilian_factories > 0 }
+		complete_effect = {
+			custom_effect_tooltip = mo_tt_sh_buy
+			hidden_effect = { mo_shell_buy_start = yes }
+		}
+		remove_effect = {
+			custom_effect_tooltip = mo_tt_sh_buy_end
+			hidden_effect = { mo_shell_buy_end = yes }
+		}
+		ai_will_do = {
+			base = 0
+			modifier = { add = 30 has_country_flag = mo_sh_hungry }
+			modifier = { factor = 0 check_variable = { mo_sh_weeks > 8 } }
+		}
+	}
+
+	# Эшелон из своих запасов воюющей стране, у которой снарядов меньше чем на полгода
+	mo_shell_give_to = {
+		icon = generic_trucks
+		target_array = global.mo_shell_front
+		target_root_trigger = { check_variable = { mo_sh_stock > 9 } }
+		target_trigger = {
+			NOT = { tag = FROM }
+			FROM = {
+				exists = yes
+				NOT = { has_war_with = ROOT }
+			}
+		}
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = mo_tt_sh_has_stock
+				check_variable = { mo_sh_stock > 9 }
+			}
+		}
+		cost = 10
+		days_re_enable = 30
+		complete_effect = {
+			custom_effect_tooltip = mo_tt_sh_give
+			hidden_effect = { mo_shell_give = yes }
+		}
+		ai_will_do = {
+			base = 0
+			modifier = {
+				add = 20
+				FROM = { has_country_flag = mo_sh_hungry }
+				mo_shell_patron = yes
+			}
+			modifier = { factor = 2 FROM = { has_country_flag = mo_sh_empty } }
+			modifier = { factor = 0 check_variable = { mo_sh_spare < 10 } }
+			modifier = {
+				factor = 0
+				has_war = yes
+				check_variable = { mo_sh_weeks < 20 }
+			}
+		}
+	}
+}

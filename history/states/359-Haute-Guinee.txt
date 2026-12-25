@@ -2,10 +2,6 @@ state = {
 	id = 359
 	name = "STATE_359"
 
-	resources = {
-		aluminium = 6
-	}
-
 	history = {
 		owner = GUI
 		victory_points = {

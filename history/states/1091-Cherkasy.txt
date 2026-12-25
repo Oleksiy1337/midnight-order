@@ -12,9 +12,9 @@ state = {
 
 		buildings = {
 			infrastructure = 2
+			arms_factory = 1
 			anti_air_building = 1 # S-75 regiment
 			air_base = 1
-			arms_factory = 1
 		}
 
 	}

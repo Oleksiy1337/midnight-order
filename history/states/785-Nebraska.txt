@@ -24,8 +24,10 @@ state = {
 
 		buildings = {
 			infrastructure = 4
-			air_base = 1
 			industrial_complex = 1
+			mo_power_plant = 1
+			mo_renewable_plant = 1
+			air_base = 1
 		}
 		add_core_of = USA
 	}

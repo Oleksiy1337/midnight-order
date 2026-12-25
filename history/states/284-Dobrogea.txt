@@ -9,16 +9,12 @@ state = {
 		}
 		buildings = {
 			infrastructure = 2
+			mo_renewable_plant = 1
 			air_base = 1
-			dockyard = 1
-			arms_factory = 1
-			industrial_complex = 1
-			nuclear_reactor = 1
 			657 = {
 				naval_base = 6
 				#naval_facility = 1
 			}
-			mo_power_plant = 1
 		}
 		add_core_of = ROM
 

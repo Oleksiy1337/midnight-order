@@ -9,6 +9,7 @@ state = {
 			14515 22
 		}
 		buildings = {
+			mo_power_plant = 1
 		}
 
 	}

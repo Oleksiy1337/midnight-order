@@ -14,13 +14,15 @@ state = {
 
 		buildings = {
 			infrastructure = 4
+			industrial_complex = 5
+			mo_power_plant = 5
+			nuclear_reactor = 3
+			mo_hydro_plant = 1
+			mo_renewable_plant = 1
 			air_base = 10
-			industrial_complex = 4
-			nuclear_reactor = 1
 			9864 = {
 				naval_base = 2
 			}
-			mo_power_plant = 1
 		}
 		add_core_of = USA
 

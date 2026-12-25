@@ -4,14 +4,16 @@ state = {
 
 	history = {
 		owner = BHU
+		add_extra_state_shared_building_slots = 1
 		add_core_of = BHU
 		victory_points = {
 			8010 1
 		}
 		buildings = {
 			infrastructure = 1
-			air_base = 1
 			industrial_complex = 1
+			mo_hydro_plant = 1
+			air_base = 1
 		}
 
 	}

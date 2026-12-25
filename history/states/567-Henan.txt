@@ -5,14 +5,15 @@ state = {
 	state_category = megalopolis
 
 	resources = {
-		coal = 4
-		steel = 25
-		aluminium = 26
-		tungsten = 32
+		aluminium = 33
+		tungsten = 23
+		steel = 85
+		coal = 10
 	}
 
 	history = {
 		owner = CHI
+		add_extra_state_shared_building_slots = 23
 		victory_points = {
 			9958 10
 		}
@@ -81,11 +82,13 @@ state = {
 		}
 		buildings = {
 			infrastructure = 3
-			industrial_complex = 10
-			arms_factory = 4
+			industrial_complex = 30
+			arms_factory = 6
+			mo_power_plant = 40
+			mo_hydro_plant = 2
+			mo_renewable_plant = 5
 			air_base = 8
 			rocket_site = 1
-			mo_power_plant = 3
 			mo_underground_works = 1
 		}
 		add_core_of = CHI

@@ -6,6 +6,7 @@ state = {
 
 	history = {
 		owner = TUL
+		add_extra_state_shared_building_slots = 1
 		add_core_of = TUL
 		victory_points = { 13054 1 } #Nanumea
 		victory_points = { 13055 1 } #Nukufetau
@@ -14,8 +15,8 @@ state = {
 
 		buildings = {
 			infrastructure = 1
-			air_base = 1
 			industrial_complex = 1
+			air_base = 1
 			13056 = {
 				naval_base = 1
 			}

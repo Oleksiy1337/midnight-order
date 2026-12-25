@@ -30,14 +30,15 @@ state = {
 
 		buildings = {
 			infrastructure = 3
+			industrial_complex = 1
+			dockyard = 2
+			mo_power_plant = 5
+			nuclear_reactor = 1
 			fuel_silo = 5
 			air_base = 3
-			dockyard = 3
-			industrial_complex = 1
 			4464 = {
 				naval_base = 1
 			}
-			mo_power_plant = 1
 		}
 		add_core_of = USA
 	}

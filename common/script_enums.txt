@@ -734,4 +734,6 @@ script_enum_equipment_bonus_type = {
 	mo_heli_util_eq_2015
 	mo_heli_util_eq_2027
 	mo_heli_util_eq_2035
+	mo_shell_eq
+	mo_shell_eq_1
 }

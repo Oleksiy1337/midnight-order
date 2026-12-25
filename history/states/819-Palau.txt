@@ -6,13 +6,14 @@ state = {
 
 	history = {
 		owner = PAU
+		add_extra_state_shared_building_slots = 1
 		add_core_of = PAU
 		victory_points = { 12103 3 } #Ngerulmud
 
 		buildings = {
 			infrastructure = 2
-			air_base = 1
 			industrial_complex = 1
+			air_base = 1
 			12103 = {
 				naval_base = 2
 			}

@@ -10,7 +10,6 @@ state = {
 		buildings = {
 			infrastructure = 1
 			air_base = 3
-			arms_factory = 1
 			4115 = {
 				naval_base = 1
 			}

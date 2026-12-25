@@ -3,9 +3,8 @@ state = {
 	name = "STATE_521"
 
 	resources = {
-		steel = 24
-		aluminium = 3
-		chromium = 7
+		steel = 39
+		chromium = 3
 	}
 
 	history = {
@@ -33,15 +32,15 @@ state = {
 		}
 		buildings = {
 			infrastructure = 2
-			industrial_complex = 3
+			industrial_complex = 5
+			dockyard = 1
+			mo_power_plant = 1
+			mo_hydro_plant = 2
 			air_base = 2
 			10309 = {
 				naval_base = 4
 
 			}
-			dockyard = 1
-			synthetic_refinery = 1
-			mo_power_plant = 1
 		}
 		add_core_of = VIE
 

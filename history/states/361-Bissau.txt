@@ -4,17 +4,18 @@ state = {
 
 	history = {
 		owner = GUB
+		add_extra_state_shared_building_slots = 1
 		add_core_of = GUB
 		victory_points = {
 			12891 5
 		}
 		buildings = {
 			infrastructure = 0
+			industrial_complex = 1
 			12891 = {
 				naval_base = 1
 
 			}
-			industrial_complex = 1
 		}
 	}
 

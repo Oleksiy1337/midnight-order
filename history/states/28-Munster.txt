@@ -4,16 +4,19 @@ state = {
 
 	history = {
 		owner = IRE
+		add_extra_state_shared_building_slots = 1
 		add_core_of = IRE
 		victory_points = {
 			7394 1
 		}
 		buildings = {
 			infrastructure = 2
+			industrial_complex = 2
+			mo_power_plant = 1
+			mo_renewable_plant = 1
 			7394 = {
 				naval_base = 3
 			}
-			industrial_complex = 1
 		}
 
 	}

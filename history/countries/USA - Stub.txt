@@ -6,7 +6,7 @@ set_war_support = 0.45
 
 add_ideas = {
 	low_economic_mobilisation
-	free_trade
+	limited_exports
 	volunteer_only
 	mo_usa_global_overstretch
 	mo_usa_arsenal_backlog

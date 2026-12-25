@@ -203,15 +203,6 @@ mo_ukr_state_refresh = {
 		add_to_variable = { mo_dm_prod = -0.10 }
 	}
 	if = {
-		limit = { check_variable = { global.mo_ukr_light > 60 } }
-		add_to_variable = { mo_dm_prod = 0.05 }
-	}
-	if = {
-		limit = { check_variable = { global.mo_ukr_light < 35 } }
-		add_to_variable = { mo_dm_prod = -0.10 }
-		add_to_variable = { mo_dm_stab = -0.04 }
-	}
-	if = {
 		limit = { check_variable = { global.mo_ukr_accord > 60 } }
 		add_to_variable = { mo_dm_stab = 0.05 }
 	}
@@ -238,6 +229,17 @@ mo_ukr_state_refresh = {
 	if = {
 		limit = { has_global_flag = mo_deal_ports }
 		add_to_variable = { mo_dm_cg = -0.02 }
+	}
+	# Опора «Свет» это целость сетей: сколько тока дойдёт до цехов и домов, считает mo_power_update
+	if = {
+		limit = { check_variable = { mo_pw_on = 1 } }
+		mo_power_story = yes
+		mo_power_update = yes
+	}
+	# Опора «Деньги»: сколько сырья доезжает до заводов партнёров
+	if = {
+		limit = { has_dynamic_modifier = { modifier = mo_aid_state } }
+		mo_aid_update = yes
 	}
 }
 mo_ukr_guarantee_cost = {

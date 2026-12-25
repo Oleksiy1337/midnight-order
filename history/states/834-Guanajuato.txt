@@ -26,7 +26,8 @@ state = {
 		buildings = {
 			infrastructure = 1
 			industrial_complex = 4
-			mo_power_plant = 1
+			mo_power_plant = 2
+			mo_renewable_plant = 1
 		}
 		add_core_of = MEX
 		add_core_of = TAM

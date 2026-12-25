@@ -4,19 +4,21 @@ state = {
 
 	resources = {
 		oil = 5
-		coal = 2
+		aluminium = 21
 		steel = 3
-		aluminium = 36
+		coal = 2
 	}
 
 	history = {
 		owner = BHR
+		add_extra_state_shared_building_slots = 2
 		add_core_of = BHR
 		add_core_of = QTF
 		victory_points = { 13208 2 } #Manama
 		buildings = {
 			infrastructure = 2
-			arms_factory = 1
+			industrial_complex = 2
+			mo_power_plant = 4
 			air_base = 8
 			13208 = {
 				naval_base = 10
