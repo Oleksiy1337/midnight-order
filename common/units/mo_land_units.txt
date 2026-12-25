@@ -1,0 +1,1021 @@
+# Midnight Order: батальоны и роты современной войны.
+# Техника берётся из common/units/equipment/mo_modern_equipment.txt, открывают части технологии mo_*.
+# Числа в need читаются как штат одного батальона. Замысел и таблица: docs/ARMIES.md.
+sub_units = {
+
+	# Линейные батальоны
+
+	mo_apc_infantry = { # Мотопехота на колёсных и гусеничных БТР
+		abbreviation = "APC"
+		sprite = mechanized
+		map_icon_category = infantry
+		priority = 605
+		ai_priority = 200
+		active = no
+
+		type = {
+			mechanized
+		}
+
+		group = mobile
+
+		categories = {
+			category_front_line
+			category_all_infantry
+			category_army
+			category_vehicle_infantry
+			category_mobile_and_mobile_combat_sup
+		}
+
+		combat_width = 2
+		max_strength = 28
+		max_organisation = 60
+		default_morale = 0.3
+		manpower = 1000
+		training_time = 110
+		suppression = 2.2
+		weight = 0.9
+		supply_consumption = 0.11
+
+		essential = {
+			infantry_equipment
+			mo_apc_eq
+		}
+
+		transport = mo_apc_eq
+		need = {
+			infantry_equipment = 100
+			mo_apc_eq = 40
+		}
+
+		forest = {
+			attack = -0.15
+			movement = -0.2
+		}
+		mountain = {
+			attack = -0.05
+		}
+		jungle = {
+			attack = -0.25
+			movement = -0.3
+		}
+		marsh = {
+			attack = -0.1
+			movement = -0.1
+		}
+		urban = {
+			attack = -0.1
+		}
+		river = {
+			attack = -0.05
+			movement = -0.05
+		}
+		amphibious = {
+			attack = -0.3
+		}
+	}
+
+	mo_mrap_infantry = { # Пехота на бронированных машинах с защитой от мин
+		abbreviation = "MRP"
+		sprite = motorized
+		map_icon_category = infantry
+		priority = 602
+		ai_priority = 200
+		active = no
+
+		type = {
+			motorized
+		}
+
+		group = mobile
+
+		categories = {
+			category_front_line
+			category_all_infantry
+			category_army
+			category_vehicle_infantry
+			category_mobile_and_mobile_combat_sup
+		}
+
+		combat_width = 2
+		max_strength = 27.5
+		max_organisation = 60
+		default_morale = 0.3
+		manpower = 1000
+		training_time = 95
+		suppression = 2.4
+		weight = 0.8
+		supply_consumption = 0.08
+
+		essential = {
+			infantry_equipment
+			mo_mrap_eq
+		}
+
+		transport = mo_mrap_eq
+		need = {
+			infantry_equipment = 100
+			mo_mrap_eq = 40
+		}
+
+		forest = {
+			attack = -0.1
+			movement = -0.5
+		}
+		mountain = {
+			attack = -0.05
+		}
+		jungle = {
+			attack = -0.2
+			movement = -0.5
+		}
+		marsh = {
+			attack = -0.1
+			movement = -0.3
+		}
+		urban = {
+			attack = -0.1
+		}
+		river = {
+			attack = -0.1
+			movement = -0.1
+		}
+		amphibious = {
+			attack = -0.2
+		}
+	}
+
+	mo_assault_infantry = { # Штурмовая пехота: берёт дома и посадки, но быстро тает
+		abbreviation = "ASL"
+		sprite = infantry
+		map_icon_category = infantry
+		priority = 603
+		ai_priority = 180
+		active = no
+
+		type = {
+			infantry
+		}
+
+		group = infantry
+
+		categories = {
+			category_front_line
+			category_all_infantry
+			category_army
+			category_light_infantry
+		}
+
+		combat_width = 2
+		max_strength = 25
+		max_organisation = 65
+		default_morale = 0.35
+		manpower = 1000
+		training_time = 130
+		suppression = 1.5
+		weight = 0.5
+		supply_consumption = 0.07
+
+		soft_attack = 0.1
+		breakthrough = 0.3
+		defense = -0.05
+		can_be_parachuted = no
+
+		essential = {
+			infantry_equipment
+		}
+		need = {
+			infantry_equipment = 130
+			support_equipment = 10
+		}
+
+		forest = {
+			attack = 0.05
+		}
+		urban = {
+			attack = 0.15
+			defence = 0.05
+		}
+		fort = {
+			attack = 0.15
+		}
+		river = {
+			attack = -0.05
+		}
+		amphibious = {
+			attack = -0.2
+		}
+	}
+
+	mo_territorial = { # Территориальная оборона, резервисты и внутренние войска
+		abbreviation = "TDF"
+		sprite = infantry
+		map_icon_category = infantry
+		priority = 380
+		ai_priority = 120
+		active = no
+
+		type = {
+			infantry
+		}
+
+		group = infantry
+
+		categories = {
+			category_front_line
+			category_all_infantry
+			category_army
+			category_light_infantry
+			category_militia
+		}
+
+		combat_width = 2
+		max_strength = 22
+		max_organisation = 45
+		default_morale = 0.3
+		manpower = 900
+		training_time = 60
+		suppression = 2.5
+		weight = 0.5
+		supply_consumption = 0.045
+
+		soft_attack = -0.15
+		breakthrough = -0.3
+		entrenchment = 1
+		need = {
+			infantry_equipment = 80
+		}
+
+		urban = {
+			defence = 0.05
+		}
+		forest = {
+			defence = 0.05
+		}
+	}
+
+	mo_spg_battalion = { # Дивизион гаубиц: 18 стволов
+		abbreviation = "SPG"
+		sprite = artillery
+		map_icon_category = infantry
+		priority = 1203
+		ai_priority = 120
+		active = no
+
+		type = {
+			motorized
+			artillery
+		}
+
+		group = mobile_combat_support
+
+		categories = {
+			category_army
+			category_line_artillery
+			category_artillery
+			category_mobile_and_mobile_combat_sup
+		}
+
+		combat_width = 3
+		max_strength = 1.6
+		max_organisation = 0
+		default_morale = 0.1
+		manpower = 500
+		training_time = 120
+		weight = 0.5
+		supply_consumption = 0.24
+
+		is_artillery_brigade = yes
+
+		essential = {
+			mo_arty_eq
+			motorized_equipment
+		}
+
+		transport = motorized_equipment
+		need = {
+			mo_arty_eq = 18
+			motorized_equipment = 18
+		}
+
+		forest = {
+			attack = -0.2
+			movement = -0.5
+		}
+		hills = {
+			movement = -0.05
+		}
+		mountain = {
+			movement = -0.2
+		}
+		jungle = {
+			attack = -0.25
+			movement = -0.5
+		}
+		marsh = {
+			attack = -0.2
+			movement = -0.3
+		}
+		fort = {
+			attack = 0.1
+		}
+		river = {
+			attack = -0.2
+			movement = -0.2
+		}
+		amphibious = {
+			attack = -0.4
+		}
+	}
+
+	mo_mlrs_battalion = { # Дивизион реактивных систем: 12 установок
+		abbreviation = "MLR"
+		sprite = artillery
+		map_icon_category = infantry
+		priority = 1202
+		ai_priority = 100
+		active = no
+
+		type = {
+			motorized
+			artillery
+			rocket
+		}
+
+		group = mobile_combat_support
+
+		categories = {
+			category_army
+			category_line_artillery
+			category_artillery
+			category_mobile_and_mobile_combat_sup
+			category_rocket_artillery
+		}
+
+		combat_width = 3
+		max_strength = 1.6
+		max_organisation = 0
+		default_morale = 0.1
+		manpower = 450
+		training_time = 120
+		weight = 0.5
+		supply_consumption = 0.24
+
+		is_artillery_brigade = yes
+
+		essential = {
+			mo_mlrs_eq
+			motorized_equipment
+		}
+
+		transport = motorized_equipment
+		need = {
+			mo_mlrs_eq = 12
+			motorized_equipment = 16
+		}
+
+		forest = {
+			attack = -0.2
+			movement = -0.5
+		}
+		hills = {
+			movement = -0.05
+		}
+		mountain = {
+			movement = -0.2
+		}
+		jungle = {
+			attack = -0.25
+			movement = -0.5
+		}
+		marsh = {
+			attack = -0.2
+			movement = -0.3
+		}
+		fort = {
+			attack = 0.1
+		}
+		river = {
+			attack = -0.2
+			movement = -0.2
+		}
+		amphibious = {
+			attack = -0.4
+		}
+	}
+
+	mo_sam_battalion = { # Зенитный ракетный дивизион войсковой ПВО
+		abbreviation = "SAM"
+		sprite = infantry
+		map_icon_category = infantry
+		priority = 302
+		ai_priority = 40
+		active = no
+
+		type = {
+			motorized
+			anti_air
+		}
+
+		group = mobile_combat_support
+
+		categories = {
+			category_army
+			category_line_artillery
+			category_anti_air
+			category_mobile_and_mobile_combat_sup
+		}
+
+		combat_width = 1
+		max_strength = 1.6
+		max_organisation = 0
+		default_morale = 0.1
+		manpower = 450
+		training_time = 120
+		weight = 0.5
+		supply_consumption = 0.14
+
+		essential = {
+			mo_sam_eq
+			motorized_equipment
+		}
+
+		transport = motorized_equipment
+		need = {
+			mo_sam_eq = 12
+			motorized_equipment = 12
+		}
+
+		forest = {
+			attack = -0.2
+			movement = -0.5
+		}
+		hills = {
+			movement = -0.05
+		}
+		mountain = {
+			movement = -0.2
+		}
+		jungle = {
+			attack = -0.25
+			movement = -0.5
+		}
+		marsh = {
+			attack = -0.2
+			movement = -0.3
+		}
+		fort = {
+			attack = 0.1
+		}
+		river = {
+			attack = -0.2
+			movement = -0.2
+		}
+		amphibious = {
+			attack = -0.4
+		}
+	}
+
+	mo_drone_battalion = { # Батальон беспилотных систем: разведка и ударные расчёты
+		abbreviation = "UAV"
+		sprite = motorized
+		map_icon_category = infantry
+		priority = 610
+		ai_priority = 150
+		active = no
+
+		type = {
+			motorized
+		}
+
+		group = mobile
+
+		categories = {
+			category_front_line
+			category_army
+			category_mobile_and_mobile_combat_sup
+		}
+
+		combat_width = 1
+		max_strength = 12
+		max_organisation = 45
+		default_morale = 0.35
+		manpower = 600
+		training_time = 110
+		suppression = 0.5
+		weight = 0.4
+		supply_consumption = 0.05
+
+		recon = 0.5
+		soft_attack = 0.8
+		hard_attack = 0.8
+		defense = 0.2
+
+		essential = {
+			mo_drone_eq
+			infantry_equipment
+		}
+
+		transport = motorized_equipment
+		need = {
+			mo_drone_eq = 150
+			infantry_equipment = 40
+			motorized_equipment = 20
+		}
+
+		forest = {
+			attack = -0.2
+		}
+		jungle = {
+			attack = -0.3
+		}
+		urban = {
+			attack = -0.05
+			defence = 0.05
+		}
+		plains = {
+			attack = 0.1
+			defence = 0.1
+		}
+		desert = {
+			attack = 0.1
+			defence = 0.1
+		}
+	}
+
+	# Роты поддержки
+
+	mo_drone_company = { # Рота ударных и разведывательных дронов
+		abbreviation = "DRN"
+		sprite = infantry
+		map_icon_category = infantry
+		priority = 0
+		ai_priority = 0
+		active = no
+		affects_speed = no
+
+		type = {
+			infantry
+			support
+		}
+
+		group = support
+
+		categories = {
+			category_support_battalions
+			category_divisional_support_battalions
+			category_army
+		}
+
+		regimental = no
+		combat_width = 0
+		max_strength = 0.6
+		max_organisation = 10
+		default_morale = 0.3
+		manpower = 200
+		training_time = 110
+		weight = 0.1
+		supply_consumption = 0.03
+		can_be_parachuted = no
+
+		recon = 1
+		initiative = 0.05
+		soft_attack = 0.6
+		hard_attack = 0.6
+		ap_attack = 0.1
+
+		essential = {
+			mo_drone_eq
+		}
+		need = {
+			mo_drone_eq = 60
+			support_equipment = 10
+		}
+
+		forest = {
+			attack = -0.2
+		}
+		jungle = {
+			attack = -0.3
+		}
+		urban = {
+			attack = -0.05
+			defence = 0.05
+		}
+		plains = {
+			attack = 0.1
+			defence = 0.1
+		}
+		desert = {
+			attack = 0.1
+			defence = 0.1
+		}
+
+		same_support_type = mo_drone_company
+	}
+
+	mo_ew_company = { # Рота РЭБ: глушит чужие дроны и связь
+		abbreviation = "EW"
+		sprite = infantry
+		map_icon_category = infantry
+		priority = 0
+		ai_priority = 0
+		active = no
+		affects_speed = no
+
+		type = {
+			infantry
+			support
+		}
+
+		group = support
+
+		categories = {
+			category_support_battalions
+			category_divisional_support_battalions
+			category_army
+		}
+
+		regimental = no
+		combat_width = 0
+		max_strength = 0.6
+		max_organisation = 10
+		default_morale = 0.3
+		manpower = 150
+		training_time = 120
+		weight = 0.1
+		supply_consumption = 0.02
+		can_be_parachuted = no
+
+		initiative = 0.05
+		entrenchment = 2
+		battalion_mult = {
+			category = category_all_infantry
+			defense = 0.05
+		}
+
+		essential = {
+			support_equipment
+		}
+		need = {
+			support_equipment = 30
+			motorized_equipment = 8
+		}
+
+		same_support_type = mo_ew_company
+	}
+
+	mo_antidrone_company = { # Рота ПТРК, ПЗРК и ружей против дронов
+		abbreviation = "ATD"
+		sprite = anti_tank
+		map_icon_category = infantry
+		priority = 0
+		ai_priority = 0
+		active = no
+		affects_speed = no
+
+		type = {
+			infantry
+			support
+		}
+
+		group = support
+
+		categories = {
+			category_support_battalions
+			category_divisional_support_battalions
+			category_army
+			category_anti_tank
+		}
+
+		regimental = no
+		combat_width = 0
+		max_strength = 0.4
+		max_organisation = 5
+		default_morale = 0.3
+		manpower = 200
+		training_time = 110
+		weight = 0.1
+		supply_consumption = 0.03
+		can_be_parachuted = no
+
+		defense = 0.2
+		hard_attack = 0.3
+		air_attack = -0.3
+
+		essential = {
+			mo_inf_antidrone_eq
+		}
+		need = {
+			mo_inf_antidrone_eq = 24
+			support_equipment = 5
+		}
+
+		same_support_type = mo_antidrone_company
+	}
+
+	mo_shorad_company = { # Зенитная батарея малой дальности
+		abbreviation = "SHR"
+		sprite = infantry
+		map_icon_category = infantry
+		priority = 0
+		ai_priority = 0
+		active = no
+		affects_speed = no
+
+		type = {
+			infantry
+			support
+		}
+
+		group = support
+
+		categories = {
+			category_support_battalions
+			category_divisional_support_battalions
+			category_army
+			category_anti_air
+		}
+
+		regimental = no
+		combat_width = 0
+		max_strength = 0.2
+		max_organisation = 0
+		default_morale = 0.3
+		manpower = 180
+		training_time = 120
+		weight = 0.1
+		supply_consumption = 0.06
+		can_be_parachuted = no
+
+		air_attack = -0.35
+		soft_attack = -0.5
+		hard_attack = -0.5
+		defense = -0.4
+
+		essential = {
+			mo_sam_eq
+		}
+		need = {
+			mo_sam_eq = 6
+			motorized_equipment = 6
+		}
+
+		same_support_type = anti_air
+	}
+
+	mo_spg_company = { # Батарея гаубиц
+		abbreviation = "ART"
+		sprite = artillery
+		map_icon_category = infantry
+		priority = 0
+		ai_priority = 0
+		active = no
+		affects_speed = no
+
+		type = {
+			infantry
+			support
+		}
+
+		group = support
+
+		categories = {
+			category_support_battalions
+			category_divisional_support_battalions
+			category_army
+			category_artillery
+			category_support_artillery
+		}
+
+		regimental = no
+		combat_width = 0
+		max_strength = 0.2
+		max_organisation = 0
+		default_morale = 0.3
+		manpower = 200
+		training_time = 120
+		weight = 0.1
+		supply_consumption = 0.14
+		can_be_parachuted = no
+
+		soft_attack = -0.4
+		hard_attack = -0.5
+		ap_attack = -0.15
+		defense = -0.4
+		breakthrough = -0.4
+
+		essential = {
+			mo_arty_eq
+		}
+		need = {
+			mo_arty_eq = 8
+			motorized_equipment = 8
+		}
+
+		same_support_type = artillery
+	}
+
+	mo_ugv_company = { # Рота подвоза: грузовики и наземные роботы
+		abbreviation = "UGV"
+		sprite = infantry
+		map_icon_category = infantry
+		priority = 0
+		ai_priority = 0
+		active = no
+		affects_speed = no
+
+		type = {
+			infantry
+			support
+		}
+
+		group = support
+
+		categories = {
+			category_support_battalions
+			category_divisional_support_battalions
+			category_army
+		}
+
+		regimental = no
+		combat_width = 0
+		max_strength = 0.6
+		max_organisation = 10
+		default_morale = 0.3
+		manpower = 200
+		training_time = 110
+		weight = 0.1
+		supply_consumption = 0.01
+		can_be_parachuted = no
+
+		supply_consumption_factor = -0.08
+		casualty_trickleback = 0.1
+		experience_loss_factor = -0.05
+
+		essential = {
+			mo_ugv_eq
+		}
+		need = {
+			mo_ugv_eq = 20
+			support_equipment = 10
+		}
+
+		same_support_type = logistics_company
+	}
+
+	mo_heli_attack_company = { # Эскадрилья ударных вертолётов
+		abbreviation = "AHL"
+		sprite = helicopter_brigade
+		map_icon_category = infantry
+		priority = 0
+		ai_priority = 0
+		active = no
+		affects_speed = no
+
+		type = {
+			infantry
+			support
+		}
+
+		group = support
+
+		categories = {
+			category_support_battalions
+			category_divisional_support_battalions
+			category_army
+			category_helicopter_support_companies
+		}
+
+		regimental = no
+		combat_width = 0
+		max_strength = 0.6
+		max_organisation = 10
+		default_morale = 0.3
+		manpower = 250
+		training_time = 150
+		weight = 0.1
+		supply_consumption = 0.12
+		can_be_parachuted = no
+
+		initiative = 0.05
+		breakthrough = 0.2
+
+		essential = {
+			mo_heli_atk_eq
+		}
+		need = {
+			mo_heli_atk_eq = 12
+			support_equipment = 10
+		}
+
+		same_support_type = helicopter_recon
+	}
+
+	mo_heli_transport_company = { # Эскадрилья транспортных вертолётов
+		abbreviation = "THL"
+		sprite = helicopter_brigade
+		map_icon_category = infantry
+		priority = 0
+		ai_priority = 0
+		active = no
+		affects_speed = no
+
+		type = {
+			infantry
+			support
+		}
+
+		group = support
+
+		categories = {
+			category_support_battalions
+			category_divisional_support_battalions
+			category_army
+			category_helicopter_support_companies
+		}
+
+		regimental = no
+		combat_width = 0
+		max_strength = 0.6
+		max_organisation = 10
+		default_morale = 0.3
+		manpower = 250
+		training_time = 140
+		weight = 0.1
+		supply_consumption = 0.09
+		can_be_parachuted = no
+
+		recon = 0.5
+		casualty_trickleback = 0.15
+		experience_loss_factor = -0.05
+		supply_consumption_factor = -0.05
+
+		essential = {
+			mo_heli_util_eq
+		}
+		need = {
+			mo_heli_util_eq = 12
+			support_equipment = 10
+		}
+
+		same_support_type = helicopter_transport
+	}
+
+	mo_usv_company = { # Рота морских дронов и катеров
+		abbreviation = "USV"
+		sprite = infantry
+		map_icon_category = infantry
+		priority = 0
+		ai_priority = 0
+		active = no
+		affects_speed = no
+
+		type = {
+			infantry
+			support
+		}
+
+		group = support
+
+		categories = {
+			category_support_battalions
+			category_divisional_support_battalions
+			category_army
+		}
+
+		regimental = no
+		combat_width = 0
+		max_strength = 0.6
+		max_organisation = 10
+		default_morale = 0.3
+		manpower = 180
+		training_time = 110
+		weight = 0.1
+		supply_consumption = 0.03
+		can_be_parachuted = no
+
+		essential = {
+			mo_usv_eq
+		}
+		need = {
+			mo_usv_eq = 12
+			support_equipment = 10
+		}
+
+		river = {
+			attack = 0.1
+			movement = 0.1
+		}
+		amphibious = {
+			attack = 0.2
+		}
+		marsh = {
+			attack = 0.05
+			movement = 0.05
+		}
+
+		same_support_type = mo_usv_company
+	}
+
+}

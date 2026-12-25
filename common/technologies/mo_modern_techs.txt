@@ -11,6 +11,7 @@ technologies = {
 	# 1. ПЕХОТА И СНАРЯЖЕНИЕ -> infantry_folder (x=10, x=12)
 	# ---------------------------------------------------------------------
 	mo_inf_small_arms_1960 = {
+		enable_subunits = { infantry mo_territorial }
 		research_cost = 1.0
 		start_year = 1960
 		categories = { infantry_weapons infantry_tech }
@@ -27,6 +28,7 @@ technologies = {
 	}
 
 	mo_inf_small_arms_2000 = {
+		enable_subunits = { mo_assault_infantry }
 		research_cost = 1.4
 		start_year = 2000
 		categories = { infantry_weapons infantry_tech }
@@ -62,6 +64,7 @@ technologies = {
 	}
 
 	mo_inf_atgm_1990 = {
+		enable_subunits = { mo_antidrone_company }
 		research_cost = 1.4
 		start_year = 1990
 		categories = { cat_anti_tank infantry_tech }
@@ -109,6 +112,7 @@ technologies = {
 	# 2. БРОНЕТЕХНИКА -> nsb_armour_folder / armour_folder (x=8, x=10)
 	# ---------------------------------------------------------------------
 	mo_mbt_gen1_1960 = {
+		enable_subunits = { medium_armor }
 		research_cost = 1.2
 		start_year = 1960
 		categories = { armor cat_medium_armor }
@@ -189,6 +193,7 @@ technologies = {
 	# 3. БПЛА И НАЗЕМНЫЕ ДРОНЫ -> air_techs_folder (x=12) / bba_air_techs_folder (x=6)
 	# ---------------------------------------------------------------------
 	mo_uav_recon_2020 = {
+		enable_subunits = { mo_drone_company }
 		research_cost = 1.4
 		start_year = 2010
 		categories = { mo_drone_tech light_air }
@@ -201,6 +206,7 @@ technologies = {
 	}
 
 	mo_fpv_drones_2023 = {
+		enable_subunits = { mo_drone_battalion }
 		research_cost = 1.6
 		start_year = 2020
 		categories = { mo_drone_tech cas_bomber }
@@ -277,6 +283,7 @@ technologies = {
 	# 5. АРТИЛЛЕРИЯ, ПВО И ПРО -> artillery_folder (x=7, x=9, x=11)
 	# ---------------------------------------------------------------------
 	mo_arty_towed_1960 = {
+		enable_subunits = { mo_spg_battalion mo_spg_company }
 		research_cost = 1.1
 		start_year = 1970
 		categories = { artillery }
@@ -318,6 +325,7 @@ technologies = {
 	}
 
 	mo_manpads_shorad_2020 = {
+		enable_subunits = { mo_sam_battalion mo_shorad_company }
 		research_cost = 1.4
 		start_year = 1970
 		categories = { mo_bmd_tech cat_anti_air }
@@ -364,6 +372,7 @@ technologies = {
 	}
 
 	mo_precision_mlrs_2021 = {
+		enable_subunits = { mo_mlrs_battalion }
 		research_cost = 1.5
 		start_year = 1990
 		categories = { mo_missile_tech artillery }
@@ -400,6 +409,7 @@ technologies = {
 	# 6. ФЛОТ И МОРСКИЕ БПЛА (БЭК) -> naval_folder / mtgnavalfolder (x=10)
 	# ---------------------------------------------------------------------
 	mo_coastal_ashm_1990 = {
+		enable_subunits = { mo_usv_company }
 		research_cost = 1.4
 		start_year = 1980
 		categories = { naval_equipment mo_missile_tech }
@@ -451,6 +461,7 @@ technologies = {
 	# 7. РЭБ, СВЯЗЬ, C4ISR -> electronics_folder (x=13)
 	# ---------------------------------------------------------------------
 	mo_tactical_ew_2021 = {
+		enable_subunits = { mo_ew_company }
 		enable_building = { building = mo_ew_center level = 1 }
 		research_cost = 1.4
 		start_year = 2018
@@ -567,6 +578,7 @@ technologies = {
 	# 9. БРОНЕТРАНСПОРТЁРЫ (БТР) -> nsb_armour_folder / armour_folder
 	# ---------------------------------------------------------------------
 	mo_apc_1970 = {
+		enable_subunits = { mo_apc_infantry }
 		research_cost = 1.2
 		start_year = 1978
 		folder = { name = nsb_armour_folder position = { x = 0 y = 2 } }
@@ -617,6 +629,7 @@ technologies = {
 	# 10. ЛЁГКИЕ ББМ И MRAP -> nsb_armour_folder / armour_folder
 	# ---------------------------------------------------------------------
 	mo_mrap_1990 = {
+		enable_subunits = { mo_mrap_infantry }
 		research_cost = 1.2
 		start_year = 1990
 		folder = { name = nsb_armour_folder position = { x = 0 y = 4 } }
@@ -655,6 +668,7 @@ technologies = {
 	# 11. МОТОРИЗАЦИЯ И ТЫЛОВЫЕ ГРУЗОВИКИ (2015)
 	# ---------------------------------------------------------------------
 	mo_mot_log_2015 = {
+		enable_subunits = { mo_ugv_company }
 		research_cost = 1.4
 		start_year = 2015
 		folder = { name = infantry_folder position = { x = 0 y = 12 } }
@@ -670,6 +684,7 @@ technologies = {
 	# 12. УДАРНЫЕ ВЕРТОЛЁТЫ (1967–2032) -> bba_air_techs_folder / air_techs_folder
 	# ---------------------------------------------------------------------
 	mo_heli_atk_1967 = {
+		enable_subunits = { mo_heli_attack_company }
 		research_cost = 1.3
 		start_year = 1967
 		categories = { cas_bomber air_equipment }
@@ -739,6 +754,7 @@ technologies = {
 	# 13. ТРАНСПОРТНО-БОЕВЫЕ И МНОГОЦЕЛЕВЫЕ ВЕРТОЛЁТЫ (1960–2035)
 	# ---------------------------------------------------------------------
 	mo_heli_util_1960 = {
+		enable_subunits = { mo_heli_transport_company }
 		research_cost = 1.1
 		start_year = 1960
 		categories = { logistics_tech air_equipment }

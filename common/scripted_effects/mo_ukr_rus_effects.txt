@@ -2375,7 +2375,7 @@ mo_roll_guarantees = {
 		add_to_variable = { global.mo_ukr_money = 3 }
 		add_to_variable = { global.mo_europe_order = 1 }
 		add_to_variable = { global.mo_fear_ukr = -2 }
-		add_equipment_to_stockpile = { type = mo_infantry_eq_2018 amount = 3000 producer = UKR }
+		add_equipment_to_stockpile = { type = infantry_equipment_3 amount = 3000 producer = UKR }
 		mo_ur_clamp = yes
 	}
 	else_if = {

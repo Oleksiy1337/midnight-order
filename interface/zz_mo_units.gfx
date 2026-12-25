@@ -1,0 +1,37 @@
+# Значки новых частей из common/units/mo_land_units.txt. Кадр 1: силуэт, кадр 2: тактический знак.
+spriteTypes = {
+	spriteType = { name = "GFX_unit_mo_apc_infantry_icon_medium" textureFile = "gfx/interface/counters/mo/mo_apc_infantry.dds" noOfFrames = 2 }
+	spriteType = { name = "GFX_unit_mo_apc_infantry_icon_medium_white" textureFile = "gfx/interface/counters/mo/mo_apc_infantry_onmap.dds" noOfFrames = 2 }
+	spriteType = { name = "GFX_unit_mo_mrap_infantry_icon_medium" textureFile = "gfx/interface/counters/mo/mo_mrap_infantry.dds" noOfFrames = 2 }
+	spriteType = { name = "GFX_unit_mo_mrap_infantry_icon_medium_white" textureFile = "gfx/interface/counters/mo/mo_mrap_infantry_onmap.dds" noOfFrames = 2 }
+	spriteType = { name = "GFX_unit_mo_assault_infantry_icon_medium" textureFile = "gfx/interface/counters/mo/mo_assault_infantry.dds" noOfFrames = 2 }
+	spriteType = { name = "GFX_unit_mo_assault_infantry_icon_medium_white" textureFile = "gfx/interface/counters/mo/mo_assault_infantry_onmap.dds" noOfFrames = 2 }
+	spriteType = { name = "GFX_unit_mo_territorial_icon_medium" textureFile = "gfx/interface/counters/mo/mo_territorial.dds" noOfFrames = 2 }
+	spriteType = { name = "GFX_unit_mo_territorial_icon_medium_white" textureFile = "gfx/interface/counters/mo/mo_territorial_onmap.dds" noOfFrames = 2 }
+	spriteType = { name = "GFX_unit_mo_spg_battalion_icon_medium" textureFile = "gfx/interface/counters/mo/mo_spg_battalion.dds" noOfFrames = 2 }
+	spriteType = { name = "GFX_unit_mo_spg_battalion_icon_medium_white" textureFile = "gfx/interface/counters/mo/mo_spg_battalion_onmap.dds" noOfFrames = 2 }
+	spriteType = { name = "GFX_unit_mo_mlrs_battalion_icon_medium" textureFile = "gfx/interface/counters/mo/mo_mlrs_battalion.dds" noOfFrames = 2 }
+	spriteType = { name = "GFX_unit_mo_mlrs_battalion_icon_medium_white" textureFile = "gfx/interface/counters/mo/mo_mlrs_battalion_onmap.dds" noOfFrames = 2 }
+	spriteType = { name = "GFX_unit_mo_sam_battalion_icon_medium" textureFile = "gfx/interface/counters/mo/mo_sam_battalion.dds" noOfFrames = 2 }
+	spriteType = { name = "GFX_unit_mo_sam_battalion_icon_medium_white" textureFile = "gfx/interface/counters/mo/mo_sam_battalion_onmap.dds" noOfFrames = 2 }
+	spriteType = { name = "GFX_unit_mo_drone_battalion_icon_medium" textureFile = "gfx/interface/counters/mo/mo_drone_battalion.dds" noOfFrames = 2 }
+	spriteType = { name = "GFX_unit_mo_drone_battalion_icon_medium_white" textureFile = "gfx/interface/counters/mo/mo_drone_battalion_onmap.dds" noOfFrames = 2 }
+	spriteType = { name = "GFX_unit_mo_drone_company_icon_medium" textureFile = "gfx/interface/counters/mo/mo_drone_company.dds" noOfFrames = 2 }
+	spriteType = { name = "GFX_unit_mo_drone_company_icon_medium_white" textureFile = "gfx/interface/counters/mo/mo_drone_company_onmap.dds" noOfFrames = 2 }
+	spriteType = { name = "GFX_unit_mo_ew_company_icon_medium" textureFile = "gfx/interface/counters/mo/mo_ew_company.dds" noOfFrames = 2 }
+	spriteType = { name = "GFX_unit_mo_ew_company_icon_medium_white" textureFile = "gfx/interface/counters/mo/mo_ew_company_onmap.dds" noOfFrames = 2 }
+	spriteType = { name = "GFX_unit_mo_antidrone_company_icon_medium" textureFile = "gfx/interface/counters/mo/mo_antidrone_company.dds" noOfFrames = 2 }
+	spriteType = { name = "GFX_unit_mo_antidrone_company_icon_medium_white" textureFile = "gfx/interface/counters/mo/mo_antidrone_company_onmap.dds" noOfFrames = 2 }
+	spriteType = { name = "GFX_unit_mo_shorad_company_icon_medium" textureFile = "gfx/interface/counters/mo/mo_shorad_company.dds" noOfFrames = 2 }
+	spriteType = { name = "GFX_unit_mo_shorad_company_icon_medium_white" textureFile = "gfx/interface/counters/mo/mo_shorad_company_onmap.dds" noOfFrames = 2 }
+	spriteType = { name = "GFX_unit_mo_spg_company_icon_medium" textureFile = "gfx/interface/counters/mo/mo_spg_company.dds" noOfFrames = 2 }
+	spriteType = { name = "GFX_unit_mo_spg_company_icon_medium_white" textureFile = "gfx/interface/counters/mo/mo_spg_company_onmap.dds" noOfFrames = 2 }
+	spriteType = { name = "GFX_unit_mo_ugv_company_icon_medium" textureFile = "gfx/interface/counters/mo/mo_ugv_company.dds" noOfFrames = 2 }
+	spriteType = { name = "GFX_unit_mo_ugv_company_icon_medium_white" textureFile = "gfx/interface/counters/mo/mo_ugv_company_onmap.dds" noOfFrames = 2 }
+	spriteType = { name = "GFX_unit_mo_heli_attack_company_icon_medium" textureFile = "gfx/interface/counters/mo/mo_heli_attack_company.dds" noOfFrames = 2 }
+	spriteType = { name = "GFX_unit_mo_heli_attack_company_icon_medium_white" textureFile = "gfx/interface/counters/mo/mo_heli_attack_company_onmap.dds" noOfFrames = 2 }
+	spriteType = { name = "GFX_unit_mo_heli_transport_company_icon_medium" textureFile = "gfx/interface/counters/mo/mo_heli_transport_company.dds" noOfFrames = 2 }
+	spriteType = { name = "GFX_unit_mo_heli_transport_company_icon_medium_white" textureFile = "gfx/interface/counters/mo/mo_heli_transport_company_onmap.dds" noOfFrames = 2 }
+	spriteType = { name = "GFX_unit_mo_usv_company_icon_medium" textureFile = "gfx/interface/counters/mo/mo_usv_company.dds" noOfFrames = 2 }
+	spriteType = { name = "GFX_unit_mo_usv_company_icon_medium_white" textureFile = "gfx/interface/counters/mo/mo_usv_company_onmap.dds" noOfFrames = 2 }
+}

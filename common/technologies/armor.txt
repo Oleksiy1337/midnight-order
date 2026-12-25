@@ -1,15 +1,13 @@
 technologies = {
 	### GERMAN TANK NAMES IN COMMENTS SO YOU CAN FIND STUFF MORE EASILY
 	gwtank = { #Leichttraktor
-
 		enable_equipments = {
-			gw_tank_equipment
-
+			mo_mbt_1960
 		}
 		enable_subunits = {
-			light_armor
-
+			medium_armor
 		}
+
 		on_research_complete_limit = {
 			NOT = {	has_template_containing_unit = light_armor }
 			NOT = {	has_template_containing_unit = heavy_armor }
@@ -699,25 +697,20 @@ technologies = {
 	}
 
 	basic_medium_tank = { #Panzer III
-
 		enable_equipments = {
-			medium_tank_equipment_1
+			mo_mbt_1980
 		}
-
 		enable_subunits = {
 			medium_armor
 		}
+
+
 
 
 		research_cost = 2
 		start_year = 1978
 
 
-		sub_technologies = {
-			basic_medium_td
-			basic_medium_art
-			basic_medium_spaa
-		}
 
 		ai_will_do = {
 			base = 2
@@ -929,21 +922,16 @@ technologies = {
 	}
 
 	improved_medium_tank = { #Panzer IV
-
 		enable_equipments = {
-			medium_tank_equipment_2
+			mo_mbt_2000
 		}
+
 
 
 		research_cost = 2
 		start_year = 2005
 
 
-		sub_technologies = {
-			improved_medium_td
-			improved_medium_art
-			improved_medium_spaa
-		}
 
 		ai_will_do = {
 			base = 3
@@ -1149,21 +1137,16 @@ technologies = {
 	}
 
 	advanced_medium_tank = { #Panther
-
 		enable_equipments = {
-			medium_tank_equipment_3
+			mo_mbt_2024
 		}
+
 
 
 		research_cost = 2
 		start_year = 2024
 
 
-		sub_technologies = {
-			advanced_medium_td
-			advanced_medium_art
-			advanced_medium_spaa
-		}
 
 
 		ai_will_do = {

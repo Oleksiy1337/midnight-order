@@ -18,58 +18,15 @@ technologies = {
 
 	### GERMAN TANK NAMES IN COMMENTS SO YOU CAN FIND STUFF MORE EASILY
 	gwtank_chassis = { #Leichttraktor
+		enable_equipments = {
+			mo_mbt_1960
+		}
+		enable_subunits = {
+			medium_armor
+		}
 
 		show_equipment_icon = yes
 
-		enable_equipments = {
-			light_tank_chassis_0
-			medium_tank_chassis_0
-			heavy_tank_chassis_0
-			light_tank_destroyer_chassis_0
-			medium_tank_destroyer_chassis_0
-			heavy_tank_destroyer_chassis_0
-			light_tank_artillery_chassis_0
-			medium_tank_artillery_chassis_0
-			heavy_tank_artillery_chassis_0
-			light_tank_aa_chassis_0
-			medium_tank_aa_chassis_0
-			heavy_tank_aa_chassis_0
-		}
-		enable_equipment_modules = {
-			tank_torsion_bar_suspension
-			tank_riveted_armor
-			tank_gasoline_engine
-			tank_diesel_engine
-			tank_petrol_electric_engine
-			tank_cast_armor
-			tank_christie_suspension
-			tank_bogie_suspension
-			tank_interleaved_suspension
-			tank_light_one_man_tank_turret
-			tank_light_two_man_tank_turret
-			tank_light_three_man_tank_turret
-			tank_light_fixed_superstructure_turret
-			tank_medium_one_man_tank_turret
-			tank_medium_two_man_tank_turret
-			tank_medium_three_man_tank_turret
-			tank_medium_fixed_superstructure_turret
-			tank_heavy_two_man_tank_turret
-			tank_heavy_three_man_tank_turret
-			tank_heavy_fixed_superstructure_turret
-			tank_super_heavy_four_man_tank_turret
-			tank_super_heavy_three_man_tank_turret
-			tank_modern_tank_turret
-			sloped_armor
-			extra_ammo_storage
-			wet_ammo_storage
-			smoke_launchers
-			expanded_fuel_tank
-		}
-		enable_subunits = {
-			light_armor
-			medium_armor
-			heavy_armor
-		}
 		on_research_complete_limit = {
 			NOT = {	has_template_containing_unit = light_armor }
 			NOT = {	has_template_containing_unit = heavy_armor }
@@ -504,17 +461,14 @@ technologies = {
 	}
 
 	basic_medium_tank_chassis = { #Panzer III
-
 		enable_equipments = {
-			medium_tank_chassis_1
-			medium_tank_destroyer_chassis_1
-			medium_tank_artillery_chassis_1
-			medium_tank_aa_chassis_1
+			mo_mbt_1980
 		}
-
 		enable_subunits = {
 			medium_armor
 		}
+
+
 
 		on_research_complete_limit = {
 			NOT = {	has_template_containing_unit = light_armor }
@@ -632,83 +586,16 @@ technologies = {
 
 
 	improved_medium_tank_chassis = { #Panzer IV
-
 		enable_equipments = {
-			medium_tank_chassis_2
-			medium_tank_destroyer_chassis_2
-			medium_tank_artillery_chassis_2
-			medium_tank_aa_chassis_2
+			mo_mbt_2000
 		}
+
 
 
 		research_cost = 2
 		start_year = 2005
 
 
-		on_research_complete = {
-			if = { #Italian templates
-				limit = {
-					original_tag = ITA
-					OR = {
-						has_completed_focus = ITA_end_fiat_ansaldo_duopoly
-						has_completed_focus = ITA_modernize_ansaldo_facilities
-					}
-				}
-				ITA_add_improved_medium_tank_templates = yes
-			}
-			IF = { #Hungarian templates
-				limit = {
-					original_tag = HUN
-					has_completed_focus = wuw_HUN_the_turan
-				}
-				#40M Turán
-				create_equipment_variant = {
-					name = "40M Turán"
-					type = medium_tank_chassis_2
-					parent_version = 0
-					modules = {
-						main_armament_slot = tank_medium_cannon_2
-						turret_type_slot = tank_medium_two_man_tank_turret
-						suspension_type_slot = tank_bogie_suspension
-						armor_type_slot = tank_welded_armor
-						engine_type_slot = tank_gasoline_engine
-						special_type_slot_1 = additional_machine_guns
-						special_type_slot_2 = additional_machine_guns
-					}
-					upgrades = {
-						tank_nsb_engine_upgrade = 3
-						tank_nsb_armor_upgrade = 3
-					}
-					#icon = "GFX_ITA_basic_medium_tank_medium"
-				}
-			}
-			IF = { #Hungarian templates
-				limit = {
-					original_tag = HUN
-					has_completed_focus = wuw_HUN_assault_gun_focus
-				}
-				# 40M Nimród
-				create_equipment_variant = {
-					name = "40M Nimród"
-					type = medium_tank_aa_chassis_2
-					parent_version = 0
-					modules = {
-						main_armament_slot = tank_anti_air_cannon_2
-						turret_type_slot = tank_medium_two_man_tank_turret
-						suspension_type_slot = tank_torsion_bar_suspension
-						armor_type_slot = tank_riveted_armor
-						engine_type_slot = tank_gasoline_engine
-						special_type_slot_1 = auto_loader
-						special_type_slot_2 = secondary_turret_small_cannon
-					}
-					upgrades = {
-						tank_nsb_engine_upgrade = 6
-						tank_nsb_armor_upgrade = 2
-					}
-					#icon = "GFX_ITA_advanced_medium_spaa_medium"
-				}
-			}
-		}
 
 		ai_will_do = {
 			factor = 2
@@ -782,78 +669,16 @@ technologies = {
 	}
 
 	advanced_medium_tank_chassis = { #Panther
-
 		enable_equipments = {
-			medium_tank_chassis_3
-			medium_tank_destroyer_chassis_3
-			medium_tank_artillery_chassis_3
-			medium_tank_aa_chassis_3
+			mo_mbt_2024
 		}
+
 
 
 		research_cost = 2
 		start_year = 2024
 
 
-		on_research_complete = {
-			if = { #Italian templates
-				limit = {
-					original_tag = ITA
-					has_completed_focus = ITA_ferrea_mole_ferreo_cuore
-				}
-				ITA_add_advanced_medium_tank_templates = yes
-			}
-			IF = { #Hungarian templates
-				limit = {
-					original_tag = HUN
-					has_completed_focus = wuw_HUN_the_turan
-				}
-				#43M Turán III
-				create_equipment_variant = {
-					name = "43M Turán III"
-					type = medium_tank_chassis_3
-					parent_version = 0
-					modules = {
-						main_armament_slot = tank_medium_cannon_2
-						turret_type_slot = tank_medium_three_man_tank_turret
-						suspension_type_slot = tank_bogie_suspension
-						armor_type_slot = tank_welded_armor
-						engine_type_slot = tank_gasoline_engine
-						special_type_slot_1 = secondary_turret_hmg
-						special_type_slot_2 = additional_machine_guns
-					}
-					upgrades = {
-						tank_nsb_engine_upgrade = 3
-						tank_nsb_armor_upgrade = 7
-					}
-					#icon = "GFX_ITA_basic_medium_tank_medium"
-				}
-			}
-			IF = { #Hungarian templates
-				limit = {
-					original_tag = HUN
-					has_completed_focus = wuw_HUN_assault_gun_focus
-				}
-				# 43M Zrínyi
-				create_equipment_variant = {
-					name = "43M Zrínyi"
-					type = medium_tank_artillery_chassis_3
-					parent_version = 0
-					modules = {
-						main_armament_slot = tank_medium_howitzer_2
-						turret_type_slot = tank_medium_one_man_tank_turret
-						suspension_type_slot = tank_torsion_bar_suspension
-						armor_type_slot = tank_riveted_armor
-						engine_type_slot = tank_gasoline_engine
-					}
-					upgrades = {
-						tank_nsb_engine_upgrade = 3
-						tank_nsb_armor_upgrade = 3
-					}
-					#icon = "GFX_ITA_advanced_medium_art_medium"
-				}
-			}
-		}
 
 		ai_will_do = {
 			factor = 1
@@ -1296,15 +1121,12 @@ technologies = {
 	}
 
 	armor_tech_1 = {
-		enable_equipment_modules = {
-			tank_welded_armor
+		category_tanks = {
+			defense = 0.05
+			breakthrough = 0.05
 		}
 
 
-		on_research_complete = {
-			custom_effect_tooltip = armor_tech_1_tt
-		}
-		show_effect_as_desc = yes
 
 		research_cost = 1
 		start_year = 1978
@@ -1350,15 +1172,12 @@ technologies = {
 	}
 
 	armor_tech_2 = {
-
-		enable_equipment_modules = {
-			armor_skirts
+		category_tanks = {
+			defense = 0.05
+			breakthrough = 0.05
 		}
 
-		on_research_complete = {
-			custom_effect_tooltip = armor_tech_2_tt
-		}
-		show_effect_as_desc = yes
+
 
 		research_cost = 1
 		start_year = 1990
@@ -1404,16 +1223,13 @@ technologies = {
 	}
 
 	armor_tech_3 = {
-
-		enable_equipment_modules = {
-			lc_armored_skirts #Module for Land Cruiser
+		category_tanks = {
+			defense = 0.05
+			breakthrough = 0.05
 		}
 
 
-		on_research_complete = {
-			custom_effect_tooltip = armor_tech_3_tt
-		}
-		show_effect_as_desc = yes
+
 
 		research_cost = 1
 		start_year = 2005
@@ -1459,14 +1275,14 @@ technologies = {
 	}
 
 	armor_tech_4 = {
+		category_tanks = {
+			defense = 0.1
+			breakthrough = 0.05
+		}
 
 		research_cost = 1
 		start_year = 2024
 
-		on_research_complete = {
-			custom_effect_tooltip = armor_tech_4_tt
-		}
-		show_effect_as_desc = yes
 
 		ai_will_do = {
 			factor = 1
@@ -1508,12 +1324,12 @@ technologies = {
 	}
 
 	engine_tech_1 = {
-
-
-		on_research_complete = {
-			custom_effect_tooltip = engine_tech_1_tt
+		category_tanks = {
+			breakthrough = 0.05
+			supply_consumption = -0.01
 		}
-		show_effect_as_desc = yes
+
+
 		research_cost = 1
 		start_year = 1978
 
@@ -1558,13 +1374,13 @@ technologies = {
 	}
 
 	engine_tech_2 = {
-
-
-
-		on_research_complete = {
-			custom_effect_tooltip = engine_tech_2_tt
+		category_tanks = {
+			breakthrough = 0.05
+			supply_consumption = -0.01
 		}
-		show_effect_as_desc = yes
+
+
+
 
 		research_cost = 1
 		start_year = 1990
@@ -1610,12 +1426,12 @@ technologies = {
 	}
 
 	engine_tech_3 = {
-
-
-		on_research_complete = {
-			custom_effect_tooltip = engine_tech_3_tt
+		category_tanks = {
+			breakthrough = 0.05
+			supply_consumption = -0.01
 		}
-		show_effect_as_desc = yes
+
+
 		research_cost = 1
 		start_year = 2005
 
@@ -1660,13 +1476,13 @@ technologies = {
 	}
 
 	engine_tech_4 = {
+		category_tanks = {
+			breakthrough = 0.05
+			supply_consumption = -0.01
+		}
 
 		research_cost = 1
 		start_year = 2024
-		on_research_complete = {
-			custom_effect_tooltip = engine_tech_4_tt
-		}
-		show_effect_as_desc = yes
 		ai_will_do = {
 			factor = 1
 

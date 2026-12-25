@@ -1,0 +1,10 @@
+# Шаблон выдаёт технология через load_oob = "unlock_mountineers"
+division_template = {
+	name = "Горная бригада"
+
+	regiments = {
+		mountaineers = { x = 0 y = 0 }
+		mountaineers = { x = 0 y = 1 }
+		mountaineers = { x = 0 y = 2 }
+	}
+}

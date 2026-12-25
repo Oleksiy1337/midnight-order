@@ -24,6 +24,7 @@ technologies = {
 
 		enable_subunits = {
 			infantry
+			mo_territorial
 		}
 
 
@@ -88,6 +89,9 @@ technologies = {
 	}
 
 	infantry_weapons2 = {
+		enable_subunits = {
+			mo_assault_infantry
+		}
 
 		category_light_infantry = {
 			soft_attack = 0.05

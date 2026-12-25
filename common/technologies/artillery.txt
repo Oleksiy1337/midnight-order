@@ -427,12 +427,11 @@ technologies = {
 	}
 
 	rocket_artillery = {
-
-
 		enable_subunits = {
-			rocket_battery
-			#rocket_artillery_brigade
+			mo_mlrs_battalion
 		}
+
+
 
 		enable_equipment_modules = {
 			tank_rocket_launcher
