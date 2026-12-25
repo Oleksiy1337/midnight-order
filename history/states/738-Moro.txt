@@ -2,8 +2,7 @@ state = {
 	id = 738
 	name = "STATE_738"
 	resources = {
-		tungsten = 33
-		rubber = 24
+		rubber = 5
 	}
 	provinces = {
 		4427 6046 6055 16326 16334
@@ -23,7 +22,6 @@ state = {
 
 		buildings = {
 			industrial_complex = 1
-			arms_factory = 1
 		}
 
 	}

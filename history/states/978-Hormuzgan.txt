@@ -2,7 +2,10 @@ state = {
 	id = 978
 	name = "STATE_978"
 	resources = {
-		oil = 12
+		oil = 3
+		coal = 4
+		aluminium = 9
+		chromium = 5
 	}
 
 	history = {
@@ -41,6 +44,7 @@ state = {
 			6462 = {
 				naval_base = 2
 			}
+			radar_station = 1
 		}
 		add_core_of = PER
 

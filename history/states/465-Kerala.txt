@@ -5,7 +5,9 @@ state = {
 	state_category = metropolis
 
 	resources = {
-		rubber = 24
+		rubber = 33
+		tungsten = 2
+		chromium = 10
 	}
 
 	history = {
@@ -17,9 +19,9 @@ state = {
 		victory_points = { 1321 5 } #Kollam
 
 		buildings = {
-			infrastructure = 1
+			infrastructure = 2
 			dockyard = 1
-			arms_factory = 2
+			arms_factory = 1
 			air_base = 2
 			radar_station = 1
 			1238 = {
@@ -33,6 +35,8 @@ state = {
 					}
 				}
 			}
+			industrial_complex = 1
+			mo_power_plant = 1
 		}
 		add_core_of = RAJ
 

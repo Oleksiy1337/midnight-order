@@ -9,11 +9,6 @@ state = {
 	local_supplies = 0
 	state_category = large_town
 
-	resources = {
-		steel = 10
-		rubber = 4
-	}
-
 	history = {
 		owner = PHI
 		add_core_of = PHI
@@ -22,7 +17,7 @@ state = {
 		victory_points = { 10241 5 } # Laoag
 
 		buildings = {
-			industrial_complex = 2
+			industrial_complex = 1
 			air_base = 2
 		}
 

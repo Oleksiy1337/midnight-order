@@ -4,11 +4,6 @@ state = {
 	manpower = 4919479
 	state_category = town
 
-	resources = {
-		steel = 5
-		oil = 15
-	}
-
 	history = {
 		owner = USA
 		victory_points = { 15596 11 } #Minneapolis
@@ -25,11 +20,11 @@ state = {
 		victory_points = { 1866 1 } #New Ulm
 
 		buildings = {
-			infrastructure = 3
-			arms_factory = 2
+			infrastructure = 4
 			air_base = 4
-			industrial_complex = 1
+			industrial_complex = 3
 			nuclear_reactor = 1
+			mo_power_plant = 1
 		}
 		add_core_of = USA
 		add_core_of = GLC

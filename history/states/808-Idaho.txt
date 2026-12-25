@@ -5,8 +5,7 @@ state = {
 	state_category = rural
 
 	resources = {
-		tungsten = 2
-		chromium = 14
+		tungsten = 4
 	}
 
 	history = {
@@ -28,9 +27,9 @@ state = {
 		victory_points = { 15300 3 } #Sun Valley
 
 		buildings = {
-			infrastructure = 1
+			infrastructure = 2
 			air_base = 3
-			industrial_complex = 2
+			mo_chip_plant = 1
 		}
 		add_core_of = USA
 	}

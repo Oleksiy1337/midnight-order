@@ -2,11 +2,10 @@ state = {
 	id = 38
 	name = "STATE_38"
 	manpower = 8584865
-	state_category = city
+	state_category = megalopolis
 
 	resources = {
-		steel = 17
-		oil = 24
+		steel = 10
 	}
 
 	history = {
@@ -34,13 +33,12 @@ state = {
 		}
 		buildings = {
 			air_base = 5
-			infrastructure = 2
-			industrial_complex = 3
-			arms_factory = 2
+			infrastructure = 3
+			industrial_complex = 5
+			arms_factory = 3
 			anti_air_building = 1
-			dockyard = 6
+			dockyard = 3
 			fuel_silo = 5
-			nuclear_reactor = 1
 			241 = {
 				naval_base = 8
 				naval_supply_hub = {
@@ -54,6 +52,8 @@ state = {
 				# Lurrsen
 				#naval_facility = 1
 			}
+			mo_power_plant = 2
+			mo_strategic_reserve = 1
 		}
 		add_core_of = GER
 

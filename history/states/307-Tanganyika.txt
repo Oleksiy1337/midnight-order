@@ -2,11 +2,6 @@ state = {
 	id = 307
 	name = "STATE_307"
 
-	resources = {
-		tungsten = 41
-		chromium = 16
-	}
-
 	history = {
 		owner = DRC
 		victory_points = {

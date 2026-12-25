@@ -5,9 +5,8 @@ state = {
 	state_category = megalopolis
 
 	resources = {
-		oil = 27
-		chromium = 16
-		tungsten = 138
+		steel = 19
+		tungsten = 96
 	}
 	history = {
 		owner = CHI
@@ -60,10 +59,11 @@ state = {
 			4183 1
 		}
 		buildings = {
-			infrastructure = 1
-			industrial_complex = 6
-			arms_factory = 2
+			infrastructure = 3
+			industrial_complex = 5
+			arms_factory = 3
 			air_base = 3
+			mo_power_plant = 2
 		}
 		add_core_of = CHI
 		add_core_of = TAI

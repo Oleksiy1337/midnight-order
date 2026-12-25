@@ -15,7 +15,11 @@ state = {
 			6231 3
 		}
 		buildings = {
-			infrastructure = 2
+			infrastructure = 3
+			industrial_complex = 1
+			arms_factory = 2
+			mo_power_plant = 1
+			mo_strategic_reserve = 1
 		}
 	}
 
@@ -24,5 +28,5 @@ state = {
 	}
 	manpower = 1509823
 	buildings_max_level_factor = 1.000
-	state_category = rural
+	state_category = town
 }

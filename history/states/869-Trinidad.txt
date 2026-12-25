@@ -5,7 +5,8 @@ state = {
 	state_category = rural
 
 	resources = {
-		oil = 25
+		oil = 2
+		coal = 3
 	}
 
 	history = {
@@ -22,8 +23,7 @@ state = {
 			3284 = {
 				naval_base = 3
 			}
-			synthetic_refinery = 1
-
+			mo_lng_terminal = 1
 		}
 
 	}

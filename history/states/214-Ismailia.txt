@@ -4,10 +4,6 @@ state = {
 	manpower = 29883800
 	state_category = large_city
 
-	resources = {
-		oil = 4
-	}
-
 	history = {
 		owner = EGY
 		victory_points = {
@@ -30,13 +26,14 @@ state = {
 		}
 		buildings = {
 			infrastructure = 1
-			arms_factory = 2
-			industrial_complex = 5
+			arms_factory = 3
+			industrial_complex = 4
 			air_base = 7
 			dockyard = 1
 			12049 = {
 				naval_base = 2
 			}
+			mo_power_plant = 2
 		}
 		add_core_of = EGY
 

@@ -4,12 +4,6 @@ state = {
 	manpower = 2368325
 	state_category = rural
 
-	resources = {
-
-		tungsten = 2
-		steel = 5
-	}
-
 	history = {
 		owner = PAK
 		add_claim_by = TAL

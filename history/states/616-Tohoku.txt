@@ -2,12 +2,7 @@ state = {
 	id = 616
 	name = "STATE_616"
 	manpower = 10957986
-	state_category = city
-
-	resources = {
-		oil = 9
-		aluminium = 1
-	}
+	state_category = metropolis
 
 	history = {
 		owner = JAP
@@ -29,11 +24,10 @@ state = {
 		victory_points = { 14879 1 } #Yamagata
 		victory_points = { 14868 1 } #Shinjo
 		buildings = {
-			infrastructure = 3
-			industrial_complex = 4
+			infrastructure = 4
+			industrial_complex = 5
 			fuel_silo = 3
 			arms_factory = 1
-			dockyard = 2
 			air_base = 7
 			nuclear_reactor = 1
 			9859 = {
@@ -42,7 +36,9 @@ state = {
 			4153 = {
 				nuclear_facility = 1
 			}
-			synthetic_refinery = 1
+			radar_station = 1
+			mo_chip_plant = 1
+			mo_power_plant = 1
 		}
 		add_core_of = JAP
 

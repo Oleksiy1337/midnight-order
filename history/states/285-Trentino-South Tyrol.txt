@@ -2,10 +2,6 @@ state = {
 	id = 285
 	name = "STATE_285"
 
-	resources = {
-		tungsten = 3
-	}
-
 	history = {
 		owner = ITA
 		add_core_of = ITA
@@ -13,12 +9,13 @@ state = {
 			11598 1
 		}
 		buildings = {
-			infrastructure = 2
+			infrastructure = 3
 			industrial_complex = 1
 			11598 = {
 				# IVECO
 				land_facility = 1
 			}
+			mo_explosives_plant = 1
 		}
 
 	}

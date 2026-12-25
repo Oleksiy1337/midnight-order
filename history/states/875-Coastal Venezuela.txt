@@ -1,9 +1,6 @@
 state = {
 	id = 875
 	name = "STATE_875"
-	resources = {
-		oil = 25
-	}
 
 	history = {
 		owner = VEN
@@ -18,7 +15,7 @@ state = {
 			8113 = {
 				naval_base = 6
 			}
-			synthetic_refinery = 1
+			mo_power_plant = 1
 		}
 		add_core_of = VEN
 

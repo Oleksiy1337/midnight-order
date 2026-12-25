@@ -6,7 +6,8 @@ state = {
 	state_category = rural
 
 	resources = {
-		oil = 15
+		coal = 14
+		steel = 1
 	}
 
 	history = {

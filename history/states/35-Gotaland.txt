@@ -2,27 +2,24 @@ state = {
 	id = 35
 	name = "STATE_35"
 
-	resources = {
-		steel = 1.000
-		tungsten = 3.000
-		chromium = 1.000
-	}
-
 	history = {
 		owner = SWE
 		victory_points = {
 			383 3 #Göteborg
 		}
 		buildings = {
-			infrastructure = 2
-			industrial_complex = 1
-			arms_factory = 1
+			infrastructure = 3
+			industrial_complex = 3
+			arms_factory = 2
 			air_base = 8
-			dockyard = 4
+			dockyard = 1
 			383 = {
 				naval_base = 4
 			}
 			synthetic_refinery = 1
+			nuclear_reactor = 1
+			mo_power_plant = 1
+			mo_shelter = 2
 		}
 		add_core_of = SWE
 
@@ -33,5 +30,5 @@ state = {
 	}
 	manpower = 1514755
 	buildings_max_level_factor = 1.000
-	state_category = rural
+	state_category = large_city
 }

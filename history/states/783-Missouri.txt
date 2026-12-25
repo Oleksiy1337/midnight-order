@@ -2,11 +2,7 @@ state = {
 	id = 783
 	name = "STATE_783"
 	manpower = 5595211
-	state_category = large_town
-
-	resources = {
-		tungsten = 2
-	}
+	state_category = city
 
 	history = {
 		owner = USA
@@ -26,11 +22,12 @@ state = {
 		victory_points = { 1621 1 } #Rolla
 
 		buildings = {
-			infrastructure = 3
-			arms_factory = 1
+			infrastructure = 4
+			arms_factory = 4
 			air_base = 3
-			industrial_complex = 2
-			nuclear_reactor = 1
+			industrial_complex = 3
+			mo_power_plant = 2
+			mo_underground_works = 1
 		}
 		add_core_of = USA
 		add_core_of = GLC

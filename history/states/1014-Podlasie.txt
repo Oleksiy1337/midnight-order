@@ -8,7 +8,9 @@ state = {
 			347 2
 		}
 		buildings = {
-			infrastructure = 1
+			infrastructure = 2
+			anti_air_building = 1
+			radar_station = 1
 		}
 		add_core_of = POL
 

@@ -2,8 +2,10 @@ state = {
 	id = 30
 	name = "STATE_30"
 	resources = {
-		oil = 29
-		aluminium = 28
+		oil = 45
+		coal = 19
+		aluminium = 15
+		chromium = 12
 	}
 
 	history = {
@@ -18,7 +20,7 @@ state = {
 			infrastructure = 2
 			fuel_silo = 1
 			air_base = 2
-			dockyard = 5
+			dockyard = 1
 			6176 = {
 				naval_base = 2
 			}
@@ -26,6 +28,9 @@ state = {
 				naval_base = 6
 				#naval_facility = 1
 			}
+			industrial_complex = 1
+			radar_station = 1
+			mo_explosives_plant = 1
 		}
 		add_core_of = NRY
 
@@ -36,5 +41,5 @@ state = {
 	}
 	manpower = 1157349
 	buildings_max_level_factor = 1.000
-	state_category = rural
+	state_category = town
 }

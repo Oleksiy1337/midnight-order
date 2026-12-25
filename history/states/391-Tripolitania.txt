@@ -1,6 +1,12 @@
 state = {
 	id = 391
 	name = "STATE_391"
+	resources = {
+		oil = 3
+		coal = 3
+		steel = 2
+	}
+
 	history = {
 		owner = LBA
 		victory_points = {

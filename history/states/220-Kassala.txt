@@ -23,6 +23,7 @@ state = {
 			12881 = {
 				land_facility = 1
 			}
+			mo_power_plant = 1
 		}
 		add_core_of = SUD
 		add_claim_by = SSU

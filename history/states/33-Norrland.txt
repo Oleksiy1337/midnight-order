@@ -3,7 +3,9 @@ state = {
 	id = 33
 	name = "STATE_33"
 	resources = {
-		steel = 2.000
+		steel = 6
+		tungsten = 4
+		chromium = 3
 	}
 
 	history = {
@@ -15,7 +17,7 @@ state = {
 			11091 5 #Gävle
 		}
 		buildings = {
-			infrastructure = 3
+			infrastructure = 4
 			air_base = 3
 			9151 = {
 				naval_base = 1
@@ -23,6 +25,8 @@ state = {
 			9088 = {
 				land_facility = 1
 			}
+			radar_station = 1
+			mo_data_center = 1
 		}
 		add_core_of = SWE
 

@@ -1,0 +1,240 @@
+# Midnight Order: новые постройки. Замысел и цифры описаны в docs/ECONOMY.md.
+# Модели на карте у них нет, всё работает через обычные модификаторы игры.
+# Стратегические объекты дорожают с каждым построенным (per_controlled_building_extra_cost),
+# чтобы большая страна не застраивала ими все регионы подряд.
+buildings = {
+
+	# ---------------------------------------------------------------------
+	# ПРОМЫШЛЕННОСТЬ: занимают общие ячейки региона
+	# ---------------------------------------------------------------------
+	mo_chip_plant = {
+		base_cost = 22000
+		icon_frame = 32
+		value = 9
+		infrastructure_construction_effect = yes
+		local_resources_mo_microchips = 4
+		show_modifier = yes
+
+		level_cap = {
+			shares_slots = yes
+			state_max = 5
+		}
+	}
+
+	mo_explosives_plant = {
+		base_cost = 10000
+		icon_frame = 33
+		value = 7
+		infrastructure_construction_effect = yes
+		local_resources_mo_explosives = 5
+		show_modifier = yes
+
+		level_cap = {
+			shares_slots = yes
+			state_max = 5
+		}
+	}
+
+	mo_lng_terminal = {
+		base_cost = 14000
+		icon_frame = 36
+		value = 6
+		only_costal = yes
+		affects_energy = yes
+		infrastructure_construction_effect = yes
+		local_resources_coal = 5
+		show_modifier = yes
+
+		level_cap = {
+			shares_slots = yes
+			state_max = 4
+		}
+	}
+
+	mo_data_center = {
+		base_cost = 16000
+		per_controlled_building_extra_cost = 2000
+		icon_frame = 42
+		value = 4
+		affects_energy = yes
+		infrastructure_construction_effect = yes
+		show_modifier = yes
+
+		country_modifiers = {
+			modifiers = {
+				research_speed_factor = 0.01
+				decryption_factor = 0.01
+				factory_energy_consumption = 0.01
+			}
+		}
+
+		level_cap = {
+			shares_slots = yes
+			state_max = 3
+		}
+	}
+
+	# ---------------------------------------------------------------------
+	# ЭНЕРГЕТИКА: главная цель зимних ударов
+	# ---------------------------------------------------------------------
+	mo_power_plant = {
+		base_cost = 9000
+		icon_frame = 34
+		value = 6
+		affects_energy = yes
+		infrastructure_construction_effect = yes
+		show_modifier = yes
+
+		state_modifiers = {
+			local_factory_energy_consumption = -0.10
+			state_production_speed_buildings_factor = 0.03
+		}
+
+		level_cap = {
+			state_max = 3
+		}
+	}
+
+	# ---------------------------------------------------------------------
+	# ОБОРОНА
+	# ---------------------------------------------------------------------
+	mo_bmd_site = {
+		base_cost = 25000
+		per_controlled_building_extra_cost = 6000
+		icon_frame = 37
+		value = 3
+		disabled_in_dmz = yes
+		infrastructure_construction_effect = yes
+		show_modifier = yes
+
+		country_modifiers = {
+			modifiers = {
+				static_anti_air_damage_factor = 0.03
+				static_anti_air_hit_chance_factor = 0.03
+				mo_survival_bmd_buildings = 4
+			}
+		}
+
+		level_cap = {
+			state_max = 1
+		}
+	}
+
+	mo_ew_center = {
+		base_cost = 9000
+		per_controlled_building_extra_cost = 1000
+		icon_frame = 38
+		value = 2
+		disabled_in_dmz = yes
+		infrastructure_construction_effect = yes
+		show_modifier = yes
+
+		state_modifiers = {
+			local_intel_to_enemies = -0.15
+			enemy_army_speed_factor = -0.05
+			enemy_truck_attrition_factor = 0.10
+		}
+
+		country_modifiers = {
+			modifiers = {
+				encryption_factor = 0.01
+			}
+		}
+
+		level_cap = {
+			state_max = 1
+		}
+	}
+
+	# ---------------------------------------------------------------------
+	# ВЫЖИВАНИЕ: прибавка к пяти параметрам survival_*
+	# ---------------------------------------------------------------------
+	mo_strategic_reserve = {
+		base_cost = 8000
+		per_controlled_building_extra_cost = 2000
+		icon_frame = 35
+		value = 4
+		infrastructure_construction_effect = yes
+		show_modifier = yes
+
+		country_modifiers = {
+			modifiers = {
+				max_fuel_building = 50.0 #k
+				production_lack_of_resource_penalty_factor = -0.02
+				mo_survival_stockpile_buildings = 3
+			}
+		}
+
+		level_cap = {
+			state_max = 1
+		}
+	}
+
+	mo_shelter = {
+		base_cost = 4000
+		per_controlled_building_extra_cost = 500
+		icon_frame = 39
+		value = 1
+		infrastructure_construction_effect = yes
+		show_modifier = yes
+
+		country_modifiers = {
+			modifiers = {
+				weekly_bombing_war_support = 0.0002
+				mo_survival_population_buildings = 1
+			}
+		}
+
+		level_cap = {
+			state_max = 3
+		}
+	}
+
+	mo_underground_works = {
+		base_cost = 15000
+		per_controlled_building_extra_cost = 3000
+		icon_frame = 40
+		value = 4
+		infrastructure_construction_effect = yes
+		show_modifier = yes
+
+		state_modifiers = {
+			state_repair_speed_arms_factory_factor = 0.50
+			state_repair_speed_industrial_complex_factor = 0.50
+			state_repair_speed_mo_power_plant_factor = 0.25
+		}
+
+		country_modifiers = {
+			modifiers = {
+				industry_air_damage_factor = -0.01
+				mo_survival_industry_buildings = 3
+			}
+		}
+
+		level_cap = {
+			state_max = 1
+		}
+	}
+
+	mo_command_bunker = {
+		base_cost = 20000
+		per_controlled_building_extra_cost = 10000
+		icon_frame = 41
+		value = 3
+		disabled_in_dmz = yes
+		infrastructure_construction_effect = yes
+		show_modifier = yes
+
+		country_modifiers = {
+			modifiers = {
+				surrender_limit = 0.01
+				intelligence_agency_defense = 0.05
+				mo_survival_command_buildings = 5
+			}
+		}
+
+		level_cap = {
+			state_max = 1
+		}
+	}
+}

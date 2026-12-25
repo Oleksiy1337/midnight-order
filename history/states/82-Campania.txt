@@ -11,15 +11,16 @@ state = {
 			955 1
 		}
 		buildings = {
-			infrastructure = 2
-			arms_factory = 1
-			industrial_complex = 3
-			dockyard = 7
+			infrastructure = 3
+			arms_factory = 2
+			industrial_complex = 4
+			dockyard = 4
 			air_base = 3
 			819 = {
 				naval_base = 6
 				nuclear_facility = 1
 			}
+			mo_power_plant = 2
 		}
 		add_core_of = ITA
 
@@ -30,5 +31,5 @@ state = {
 	}
 	manpower = 5334592
 	buildings_max_level_factor = 1.000
-	state_category = large_town
+	state_category = large_city
 }

@@ -2,10 +2,11 @@ state = {
 	id = 794
 	name = "STATE_794"
 	manpower = 4447100
-	state_category = town
+	state_category = metropolis
 
 	resources = {
-		oil = 2
+		steel = 13
+		aluminium = 5
 	}
 
 	history = {
@@ -27,15 +28,17 @@ state = {
 		victory_points = { 15908 1 } #Clanton
 
 		buildings = {
-			infrastructure = 2
-			arms_factory = 3
+			infrastructure = 3
+			arms_factory = 4
 			fuel_silo = 2
 			air_base = 1
-			industrial_complex = 4
+			industrial_complex = 3
 			nuclear_reactor = 1
 			7480 = {
 				naval_base = 1
 			}
+			dockyard = 1
+			mo_power_plant = 2
 		}
 		add_core_of = USA
 	}

@@ -2,10 +2,10 @@ state = {
 	id = 769
 	name = "STATE_769"
 	manpower = 18976457
-	state_category = large_city
+	state_category = metropolis
 
 	resources = {
-		aluminium = 2
+		aluminium = 5
 	}
 
 	history = {
@@ -28,15 +28,17 @@ state = {
 		victory_points = { 706 1 } #Forestburgh
 
 		buildings = {
-			infrastructure = 3
-			arms_factory = 1
-			dockyard = 2
+			infrastructure = 4
+			arms_factory = 2
 			air_base = 4
-			industrial_complex = 7
+			industrial_complex = 10
 			nuclear_reactor = 1
 			3878 = {
 				naval_base = 4
 			}
+			mo_chip_plant = 1
+			mo_power_plant = 3
+			mo_shelter = 1
 		}
 		add_core_of = USA
 		add_core_of = NYK

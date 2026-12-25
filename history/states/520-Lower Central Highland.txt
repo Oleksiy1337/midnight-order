@@ -5,9 +5,7 @@ state = {
 	state_category = large_town
 
 	resources = {
-		aluminium = 21
-		tungsten = 3
-		rubber = 64
+		rubber = 19
 	}
 
 	history = {
@@ -17,7 +15,8 @@ state = {
 		victory_points = { 12176 1 } #Bao Loc
 
 		buildings = {
-			infrastructure = 0
+			infrastructure = 1
+			industrial_complex = 1
 		}
 		add_core_of = VIE
 	}

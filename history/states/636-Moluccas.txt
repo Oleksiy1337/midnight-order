@@ -4,18 +4,13 @@ state = {
 	manpower = 1591298
 	state_category = rural
 
-	resources = {
-		steel = 8
-		rubber = 6
-	}
-
 	history = {
 		owner = IND
 		victory_points = { 1574 5 } #Ambon
 		victory_points = { 4579 1 } #Tual
 
 		buildings = {
-			infrastructure = 0
+			infrastructure = 1
 
 			4579 = {
 				naval_base = 1

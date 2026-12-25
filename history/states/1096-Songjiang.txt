@@ -4,11 +4,6 @@ state = {
 	manpower = 22354251
 	state_category = metropolis
 
-	resources = {
-		steel = 26
-		chromium = 5
-	}
-
 	history = {
 		owner = CHI
 		victory_points = {
@@ -45,10 +40,11 @@ state = {
 			12500 1
 		}
 		buildings = {
-			infrastructure = 1
-			industrial_complex = 4
-			arms_factory = 1
+			infrastructure = 3
+			industrial_complex = 1
+			arms_factory = 2
 			air_base = 6
+			mo_power_plant = 1
 		}
 		add_core_of = CHI
 		add_core_of = TAI

@@ -2,10 +2,10 @@ state = {
 	id = 16
 	name = "STATE_16"
 	manpower = 2047795
-	state_category = rural
+	state_category = town
 
 	resources = {
-		aluminium = 18.000
+		steel = 5
 	}
 
 	history = {
@@ -13,13 +13,15 @@ state = {
 		victory_points = { 377 3 } #Cardiff
 		victory_points = { 407 1 } #Swansea
 		buildings = {
-			infrastructure = 2
+			infrastructure = 3
 			industrial_complex = 1
 			arms_factory = 1
 			377 = {
 				naval_base = 3
 				nuclear_facility = 1
 			}
+			mo_chip_plant = 1
+			mo_explosives_plant = 1
 		}
  #excluding the massive storage!
 		add_core_of = ENG

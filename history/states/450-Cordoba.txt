@@ -20,7 +20,7 @@ state = {
 			nuclear_reactor = 1
 			industrial_complex = 3
 			air_base = 1
-			synthetic_refinery = 1
+			mo_power_plant = 1
 		}
 
 	}

@@ -12,10 +12,11 @@ state = {
 			10109 1
 		}
 		buildings = {
-			infrastructure = 3
-			industrial_complex = 3
+			infrastructure = 4
+			industrial_complex = 4
 			fuel_silo = 1
 			air_base = 4
+			mo_power_plant = 1
 		}
 		add_core_of = SPR
 
@@ -26,5 +27,5 @@ state = {
 	}
 	manpower = 1308865
 	buildings_max_level_factor = 1.000
-	state_category = rural
+	state_category = large_town
 }

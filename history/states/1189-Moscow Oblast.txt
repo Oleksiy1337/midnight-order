@@ -2,11 +2,6 @@ state = {
 	id = 1189
 	name = "STATE_1189"
 
-	resources = {
-		steel = 35
-		aluminium = 5
-	}
-
 	history = {
 		owner = RUS
 		victory_points = {
@@ -33,16 +28,19 @@ state = {
 		add_core_of = RUS
 
 		buildings = {
-			infrastructure = 3
-			industrial_complex = 5
+			infrastructure = 4
+			industrial_complex = 4
 			arms_factory = 2
 			air_base = 10
-			anti_air_building = 1
+			anti_air_building = 4
 			radar_station = 2
 			16251 = {
 				# irkut
 				air_facility = 1
 			}
+			mo_chip_plant = 1
+			mo_power_plant = 1
+			mo_bmd_site = 1
 		}
 	}
 
@@ -51,5 +49,5 @@ state = {
 	}
 	manpower = 6405893
 	buildings_max_level_factor = 1.000
-	state_category = large_town
+	state_category = city
 }

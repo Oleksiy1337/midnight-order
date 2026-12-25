@@ -3,10 +3,11 @@ state = {
 	name = "STATE_50"
 	manpower = 5944000
 	buildings_max_level_factor = 1.000
-	state_category = large_town
+	state_category = metropolis
 
 	resources = {
-		aluminium = 3 #Light Metals
+		steel = 14
+		aluminium = 2
 	}
 
 	history = {
@@ -20,10 +21,10 @@ state = {
 		victory_points = { 11419 1 }
 
 		buildings = {
-			infrastructure = 3
-			arms_factory = 1
+			infrastructure = 4
+			arms_factory = 2
 			dockyard = 1
-			industrial_complex = 2
+			industrial_complex = 5
 			air_base = 3
 			nuclear_reactor = 1
 			6560 = {
@@ -40,6 +41,7 @@ state = {
 				}
 			}
 			synthetic_refinery = 2
+			mo_power_plant = 2
 		}
 
 	}

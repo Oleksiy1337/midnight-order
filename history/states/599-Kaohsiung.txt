@@ -2,7 +2,8 @@ state = {
 	id = 599
 	name = "STATE_599"
 	resources = {
-		aluminium = 1.000
+		steel = 25
+		aluminium = 2
 	}
 
 	history = {
@@ -12,18 +13,21 @@ state = {
 		}
 
 		buildings = {
-			infrastructure = 3
-			industrial_complex = 2
+			infrastructure = 4
+			industrial_complex = 4
 			arms_factory = 2
 			fuel_silo = 1
-			dockyard = 1
+			dockyard = 3
 			air_base = 4
-			nuclear_reactor = 1
 			11914 = {
 				naval_base = 4
 				#naval_facility = 1
 			}
-			synthetic_refinery = 2
+			synthetic_refinery = 1
+			anti_air_building = 3
+			radar_station = 1
+			mo_power_plant = 2
+			mo_shelter = 2
 		}
 		add_core_of = TAI
 		add_core_of = CHI
@@ -35,5 +39,5 @@ state = {
 	}
 	manpower = 3706977
 	buildings_max_level_factor = 1.000
-	state_category = town
+	state_category = metropolis
 }

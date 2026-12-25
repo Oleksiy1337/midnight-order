@@ -3,11 +3,11 @@ state = {
 	name = "STATE_1169"
 	manpower = 1572024
 
-	state_category = rural
+	state_category = town
 
 	resources = {
-		aluminium = 8
-		oil = 21
+		coal = 2
+		aluminium = 3
 	}
 
 	history = {
@@ -17,12 +17,14 @@ state = {
 		victory_points = { 6336 1 } #Leeuwarden
 		victory_points = { 9309 1 } #Emmen
 		buildings = {
-			infrastructure = 2
+			infrastructure = 3
 			air_base = 3
 			14631 = {
 				naval_base = 2
 			}
-			dockyard = 5
+			dockyard = 2
+			industrial_complex = 1
+			mo_power_plant = 1
 		}
 
 	}

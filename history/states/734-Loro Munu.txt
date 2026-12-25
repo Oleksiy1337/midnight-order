@@ -4,11 +4,6 @@ state = {
 	manpower = 348767
 	state_category = pastoral
 
-	resources = {
-		oil = 1
-		rubber = 8
-	}
-
 	history = {
 		owner = IND
 		add_core_of = IND
@@ -20,7 +15,7 @@ state = {
 		}
 
 		buildings = {
-			infrastructure = 0
+			infrastructure = 1
 			12206 = {
 				naval_base = 1
 			}

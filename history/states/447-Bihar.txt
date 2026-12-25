@@ -4,9 +4,6 @@ state = {
 	manpower = 94583410
 	state_category = megalopolis
 
-	resources = {
-		steel = 30
-	}
 	history = {
 		owner = RAJ
 		victory_points = {
@@ -40,9 +37,10 @@ state = {
 			1569 1
 		}
 		buildings = {
-			infrastructure = 0
-			arms_factory = 3
-			industrial_complex = 6
+			infrastructure = 1
+			arms_factory = 1
+			industrial_complex = 4
+			mo_power_plant = 1
 		}
 		add_core_of = RAJ
 

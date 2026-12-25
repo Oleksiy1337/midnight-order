@@ -1,9 +1,6 @@
 state = {
 	id = 401
 	name = "STATE_401"
-	resources = {
-		tungsten = 2.000
-	}
 
 	history = {
 		owner = PER
@@ -28,6 +25,7 @@ state = {
 			14944 = {
 				naval_base = 2
 			}
+			radar_station = 1
 		}
 		add_core_of = PER
 		add_core_of = BLC

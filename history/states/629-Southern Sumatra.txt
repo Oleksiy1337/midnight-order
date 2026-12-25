@@ -5,10 +5,9 @@ state = {
 	state_category = metropolis
 
 	resources = {
-		oil = 6
-		steel = 35
-		tungsten = 137
-		rubber = 98
+		oil = 9
+		coal = 14
+		rubber = 44
 	}
 
 	history = {
@@ -37,8 +36,8 @@ state = {
 		victory_points = { 1428 1 } #Tua Pejat
 
 		buildings = {
-			infrastructure = 1
-			industrial_complex = 7
+			infrastructure = 2
+			industrial_complex = 5
 			dockyard = 1
 			air_base = 4
 
@@ -55,6 +54,7 @@ state = {
 			1428 = {
 				naval_base = 1
 			}
+			mo_power_plant = 1
 		}
 		add_core_of = IND
 

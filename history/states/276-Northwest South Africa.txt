@@ -2,6 +2,10 @@ state = {
 	id = 276
 	name = "STATE_276"
 
+	resources = {
+		chromium = 90
+	}
+
 	history = {
 		owner = SAF
 		victory_points = {

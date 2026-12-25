@@ -2,6 +2,10 @@ state = {
 	id = 633
 	name = "STATE_633"
 
+	resources = {
+		oil = 2
+	}
+
 	history = {
 		owner = KUR
 		add_core_of = KUR

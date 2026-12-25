@@ -1,0 +1,32 @@
+# Midnight Order: прибавка от построек к пяти параметрам выживания.
+# Игра сама эти модификаторы не использует. Их складывает mo_count_survival_buildings в момент Полуночи.
+mo_survival_industry_buildings = {
+	color_type = good
+	value_type = number
+	precision = 0
+	category = country
+}
+mo_survival_population_buildings = {
+	color_type = good
+	value_type = number
+	precision = 0
+	category = country
+}
+mo_survival_stockpile_buildings = {
+	color_type = good
+	value_type = number
+	precision = 0
+	category = country
+}
+mo_survival_command_buildings = {
+	color_type = good
+	value_type = number
+	precision = 0
+	category = country
+}
+mo_survival_bmd_buildings = {
+	color_type = good
+	value_type = number
+	precision = 0
+	category = country
+}

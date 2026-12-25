@@ -2,6 +2,11 @@ state = {
 	id = 241
 	name = "STATE_241"
 
+	resources = {
+		steel = 2
+		chromium = 4
+	}
+
 	history = {
 		owner = KEN
 		victory_points = { 5210 5 }

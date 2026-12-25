@@ -4,6 +4,10 @@ state = {
 	manpower = 19236542
 	state_category = metropolis
 
+	resources = {
+		coal = 3
+	}
+
 	history = {
 		owner = RAJ
 		victory_points = {
@@ -16,9 +20,11 @@ state = {
 			7619 1
 		}
 		buildings = {
-			infrastructure = 0
+			infrastructure = 1
 			industrial_complex = 2
 			arms_factory = 1
+			mo_explosives_plant = 1
+			mo_power_plant = 1
 		}
 		add_core_of = RAJ
 	}

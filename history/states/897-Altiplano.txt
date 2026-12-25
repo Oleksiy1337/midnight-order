@@ -6,8 +6,7 @@ state = {
 	state_category = large_town
 
 	resources = {
-		tungsten = 85
-		steel = 4.000
+		tungsten = 5
 	}
 
 	history = {

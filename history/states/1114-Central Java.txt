@@ -2,6 +2,10 @@ state = {
 	id = 1114
 	name = "STATE_1114"
 
+	resources = {
+		steel = 2
+	}
+
 	history = {
 		owner = IND
 		victory_points = { 1413 5 } #Semarang
@@ -12,12 +16,12 @@ state = {
 
 		add_core_of = IND
 		buildings = {
-			infrastructure = 2
-			industrial_complex = 5
+			infrastructure = 3
+			industrial_complex = 4
 			1413 = {
 				naval_base = 4
 			}
-			synthetic_refinery = 1
+			mo_power_plant = 1
 		}
 
 	}

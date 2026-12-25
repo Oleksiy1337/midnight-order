@@ -4,13 +4,17 @@ state = {
 	manpower = 3199203
 	state_category = town
 
+	resources = {
+		rubber = 5
+	}
+
 	history = {
 		owner = RAJ
 		victory_points = {
 			1075 1
 		}
 		buildings = {
-			infrastructure = 0
+			infrastructure = 1
 			industrial_complex = 1
 		}
 		add_core_of = RAJ

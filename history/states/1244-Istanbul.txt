@@ -8,9 +8,9 @@ state = {
 		victory_points = { 9833 52 } #Istanbul
 		victory_points = { 11829 2 } #Gebze
 		buildings = {
-			infrastructure = 3
-			industrial_complex = 4
-			dockyard = 2
+			infrastructure = 4
+			industrial_complex = 3
+			dockyard = 3
 			arms_factory = 2
 			air_base = 10
 			9833 = {
@@ -30,6 +30,8 @@ state = {
 			11829 = {
 				naval_base = 7
 			}
+			anti_air_building = 2
+			mo_power_plant = 2
 		}
 
 	}
@@ -39,5 +41,5 @@ state = {
 	}
 	manpower = 9226310
 	buildings_max_level_factor = 1.000
-	state_category = city
+	state_category = large_city
 }

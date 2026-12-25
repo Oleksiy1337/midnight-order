@@ -2,10 +2,6 @@
 state = {
 	id = 467
 	name = "STATE_467"
-	resources = {
-		steel = 7
-		rubber = 26
-	}
 
 	history = {
 		owner = RAJ
@@ -34,8 +30,8 @@ state = {
 			5032 1
 		}
 		buildings = {
-			infrastructure = 1
-			arms_factory = 2
+			infrastructure = 2
+			arms_factory = 1
 			fuel_silo = 1
 			air_base = 10
 			10190 = {
@@ -45,6 +41,7 @@ state = {
 				# Aerospace
 				air_facility = 1
 			}
+			industrial_complex = 1
 		}
 		add_core_of = RAJ
 

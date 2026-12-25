@@ -2,6 +2,10 @@ state = {
 	id = 249
 	name = "STATE_249"
 
+	resources = {
+		steel = 1
+	}
+
 	history = {
 		owner = UGA
 		victory_points = {
@@ -15,7 +19,7 @@ state = {
 			infrastructure = 1
 			industrial_complex = 2
 			air_base = 3
-
+			mo_power_plant = 1
 		}
 		add_core_of = UGA
 

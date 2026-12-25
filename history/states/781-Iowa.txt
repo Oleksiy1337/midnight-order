@@ -2,7 +2,11 @@ state = {
 	id = 781
 	name = "STATE_781"
 	manpower = 2926324
-	state_category = town
+	state_category = large_town
+
+	resources = {
+		aluminium = 5
+	}
 
 	history = {
 		owner = USA
@@ -21,8 +25,13 @@ state = {
 		victory_points = { 11788 1 } #Sheldon
 
 		buildings = {
-			infrastructure = 3
+			infrastructure = 4
 			air_base = 2
+			industrial_complex = 2
+			arms_factory = 1
+			mo_explosives_plant = 1
+			mo_data_center = 1
+			mo_power_plant = 1
 		}
 		add_core_of = USA
 		add_core_of = GLC

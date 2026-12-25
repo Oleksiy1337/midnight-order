@@ -1,11 +1,6 @@
 state = {
 	id = 910
 	name = "STATE_910"
-	resources = {
-
-		aluminium = 3.000
-		steel = 4
-	}
 
 	history = {
 		owner = ROM
@@ -17,7 +12,7 @@ state = {
 		}
 		buildings = {
 			infrastructure = 2
-			industrial_complex = 2
+			industrial_complex = 1
 			air_base = 2
 		}
 		add_core_of = ROM

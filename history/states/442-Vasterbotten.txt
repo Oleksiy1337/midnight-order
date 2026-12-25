@@ -2,12 +2,6 @@
 state = {
 	id = 442
 	name = "STATE_442"
-	resources = {
-		aluminium = 7.000
-		tungsten = 13.000
-		steel = 41.000
-		chromium = 12.000
-	}
 
 	history = {
 		owner = SWE
@@ -21,7 +15,7 @@ state = {
 			9220 2 #Skellefteå
 		}
 		buildings = {
-			infrastructure = 2
+			infrastructure = 3
 			air_base = 2
 			6165 = {
 				naval_base = 1

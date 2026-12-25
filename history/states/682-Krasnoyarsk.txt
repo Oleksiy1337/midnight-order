@@ -2,11 +2,13 @@ state = {
 	id = 682
 	name = "STATE_682"
 	manpower = 2581677
-	state_category = rural
+	state_category = town
 
 	resources = {
-		tungsten = 30
-		steel = 28
+		oil = 19
+		coal = 4
+		aluminium = 28
+		tungsten = 5
 	}
 
 	history = {
@@ -26,9 +28,13 @@ state = {
 
 		buildings = {
 			infrastructure = 2
-			arms_factory = 1
 			air_base = 2
-			industrial_complex = 1
+			industrial_complex = 2
+			radar_station = 1
+			nuclear_reactor_heavy_water = 1
+			rocket_site = 1
+			mo_strategic_reserve = 1
+			mo_underground_works = 1
 		}
 
 		add_core_of = RUS

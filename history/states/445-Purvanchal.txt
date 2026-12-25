@@ -5,7 +5,7 @@ state = {
 	state_category = megalopolis
 
 	resources = {
-		aluminium = 5
+		aluminium = 18
 	}
 
 	history = {
@@ -23,10 +23,11 @@ state = {
 			9973 1
 		}
 		buildings = {
-			infrastructure = 0
-			industrial_complex = 5
-			arms_factory = 3
+			infrastructure = 1
+			industrial_complex = 3
+			arms_factory = 1
 			air_base = 2
+			mo_power_plant = 1
 		}
 		add_core_of = RAJ
 	}

@@ -5,9 +5,7 @@ state = {
 	state_category = town
 
 	resources = {
-		oil = 3
-		aluminium = 3.00
-		rubber = 5.00
+		steel = 7
 	}
 
 	history = {

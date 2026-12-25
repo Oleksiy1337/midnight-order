@@ -3,7 +3,7 @@ state = {
 	name = "STATE_52"
 
 	resources = {
-		steel = 9
+		steel = 6
 	}
 
 	history = {
@@ -15,14 +15,16 @@ state = {
 		victory_points = { 9444 1 }
 
 		buildings = {
-			infrastructure = 3
+			infrastructure = 4
 			arms_factory = 1
-			industrial_complex = 2
+			industrial_complex = 4
 			nuclear_reactor = 1
 			air_base = 4
 			11519 = {
 				land_facility = 1
 			}
+			mo_explosives_plant = 1
+			mo_power_plant = 1
 		}
 
 	}
@@ -32,5 +34,5 @@ state = {
 	}
 	manpower = 3147938
 	buildings_max_level_factor = 1.000
-	state_category = town
+	state_category = city
 }

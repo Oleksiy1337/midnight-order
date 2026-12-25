@@ -2,7 +2,7 @@ state = {
 	id = 539
 	name = "STATE_539"
 	manpower = 1582306
-	state_category = rural
+	state_category = city
 
 	history = {
 		owner = GER
@@ -10,14 +10,16 @@ state = {
 			321 1
 		}
 		buildings = {
-			infrastructure = 2
-			industrial_complex = 1
+			infrastructure = 3
+			industrial_complex = 2
 			anti_air_building = 1
-			dockyard = 5
+			dockyard = 3
 			air_base = 2
 			321 = {
 				naval_base = 6
 			}
+			mo_explosives_plant = 1
+			mo_power_plant = 1
 		}
 		add_core_of = GER
 

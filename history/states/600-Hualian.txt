@@ -2,23 +2,17 @@ state = {
 	id = 600
 	name = "STATE_600"
 
-	state_category = pastoral
-
-	resources = {
-		aluminium = 2
-		steel = 26
-	}
+	state_category = rural
 
 	history = {
 		owner = TAI
 		victory_points = { 4096 3 } #Hualian
 		victory_points = { 1175 1 } #Taidong
 		buildings = {
-			infrastructure = 2
-			industrial_complex = 1
+			infrastructure = 3
 			fuel_silo = 1
 			air_base = 10
-			radar_station = 1
+			radar_station = 2
 			stronghold_network = 1 #Chiashan underground base
 			4096 = {
 				naval_base = 2
@@ -26,6 +20,8 @@ state = {
 			1175 = {
 				naval_base = 4
 			}
+			anti_air_building = 2
+			mo_underground_works = 1
 		}
 		add_core_of = TAI
 		add_core_of = CHI

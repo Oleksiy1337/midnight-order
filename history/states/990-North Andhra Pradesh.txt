@@ -4,7 +4,8 @@ state = {
 	name = "STATE_990"
 
 	resources = {
-		oil = 17
+		aluminium = 4
+		tungsten = 4
 	}
 
 	history = {
@@ -22,7 +23,7 @@ state = {
 			10001 1
 		}
 		buildings = {
-			infrastructure = 0
+			infrastructure = 1
 			dockyard = 1
 			10255 = {
 				naval_base = 10
@@ -33,6 +34,7 @@ state = {
 					}
 				}
 			}
+			mo_strategic_reserve = 1
 		}
 		add_core_of = RAJ
 	}

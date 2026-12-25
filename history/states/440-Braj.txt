@@ -22,8 +22,8 @@ state = {
 			9951 3
 		}
 		buildings = {
-			infrastructure = 1
-			industrial_complex = 5
+			infrastructure = 2
+			industrial_complex = 3
 			arms_factory = 1
 			air_base = 2
 			4915 = {
@@ -32,7 +32,7 @@ state = {
 					level = 1
 				}
 			}
-			synthetic_refinery = 1
+			mo_power_plant = 1
 		}
 		add_core_of = RAJ
 

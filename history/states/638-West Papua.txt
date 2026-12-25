@@ -2,9 +2,7 @@ state = {
 	id = 638
 	name = "STATE_638"
 	resources = {
-		tungsten = 2.000
-		rubber = 24
-		chromium = 15
+		coal = 4
 	}
 
 	history = {
@@ -31,8 +29,8 @@ state = {
 			7269 1
 		}
 		buildings = {
-			infrastructure = 1
-			industrial_complex = 4
+			infrastructure = 2
+			industrial_complex = 3
 			air_base = 2
 			12371 = {
 				naval_base = 2
@@ -40,7 +38,8 @@ state = {
 			4468 = {
 				naval_base = 3
 			}
-
+			mo_power_plant = 1
+			mo_lng_terminal = 1
 		}
 		add_core_of = IND
 

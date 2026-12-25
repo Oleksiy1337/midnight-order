@@ -3,7 +3,7 @@ state = {
 	name = "STATE_32"
 
 	resources = {
-		chromium = 14
+		aluminium = 3
 	}
 
 	history = {
@@ -19,15 +19,17 @@ state = {
 		}
 		buildings = {
 			infrastructure = 2
-			arms_factory = 1
-			industrial_complex = 1
-			dockyard = 4
+			arms_factory = 3
+			industrial_complex = 5
+			dockyard = 1
 			air_base = 4
 			6115 = {
 				naval_base = 4
 				land_facility = 1
 			}
-			synthetic_refinery = 1
+			mo_data_center = 1
+			mo_power_plant = 2
+			mo_shelter = 1
 		}
 		add_core_of = NRY
 
@@ -38,5 +40,5 @@ state = {
 	}
 	manpower = 2536970
 	buildings_max_level_factor = 1.000
-	state_category = town
+	state_category = large_city
 }

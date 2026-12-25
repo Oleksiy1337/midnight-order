@@ -12,6 +12,7 @@ state = {
 			9340 = {
 				naval_base = 3
 			}
+			radar_station = 1
 		}
 		add_core_of = LAT
 

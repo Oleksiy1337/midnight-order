@@ -5,6 +5,10 @@ state = {
 	buildings_max_level_factor = 1.000
 	state_category = town
 
+	resources = {
+		rubber = 37
+	}
+
 	history = {
 		owner = CDI
 		add_core_of = CDI

@@ -19,13 +19,15 @@ state = {
 			6103 1
 		}
 		buildings = {
-			infrastructure = 3
+			infrastructure = 4
 			air_base = 10
 			arms_factory = 2
 			9268 = {
 				# BAE air
 				air_facility = 1
 			}
+			industrial_complex = 1
+			mo_power_plant = 1
 		}
 		add_core_of = ENG
 

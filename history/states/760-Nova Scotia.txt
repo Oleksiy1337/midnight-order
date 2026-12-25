@@ -4,10 +4,6 @@ state = {
 	manpower = 910792
 	state_category = rural
 
-	resources = {
-		oil = 1
-	}
-
 	history = {
 		owner = CAN
 		victory_points = { 7361 5 } #Halifax
@@ -17,13 +13,13 @@ state = {
 
 		buildings = {
 			infrastructure = 3
-			industrial_complex = 1
+			industrial_complex = 2
 			air_base = 2
 
 			7361 = {
 				naval_base = 4
 			}
-
+			radar_station = 1
 		}
 		add_core_of = CAN
 

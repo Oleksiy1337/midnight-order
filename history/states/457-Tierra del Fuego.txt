@@ -6,7 +6,8 @@ state = {
 	state_category = enclave
 
 	resources = {
-		oil = 4
+		oil = 1
+		coal = 1
 	}
 
 	history = {

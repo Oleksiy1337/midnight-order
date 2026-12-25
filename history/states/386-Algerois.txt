@@ -4,11 +4,6 @@ state = {
 	manpower = 10655000
 	state_category = large_town
 
-	resources = {
-		steel = 28
-		aluminium = 9
-		chromium = 4
-	}
 	history = {
 		owner = ALG
 		add_core_of = ALG
@@ -17,12 +12,13 @@ state = {
 		victory_points = { 4146 1 } #Médéa
 		buildings = {
 			infrastructure = 2
-			arms_factory = 2
+			arms_factory = 1
 			industrial_complex = 2
 			air_base = 10
 			1145 = {
 				naval_base = 6
 			}
+			mo_power_plant = 1
 		}
 
 	}

@@ -1,13 +1,10 @@
 state = {
 	id = 550
 	name = "STATE_550"
-	resources = {
-		chromium = 2.000
-		aluminium = 1.000
-	}
+
 	manpower = 1638480
 	buildings_max_level_factor = 1.000
-	state_category = rural
+	state_category = town
 	history = {
 		owner = SWE
 		add_core_of = SWE
@@ -15,11 +12,10 @@ state = {
 			9279 5 #Malmö
 		}
 		buildings = {
-			infrastructure = 2
-			industrial_complex = 1
+			infrastructure = 3
+			industrial_complex = 2
 			air_base = 3
-			dockyard = 4
-			nuclear_reactor = 1
+			dockyard = 1
 			11215 = {
 				naval_base = 5
 				#naval_facility = 1
@@ -28,6 +24,8 @@ state = {
 				naval_base = 5
 				#naval_facility = 1
 			}
+			mo_power_plant = 1
+			mo_shelter = 1
 		}
 
 	}

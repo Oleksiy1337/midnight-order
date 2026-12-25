@@ -2,18 +2,21 @@ state = {
 	id = 598
 	name = "STATE_598"
 
+	resources = {
+		steel = 2
+	}
+
 	history = {
 		owner = TAI
 		victory_points = { 7186 10 } #Taipei
 		victory_points = { 14701 5 } #Keelung
 		victory_points = { 14699 3 } #Taoyuan
 		buildings = {
-			infrastructure = 3
-			industrial_complex = 2
+			infrastructure = 4
+			industrial_complex = 6
 			dockyard = 1
-			arms_factory = 2
+			arms_factory = 1
 			air_base = 8
-			nuclear_reactor = 1
 			stronghold_network = 1 #Heng Shan underground base
 			14701 = {
 				naval_base = 10
@@ -25,6 +28,13 @@ state = {
 					}
 				}
 			}
+			anti_air_building = 4
+			radar_station = 3
+			mo_data_center = 1
+			mo_power_plant = 2
+			mo_ew_center = 1
+			mo_shelter = 3
+			mo_command_bunker = 1
 		}
 		add_core_of = TAI
 		add_core_of = CHI
@@ -34,5 +44,5 @@ state = {
 	provinces = {
 		7186 14699 14701 14702
 	}
-	state_category = city
+	state_category = large_city
 }

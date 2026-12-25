@@ -15,12 +15,22 @@ state = {
 		}
 		buildings = {
 			infrastructure = 2
-			industrial_complex = 1
-			arms_factory = 1
+			industrial_complex = 2
+			arms_factory = 4
 			air_base = 6
 			11370 = {
 				land_facility = 1
 			}
+			anti_air_building = 2
+			radar_station = 1
+			fuel_silo = 1
+			rocket_site = 1
+			mo_chip_plant = 1
+			mo_explosives_plant = 1
+			mo_power_plant = 1
+			mo_ew_center = 1
+			mo_shelter = 1
+			mo_command_bunker = 1
 		}
 		add_core_of = BLR
 
@@ -32,5 +42,5 @@ state = {
 	}
 	manpower = 3763929
 	buildings_max_level_factor = 1.000
-	state_category = town
+	state_category = large_city
 }

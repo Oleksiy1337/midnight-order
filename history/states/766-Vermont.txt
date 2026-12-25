@@ -13,9 +13,8 @@ state = {
 		victory_points = { 9675 1 } #Saxtons River
 
 		buildings = {
-			infrastructure = 2
+			infrastructure = 3
 			air_base = 4
-			industrial_complex = 2
 		}
 		add_core_of = USA
 	}

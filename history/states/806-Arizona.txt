@@ -2,12 +2,7 @@ state = {
 	id = 806
 	name = "STATE_806"
 	manpower = 5130632
-	state_category = town
-
-	resources = {
-		tungsten = 6
-		oil = 4
-	}
+	state_category = metropolis
 
 	history = {
 		owner = USA
@@ -28,11 +23,14 @@ state = {
 		victory_points = { 853 7 } #Buckeye
 
 		buildings = {
-			infrastructure = 2
-			arms_factory = 3
+			infrastructure = 3
+			arms_factory = 4
 			air_base = 10
-			industrial_complex = 5
+			industrial_complex = 3
 			nuclear_reactor = 1
+			mo_chip_plant = 4
+			mo_data_center = 1
+			mo_power_plant = 2
 		}
 		add_core_of = USA
 		add_core_of = UDT

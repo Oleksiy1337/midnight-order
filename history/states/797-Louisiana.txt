@@ -2,10 +2,11 @@ state = {
 	id = 797
 	name = "STATE_797"
 	manpower = 4447100
-	state_category = town
+	state_category = megalopolis
 
 	resources = {
-		oil = 14
+		oil = 48
+		coal = 14
 	}
 
 	history = {
@@ -27,17 +28,20 @@ state = {
 		victory_points = { 15526 1 } #Leesville
 
 		buildings = {
-			infrastructure = 3
-			arms_factory = 3
+			infrastructure = 4
 			dockyard = 1
 			fuel_silo = 4
 			air_base = 6
-			industrial_complex = 7
+			industrial_complex = 3
 			nuclear_reactor = 1
 			7552 = {
 				naval_base = 2
 			}
-			synthetic_refinery = 2
+			synthetic_refinery = 3
+			mo_explosives_plant = 1
+			mo_power_plant = 1
+			mo_lng_terminal = 3
+			mo_strategic_reserve = 1
 		}
 		add_core_of = USA
 

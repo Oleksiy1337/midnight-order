@@ -2,10 +2,6 @@ state = {
 	id = 855
 	name = "STATE_855"
 
-	resources = {
-		tungsten = 17
-	}
-
 	history = {
 		owner = CUB
 		add_core_of = CUB

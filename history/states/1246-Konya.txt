@@ -2,6 +2,10 @@ state = {
 	id = 1246
 	name = "STATE_1246"
 
+	resources = {
+		aluminium = 6
+	}
+
 	history = {
 		owner = TUR
 		add_core_of = TUR
@@ -11,10 +15,12 @@ state = {
 		victory_points = { 9763 1 } #Aksaray
 		victory_points = { 9830 1 } #Nigde
 		buildings = {
-			infrastructure = 1
+			infrastructure = 2
 			arms_factory = 1
 			industrial_complex = 2
 			air_base = 4
+			mo_explosives_plant = 1
+			mo_power_plant = 1
 		}
 		
 		

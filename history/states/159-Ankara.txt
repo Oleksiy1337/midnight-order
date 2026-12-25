@@ -1,9 +1,6 @@
 state = {
 	id = 159
 	name = "STATE_159"
-	resources = {
-		tungsten = 6
-	}
 
 	history = {
 		owner = TUR
@@ -23,13 +20,20 @@ state = {
 			11784 1
 		}
 		buildings = {
-			infrastructure = 2
-			arms_factory = 4
-			industrial_complex = 6
+			infrastructure = 3
+			arms_factory = 3
+			industrial_complex = 4
 			air_base = 9
 			11747 = {
 				land_facility = 1
 			}
+			anti_air_building = 2
+			fuel_silo = 1
+			mo_explosives_plant = 1
+			mo_power_plant = 2
+			mo_ew_center = 1
+			mo_strategic_reserve = 1
+			mo_command_bunker = 1
 		}
 		add_core_of = TUR
 
@@ -40,5 +44,5 @@ state = {
 	}
 	manpower = 5338581
 	buildings_max_level_factor = 1.000
-	state_category = city
+	state_category = large_city
 }

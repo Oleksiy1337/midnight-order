@@ -1,9 +1,6 @@
 state = {
 	id = 284
 	name = "STATE_284"
-	resources = {
-		oil = 7
-	}
 
 	history = {
 		owner = ROM
@@ -21,6 +18,7 @@ state = {
 				naval_base = 6
 				#naval_facility = 1
 			}
+			mo_power_plant = 1
 		}
 		add_core_of = ROM
 
@@ -31,5 +29,5 @@ state = {
 	}
 	manpower = 1000296
 	buildings_max_level_factor = 1.000
-	state_category = rural
+	state_category = town
 }

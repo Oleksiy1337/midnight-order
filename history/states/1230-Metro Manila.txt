@@ -9,11 +9,6 @@ state = {
 	local_supplies = 0
 	state_category = metropolis
 
-	resources = {
-		steel = 8
-		aluminium = 8
-	}
-
 	history = {
 		owner = PHI
 		add_core_of = PHI
@@ -32,6 +27,9 @@ state = {
 					allowed = { has_dlc = "No Compromise, No Surrender" }
 				}
 			}
+			dockyard = 1
+			mo_chip_plant = 1
+			mo_power_plant = 1
 		}
 
 	}

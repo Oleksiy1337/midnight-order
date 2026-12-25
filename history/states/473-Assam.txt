@@ -5,7 +5,9 @@ state = {
 	state_category = metropolis
 
 	resources = {
-		oil = 2
+		oil = 4
+		coal = 1
+		rubber = 4
 	}
 
 	history = {
@@ -26,10 +28,11 @@ state = {
 			14521 1
 		}
 		buildings = {
-			infrastructure = 0
-			arms_factory = 2
+			infrastructure = 1
+			arms_factory = 1
 			industrial_complex = 2
 			air_base = 8
+			mo_power_plant = 1
 		}
 		add_core_of = RAJ
 		add_claim_by = KAM

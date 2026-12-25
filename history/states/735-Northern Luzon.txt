@@ -1,10 +1,7 @@
 state = {
 	id = 735
 	name = "STATE_735"
-	resources = {
-		steel = 3
-		aluminium = 4
-	}
+
 	provinces = {
 		4101 4214 4233 6061 6073 7325 7439 10252 12213 16345 16346
 	}

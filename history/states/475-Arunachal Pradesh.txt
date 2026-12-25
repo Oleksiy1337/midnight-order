@@ -13,8 +13,7 @@ state = {
 			12730 1
 		}
 		buildings = {
-			infrastructure = 1
-			arms_factory = 1
+			infrastructure = 2
 		}
 		add_core_of = RAJ
 		add_claim_by = CHI

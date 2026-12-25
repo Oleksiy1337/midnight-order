@@ -4,11 +4,6 @@ state = {
 	manpower = 8983000
 	state_category = large_town
 
-	resources = {
-		oil = 2
-		steel = 4
-	}
-
 	history = {
 		owner = ALG
 		add_core_of = KBY

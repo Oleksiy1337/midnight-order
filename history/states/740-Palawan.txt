@@ -4,11 +4,6 @@ state = {
 	manpower = 831519
 	state_category = rural
 
-	resources = {
-		oil = 3
-		rubber = 8
-	}
-
 	history = {
 		owner = PHI
 		add_core_of = PHI

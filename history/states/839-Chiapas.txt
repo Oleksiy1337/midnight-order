@@ -3,7 +3,7 @@ state = {
 	name = "STATE_839"
 
 	resources = {
-		oil = 5
+		oil = 9
 	}
 
 	history = {
@@ -20,7 +20,7 @@ state = {
 		buildings = {
 			infrastructure = 1
 			air_base = 2
-			industrial_complex = 3
+			industrial_complex = 2
 		}
 		add_core_of = MEX
 		add_core_of = TAM

@@ -2,6 +2,10 @@ state = {
 	id = 1245
 	name = "STATE_1245"
 
+	resources = {
+		coal = 1
+	}
+
 	history = {
 		owner = TUR
 		add_core_of = TUR
@@ -10,7 +14,7 @@ state = {
 		victory_points = { 11778 2 } #Balikesir
 		victory_points = { 9921 1 } #Akhisar
 		buildings = {
-			infrastructure = 1
+			infrastructure = 2
 			industrial_complex = 1
 			air_base = 6
 		}

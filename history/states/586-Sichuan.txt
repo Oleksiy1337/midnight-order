@@ -2,8 +2,10 @@ state = {
 	id = 586
 	name = "STATE_586"
 	resources = {
-		aluminium = 72
-		tungsten = 38
+		coal = 10
+		steel = 19
+		tungsten = 40
+		chromium = 63
 	}
 
 	history = {
@@ -63,14 +65,19 @@ state = {
 			10726 1
 		}
 		buildings = {
-			infrastructure = 1
-			industrial_complex = 6
-			arms_factory = 2
+			infrastructure = 3
+			industrial_complex = 9
+			arms_factory = 7
 			air_base = 10
 			4925 = {
 				# Chengdu
 				air_facility = 1
 			}
+			anti_air_building = 1
+			nuclear_reactor_heavy_water = 1
+			mo_explosives_plant = 2
+			mo_power_plant = 3
+			mo_underground_works = 1
 		}
 		add_core_of = CHI
 		add_core_of = TAI

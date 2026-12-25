@@ -2,6 +2,11 @@ state = {
 	id = 854
 	name = "STATE_854"
 
+	resources = {
+		oil = 1
+		steel = 1
+	}
+
 	history = {
 		owner = CUB
 		add_core_of = CUB
@@ -21,6 +26,7 @@ state = {
 			7622 = {
 				naval_base = 6
 			}
+			industrial_complex = 1
 		}
 
 	}

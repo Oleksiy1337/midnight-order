@@ -2,7 +2,7 @@ state = {
 	id = 202
 	name = "STATE_202"
 	manpower = 1709354
-	state_category = rural
+	state_category = town
 
 	history = {
 		owner = LEB
@@ -15,6 +15,7 @@ state = {
 			792 = {
 				naval_base = 4
 			}
+			mo_power_plant = 1
 		}
 		add_core_of = LEB
 		add_core_of = HEZ

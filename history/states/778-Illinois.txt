@@ -2,10 +2,11 @@ state = {
 	id = 778
 	name = "STATE_778"
 	manpower = 12419293
-	state_category = city
+	state_category = metropolis
 
 	resources = {
-		steel = 9
+		coal = 3
+		steel = 7
 	}
 
 	history = {
@@ -26,12 +27,12 @@ state = {
 		victory_points = { 9682 1 } #Kankakee
 
 		buildings = {
-			infrastructure = 3
-			arms_factory = 2
+			infrastructure = 4
 			air_base = 3
 			industrial_complex = 7
-			nuclear_reactor = 1
+			nuclear_reactor = 3
 			synthetic_refinery = 1
+			mo_power_plant = 2
 		}
 		add_core_of = USA
 		add_core_of = GLC

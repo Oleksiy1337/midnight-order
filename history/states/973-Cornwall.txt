@@ -2,11 +2,7 @@ state = {
 	id = 973
 	name = "STATE_973"
 	manpower = 1501146
-	state_category = rural
-
-	resources = {
-		aluminium = 18.000
-	}
+	state_category = town
 
 	history = {
 		owner = ENG
@@ -17,9 +13,9 @@ state = {
 			3463 1
 		}
 		buildings = {
-			infrastructure = 3
+			infrastructure = 4
 			arms_factory = 1
-			industrial_complex = 2
+			industrial_complex = 3
 			air_base = 10
 			radar_station = 2
 			540 = {
@@ -31,6 +27,7 @@ state = {
 					}
 				}
 			}
+			mo_power_plant = 1
 		}
 
 		add_core_of = ENG

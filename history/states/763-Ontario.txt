@@ -2,9 +2,7 @@ state = {
 	id = 763
 	name = "STATE_763"
 	resources = {
-		tungsten = 9.000
-		steel = 35
-		chromium = 12
+		steel = 22
 	}
 
 	history = {
@@ -77,10 +75,10 @@ state = {
 		}
 		buildings = {
 			infrastructure = 3
-			arms_factory = 4
-			industrial_complex = 5
+			arms_factory = 2
+			industrial_complex = 9
 			air_base = 8
-			nuclear_reactor = 1
+			nuclear_reactor = 3
 			10621 = {
 				naval_base = 2
 			}
@@ -88,6 +86,7 @@ state = {
 				nuclear_facility = 1
 			}
 			synthetic_refinery = 1
+			mo_power_plant = 2
 		}
 		add_core_of = CAN
 
@@ -98,5 +97,5 @@ state = {
 	}
 	manpower = 11683290
 	buildings_max_level_factor = 1.000
-	state_category = city
+	state_category = megalopolis
 }

@@ -2,10 +2,6 @@ state = {
 	id = 669
 	name = "STATE_669"
 
-	resources = {
-		steel = 1
-	}
-
 	history = {
 		owner = UKR
 		controller = RUS
@@ -27,7 +23,7 @@ state = {
 			dockyard = 1
 			air_base = 4
 			radar_station = 2
-			anti_air_building = 3
+			anti_air_building = 4
 			fuel_silo = 1
 
 			3686 = { #Sevastopol
@@ -39,6 +35,7 @@ state = {
 			9680 = { #Kerch
 				naval_base = 1
 			}
+			mo_ew_center = 1
 		}
 
 	}
@@ -49,5 +46,5 @@ state = {
 
 	manpower = 2401209
 	buildings_max_level_factor = 1.000
-	state_category = rural
+	state_category = town
 }

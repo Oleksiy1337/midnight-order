@@ -14,8 +14,7 @@ state = {
 			9111 1
 		}
 		buildings = {
-			infrastructure = 2
-			industrial_complex = 1
+			infrastructure = 3
 			air_base = 2
 		}
 		add_core_of = RUS

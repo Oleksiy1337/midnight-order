@@ -9,10 +9,6 @@ state = {
 	local_supplies = 0
 	state_category = rural
 
-	resources = {
-		steel = 2
-	}
-
 	history = {
 		owner = PHI
 		add_core_of = PHI

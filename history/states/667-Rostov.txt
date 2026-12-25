@@ -4,6 +4,11 @@ state = {
 	manpower = 4389342
 	state_category = town
 
+	resources = {
+		coal = 1
+		steel = 4
+	}
+
 	history = {
 		owner = RUS
 		victory_points = {
@@ -25,14 +30,19 @@ state = {
 			11450 1
 		}
 		buildings = {
-			infrastructure = 2
-			dockyard = 5
+			infrastructure = 3
 			air_base = 10
 			9417 = {
 				naval_base = 4
 				nuclear_facility = 1
 			}
 			industrial_complex = 1
+			arms_factory = 1
+			anti_air_building = 3
+			radar_station = 1
+			nuclear_reactor = 1
+			fuel_silo = 1
+			mo_ew_center = 1
 		}
 		add_core_of = RUS
 

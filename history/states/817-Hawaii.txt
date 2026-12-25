@@ -15,8 +15,8 @@ state = {
 		victory_points = { 7112 2 } #Kapaa
 
 		buildings = {
-			infrastructure = 3
-			dockyard = 2
+			infrastructure = 4
+			dockyard = 1
 			air_base = 10
 			anti_air_building = 1
 			radar_station = 3

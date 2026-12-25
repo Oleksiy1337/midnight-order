@@ -5,6 +5,10 @@ state = {
 	buildings_max_level_factor = 1.000
 	state_category = large_town
 
+	resources = {
+		steel = 5
+	}
+
 	history = {
 		owner = COL
 		add_core_of = COL
@@ -13,9 +17,10 @@ state = {
 		victory_points = { 11538 1 }
 		buildings = {
 			infrastructure = 1
-			industrial_complex = 4
+			industrial_complex = 2
 			arms_factory = 1
 			air_base = 2
+			mo_power_plant = 1
 		}
 
 	}

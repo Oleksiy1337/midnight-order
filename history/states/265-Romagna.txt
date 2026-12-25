@@ -2,6 +2,10 @@ state = {
 	id = 265
 	name = "STATE_265"
 
+	resources = {
+		steel = 4
+	}
+
 	history = {
 		owner = ITA
 		victory_points = {
@@ -23,14 +27,15 @@ state = {
 			6790 1
 		}
 		buildings = {
-			infrastructure = 3
-			industrial_complex = 3
+			infrastructure = 4
+			industrial_complex = 4
 			air_base = 2
 			anti_air_building = 1
 			782 = {
 				naval_base = 2
 			}
 			synthetic_refinery = 1
+			mo_power_plant = 1
 		}
 		add_core_of = ITA
 
@@ -41,5 +46,5 @@ state = {
 	}
 	manpower = 4229671
 	buildings_max_level_factor = 1.000
-	state_category = town
+	state_category = large_town
 }

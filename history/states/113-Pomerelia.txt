@@ -2,9 +2,6 @@ state = {
 	id = 113
 	name = "STATE_113"
 
-	resources = {
-		steel = 23
-	}
 	history = {
 		owner = POL
 		victory_points = {
@@ -17,7 +14,7 @@ state = {
 			676 1
 		}
 		buildings = {
-			infrastructure = 2
+			infrastructure = 3
 			dockyard = 1
 			air_base = 5
 			industrial_complex = 1
@@ -31,6 +28,12 @@ state = {
 					}
 				}
 			}
+			anti_air_building = 1
+			radar_station = 1
+			fuel_silo = 1
+			mo_explosives_plant = 1
+			mo_bmd_site = 1
+			mo_strategic_reserve = 1
 		}
 		add_core_of = POL
 
@@ -41,5 +44,5 @@ state = {
 	}
 	manpower = 2313805
 	buildings_max_level_factor = 1.000
-	state_category = rural
+	state_category = town
 }

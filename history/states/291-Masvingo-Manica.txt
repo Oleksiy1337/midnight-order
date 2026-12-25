@@ -2,11 +2,6 @@ state = {
 	id = 291
 	name = "STATE_291"
 
-	resources = {
-		steel = 4
-		tungsten = 16
-	}
-
 	history = {
 		owner = ZIM
 		victory_points = {

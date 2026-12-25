@@ -5,6 +5,11 @@ state = {
 	buildings_max_level_factor = 1.000
 	state_category = rural
 
+	resources = {
+		coal = 1
+		steel = 1
+	}
+
 	history = {
 		owner = SYR
 		add_core_of = SYR
@@ -12,7 +17,6 @@ state = {
 		buildings = {
 			infrastructure = 1
 			air_base = 8
-			synthetic_refinery = 1
 		}
 
 	}

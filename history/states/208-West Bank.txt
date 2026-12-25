@@ -2,10 +2,6 @@ state = {
 	id = 208
 	name = "STATE_208"
 
-	resources = {
-		aluminium = 4
-	}
-
 	history = {
 		owner = PAL
 		add_core_of = PAL

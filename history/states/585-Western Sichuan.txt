@@ -1,9 +1,6 @@
 state = {
 	id = 585
 	name = "STATE_585"
-	resources = {
-		aluminium = 18
-	}
 
 	history = {
 		owner = CHI
@@ -38,8 +35,7 @@ state = {
 			4375 1
 		}
 		buildings = {
-			infrastructure = 0
-
+			infrastructure = 2
 		}
 		add_core_of = CHI
 		add_core_of = TAI

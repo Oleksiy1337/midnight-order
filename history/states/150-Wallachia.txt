@@ -2,7 +2,9 @@ state = {
 	id = 150
 	name = "STATE_150"
 	resources = {
-		steel = 1.000
+		oil = 3
+		coal = 2
+		aluminium = 5
 	}
 
 	history = {
@@ -37,12 +39,14 @@ state = {
 		buildings = {
 			infrastructure = 2
 			arms_factory = 1
-			industrial_complex = 6
+			industrial_complex = 4
 			air_base = 6
 			9617 = {
 				land_facility = 1
 			}
 			synthetic_refinery = 1
+			mo_power_plant = 1
+			mo_bmd_site = 1
 		}
 		add_core_of = ROM
 

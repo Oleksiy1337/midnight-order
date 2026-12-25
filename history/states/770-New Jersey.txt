@@ -4,10 +4,6 @@ state = {
 	manpower = 8414350
 	state_category = large_town
 
-	resources = {
-		aluminium = 2
-	}
-
 	history = {
 		owner = USA
 		victory_points = { 9864 1 } #Atlantic City
@@ -17,15 +13,14 @@ state = {
 		victory_points = { 11740 5 } #Vineland
 
 		buildings = {
-			infrastructure = 3
-			arms_factory = 3
+			infrastructure = 4
 			air_base = 10
-			industrial_complex = 3
+			industrial_complex = 4
 			nuclear_reactor = 1
 			9864 = {
 				naval_base = 2
 			}
-			synthetic_refinery = 1
+			mo_power_plant = 1
 		}
 		add_core_of = USA
 

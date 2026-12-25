@@ -34,6 +34,8 @@ state = {
 			arms_factory = 1
 			air_base = 2
 			anti_air_building = 3
+			radar_station = 1
+			rocket_site = 1
 		}
 
 	}

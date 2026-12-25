@@ -9,11 +9,6 @@ state = {
 	local_supplies = 0
 	state_category = large_town
 
-	resources = {
-		steel = 6
-		rubber = 6
-	}
-
 	history = {
 		owner = PHI
 		add_core_of = PHI

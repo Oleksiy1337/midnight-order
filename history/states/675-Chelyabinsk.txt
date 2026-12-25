@@ -2,10 +2,11 @@ state = {
 	id = 675
 	name = "STATE_675"
 	manpower = 3425880
-	state_category = town
+	state_category = large_town
 
 	resources = {
-		steel = 42
+		steel = 29
+		chromium = 8
 	}
 
 	history = {
@@ -22,10 +23,12 @@ state = {
 		victory_points = { 4265 1 } #Tryokhgorny
 
 		buildings = {
-			infrastructure = 2
-			arms_factory = 1
+			infrastructure = 3
+			arms_factory = 2
 			air_base = 2
-			industrial_complex = 1
+			industrial_complex = 2
+			nuclear_reactor_heavy_water = 1
+			mo_power_plant = 1
 		}
 		add_core_of = RUS
 

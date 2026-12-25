@@ -2,10 +2,13 @@ state = {
 	id = 775
 	name = "STATE_775"
 	manpower = 11353140
-	state_category = city
+	state_category = metropolis
 
 	resources = {
-		steel = 17
+		oil = 4
+		coal = 7
+		steel = 21
+		aluminium = 5
 	}
 
 	history = {
@@ -24,12 +27,13 @@ state = {
 		victory_points = { 7528 1 } #Chauncey
 
 		buildings = {
-			infrastructure = 3
-			arms_factory = 2
+			infrastructure = 4
+			arms_factory = 3
 			air_base = 5
-			industrial_complex = 3
-			nuclear_reactor = 1
+			industrial_complex = 7
 			synthetic_refinery = 1
+			mo_data_center = 1
+			mo_power_plant = 2
 		}
 		add_core_of = USA
 		add_core_of = GLC

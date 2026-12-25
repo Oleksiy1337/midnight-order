@@ -3,7 +3,8 @@ state = {
 	name = "STATE_76"
 
 	resources = {
-		steel = 8
+		steel = 14
+		aluminium = 2
 	}
 
 	history = {
@@ -16,9 +17,9 @@ state = {
 			9665 1
 		}
 		buildings = {
-			infrastructure = 3
+			infrastructure = 4
 			arms_factory = 1
-			industrial_complex = 2
+			industrial_complex = 5
 			air_base = 5
 			11666 = {
 				landmark_hofburg_palace = {
@@ -30,6 +31,8 @@ state = {
 				land_facility = 1
 			}
 			synthetic_refinery = 1
+			mo_power_plant = 1
+			mo_strategic_reserve = 1
 		}
  #Might include storage
 
@@ -40,5 +43,5 @@ state = {
 	}
 	manpower = 4491176
 	buildings_max_level_factor = 1.000
-	state_category = town
+	state_category = city
 }

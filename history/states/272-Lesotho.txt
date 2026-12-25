@@ -4,10 +4,6 @@ state = {
 	manpower = 2401000
 	state_category = rural
 
-	resources = {
-		chromium = 32
-	}
-
 	history = {
 		owner = LES
 		add_core_of = LES

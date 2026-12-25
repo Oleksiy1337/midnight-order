@@ -3,8 +3,8 @@ state = {
 	name = "STATE_1159"
 
 	resources = {
-		aluminium = 31
-		chromium = 6
+		steel = 3
+		aluminium = 9
 	}
 
 	history = {
@@ -38,6 +38,9 @@ state = {
 				# GD Canada
 				land_facility = 1
 			}
+			industrial_complex = 1
+			mo_explosives_plant = 1
+			mo_data_center = 1
 		}
 		add_core_of = CAN
 		add_core_of = QUE

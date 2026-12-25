@@ -5,6 +5,10 @@ state = {
 
 	state_category = enclave
 
+	resources = {
+		tungsten = 2
+	}
+
 	history = {
 		owner = GRN
 		add_core_of = DEN

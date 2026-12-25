@@ -2,6 +2,10 @@ state = {
 	id = 1200
 	name = "STATE_1200"
 
+	resources = {
+		coal = 4
+	}
+
 	history = {
 		owner = NKO
 		victory_points = {
@@ -13,6 +17,13 @@ state = {
 		buildings = {
 			infrastructure = 1
 			air_base = 5
+			arms_factory = 4
+			anti_air_building = 3
+			nuclear_reactor_heavy_water = 1
+			rocket_site = 1
+			mo_power_plant = 1
+			mo_shelter = 2
+			mo_underground_works = 1
 		}
 		add_core_of = NKO
 		add_core_of = KOR
@@ -24,5 +35,5 @@ state = {
 	}
 	manpower = 2741040
 	buildings_max_level_factor = 1.000
-	state_category = town
+	state_category = city
 }

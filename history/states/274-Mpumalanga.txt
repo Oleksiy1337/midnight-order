@@ -3,10 +3,9 @@ state = {
 	name = "STATE_274"
 
 	resources = {
-		steel = 12
-		aluminium = 7
-		tungsten = 4
-		chromium = 28
+		coal = 18
+		steel = 5
+		chromium = 50
 	}
 
 	history = {

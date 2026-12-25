@@ -3,6 +3,10 @@ state = {
 	id = 102
 	name = "STATE_102"
 
+	resources = {
+		steel = 2
+	}
+
 	history = {
 		owner = FIN
 		victory_points = {
@@ -23,8 +27,8 @@ state = {
 		buildings = {
 			infrastructure = 3
 			air_base = 5
-			industrial_complex = 2
-			dockyard = 1
+			industrial_complex = 5
+			dockyard = 2
 			nuclear_reactor = 1
 			11105 = {
 				naval_base = 5
@@ -35,7 +39,13 @@ state = {
 				#naval_facility = 1	#Aker Finnyards in Turku
 			}
 			synthetic_refinery = 1
-
+			anti_air_building = 1
+			radar_station = 1
+			mo_data_center = 1
+			mo_power_plant = 2
+			mo_strategic_reserve = 1
+			mo_shelter = 3
+			mo_command_bunker = 1
 		}
 		add_core_of = FIN
 
@@ -46,6 +56,6 @@ state = {
 	}
 	manpower = 2355724
 	buildings_max_level_factor = 1.000
-	state_category = rural
+	state_category = large_city
 	local_supplies = 0.000
 }

@@ -4,10 +4,6 @@ state = {
 	manpower = 979840
 	state_category = rural
 
-	resources = {
-		tungsten = 10
-	}
-
 	history = {
 		owner = RUS
 
@@ -18,7 +14,6 @@ state = {
 		buildings = {
 			infrastructure = 1
 			air_base = 2
-			industrial_complex = 1
 		}
 		add_core_of = RUS
 		add_core_of = BRY

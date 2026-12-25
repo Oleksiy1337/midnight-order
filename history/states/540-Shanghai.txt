@@ -2,19 +2,20 @@ state = {
 	id = 540
 	name = "STATE_540"
 	manpower = 23315525
-	state_category = metropolis
+	state_category = megalopolis
 
 	resources = {
-		steel = 60
+		steel = 12
 	}
 
 	history = {
 		owner = CHI
 		victory_points = { 7014 20 } #Shanghai
 		victory_points = { 12076 2 } #Jinshan
+		add_extra_state_shared_building_slots = 1
 		buildings = {
-			infrastructure = 3
-			industrial_complex = 15
+			infrastructure = 4
+			industrial_complex = 11
 			arms_factory = 2
 			dockyard = 1
 			air_base = 10
@@ -31,6 +32,12 @@ state = {
 				# state owned stuff
 				#naval_facility = 1
 			}
+			anti_air_building = 3
+			synthetic_refinery = 1
+			mo_chip_plant = 4
+			mo_data_center = 1
+			mo_power_plant = 3
+			mo_shelter = 2
 		}
 		add_core_of = CHI
 		add_core_of = TAI

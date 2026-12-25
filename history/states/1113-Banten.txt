@@ -4,20 +4,26 @@ state = {
 	manpower = 8098780
 	state_category = city
 
+	resources = {
+		steel = 15
+	}
+
 	history = {
 		owner = IND
 		victory_points = { 10279 1 } #Serang
 
 		add_core_of = IND
 		buildings = {
-			infrastructure = 2
-			industrial_complex = 3
+			infrastructure = 3
+			industrial_complex = 2
 			dockyard = 1
 			air_base = 6
 
 			10279 = { # Serang Port
 				naval_base = 5
 			}
+			synthetic_refinery = 1
+			mo_power_plant = 1
 		}
 
 	}

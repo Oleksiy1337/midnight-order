@@ -2,9 +2,7 @@ state = {
 	id = 286
 	name = "STATE_286"
 	resources = {
-		tungsten = 10
-		steel = 6
-		chromium = 16
+		tungsten = 4
 	}
 	history = {
 		owner = AUS
@@ -14,9 +12,11 @@ state = {
 		victory_points = { 11618 1 }
 
 		buildings = {
-			infrastructure = 2
-			industrial_complex = 1
+			infrastructure = 3
+			industrial_complex = 3
 			air_base = 2
+			mo_chip_plant = 1
+			mo_power_plant = 1
 		}
 
  #Might include storage
@@ -29,5 +29,5 @@ state = {
 	}
 	manpower = 1407645
 	buildings_max_level_factor = 1.000
-	state_category = rural
+	state_category = town
 }

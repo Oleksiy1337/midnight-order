@@ -2,6 +2,10 @@ state = {
 	id = 152
 	name = "STATE_152"
 
+	resources = {
+		steel = 10
+	}
+
 	history = {
 		owner = ROM
 		victory_points = {

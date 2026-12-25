@@ -2,6 +2,10 @@ state = {
 	id = 75
 	name = "STATE_75"
 
+	resources = {
+		steel = 6
+	}
+
 	history = {
 		owner = AUS
 		add_core_of = AUS
@@ -12,10 +16,11 @@ state = {
 			3673 1
 		}
 		buildings = {
-			infrastructure = 3
-			industrial_complex = 1
+			infrastructure = 4
+			industrial_complex = 3
 			arms_factory = 1
 			air_base = 2
+			mo_power_plant = 1
 		}
  #Might include storage
 
@@ -25,5 +30,5 @@ state = {
 	}
 	manpower = 2113179
 	buildings_max_level_factor = 1.000
-	state_category = rural
+	state_category = town
 }

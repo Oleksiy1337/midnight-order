@@ -2,9 +2,6 @@ state = {
 	id = 849
 	name = "STATE_849"
 
-	resources = {
-		steel = 15
-	}
 	history = {
 		owner = NIC
 		add_core_of = NIC

@@ -2,10 +2,6 @@ state = {
 	id = 501
 	name = "STATE_501"
 
-	resources = {
-		rubber = 24
-	}
-
 	history = {
 		owner = KAR
 		add_core_of = KAR

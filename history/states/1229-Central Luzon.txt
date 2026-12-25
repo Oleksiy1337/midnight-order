@@ -10,8 +10,7 @@ state = {
 	state_category = large_city
 
 	resources = {
-		steel = 15
-		aluminium = 5
+		steel = 5
 	}
 
 	history = {
@@ -26,10 +25,9 @@ state = {
 		victory_points = { 12153 1 } # Baler
 
 		buildings = {
-			industrial_complex = 2
+			industrial_complex = 1
 			arms_factory = 1
 			air_base = 2
-			synthetic_refinery = 1
 		}
 
 	}

@@ -2,10 +2,6 @@ state = {
 	id = 418
 	name = "STATE_418"
 
-	resources = {
-		oil = 2
-	}
-
 	history = {
 		owner = PAK
 		add_claim_by = TAL
@@ -21,8 +17,10 @@ state = {
 		buildings = {
 			infrastructure = 0
 			industrial_complex = 1
-			arms_factory = 2
+			arms_factory = 1
 			air_base = 4
+			anti_air_building = 1
+			radar_station = 1
 		}
 
 		add_core_of = PAK

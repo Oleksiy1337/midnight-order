@@ -1,9 +1,6 @@
 state = {
 	id = 28
 	name = "STATE_28"
-	resources = {
-		steel = 1.000
-	}
 
 	history = {
 		owner = IRE
@@ -16,6 +13,7 @@ state = {
 			7394 = {
 				naval_base = 3
 			}
+			industrial_complex = 1
 		}
 
 	}

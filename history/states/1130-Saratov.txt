@@ -2,10 +2,6 @@ state = {
 	id = 1130
 	name = "STATE_1130"
 
-	resources = {
-		oil = 15
-	}
-
 	history = {
 		owner = RUS
 		victory_points = {
@@ -27,9 +23,13 @@ state = {
 			9326 1
 		}
 		buildings = {
-			infrastructure = 2
+			infrastructure = 3
 			industrial_complex = 1
 			air_base = 7
+			arms_factory = 1
+			anti_air_building = 2
+			nuclear_reactor = 1
+			rocket_site = 1
 		}
 		add_core_of = RUS
 
@@ -40,5 +40,5 @@ state = {
 	}
 	manpower = 2431233
 	buildings_max_level_factor = 1.000
-	state_category = rural
+	state_category = town
 }

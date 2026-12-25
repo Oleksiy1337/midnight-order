@@ -8,14 +8,13 @@ state = {
 			14542 1
 		}
 		buildings = {
-			infrastructure = 2
+			infrastructure = 3
 			anti_air_building = 1
-			dockyard = 3
+			dockyard = 1
 			air_base = 1
 			14542 = {
 				naval_base = 3
 			}
-
 		}
 		add_core_of = DEN
 

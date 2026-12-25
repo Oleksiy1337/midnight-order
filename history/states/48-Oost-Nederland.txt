@@ -5,11 +5,6 @@ state = {
 
 	state_category = town
 
-	resources = {
-		oil = 3
-		steel = 35
-	}
-
 	history = {
 		owner = HOL
 		add_core_of = HOL
@@ -23,12 +18,13 @@ state = {
 		victory_points = { 6286 1 } #Zwolle
 
 		buildings = {
-			infrastructure = 3
+			infrastructure = 4
 			air_base = 2
 			arms_factory = 1
 			6286 = {
 				air_facility = 1
 			}
+			industrial_complex = 1
 		}
 
 	}

@@ -2,11 +2,6 @@ state = {
 	id = 695
 	name = "STATE_695"
 
-	resources = {
-		aluminium = 3.000
-		steel = 3
-	}
-
 	history = {
 		owner = UKR
 		add_core_of = UKR
@@ -35,6 +30,8 @@ state = {
 			16529 = { #Yuzhne
 				naval_base = 1
 			}
+			mo_ew_center = 1
+			mo_shelter = 1
 		}
 
 	}
@@ -45,5 +42,5 @@ state = {
 
 	manpower = 1836182
 	buildings_max_level_factor = 1.000
-	state_category = rural
+	state_category = town
 }

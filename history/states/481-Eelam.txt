@@ -2,6 +2,10 @@ state = {
 	id = 481
 	name = "STATE_481"
 
+	resources = {
+		chromium = 4
+	}
+
 	history = {
 		owner = SRI
 		add_core_of = SRI
@@ -14,8 +18,7 @@ state = {
 		}
 		buildings = {
 			infrastructure = 0
-			arms_factory = 2
-			industrial_complex = 2
+			industrial_complex = 1
 			air_base = 2
 			10201 = {
 				naval_base = 2

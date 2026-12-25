@@ -2,10 +2,10 @@ state = {
 	id = 44
 	name = "STATE_44"
 	manpower = 3978655
-	state_category = town
+	state_category = large_town
 
 	resources = {
-		steel = 18
+		steel = 3
 	}
 
 	history = {
@@ -20,8 +20,10 @@ state = {
 			9471 1
 		}
 		buildings = {
-			infrastructure = 2
-			industrial_complex = 2
+			infrastructure = 3
+			industrial_complex = 3
+			mo_chip_plant = 2
+			mo_power_plant = 1
 		}
 		add_core_of = GER
 

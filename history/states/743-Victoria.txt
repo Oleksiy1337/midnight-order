@@ -2,9 +2,10 @@ state = {
 	id = 743
 	name = "STATE_743"
 	resources = {
-		oil = 16
-		steel = 8.000
-		aluminium = 1
+		oil = 2
+		coal = 2
+		aluminium = 4
+		chromium = 6
 	}
 
 	history = {
@@ -18,7 +19,7 @@ state = {
 		buildings = {
 			infrastructure = 3
 			dockyard = 1
-			industrial_complex = 1
+			industrial_complex = 2
 			arms_factory = 1
 			fuel_silo = 2
 			air_base = 2
@@ -26,7 +27,8 @@ state = {
 				naval_base = 2
 				#naval_facility = 1
 			}
-			synthetic_refinery = 1
+			mo_explosives_plant = 1
+			mo_power_plant = 1
 		}
 
 	}
@@ -36,5 +38,5 @@ state = {
 	}
 	manpower = 4759736
 	buildings_max_level_factor = 1.000
-	state_category = town
+	state_category = city
 }

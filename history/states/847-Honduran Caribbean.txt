@@ -2,10 +2,6 @@ state = {
 	id = 847
 	name = "STATE_847"
 
-	resources = {
-		steel = 11
-	}
-
 	history = {
 		owner = HON
 		add_core_of = HON

@@ -3,8 +3,7 @@ state = {
 	name = "STATE_694"
 
 	resources = {
-		steel = 5
-		aluminium = 6
+		steel = 10
 	}
 
 	history = {
@@ -31,7 +30,6 @@ state = {
 		buildings = {
 			infrastructure = 2
 			industrial_complex = 1
-			arms_factory = 1
 			air_base = 2
 			anti_air_building = 2
 			nuclear_reactor = 1
@@ -54,5 +52,5 @@ state = {
 
 	manpower = 1929171
 	buildings_max_level_factor = 1.000
-	state_category = rural
+	state_category = town
 }

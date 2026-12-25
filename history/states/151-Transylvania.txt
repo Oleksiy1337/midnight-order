@@ -2,8 +2,7 @@ state = {
 	id = 151
 	name = "STATE_151"
 	resources = {
-		oil = 15
-		steel = 1.000
+		coal = 2
 	}
 
 	history = {
@@ -22,9 +21,11 @@ state = {
 		}
 		buildings = {
 			infrastructure = 1
-			industrial_complex = 3
+			industrial_complex = 2
 			air_base = 2
 			arms_factory = 1
+			mo_explosives_plant = 1
+			mo_power_plant = 1
 		}
 		add_core_of = ROM
 
@@ -35,5 +36,5 @@ state = {
 	}
 	manpower = 1910890
 	buildings_max_level_factor = 1.000
-	state_category = rural
+	state_category = town
 }

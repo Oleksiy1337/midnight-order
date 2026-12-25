@@ -2,12 +2,7 @@ state = {
 	id = 9
 	name = "STATE_9"
 	manpower = 2904147
-	state_category = town
-
-	resources = {
-		oil = 12
-		steel = 12
-	}
+	state_category = city
 
 	history = {
 		owner = ENG
@@ -18,11 +13,11 @@ state = {
 			9392 4
 		}
 		buildings = {
-			infrastructure = 2
+			infrastructure = 3
 			air_base = 2
-			industrial_complex = 1
+			industrial_complex = 2
 			arms_factory = 2
-			dockyard = 4
+			dockyard = 3
 			9392 = {
 				naval_base = 5
 			}
@@ -35,7 +30,7 @@ state = {
 					}
 				}
 			}
-			synthetic_refinery = 1
+			mo_power_plant = 2
 		}
 		add_core_of = ENG
 		add_core_of = SCO

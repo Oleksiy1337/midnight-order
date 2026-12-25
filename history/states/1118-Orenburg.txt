@@ -5,7 +5,9 @@ state = {
 	state_category = rural
 
 	resources = {
-		oil = 15
+		oil = 12
+		coal = 2
+		steel = 7
 	}
 
 	history = {
@@ -18,8 +20,11 @@ state = {
 			12128 5
 		}
 		buildings = {
-			infrastructure = 2
+			infrastructure = 3
 			air_base = 2
+			industrial_complex = 1
+			radar_station = 1
+			rocket_site = 1
 		}
 	}
 

@@ -5,10 +5,11 @@ state = {
 	state_category = metropolis
 
 	resources = {
-		oil = 12
-		steel = 20
-		aluminium = 80
-		chromium = 16
+		coal = 32
+		steel = 18
+		aluminium = 64
+		tungsten = 120
+		chromium = 6
 	}
 
 	history = {
@@ -75,14 +76,17 @@ state = {
 			4525 1
 		}
 		buildings = {
-			infrastructure = 1
-			industrial_complex = 2
+			infrastructure = 3
+			industrial_complex = 3
 			air_base = 2
-			arms_factory = 1
+			arms_factory = 3
 			2087 = {
 				# Inner mongolia armor
 				land_facility = 1
 			}
+			rocket_site = 1
+			mo_data_center = 1
+			mo_power_plant = 1
 		}
 		add_core_of = OMG
 		add_claim_by = TAI

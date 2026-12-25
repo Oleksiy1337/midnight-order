@@ -1,9 +1,6 @@
 state = {
 	id = 415
 	name = "STATE_415"
-	resources = {
-		aluminium = 3.000
-	}
 
 	history = {
 		owner = TAL

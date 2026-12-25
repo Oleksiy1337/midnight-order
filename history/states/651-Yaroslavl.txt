@@ -20,9 +20,10 @@ state = {
 			6101 1
 		}
 		buildings = {
-			infrastructure = 2
+			infrastructure = 3
 			arms_factory = 1
 			industrial_complex = 1
+			synthetic_refinery = 1
 		}
 		add_core_of = RUS
 
@@ -32,5 +33,5 @@ state = {
 		121 231 252 3116 6101 6143 6167 6356 11039 11099 11166 13128 16188 16189 16190
 	}
 	manpower = 1201092
-	state_category = rural
+	state_category = town
 }

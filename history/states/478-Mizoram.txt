@@ -4,17 +4,13 @@ state = {
 	manpower = 888573
 	state_category = pastoral
 
-	resources = {
-		oil = 2
-	}
-
 	history = {
 		owner = RAJ
 		victory_points = {
 			10090 1
 		}
 		buildings = {
-			infrastructure = 0
+			infrastructure = 1
 		}
 		add_core_of = RAJ
 	}

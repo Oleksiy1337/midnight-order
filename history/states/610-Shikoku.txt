@@ -2,11 +2,7 @@ state = {
 	id = 610
 	name = "STATE_610"
 	manpower = 3570189
-	state_category = town
-
-	resources = {
-		aluminium = 3
-	}
+	state_category = metropolis
 
 	history = {
 		owner = JAP
@@ -15,12 +11,13 @@ state = {
 		victory_points = { 7197 3 } #Kochi
 		victory_points = { 9965 2 } #Tokushima
 		buildings = {
-			infrastructure = 3
+			infrastructure = 4
 			industrial_complex = 6
 			arms_factory = 2
-			dockyard = 2
+			dockyard = 4
 			fuel_silo = 1
 			nuclear_reactor = 1
+			mo_power_plant = 3
 		}
 		add_core_of = JAP
 

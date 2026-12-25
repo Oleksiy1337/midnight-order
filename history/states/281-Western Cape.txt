@@ -27,7 +27,7 @@ state = {
 				naval_base = 6
 
 			}
-
+			mo_power_plant = 1
 		}
 		add_core_of = SAF
 

@@ -3,7 +3,8 @@ state = {
 	name = "STATE_1146"
 
 	resources = {
-		oil = 10
+		oil = 14
+		coal = 20
 	}
 
 	history = {
@@ -24,6 +25,10 @@ state = {
 			14667 = {
 				naval_base = 1
 			}
+			anti_air_building = 2
+			nuclear_reactor = 1
+			synthetic_refinery = 1
+			fuel_silo = 1
 		}
 		add_core_of = PER
 
@@ -34,5 +39,5 @@ state = {
 	}
 	manpower = 955464
 	buildings_max_level_factor = 1.000
-	state_category = rural
+	state_category = town
 }

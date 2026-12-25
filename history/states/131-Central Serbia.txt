@@ -3,8 +3,8 @@ state = {
 	id = 131
 	name = "STATE_131"
 	resources = {
-		oil = 15
-		aluminium = 3.000
+		coal = 3
+		steel = 6
 	}
 
 	history = {
@@ -17,12 +17,14 @@ state = {
 		}
 		buildings = {
 			infrastructure = 2
-			arms_factory = 2
-			industrial_complex = 2
+			arms_factory = 1
+			industrial_complex = 3
 			air_base = 5
 			11586 = {
 				land_facility = 1
 			}
+			mo_explosives_plant = 1
+			mo_power_plant = 1
 		}
 		add_core_of = SER
 
@@ -33,5 +35,5 @@ state = {
 	}
 	manpower = 3679193
 	buildings_max_level_factor = 1.000
-	state_category = town
+	state_category = large_town
 }

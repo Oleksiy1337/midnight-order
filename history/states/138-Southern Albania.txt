@@ -2,6 +2,10 @@ state = {
 	id = 138
 	name = "STATE_138"
 
+	resources = {
+		oil = 1
+	}
+
 	history = {
 		owner = ALB
 		add_core_of = ALB
@@ -13,6 +17,7 @@ state = {
 			914 = {
 				naval_base = 2
 			}
+			mo_shelter = 2
 		}
 
 	}

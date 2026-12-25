@@ -1,0 +1,21 @@
+# Midnight Order: полосы иконок построек (42 кадра) и ресурсов (9 кадров)
+# Кадры 32–42 и 8–9 добавлены модом, остальные взяты из игры без изменений.
+spriteTypes = {
+	spriteType = {
+		name = "GFX_buildings_strip"
+		textureFile = "gfx/interface/buildings/building_icon_strip.dds"
+		noOfFrames = 42
+	}
+
+	spriteType = {
+		name = "GFX_resources_strip"
+		texturefile = "gfx/interface/resources_strip.dds"
+		noOfFrames = 9
+	}
+
+	spriteType = {
+		name = "GFX_missing_resources_strip"
+		texturefile = "gfx/interface/missing_resources_strip.dds"
+		noOfFrames = 9
+	}
+}

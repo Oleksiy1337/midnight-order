@@ -2,11 +2,6 @@ state = {
 	id = 842
 	name = "STATE_842"
 
-	resources = {
-		steel = 2
-		rubber = 24
-	}
-
 	history = {
 		owner = GUA
 		add_core_of = GUA

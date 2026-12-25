@@ -3,7 +3,11 @@ state = {
 	name = "STATE_1266"
 	manpower = 14055708
 	buildings_max_level_factor = 1.000
-	state_category = large_city
+	state_category = metropolis
+
+	resources = {
+		steel = 8
+	}
 
 	history = {
 		owner = ARG
@@ -15,9 +19,9 @@ state = {
 		victory_points = { 10402 1 }
 		buildings = {
 			infrastructure = 2
-			industrial_complex = 6
+			industrial_complex = 5
 			fuel_silo = 1
-			arms_factory = 3
+			arms_factory = 2
 			dockyard = 1
 			air_base = 3
 			nuclear_reactor = 1
@@ -26,6 +30,7 @@ state = {
 				land_facility = 1
 			}
 			synthetic_refinery = 1
+			mo_power_plant = 2
 		}
 
 	}

@@ -2,10 +2,11 @@ state = {
 	id = 776
 	name = "STATE_776"
 	manpower = 6080485
-	state_category = large_town
+	state_category = city
 
 	resources = {
-		steel = 194
+		steel = 37
+		aluminium = 7
 	}
 
 	history = {
@@ -23,10 +24,11 @@ state = {
 		victory_points = { 1881 1 } #Crothersville
 
 		buildings = {
-			infrastructure = 3
-			arms_factory = 2
+			infrastructure = 4
+			arms_factory = 1
 			air_base = 3
-			industrial_complex = 2
+			industrial_complex = 5
+			mo_power_plant = 1
 		}
 		add_core_of = USA
 		add_core_of = GLC

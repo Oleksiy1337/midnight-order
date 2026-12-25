@@ -1,10 +1,6 @@
 state = {
 	id = 405
 	name = "STATE_405"
-	resources = {
-		steel = 8.000
-		tungsten = 5.000
-	}
 
 	history = {
 		owner = PER
@@ -19,8 +15,8 @@ state = {
 		}
 		buildings = {
 			infrastructure = 2
-			arms_factory = 2
-			industrial_complex = 5
+			arms_factory = 5
+			industrial_complex = 4
 			air_base = 6
 			radar_station = 2
 			16215 = {
@@ -33,6 +29,14 @@ state = {
 					level = 1
 				}
 			}
+			anti_air_building = 3
+			fuel_silo = 1
+			rocket_site = 1
+			mo_explosives_plant = 1
+			mo_power_plant = 2
+			mo_ew_center = 1
+			mo_shelter = 1
+			mo_command_bunker = 1
 		}
 		add_core_of = PER
 
@@ -43,5 +47,5 @@ state = {
 	}
 	manpower = 14109784
 	buildings_max_level_factor = 1.000
-	state_category = large_city
+	state_category = metropolis
 }

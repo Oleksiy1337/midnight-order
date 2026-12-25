@@ -16,8 +16,11 @@ state = {
 		add_core_of = RUS
 
 		buildings = {
-			infrastructure = 1
+			infrastructure = 2
 			air_base = 2
+			industrial_complex = 1
+			anti_air_building = 1
+			rocket_site = 1
 		}
 	}
 

@@ -3,9 +3,8 @@ state = {
 	name = "STATE_507"
 
 	resources = {
-		oil = 3
-		steel = 3
-		rubber = 16
+		coal = 1
+		tungsten = 4
 	}
 
 	history = {
@@ -26,10 +25,11 @@ state = {
 			7492 1
 		}
 		buildings = {
-			infrastructure = 1
-			arms_factory = 3
-			industrial_complex = 9
+			infrastructure = 2
+			arms_factory = 1
+			industrial_complex = 6
 			air_base = 4
+			mo_power_plant = 2
 		}
 		add_core_of = SIA
 

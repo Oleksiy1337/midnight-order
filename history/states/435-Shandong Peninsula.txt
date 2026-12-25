@@ -5,10 +5,9 @@ state = {
 	state_category = megalopolis
 
 	resources = {
-		oil = 5
-		aluminium = 10
-		steel = 60
-		chromium = 40
+		oil = 13
+		steel = 25
+		aluminium = 22
 	}
 
 	history = {
@@ -24,7 +23,7 @@ state = {
 		victory_points = { 4205 1 } #Rongcheng
 
 		buildings = {
-			infrastructure = 2
+			infrastructure = 4
 			dockyard = 4
 			air_base = 10
 			10000 = {
@@ -39,6 +38,13 @@ state = {
 			1200 = {
 				naval_base = 6
 			}
+			industrial_complex = 4
+			radar_station = 1
+			nuclear_reactor = 1
+			synthetic_refinery = 2
+			fuel_silo = 2
+			mo_power_plant = 2
+			mo_strategic_reserve = 1
 		}
 		add_core_of = CHI
 		add_core_of = TAI

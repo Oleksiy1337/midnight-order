@@ -2,11 +2,6 @@ state = {
 	id = 1090
 	name = "STATE_1090"
 
-	resources = {
-		steel = 2
-		tungsten = 2
-	}
-
 	history = {
 		owner = UKR
 		add_core_of = UKR

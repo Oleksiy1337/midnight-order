@@ -5,6 +5,11 @@ state = {
 	buildings_max_level_factor = 1.000
 	state_category = pastoral
 
+	resources = {
+		oil = 1
+		steel = 12
+	}
+
 	history = {
 		owner = EGY
 		add_core_of = EGY

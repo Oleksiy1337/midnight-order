@@ -27,9 +27,25 @@ mo_trigger_midnight_if_ready = {
 		}
 		set_global_flag = mo_midnight_triggered
 		every_country = {
+			mo_count_survival_buildings = yes
 			country_event = { id = mo_doomsday.1 days = 1 }
 		}
 	}
+}
+
+# Прибавка от построек (убежища, подземные цеха, резервы, пункты управления, ПРО) к параметрам выживания.
+# Считается один раз, в момент Полуночи: до этого постройку могут захватить или разбомбить.
+mo_count_survival_buildings = {
+	add_to_variable = { survival_industry = modifier@mo_survival_industry_buildings }
+	add_to_variable = { survival_population = modifier@mo_survival_population_buildings }
+	add_to_variable = { survival_stockpile = modifier@mo_survival_stockpile_buildings }
+	add_to_variable = { survival_command = modifier@mo_survival_command_buildings }
+	add_to_variable = { survival_bmd = modifier@mo_survival_bmd_buildings }
+	clamp_variable = { var = survival_industry min = 0 max = 100 }
+	clamp_variable = { var = survival_population min = 0 max = 100 }
+	clamp_variable = { var = survival_stockpile min = 0 max = 100 }
+	clamp_variable = { var = survival_command min = 0 max = 100 }
+	clamp_variable = { var = survival_bmd min = 0 max = 100 }
 }
 
 mo_add_doomsday_clock = {

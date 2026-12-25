@@ -14,10 +14,8 @@ state = {
 		victory_points = { 16139 1 } #Keene
 
 		buildings = {
-			infrastructure = 3
-			dockyard = 1
+			infrastructure = 4
 			industrial_complex = 1
-			nuclear_reactor = 1
 			3712 = {
 				naval_base = 4
 			}

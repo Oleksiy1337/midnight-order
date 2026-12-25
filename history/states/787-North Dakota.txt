@@ -5,7 +5,8 @@ state = {
 	state_category = pastoral
 
 	resources = {
-		oil = 60
+		oil = 36
+		coal = 4
 	}
 
 	history = {
@@ -27,9 +28,9 @@ state = {
 		victory_points = { 14985 1 } #New Salem
 
 		buildings = {
-			infrastructure = 3
+			infrastructure = 4
 			air_base = 2
-			industrial_complex = 1
+			rocket_site = 1
 		}
 		add_core_of = USA
 	}

@@ -4,11 +4,6 @@ state = {
 	manpower = 5877516
 	state_category = large_town
 
-	resources = {
-		oil = 7
-		steel = 18.000
-	}
-
 	history = {
 		owner = ENG
 		victory_points = {
@@ -24,15 +19,15 @@ state = {
 			6335 1
 		}
 		buildings = {
-			infrastructure = 3
+			infrastructure = 4
 			arms_factory = 1
-			industrial_complex = 1
+			industrial_complex = 2
 			air_base = 4
 			nuclear_reactor = 1
 			6384 = {
 				naval_base = 5
 			}
-			synthetic_refinery = 1
+			mo_power_plant = 1
 		}
 		add_core_of = ENG
 

@@ -16,8 +16,10 @@ state = {
 		buildings = {
 			infrastructure = 2
 			air_base = 5
-			nuclear_reactor = 1
 			synthetic_refinery = 1
+			arms_factory = 1
+			anti_air_building = 1
+			radar_station = 1
 		}
 		add_core_of = LIT
 

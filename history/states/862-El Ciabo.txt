@@ -4,11 +4,6 @@ state = {
 	manpower = 2688031
 	state_category = town
 
-	resources = {
-		steel = 1
-		tungsten = 2
-	}
-
 	history = {
 		owner = DOM
 		add_core_of = DOM

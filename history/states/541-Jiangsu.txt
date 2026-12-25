@@ -5,8 +5,7 @@ state = {
 	state_category = megalopolis
 
 	resources = {
-		oil = 5
-		steel = 100
+		steel = 81
 	}
 
 	history = {
@@ -53,15 +52,21 @@ state = {
 		victory_points = {
 			1001 1
 		}
+		add_extra_state_shared_building_slots = 5
 		buildings = {
-			infrastructure = 2
+			infrastructure = 4
 			industrial_complex = 7
 			arms_factory = 2
-			dockyard = 1
+			dockyard = 8
 			air_base = 6
 			11928 = {
 				naval_base = 6
 			}
+			anti_air_building = 2
+			nuclear_reactor = 2
+			synthetic_refinery = 2
+			mo_chip_plant = 3
+			mo_power_plant = 3
 		}
 		add_core_of = CHI
 		add_core_of = TAI

@@ -5,7 +5,7 @@ state = {
 	state_category = large_city
 
 	resources = {
-		rubber = 24
+		rubber = 2
 	}
 
 	history = {
@@ -14,9 +14,11 @@ state = {
 		victory_points = { 8067 5 } #Salem
 
 		buildings = {
-			infrastructure = 1
+			infrastructure = 2
 			arms_factory = 1
 			air_base = 1
+			industrial_complex = 1
+			mo_explosives_plant = 1
 		}
 		add_core_of = RAJ
 	}

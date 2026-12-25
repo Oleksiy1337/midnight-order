@@ -2,6 +2,10 @@ state = {
 	id = 861
 	name = "STATE_861"
 
+	resources = {
+		steel = 1
+	}
+
 	history = {
 		owner = DOM
 		add_core_of = DOM
@@ -19,6 +23,7 @@ state = {
 			9507 = {
 				naval_base = 4
 			}
+			mo_power_plant = 1
 		}
 
 	}

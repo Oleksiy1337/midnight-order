@@ -4,18 +4,13 @@ state = {
 	manpower = 1515788
 	state_category = rural
 
-	resources = {
-		steel = 2
-	}
-
 	history = {
 		owner = RAJ
 		add_core_of = RAJ
 		add_core_of = KAM
 		victory_points = { 12338 5 }
 		buildings = {
-			infrastructure = 1
-			arms_factory = 1
+			infrastructure = 2
 			air_base = 10
 		}
 	}

@@ -4,10 +4,6 @@ state = {
 	manpower = 1425800
 	state_category = rural
 
-	resources = {
-		oil = 3
-	}
-
 	history = {
 		owner = JAP
 		victory_points = { 11932 5 } #Naha
@@ -15,7 +11,7 @@ state = {
 		victory_points = { 1123 1 } #Amami
 		victory_points = { 13281 1 } #Ishigaki
 		buildings = {
-			infrastructure = 3
+			infrastructure = 4
 			industrial_complex = 1
 			air_base = 4
 			11932 = {
@@ -24,6 +20,9 @@ state = {
 			13281 = {
 				naval_base = 1
 			}
+			anti_air_building = 3
+			radar_station = 2
+			mo_shelter = 1
 		}
 		add_core_of = JAP
 		add_core_of = RYU

@@ -5,9 +5,6 @@ state = {
 
 	state_category = enclave
 
-	resources = {
-		oil = 55
-	}
 	history = {
 		owner = HOL
 		add_core_of = HOL

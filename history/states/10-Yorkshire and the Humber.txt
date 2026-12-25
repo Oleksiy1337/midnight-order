@@ -5,8 +5,7 @@ state = {
 	state_category = large_town
 
 	resources = {
-		oil = 15
-		steel = 12
+		steel = 8
 	}
 
 	history = {
@@ -30,17 +29,16 @@ state = {
 			9332 1
 		}
 		buildings = {
-			infrastructure = 3
+			infrastructure = 4
 			arms_factory = 1
-			industrial_complex = 1
+			industrial_complex = 2
 			air_base = 10
 			radar_station = 2
 			anti_air_building = 2
-			nuclear_reactor = 1
 			11297 = {
 				naval_base = 5
 			}
-			synthetic_refinery = 1
+			mo_power_plant = 1
 		}
 		add_core_of = ENG
 

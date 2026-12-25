@@ -5,8 +5,7 @@ state = {
 	state_category = rural
 
 	resources = {
-		oil = 5
-		steel = 4
+		coal = 11
 	}
 
 	history = {
@@ -21,8 +20,7 @@ state = {
 		victory_points = { 4627 1 } #Welch
 
 		buildings = {
-			infrastructure = 2
-			industrial_complex = 1
+			infrastructure = 3
 			air_base = 1
 		}
 		add_core_of = USA

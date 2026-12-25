@@ -2,12 +2,6 @@ state = {
 	id = 950
 	name = "STATE_950"
 
-	resources = {
-		tungsten = 29
-		steel = 1
-		chromium = 3
-	}
-
 	history = {
 		owner = CHL
 		add_core_of = CHL

@@ -3,9 +3,9 @@ state = {
 	name = "STATE_762"
 
 	resources = {
-		aluminium = 69
-		steel = 26
-		chromium = 8
+		aluminium = 44
+		tungsten = 4
+		chromium = 18
 	}
 
 	history = {
@@ -38,12 +38,13 @@ state = {
 			infrastructure = 3
 			arms_factory = 1
 			dockyard = 1
-			industrial_complex = 1
+			industrial_complex = 2
 			air_base = 4
 			12149 = {
 				naval_base = 6
 				air_facility = 1
 			}
+			mo_power_plant = 1
 		}
 
 		add_core_of = CAN

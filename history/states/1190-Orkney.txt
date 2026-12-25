@@ -4,10 +4,6 @@ state = {
 	manpower = 18890
 	state_category = enclave
 
-	resources = {
-		oil = 6
-	}
-
 	history = {
 		owner = ENG
 		victory_points = {

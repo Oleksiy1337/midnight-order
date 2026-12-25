@@ -2,12 +2,13 @@ state = {
 	id = 39
 	name = "STATE_39"
 	manpower = 10114704
-	state_category = city
+	state_category = metropolis
 
 	resources = {
-		aluminium = 25
-		steel = 65
-		oil = 22
+		coal = 3
+		steel = 34
+		aluminium = 14
+		chromium = 2
 	}
 
 	history = {
@@ -34,16 +35,19 @@ state = {
 			3398 1
 		}
 		buildings = {
-			infrastructure = 3
-			arms_factory = 1
-			industrial_complex = 4
+			infrastructure = 4
+			arms_factory = 2
+			industrial_complex = 7
 			air_base = 3
 			anti_air_building = 1
 			6469 = {
 				#Rheinmetall
 				land_facility = 1
 			}
-			synthetic_refinery = 1
+			synthetic_refinery = 2
+			fuel_silo = 2
+			mo_data_center = 1
+			mo_power_plant = 2
 		}
 		add_core_of = GER
 

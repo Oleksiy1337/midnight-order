@@ -2,9 +2,10 @@ state = {
 	id = 181
 	name = "STATE_181"
 	resources = {
-		oil = 36
-		aluminium = 19
-		steel = 3
+		oil = 45
+		coal = 30
+		steel = 4
+		aluminium = 18
 	}
 
 	history = {
@@ -26,6 +27,11 @@ state = {
 				}
 			}
 			synthetic_refinery = 1
+			industrial_complex = 4
+			arms_factory = 1
+			anti_air_building = 2
+			mo_power_plant = 1
+			mo_lng_terminal = 4
 		}
 
 	}
@@ -35,5 +41,5 @@ state = {
 	}
 	manpower = 617168
 	buildings_max_level_factor = 1.000
-	state_category = pastoral
+	state_category = large_city
 }

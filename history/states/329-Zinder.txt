@@ -2,6 +2,10 @@ state = {
 	id = 329
 	name = "STATE_329"
 
+	resources = {
+		oil = 3
+	}
+
 	history = {
 		owner = NGR
 		buildings = {

@@ -4,10 +4,6 @@ state = {
 	manpower = 50814215
 	state_category = megalopolis
 
-	resources = {
-		aluminium = 2
-	}
-
 	history = {
 		owner = CHI
 		victory_points = {
@@ -55,14 +51,14 @@ state = {
 		victory_points = {
 			11947 1
 		}
+		add_extra_state_shared_building_slots = 5
 		buildings = {
-			infrastructure = 2
-			industrial_complex = 8
-			arms_factory = 2
-			dockyard = 1
-			fuel_silo = 1
+			infrastructure = 4
+			industrial_complex = 11
+			dockyard = 5
+			fuel_silo = 2
 			air_base = 7
-			anti_air_building = 1
+			anti_air_building = 2
 			9974 = {
 				naval_base = 10
 				naval_supply_hub = {
@@ -75,6 +71,12 @@ state = {
 			1055 = {
 				naval_base = 4
 			}
+			radar_station = 1
+			nuclear_reactor = 3
+			synthetic_refinery = 2
+			mo_data_center = 1
+			mo_power_plant = 3
+			mo_strategic_reserve = 1
 		}
 		add_core_of = CHI
 		add_core_of = TAI

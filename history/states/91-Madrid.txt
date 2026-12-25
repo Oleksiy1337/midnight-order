@@ -2,6 +2,10 @@ state = {
 	id = 91
 	name = "STATE_91"
 
+	resources = {
+		aluminium = 3
+	}
+
 	history = {
 		owner = SPR
 		add_core_of = SPR
@@ -9,16 +13,17 @@ state = {
 			9767 24
 		}
 		buildings = {
-			infrastructure = 2
-			arms_factory = 2
-			industrial_complex = 2
+			infrastructure = 3
+			arms_factory = 3
+			industrial_complex = 3
 			air_base = 6
 			radar_station = 2
-			nuclear_reactor = 1
 			9767 = {
 				# Indra
 				land_facility = 1
 			}
+			mo_data_center = 1
+			mo_power_plant = 1
 		}
 
 	}
@@ -28,5 +33,5 @@ state = {
 	}
 	manpower = 5774602
 	buildings_max_level_factor = 1.000
-	state_category = large_town
+	state_category = city
 }

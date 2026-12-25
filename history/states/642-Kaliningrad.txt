@@ -9,12 +9,12 @@ state = {
 		}
 
 		buildings = {
-			infrastructure = 2
-			dockyard = 4
+			infrastructure = 3
+			dockyard = 2
 			industrial_complex = 1
 			air_base = 8
 			anti_air_building = 3
-			radar_station = 1
+			radar_station = 2
 			6332 = {
 				naval_base = 8
 				naval_headquarters = {
@@ -24,6 +24,8 @@ state = {
 					}
 				}
 			}
+			mo_power_plant = 1
+			mo_ew_center = 1
 		}
 
 		add_core_of = RUS
@@ -34,5 +36,5 @@ state = {
 		348 395 3384 6332 14145
 	}
 	manpower = 955281
-	state_category = rural
+	state_category = town
 }

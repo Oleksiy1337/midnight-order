@@ -2,12 +2,6 @@ state = {
 	id = 322
 	name = "STATE_322"
 
-	resources = {
-		oil = 8
-		aluminium = 5
-		rubber = 4
-	}
-
 	history = {
 		owner = CAM
 		victory_points = {

@@ -4,10 +4,6 @@ state = {
 	manpower = 12552072
 	state_category = city
 
-	resources = {
-		chromium = 82
-	}
-
 	history = {
 		owner = RAJ
 		victory_points = { 10756 5 } #Kurnool
@@ -17,9 +13,8 @@ state = {
 		victory_points = { 10296 1 } #Nandyal
 
 		buildings = {
-			infrastructure = 1
-			arms_factory = 1
-			industrial_complex = 2
+			infrastructure = 2
+			industrial_complex = 1
 		}
 		add_core_of = RAJ
 	}

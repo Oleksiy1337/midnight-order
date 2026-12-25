@@ -21,11 +21,11 @@ state = {
 		victory_points = { 15681 1 } #Dodgeville
 
 		buildings = {
-			infrastructure = 3
+			infrastructure = 4
 			arms_factory = 1
 			air_base = 4
-			industrial_complex = 2
-			nuclear_reactor = 1
+			industrial_complex = 4
+			mo_power_plant = 1
 		}
 		add_core_of = USA
 		add_core_of = GLC

@@ -3,8 +3,8 @@ state = {
 	name = "STATE_179"
 
 	resources = {
-		oil = 15
-		aluminium = 38
+		oil = 6
+		aluminium = 23
 	}
 
 	history = {
@@ -18,8 +18,10 @@ state = {
 		buildings = {
 			infrastructure = 3
 			air_base = 2
-			arms_factory = 2
-			synthetic_refinery = 1
+			arms_factory = 1
+			industrial_complex = 2
+			anti_air_building = 2
+			mo_power_plant = 1
 		}
 		add_core_of = UAE
 
@@ -30,5 +32,5 @@ state = {
 	}
 	manpower = 2413510
 	buildings_max_level_factor = 1.000
-	state_category = rural
+	state_category = town
 }

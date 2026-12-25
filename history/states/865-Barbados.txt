@@ -2,7 +2,7 @@ state = {
 	id = 865
 	name = "STATE_865"
 	manpower = 270000
-	state_category = enclave
+	state_category = pastoral
 
 	history = {
 		owner = BAR

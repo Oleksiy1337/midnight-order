@@ -1,0 +1,147 @@
+# Midnight Order: какие постройки строит ИИ.
+# Собственные здания мода ИИ без стратегии не строит совсем, поэтому каждому нужен свой повод.
+# Условия дешёвые: баланс ресурса, флаг войны, число заводов. Перебора регионов нет.
+
+# Не хватает угля и газа: атомная станция и терминал СПГ. Если берега нет, движок терминал пропускает
+mo_eco_energy_nuclear = {
+	enable = {
+		has_resources_in_country = { resource = coal amount < 1 }
+		num_of_factories > 25
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = build_building
+		id = nuclear_reactor
+		value = 40
+	}
+	ai_strategy = {
+		type = build_building
+		id = mo_power_plant
+		value = 60
+	}
+}
+
+mo_eco_energy_lng = {
+	enable = {
+		has_resources_in_country = { resource = coal amount < 1 }
+		num_of_factories > 10
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = build_building
+		id = mo_lng_terminal
+		value = 60
+	}
+}
+
+# Не хватает полимеров
+mo_eco_polymers = {
+	enable = {
+		has_resources_in_country = { resource = rubber amount < 1 }
+		num_of_factories > 10
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = build_building
+		id = synthetic_refinery
+		value = 50
+	}
+}
+
+# Снарядный голод: своя взрывчатка в первую очередь
+mo_eco_explosives = {
+	enable = {
+		has_resources_in_country = { resource = mo_explosives amount < 1 }
+		num_of_military_factories > 4
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = build_building
+		id = mo_explosives_plant
+		value = 80
+	}
+}
+
+# Микросхемы: только у стран с технологией своей литографии
+mo_eco_chips = {
+	enable = {
+		has_tech = mo_semicon_local_2027
+		num_of_factories > 25
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = building_target
+		id = mo_chip_plant
+		value = 5
+	}
+}
+
+# Война на своей земле: укрытия, РЭБ, запасы
+mo_eco_war_protection = {
+	enable = {
+		has_defensive_war = yes
+		num_of_factories > 10
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = build_building
+		id = mo_shelter
+		value = 15
+	}
+	ai_strategy = {
+		type = build_building
+		id = mo_ew_center
+		value = 15
+	}
+	ai_strategy = {
+		type = build_building
+		id = mo_strategic_reserve
+		value = 10
+	}
+	ai_strategy = {
+		type = build_building
+		id = mo_underground_works
+		value = 10
+	}
+}
+
+# Часы Судного дня подошли к полуночи: крупные страны прячут то, что должно пережить её
+mo_eco_midnight = {
+	enable = {
+		check_variable = { global.doomsday_clock > 79 }
+		num_of_factories > 40
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = build_building
+		id = mo_shelter
+		value = 30
+	}
+	ai_strategy = {
+		type = build_building
+		id = mo_command_bunker
+		value = 20
+	}
+	ai_strategy = {
+		type = build_building
+		id = mo_strategic_reserve
+		value = 20
+	}
+	ai_strategy = {
+		type = build_building
+		id = mo_bmd_site
+		value = 20
+	}
+	ai_strategy = {
+		type = build_building
+		id = mo_underground_works
+		value = 20
+	}
+}

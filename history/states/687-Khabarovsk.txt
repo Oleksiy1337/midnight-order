@@ -2,12 +2,7 @@ state = {
 	id = 687
 	name = "STATE_687"
 	manpower = 1255896
-	state_category = rural
-
-	resources = {
-		tungsten = 10
-		chromium = 32
-	}
+	state_category = town
 
 	history = {
 		owner = RUS
@@ -52,6 +47,9 @@ state = {
 			12518 = {
 				naval_base = 1
 			}
+			dockyard = 1
+			radar_station = 1
+			mo_power_plant = 1
 		}
 
 		add_core_of = RUS

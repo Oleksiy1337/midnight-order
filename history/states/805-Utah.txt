@@ -5,10 +5,10 @@ state = {
 	state_category = rural
 
 	resources = {
-		oil = 65
-		aluminium = 89
-		tungsten = 5
-		steel = 7
+		oil = 4
+		coal = 2
+		steel = 3
+		tungsten = 4
 	}
 
 	history = {
@@ -30,8 +30,10 @@ state = {
 		victory_points = { 10662 2 } #Nephi
 
 		buildings = {
-			infrastructure = 2
+			infrastructure = 3
 			air_base = 4
+			industrial_complex = 1
+			arms_factory = 1
 		}
 		add_core_of = USA
 		add_core_of = UDT

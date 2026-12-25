@@ -15,8 +15,7 @@ state = {
 		}
 		add_core_of = RUS
 		buildings = {
-			infrastructure = 1
-			industrial_complex = 1
+			infrastructure = 2
 		}
 
 	}

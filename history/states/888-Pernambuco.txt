@@ -15,12 +15,12 @@ state = {
 		buildings = {
 			infrastructure = 1
 			industrial_complex = 2
-			arms_factory = 2
+			arms_factory = 1
 			air_base = 1
 			5168 = {
 				naval_base = 2
 			}
-
+			mo_power_plant = 1
 		}
 		add_core_of = BRA
 

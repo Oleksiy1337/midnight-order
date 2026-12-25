@@ -1,11 +1,9 @@
 state = {
 	id = 463
 	name = "STATE_463"
-	resources = {
-		oil = 1
-	}
+
 	manpower = 249550
-	state_category = enclave
+	state_category = rural
 
 	history = {
 		owner = CHL

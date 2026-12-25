@@ -2,9 +2,6 @@ state = {
 	id = 374
 	name = "STATE_374"
 
-	resources = {
-		steel = 18
-	}
 	history = {
 		owner = MOR
 		victory_points = {

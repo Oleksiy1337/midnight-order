@@ -2,10 +2,10 @@ state = {
 	id = 609
 	name = "STATE_609"
 	manpower = 13105407
-	state_category = city
+	state_category = megalopolis
 
 	resources = {
-		aluminium = 6
+		steel = 16
 	}
 
 	history = {
@@ -24,14 +24,15 @@ state = {
 		victory_points = { 12006 1 } #Yatsushiro
 		victory_points = { 12032 1 } #Kanoya
 		victory_points = { 14893 1 } #Amakusa
+		add_extra_state_shared_building_slots = 4
 		buildings = {
-			infrastructure = 3
+			infrastructure = 4
 			industrial_complex = 6
 			arms_factory = 2
 			fuel_silo = 2
-			dockyard = 2
+			dockyard = 7
 			air_base = 6
-			nuclear_reactor = 1
+			nuclear_reactor = 2
 			1158 = {
 				naval_base = 8
 				naval_headquarters = {
@@ -44,7 +45,13 @@ state = {
 			1025 = {
 				naval_base = 6
 			}
-			synthetic_refinery = 1
+			anti_air_building = 2
+			radar_station = 2
+			mo_chip_plant = 3
+			mo_explosives_plant = 1
+			mo_power_plant = 3
+			mo_ew_center = 1
+			mo_strategic_reserve = 1
 		}
 		add_core_of = JAP
 

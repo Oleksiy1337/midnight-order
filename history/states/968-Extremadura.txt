@@ -1,10 +1,7 @@
 state = {
 	id = 968
 	name = "STATE_968"
-	resources = {
-		steel = 24
-		tungsten = 15
-	}
+
 	history = {
 		owner = SPR
 		victory_points = {
@@ -17,7 +14,7 @@ state = {
 			11851 1
 		}
 		buildings = {
-			infrastructure = 2
+			infrastructure = 3
 			industrial_complex = 2
 			air_base = 6
 			nuclear_reactor = 1
@@ -31,5 +28,5 @@ state = {
 	}
 	manpower = 889129
 	buildings_max_level_factor = 1.000
-	state_category = rural
+	state_category = town
 }

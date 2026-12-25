@@ -23,10 +23,9 @@ state = {
 		victory_points = { 15642 1 } #Imperial
 
 		buildings = {
-			infrastructure = 3
-			arms_factory = 2
+			infrastructure = 4
 			air_base = 1
-			nuclear_reactor = 1
+			industrial_complex = 1
 		}
 		add_core_of = USA
 	}

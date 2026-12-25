@@ -2,9 +2,6 @@ state = {
 	id = 59
 	name = "STATE_59"
 
-	resources = {
-		aluminium = 9
-	}
 	history = {
 		owner = FRA
 		victory_points = {
@@ -14,10 +11,10 @@ state = {
 			512 1
 		}
 		buildings = {
-			infrastructure = 3
+			infrastructure = 4
 			air_base = 5
 			industrial_complex = 1
-			nuclear_reactor = 1
+			nuclear_reactor = 2
 		}
 		add_core_of = FRA
 
@@ -28,5 +25,5 @@ state = {
 	}
 	manpower = 2463624
 	buildings_max_level_factor = 1.000
-	state_category = rural
+	state_category = town
 }

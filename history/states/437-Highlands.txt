@@ -4,6 +4,10 @@ state = {
 	manpower = 357826
 	state_category = pastoral
 
+	resources = {
+		aluminium = 5
+	}
+
 	history = {
 		owner = ENG
 		add_core_of = ENG
@@ -13,7 +17,7 @@ state = {
 		}
 		buildings = {
 			air_base = 1
-			infrastructure = 2
+			infrastructure = 3
 			industrial_complex = 1
 			11064 = {
 				naval_base = 6

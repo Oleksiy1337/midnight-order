@@ -1,9 +1,6 @@
 state = {
 	id = 127
 	name = "STATE_127"
-	resources = {
-		oil = 2.000
-	}
 
 	history = {
 		owner = CRO
@@ -17,7 +14,6 @@ state = {
 		buildings = {
 			infrastructure = 2
 			industrial_complex = 1
-			arms_factory = 1
 			air_base = 1
 			dockyard = 1
 			3924 = {
@@ -26,6 +22,7 @@ state = {
 			6889 = {
 				naval_base = 1
 			}
+			synthetic_refinery = 1
 		}
 
 	}
@@ -35,5 +32,5 @@ state = {
 	}
 	manpower = 1627933
 	buildings_max_level_factor = 1.000
-	state_category = rural
+	state_category = town
 }

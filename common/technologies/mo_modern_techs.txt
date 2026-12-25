@@ -14,7 +14,7 @@ technologies = {
 		research_cost = 1.0
 		start_year = 1960
 		categories = { infantry_weapons infantry_tech }
-		enable_equipments = { mo_infantry_eq_1960 }
+		enable_equipments = { infantry_equipment_0 }
 		ai_will_do = { factor = 4 }
 	}
 
@@ -22,7 +22,7 @@ technologies = {
 		research_cost = 1.2
 		start_year = 1980
 		categories = { infantry_weapons infantry_tech }
-		enable_equipments = { mo_infantry_eq_1980 }
+		enable_equipments = { infantry_equipment_1 }
 		ai_will_do = { factor = 4 }
 	}
 
@@ -30,7 +30,7 @@ technologies = {
 		research_cost = 1.4
 		start_year = 2000
 		categories = { infantry_weapons infantry_tech }
-		enable_equipments = { mo_infantry_eq_2000 }
+		enable_equipments = { infantry_equipment_2 }
 		ai_will_do = { factor = 4 }
 	}
 
@@ -38,7 +38,7 @@ technologies = {
 		research_cost = 1.6
 		start_year = 2018
 		categories = { infantry_weapons night_vision }
-		enable_equipments = { mo_infantry_eq_2018 }
+		enable_equipments = { infantry_equipment_3 }
 		land_night_attack = 0.08
 		ai_will_do = { factor = 4 }
 	}
@@ -340,6 +340,7 @@ technologies = {
 	}
 
 	mo_integrated_bmd_2028 = {
+		enable_building = { building = mo_bmd_site level = 1 }
 		research_cost = 2.0
 		start_year = 2010
 		categories = { mo_bmd_tech cat_anti_air }
@@ -450,6 +451,7 @@ technologies = {
 	# 7. РЭБ, СВЯЗЬ, C4ISR -> electronics_folder (x=13)
 	# ---------------------------------------------------------------------
 	mo_tactical_ew_2021 = {
+		enable_building = { building = mo_ew_center level = 1 }
 		research_cost = 1.4
 		start_year = 2018
 		folder = { name = electronics_folder position = { x = 0 y = 2 } }
@@ -506,6 +508,7 @@ technologies = {
 	}
 
 	mo_semicon_local_2027 = {
+		enable_building = { building = mo_chip_plant level = 5 }
 		research_cost = 2.0
 		start_year = 2027
 		folder = { name = industry_folder position = { x = 2 y = 6 } }
@@ -539,6 +542,7 @@ technologies = {
 	}
 
 	mo_underground_industry_2030 = {
+		enable_building = { building = mo_underground_works level = 1 }
 		research_cost = 2.1
 		start_year = 2030
 		folder = { name = industry_folder position = { x = 0 y = 10 } }

@@ -5,9 +5,8 @@ state = {
 	state_category = town
 
 	resources = {
-		oil = 2
-		tungsten = 2
-		rubber = 16
+		coal = 1
+		rubber = 15
 	}
 
 	history = {
@@ -25,7 +24,8 @@ state = {
 			12125 = {
 				naval_base = 4
 			}
-
+			industrial_complex = 1
+			arms_factory = 1
 		}
 		add_core_of = BRM
 	}

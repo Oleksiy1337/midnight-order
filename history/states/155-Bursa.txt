@@ -2,6 +2,11 @@ state = {
 	id = 155
 	name = "STATE_155"
 
+	resources = {
+		steel = 11
+		chromium = 17
+	}
+
 	history = {
 		owner = TUR
 		victory_points = {
@@ -23,14 +28,16 @@ state = {
 			3851 1
 		}
 		buildings = {
-			infrastructure = 2
-			industrial_complex = 3
-			arms_factory = 3
-			dockyard = 2
+			infrastructure = 3
+			industrial_complex = 2
+			arms_factory = 2
+			dockyard = 3
 			air_base = 4
 			11811 = {
 				naval_base = 7
 			}
+			synthetic_refinery = 1
+			mo_power_plant = 2
 		}
 		add_core_of = TUR
 
@@ -41,5 +48,5 @@ state = {
 	}
 	manpower = 7774557
 	buildings_max_level_factor = 1.000
-	state_category = city
+	state_category = large_city
 }

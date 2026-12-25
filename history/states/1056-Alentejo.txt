@@ -12,7 +12,6 @@ state = {
 		}
 		buildings = {
 			infrastructure = 2
-			synthetic_refinery = 1
 			air_base = 2
 		}
 		add_core_of = POR

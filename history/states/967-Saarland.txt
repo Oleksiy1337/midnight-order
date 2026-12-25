@@ -5,8 +5,7 @@ state = {
 	state_category = rural
 
 	resources = {
-		steel = 20
-		aluminium = 15
+		steel = 8
 	}
 	history = {
 		owner = GER
@@ -14,8 +13,8 @@ state = {
 			11531 1
 		}
 		buildings = {
-			infrastructure = 3
-			industrial_complex = 1
+			infrastructure = 4
+			industrial_complex = 2
 		}
 		add_core_of = GER
 

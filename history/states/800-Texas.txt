@@ -2,10 +2,13 @@ state = {
 	id = 800
 	name = "STATE_800"
 	manpower = 21369137
-	state_category = metropolis
+	state_category = megalopolis
 
 	resources = {
-		oil = 165
+		oil = 180
+		coal = 28
+		steel = 13
+		tungsten = 7
 	}
 
 	history = {
@@ -51,10 +54,10 @@ state = {
 		victory_points = { 1954 1 } #Marfa
 		victory_points = { 15361 1 } #Marathon
 
+		add_extra_state_shared_building_slots = 5
 		buildings = {
-			infrastructure = 3
-			arms_factory = 7
-			dockyard = 2
+			infrastructure = 4
+			arms_factory = 5
 			air_base = 10
 			industrial_complex = 7
 			fuel_silo = 2
@@ -62,7 +65,12 @@ state = {
 			10337 = { naval_base = 4 }
 			2042 = { naval_base = 2 }
 			4884 = { naval_base = 1 }
-			synthetic_refinery = 2
+			synthetic_refinery = 3
+			mo_chip_plant = 2
+			mo_data_center = 2
+			mo_power_plant = 3
+			mo_lng_terminal = 2
+			mo_strategic_reserve = 1
 		}
 		add_core_of = USA
 		add_core_of = TEX

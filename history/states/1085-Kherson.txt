@@ -2,10 +2,6 @@ state = {
 	id = 1085
 	name = "STATE_1085"
 
-	resources = {
-		aluminium = 2
-	}
-
 	history = {
 		owner = UKR
 		add_claim_by = RUS
@@ -28,7 +24,6 @@ state = {
 
 		buildings = {
 			infrastructure = 1
-			dockyard = 1
 			anti_air_building = 1
 			#synthetic_refinery = 1
 

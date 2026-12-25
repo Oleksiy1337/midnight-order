@@ -5,10 +5,8 @@ state = {
 	state_category = rural
 
 	resources = {
-		oil = 28
-		steel = 4
-		tungsten = 3
-		chromium = 32
+		oil = 60
+		coal = 7
 	}
 
 	history = {
@@ -30,9 +28,9 @@ state = {
 		victory_points = { 15128 2 } #Socorro
 
 		buildings = {
-			infrastructure = 2
-			arms_factory = 1
+			infrastructure = 3
 			air_base = 10
+			mo_chip_plant = 1
 		}
 		add_core_of = USA
 		add_core_of = UDT

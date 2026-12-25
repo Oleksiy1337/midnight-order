@@ -2,12 +2,7 @@ state = {
 	id = 773
 	name = "STATE_773"
 	manpower = 7078515
-	state_category = large_town
-
-	resources = {
-		oil = 1
-		steel = 4
-	}
+	state_category = megalopolis
 
 	history = {
 		owner = USA
@@ -24,10 +19,10 @@ state = {
 		victory_points = { 16062 5 } #Fredericksburg
 
 		buildings = {
-			infrastructure = 3
+			infrastructure = 4
 			dockyard = 5
 			air_base = 10
-			industrial_complex = 2
+			industrial_complex = 3
 			nuclear_reactor = 1
 			788 = {
 				naval_base = 10
@@ -45,6 +40,11 @@ state = {
 				# northsmthsmth
 				#naval_facility = 1
 			}
+			arms_factory = 2
+			anti_air_building = 1
+			mo_explosives_plant = 2
+			mo_data_center = 3
+			mo_power_plant = 2
 		}
 		add_core_of = USA
 	}

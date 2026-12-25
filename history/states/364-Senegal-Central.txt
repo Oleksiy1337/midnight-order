@@ -3,7 +3,9 @@ state = {
 	name = "STATE_364"
 
 	resources = {
-		steel = 12
+		oil = 3
+		coal = 1
+		chromium = 8
 	}
 	history = {
 		owner = SEN

@@ -2,13 +2,7 @@ state = {
 	id = 810
 	name = "STATE_810"
 	manpower = 3421399
-	state_category = town
-
-	resources = {
-		chromium = 3
-		tungsten = 1
-		oil = 1
-	}
+	state_category = city
 
 	history = {
 		owner = USA
@@ -29,11 +23,13 @@ state = {
 		victory_points = { 505 2 } #Brookings
 
 		buildings = {
-			infrastructure = 3
-			arms_factory = 2
+			infrastructure = 4
 			air_base = 3
 			anti_air_building = 1
-			industrial_complex = 4
+			industrial_complex = 3
+			mo_chip_plant = 3
+			mo_data_center = 1
+			mo_power_plant = 1
 		}
 		add_core_of = USA
 

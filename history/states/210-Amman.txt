@@ -4,10 +4,6 @@ state = {
 	manpower = 3807250
 	state_category = town
 
-	resources = {
-		aluminium = 3
-	}
-
 	history = {
 		owner = JOR
 		victory_points = { 7151 28 } #Amman

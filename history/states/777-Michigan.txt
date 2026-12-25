@@ -2,10 +2,10 @@ state = {
 	id = 777
 	name = "STATE_777"
 	manpower = 9938444
-	state_category = city
+	state_category = large_city
 
 	resources = {
-		steel = 17
+		steel = 9
 	}
 
 	history = {
@@ -26,14 +26,15 @@ state = {
 		victory_points = { 5205 1 } #Stirlingville
 
 		buildings = {
-			infrastructure = 3
-			industrial_complex = 3
-			arms_factory = 1
+			infrastructure = 4
+			industrial_complex = 7
+			arms_factory = 2
 			air_base = 3
 			nuclear_reactor = 1
 			15702 = {
 				nuclear_facility = 1
 			}
+			mo_power_plant = 2
 		}
 		add_core_of = USA
 		add_core_of = GLC

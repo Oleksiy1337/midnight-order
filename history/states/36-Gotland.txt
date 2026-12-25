@@ -20,6 +20,7 @@ state = {
 			6258 = {
 				naval_base = 1
 			}
+			radar_station = 1
 		}
 
 	}

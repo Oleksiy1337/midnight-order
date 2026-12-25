@@ -3,7 +3,8 @@ state = {
 	name = "STATE_205"
 
 	resources = {
-		steel = 3
+		coal = 2
+		steel = 2
 	}
 
 	history = {
@@ -16,7 +17,7 @@ state = {
 		buildings = {
 			infrastructure = 3
 			air_base = 4
-			arms_factory = 1
+			arms_factory = 4
 			fuel_silo = 1
 			radar_station = 2
 			anti_air_building = 4
@@ -25,6 +26,12 @@ state = {
 				air_facility = 1
 			}
 			synthetic_refinery = 1
+			industrial_complex = 1
+			dockyard = 1
+			mo_power_plant = 1
+			mo_ew_center = 1
+			mo_strategic_reserve = 1
+			mo_shelter = 3
 		}
 
 	}
@@ -34,5 +41,5 @@ state = {
 	}
 	manpower = 1507768
 	buildings_max_level_factor = 1.000
-	state_category = rural
+	state_category = large_city
 }

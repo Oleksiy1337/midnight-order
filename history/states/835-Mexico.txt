@@ -2,9 +2,6 @@ state = {
 	id = 835
 	name = "STATE_835"
 
-	resources = {
-		steel = 40
-	}
 	history = {
 		owner = MEX
 		victory_points = {
@@ -36,12 +33,13 @@ state = {
 		}
 		buildings = {
 			infrastructure = 2
-			industrial_complex = 10
+			industrial_complex = 7
 			arms_factory = 1
 			air_base = 6
 			1965 = {
 				nuclear_facility = 1
 			}
+			mo_power_plant = 2
 		}
 		add_core_of = MEX
 		add_core_of = TRC

@@ -2,7 +2,8 @@ state = {
 	id = 1121
 	name = "STATE_1121"
 	resources = {
-		steel = 8
+		tungsten = 3
+		chromium = 2
 	}
 
 	history = {

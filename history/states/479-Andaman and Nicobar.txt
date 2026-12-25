@@ -10,7 +10,7 @@ state = {
 		victory_points = { 10321 1 } #Car Nicobar
 
 		buildings = {
-			infrastructure = 1
+			infrastructure = 2
 			air_base = 6
 			12251 = {
 				naval_base = 8

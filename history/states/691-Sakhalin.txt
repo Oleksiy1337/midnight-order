@@ -5,7 +5,8 @@ state = {
 	state_category = pastoral
 
 	resources = {
-		oil = 7
+		oil = 10
+		coal = 5
 	}
 
 	history = {
@@ -23,6 +24,7 @@ state = {
 			12446 = {
 				naval_base = 2
 			}
+			mo_lng_terminal = 1
 		}
 
 	}

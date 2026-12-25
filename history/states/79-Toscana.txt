@@ -11,12 +11,13 @@ state = {
 			11833 1
 		}
 		buildings = {
-			infrastructure = 2
-			industrial_complex = 3
+			infrastructure = 3
+			industrial_complex = 4
 			air_base = 3
 			11833 = {
 				naval_base = 5
 			}
+			mo_power_plant = 1
 		}
 		add_core_of = ITA
 

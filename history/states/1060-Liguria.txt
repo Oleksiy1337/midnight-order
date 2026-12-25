@@ -8,8 +8,8 @@ state = {
 			6788 5
 		}
 		buildings = {
-			infrastructure = 2
-			dockyard = 4
+			infrastructure = 3
+			dockyard = 3
 			6788 = {
 				naval_base = 8
 				# fincantieri mil department
@@ -30,6 +30,7 @@ state = {
 					}
 				}
 			}
+			mo_power_plant = 1
 		}
 		add_core_of = ITA
 
@@ -40,5 +41,5 @@ state = {
 	}
 	manpower = 1458343
 	buildings_max_level_factor = 1.000
-	state_category = rural
+	state_category = town
 }

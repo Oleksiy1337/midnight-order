@@ -13,7 +13,7 @@ state = {
 			107 1
 		}
 		buildings = {
-			infrastructure = 0
+			infrastructure = 1
 			industrial_complex = 1
 			air_base = 0
 		}

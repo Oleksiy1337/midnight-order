@@ -2,10 +2,6 @@ state = {
 	id = 1075
 	name = "STATE_1075"
 
-	resources = {
-		steel = 4
-	}
-
 	history = {
 		owner = UKR
 		controller = RUS

@@ -4,10 +4,6 @@ state = {
 	manpower = 754844
 	state_category = pastoral
 
-	resources = {
-		oil = 35
-	}
-
 	history = {
 		owner = USA
 		victory_points = { 10595 5 } #Sioux Falls
@@ -27,9 +23,7 @@ state = {
 		victory_points = { 7771 1 } #White River
 
 		buildings = {
-			infrastructure = 2
-			industrial_complex = 1
-			arms_factory = 1
+			infrastructure = 3
 			air_base = 5
 		}
 		add_core_of = USA

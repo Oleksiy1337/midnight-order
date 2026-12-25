@@ -3,9 +3,7 @@ state = {
 	name = "STATE_233"
 
 	resources = {
-		steel = 12
-		aluminium = 3
-		oil = 6
+		steel = 2
 	}
 	history = {
 		owner = ETH
@@ -23,6 +21,7 @@ state = {
 			arms_factory = 2
 			industrial_complex = 2
 			air_base = 4
+			mo_power_plant = 1
 		}
 		add_core_of = ETH
 

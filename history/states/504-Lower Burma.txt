@@ -3,7 +3,9 @@ state = {
 	name = "STATE_504"
 
 	resources = {
-		oil = 2
+		steel = 1
+		rubber = 3
+		tungsten = 6
 	}
 
 	history = {
@@ -31,12 +33,15 @@ state = {
 		}
 		buildings = {
 			infrastructure = 1
-			industrial_complex = 1
+			industrial_complex = 2
 			air_base = 6
 			1330 = {
 				naval_base = 6
 				#naval_facility = 1
 			}
+			arms_factory = 1
+			dockyard = 1
+			mo_power_plant = 1
 		}
 		add_core_of = BRM
 

@@ -5,9 +5,7 @@ state = {
 	state_category = megalopolis
 
 	resources = {
-		oil = 18
-		steel = 1
-		rubber = 24
+		oil = 3
 	}
 
 	history = {
@@ -20,10 +18,10 @@ state = {
 		victory_points = { 10307 2 } #Sukabumi
 		victory_points = { 7421 1 } #Purwakarta
 		buildings = {
-			infrastructure = 2
-			industrial_complex = 10
-			dockyard = 1
-			arms_factory = 3
+			infrastructure = 3
+			industrial_complex = 8
+			dockyard = 2
+			arms_factory = 2
 			air_base = 5
 
 			7381 = {
@@ -39,6 +37,9 @@ state = {
 				# Pindad
 				land_facility = 1
 			}
+			mo_explosives_plant = 1
+			mo_data_center = 1
+			mo_power_plant = 3
 		}
 		add_core_of = IND
 

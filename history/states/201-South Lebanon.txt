@@ -2,7 +2,7 @@ state = {
 	id = 201
 	name = "STATE_201"
 	manpower = 441526
-	state_category = pastoral
+	state_category = town
 
 	history = {
 		owner = HEZ
@@ -15,6 +15,7 @@ state = {
 			stronghold_network = 1
 			industrial_complex = 1
 			arms_factory = 1
+			mo_underground_works = 1
 		}
 
 	}

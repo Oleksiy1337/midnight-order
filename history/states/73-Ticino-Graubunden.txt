@@ -8,9 +8,11 @@ state = {
 			9600 1
 		}
 		buildings = {
-			infrastructure = 3
+			infrastructure = 4
 			stronghold_network = 1 #swiss underground bunkers
 			air_base = 2
+			mo_shelter = 2
+			mo_underground_works = 1
 		}
 		add_core_of = SWI
 

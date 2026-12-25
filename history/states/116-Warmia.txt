@@ -11,9 +11,10 @@ state = {
 			6402 1
 		}
 		buildings = {
-			infrastructure = 2
+			infrastructure = 3
 			industrial_complex = 1
 			air_base = 3
+			radar_station = 1
 		}
 		add_core_of = POL
 

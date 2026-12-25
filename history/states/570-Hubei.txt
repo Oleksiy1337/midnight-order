@@ -5,8 +5,7 @@ state = {
 	state_category = megalopolis
 
 	resources = {
-		aluminium = 1
-		tungsten = 7
+		steel = 25
 	}
 
 	history = {
@@ -66,10 +65,15 @@ state = {
 			7637 1
 		}
 		buildings = {
-			infrastructure = 2
-			industrial_complex = 5
-			arms_factory = 2
+			infrastructure = 4
+			industrial_complex = 9
+			arms_factory = 4
 			air_base = 10
+			anti_air_building = 1
+			mo_chip_plant = 2
+			mo_explosives_plant = 1
+			mo_power_plant = 3
+			mo_command_bunker = 1
 		}
 		add_core_of = CHI
 		add_core_of = TAI

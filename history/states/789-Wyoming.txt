@@ -5,7 +5,8 @@ state = {
 	state_category = pastoral
 
 	resources = {
-		oil = 45
+		oil = 8
+		coal = 26
 	}
 
 	history = {
@@ -31,9 +32,9 @@ state = {
 		victory_points = { 7688 1 } #Moran
 
 		buildings = {
-			infrastructure = 2
-			industrial_complex = 1
+			infrastructure = 3
 			air_base = 1
+			rocket_site = 1
 		}
 		add_core_of = USA
 	}

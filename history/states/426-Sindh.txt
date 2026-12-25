@@ -3,7 +3,8 @@ state = {
 	name = "STATE_426"
 
 	resources = {
-		oil = 13
+		coal = 4
+		steel = 10
 	}
 
 	history = {
@@ -25,9 +26,9 @@ state = {
 		}
 		buildings = {
 			infrastructure = 1
-			industrial_complex = 4
-			dockyard = 1
-			arms_factory = 3
+			industrial_complex = 3
+			dockyard = 2
+			arms_factory = 2
 			air_base = 6
 			nuclear_reactor = 1
 			3866 = {
@@ -40,7 +41,9 @@ state = {
 					}
 				}
 			}
-			synthetic_refinery = 1
+			anti_air_building = 2
+			radar_station = 1
+			mo_power_plant = 2
 		}
 		add_core_of = PAK
 

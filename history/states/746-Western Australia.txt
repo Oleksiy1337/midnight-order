@@ -2,11 +2,10 @@ state = {
 	id = 746
 	name = "STATE_746"
 	resources = {
-		oil = 25
-		aluminium = 27.000
-		tungsten = 205.000
-		steel = 6.000
-		chromium = 48.000
+		oil = 5
+		coal = 13
+		tungsten = 41
+		chromium = 16
 	}
 
 	history = {
@@ -32,6 +31,8 @@ state = {
 					}
 				}
 			}
+			radar_station = 1
+			mo_lng_terminal = 2
 		}
 
 	}
@@ -41,5 +42,5 @@ state = {
 	}
 	manpower = 2096773
 	buildings_max_level_factor = 1.000
-	state_category = rural
+	state_category = town
 }

@@ -3,7 +3,7 @@ state = {
 	name = "STATE_177"
 
 	resources = {
-		steel = 6
+		chromium = 15
 	}
 
 	history = {
@@ -25,15 +25,16 @@ state = {
 		}
 		buildings = {
 			infrastructure = 2
-			industrial_complex = 2
-			arms_factory = 2
+			industrial_complex = 4
+			arms_factory = 1
 			air_base = 5
 			12883 = {
 				naval_base = 2
 
 			}
 			synthetic_refinery = 1
-
+			anti_air_building = 1
+			mo_power_plant = 1
 		}
 		add_core_of = SAU
 		add_core_of = HEJ
@@ -45,5 +46,5 @@ state = {
 	}
 	manpower = 7031355
 	buildings_max_level_factor = 1.000
-	state_category = large_town
+	state_category = city
 }

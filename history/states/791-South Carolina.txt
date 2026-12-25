@@ -2,7 +2,12 @@ state = {
 	id = 791
 	name = "STATE_791"
 	manpower = 4012012
-	state_category = town
+	state_category = city
+
+	resources = {
+		steel = 6
+		aluminium = 6
+	}
 
 	history = {
 		owner = USA
@@ -19,11 +24,10 @@ state = {
 		victory_points = { 3994 3 } #Aiken
 
 		buildings = {
-			infrastructure = 3
-			dockyard = 3
+			infrastructure = 4
 			air_base = 10
-			industrial_complex = 2
-			nuclear_reactor = 1
+			industrial_complex = 3
+			nuclear_reactor = 2
 			7202 = {
 				naval_base = 10
 				naval_supply_hub = {
@@ -33,6 +37,8 @@ state = {
 					}
 				}
 			}
+			nuclear_reactor_heavy_water = 1
+			mo_power_plant = 1
 		}
 		add_core_of = USA
 	}

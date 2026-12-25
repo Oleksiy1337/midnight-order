@@ -2,10 +2,6 @@ state = {
 	id = 118
 	name = "STATE_118"
 
-	resources = {
-		steel = 10
-	}
-
 	history = {
 		owner = CZE
 		victory_points = {
@@ -15,15 +11,16 @@ state = {
 			3553 1
 		}
 		buildings = {
-			infrastructure = 2
+			infrastructure = 3
 			air_base = 5
-			industrial_complex = 2
+			industrial_complex = 3
 			fuel_silo = 1
-			arms_factory = 1
+			arms_factory = 2
 			nuclear_reactor = 1
 			3569 = {
 				air_facility = 1
 			}
+			mo_power_plant = 1
 		}
 		add_core_of = CZE
 
@@ -34,5 +31,5 @@ state = {
 	}
 	manpower = 3283858
 	buildings_max_level_factor = 1.000
-	state_category = town
+	state_category = city
 }

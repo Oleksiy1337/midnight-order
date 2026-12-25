@@ -2,7 +2,7 @@ state = {
 	id = 944
 	name = "STATE_944"
 	resources = {
-		aluminium = 11
+		aluminium = 7
 	}
 
 	history = {
@@ -20,8 +20,8 @@ state = {
 			9689 1
 		}
 		buildings = {
-			infrastructure = 2
-			dockyard = 5
+			infrastructure = 3
+			dockyard = 3
 			industrial_complex = 1
 			air_base = 2
 			758 = {
@@ -29,6 +29,7 @@ state = {
 				# Navantal
 				#naval_facility = 1
 			}
+			mo_power_plant = 1
 		}
 		add_core_of = SPR
 		add_core_of = GAL
@@ -40,5 +41,5 @@ state = {
 	}
 	manpower = 2275875
 	buildings_max_level_factor = 1.000
-	state_category = rural
+	state_category = town
 }

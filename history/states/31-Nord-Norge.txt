@@ -2,8 +2,9 @@ state = {
 	id = 31
 	name = "STATE_31"
 	resources = {
-		oil = 15
-		aluminium = 11
+		oil = 3
+		coal = 8
+		aluminium = 6
 	}
 
 	history = {
@@ -30,6 +31,9 @@ state = {
 				naval_base = 2
 
 			}
+			industrial_complex = 1
+			radar_station = 2
+			mo_lng_terminal = 1
 		}
 		add_core_of = NRY
 
@@ -40,5 +44,5 @@ state = {
 	}
 	manpower = 405854
 	buildings_max_level_factor = 1.000
-	state_category = pastoral
+	state_category = rural
 }

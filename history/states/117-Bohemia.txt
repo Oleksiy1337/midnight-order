@@ -3,8 +3,8 @@ state = {
 	name = "STATE_117"
 
 	resources = {
-		steel = 15
-		oil = 14
+		coal = 1
+		steel = 1
 	}
 
 	history = {
@@ -13,9 +13,9 @@ state = {
 		victory_points = { 11542 11 }
 		victory_points = { 11401 1 }
 		buildings = {
-			infrastructure = 2
-			arms_factory = 1
-			industrial_complex = 2
+			infrastructure = 3
+			arms_factory = 3
+			industrial_complex = 4
 			air_base = 5
 			11542 = {
 				land_facility = 1
@@ -27,6 +27,10 @@ state = {
 				}
 			}
 			synthetic_refinery = 1
+			mo_explosives_plant = 1
+			mo_power_plant = 2
+			mo_strategic_reserve = 1
+			mo_shelter = 1
 		}
 
 	}
@@ -36,5 +40,5 @@ state = {
 	}
 	manpower = 4385708
 	buildings_max_level_factor = 1.000
-	state_category = town
+	state_category = large_city
 }

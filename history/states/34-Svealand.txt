@@ -4,7 +4,8 @@ state = {
 	name = "STATE_34"
 
 	resources = {
-		tungsten = 2.000
+		steel = 5
+		aluminium = 4
 	}
 
 	history = {
@@ -22,11 +23,11 @@ state = {
 			11163 3 #Södertälje
 		}
 		buildings = {
-			infrastructure = 2
-			arms_factory = 1
-			industrial_complex = 1
+			infrastructure = 3
+			arms_factory = 2
+			industrial_complex = 3
 			air_base = 6
-			dockyard = 4
+			dockyard = 1
 			nuclear_reactor = 1
 			6050 = {
 				naval_base = 5
@@ -35,6 +36,12 @@ state = {
 			9149 = {
 				nuclear_facility = 1
 			}
+			radar_station = 1
+			mo_power_plant = 1
+			mo_ew_center = 1
+			mo_strategic_reserve = 1
+			mo_shelter = 3
+			mo_command_bunker = 1
 		}
 		add_core_of = SWE
 
@@ -45,6 +52,6 @@ state = {
 	}
 	manpower = 2659410
 	buildings_max_level_factor = 1.000
-	state_category = town
+	state_category = city
 	local_supplies = 0.000
 }

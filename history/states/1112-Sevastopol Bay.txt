@@ -22,6 +22,7 @@ state = {
 					}
 				}
 			}
+			anti_air_building = 2
 		}
 
 	}

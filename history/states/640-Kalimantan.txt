@@ -2,11 +2,9 @@ state = {
 	id = 640
 	name = "STATE_640"
 	resources = {
-		oil = 2
-		steel = 2.000
-		aluminium = 10
-		rubber = 52
-		tungsten = 73
+		oil = 3
+		coal = 34
+		rubber = 22
 	}
 
 	history = {
@@ -52,7 +50,7 @@ state = {
 		}
 
 		buildings = {
-			infrastructure = 1
+			infrastructure = 2
 			industrial_complex = 2
 			air_base = 6
 			4279 = {

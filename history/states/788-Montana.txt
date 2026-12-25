@@ -5,8 +5,7 @@ state = {
 	state_category = rural
 
 	resources = {
-		oil = 22
-		tungsten = 2
+		chromium = 4
 	}
 
 	history = {
@@ -29,9 +28,9 @@ state = {
 		victory_points = { 10624 1 } #Sleeping Buffalo
 
 		buildings = {
-			infrastructure = 2
+			infrastructure = 3
 			air_base = 2
-			industrial_complex = 1
+			rocket_site = 1
 		}
 		add_core_of = USA
 	}

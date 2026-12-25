@@ -4,6 +4,10 @@ state = {
 	manpower = 1130120
 	state_category = rural
 
+	resources = {
+		oil = 2
+	}
+
 	history = {
 		owner = RUS
 		add_core_of = RUS
@@ -16,8 +20,6 @@ state = {
 		buildings = {
 			infrastructure = 1
 			air_base = 1
-			arms_factory = 1
-			industrial_complex = 1
 			stronghold_network = 1 #Chechen had extensive tunnels under Grozny and in the Caucasus mountains
 			3672 = {
 				bunker = 2
