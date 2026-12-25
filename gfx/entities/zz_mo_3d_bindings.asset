@@ -42,9 +42,7 @@ entity = {
 	state = { name = "idle"    animation = "idle"   animation_blend_time = 0.3 }
 	state = { name = "move"    animation = "move"   animation_blend_time = 0.3 }
 	state = { name = "retreat" animation = "move"   animation_blend_time = 0.3 }
-	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3
-		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_particle" keep_particle = yes }
-	}
+	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3	}
 	state = { name = "defend"  animation = "attack" animation_blend_time = 0.3 }
 	scale = 0.65
 }
@@ -54,9 +52,7 @@ entity = {
 	state = { name = "idle"    animation = "idle"   animation_blend_time = 0.3 }
 	state = { name = "move"    animation = "move"   animation_blend_time = 0.3 }
 	state = { name = "retreat" animation = "move"   animation_blend_time = 0.3 }
-	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3
-		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_particle" keep_particle = yes }
-	}
+	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3	}
 	state = { name = "defend"  animation = "attack" animation_blend_time = 0.3 }
 	scale = 0.65
 }
@@ -66,9 +62,7 @@ entity = {
 	state = { name = "idle"    animation = "idle"   animation_blend_time = 0.3 }
 	state = { name = "move"    animation = "move"   animation_blend_time = 0.3 }
 	state = { name = "retreat" animation = "move"   animation_blend_time = 0.3 }
-	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3
-		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_particle" keep_particle = yes }
-	}
+	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3	}
 	state = { name = "defend"  animation = "attack" animation_blend_time = 0.3 }
 	scale = 0.65
 }
@@ -78,9 +72,7 @@ entity = {
 	state = { name = "idle"    animation = "idle"   animation_blend_time = 0.3 }
 	state = { name = "move"    animation = "move"   animation_blend_time = 0.3 }
 	state = { name = "retreat" animation = "move"   animation_blend_time = 0.3 }
-	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3
-		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_particle" keep_particle = yes }
-	}
+	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3	}
 	state = { name = "defend"  animation = "attack" animation_blend_time = 0.3 }
 	scale = 0.65
 }
@@ -107,56 +99,56 @@ entity = {
 	pdxmesh = "mo_air_f16c_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.25
 }
 entity = {
 	name = "fighter_equipment_entity"
 	pdxmesh = "mo_air_f16c_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.25
 }
 entity = {
 	name = "CAS_equipment_entity"
 	pdxmesh = "mo_air_a10_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.25
 }
 entity = {
 	name = "medium_plane_airframe_entity"
 	pdxmesh = "mo_air_su34_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.30
 }
 entity = {
 	name = "tactical_bomber_equipment_entity"
 	pdxmesh = "mo_air_su34_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.30
 }
 entity = {
 	name = "large_plane_airframe_entity"
 	pdxmesh = "mo_air_b52h_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.30
 }
 entity = {
 	name = "strategic_bomber_equipment_entity"
 	pdxmesh = "mo_air_b52h_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.30
 }
 entity = {
 	name = "transport_plane_equipment_entity"
 	pdxmesh = "mo_air_c17_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.30
 }
 entity = {
 	name = "destroyer_entity"
@@ -217,9 +209,7 @@ entity = {
 	state = { name = "idle"    animation = "idle"   animation_blend_time = 0.3 }
 	state = { name = "move"    animation = "move"   animation_blend_time = 0.3 }
 	state = { name = "retreat" animation = "move"   animation_blend_time = 0.3 }
-	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3
-		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_particle" keep_particle = yes }
-	}
+	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3	}
 	state = { name = "defend"  animation = "attack" animation_blend_time = 0.3 }
 	scale = 0.65
 }
@@ -229,9 +219,7 @@ entity = {
 	state = { name = "idle"    animation = "idle"   animation_blend_time = 0.3 }
 	state = { name = "move"    animation = "move"   animation_blend_time = 0.3 }
 	state = { name = "retreat" animation = "move"   animation_blend_time = 0.3 }
-	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3
-		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_particle" keep_particle = yes }
-	}
+	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3	}
 	state = { name = "defend"  animation = "attack" animation_blend_time = 0.3 }
 	scale = 0.65
 }
@@ -241,9 +229,7 @@ entity = {
 	state = { name = "idle"    animation = "idle"   animation_blend_time = 0.3 }
 	state = { name = "move"    animation = "move"   animation_blend_time = 0.3 }
 	state = { name = "retreat" animation = "move"   animation_blend_time = 0.3 }
-	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3
-		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_particle" keep_particle = yes }
-	}
+	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3	}
 	state = { name = "defend"  animation = "attack" animation_blend_time = 0.3 }
 	scale = 0.65
 }
@@ -270,56 +256,56 @@ entity = {
 	pdxmesh = "mo_air_su57_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.25
 }
 entity = {
 	name = "RUS_fighter_equipment_entity"
 	pdxmesh = "mo_air_su57_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.25
 }
 entity = {
 	name = "RUS_CAS_equipment_entity"
 	pdxmesh = "mo_air_su25_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.25
 }
 entity = {
 	name = "RUS_medium_plane_airframe_entity"
 	pdxmesh = "mo_air_su34_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.30
 }
 entity = {
 	name = "RUS_tactical_bomber_equipment_entity"
 	pdxmesh = "mo_air_su34_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.30
 }
 entity = {
 	name = "RUS_large_plane_airframe_entity"
 	pdxmesh = "mo_air_tu160_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.30
 }
 entity = {
 	name = "RUS_strategic_bomber_equipment_entity"
 	pdxmesh = "mo_air_tu160_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.30
 }
 entity = {
 	name = "RUS_transport_plane_equipment_entity"
 	pdxmesh = "mo_air_il76_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.30
 }
 entity = {
 	name = "RUS_destroyer_entity"
@@ -380,9 +366,7 @@ entity = {
 	state = { name = "idle"    animation = "idle"   animation_blend_time = 0.3 }
 	state = { name = "move"    animation = "move"   animation_blend_time = 0.3 }
 	state = { name = "retreat" animation = "move"   animation_blend_time = 0.3 }
-	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3
-		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_particle" keep_particle = yes }
-	}
+	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3	}
 	state = { name = "defend"  animation = "attack" animation_blend_time = 0.3 }
 	scale = 0.65
 }
@@ -392,9 +376,7 @@ entity = {
 	state = { name = "idle"    animation = "idle"   animation_blend_time = 0.3 }
 	state = { name = "move"    animation = "move"   animation_blend_time = 0.3 }
 	state = { name = "retreat" animation = "move"   animation_blend_time = 0.3 }
-	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3
-		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_particle" keep_particle = yes }
-	}
+	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3	}
 	state = { name = "defend"  animation = "attack" animation_blend_time = 0.3 }
 	scale = 0.65
 }
@@ -404,9 +386,7 @@ entity = {
 	state = { name = "idle"    animation = "idle"   animation_blend_time = 0.3 }
 	state = { name = "move"    animation = "move"   animation_blend_time = 0.3 }
 	state = { name = "retreat" animation = "move"   animation_blend_time = 0.3 }
-	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3
-		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_particle" keep_particle = yes }
-	}
+	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3	}
 	state = { name = "defend"  animation = "attack" animation_blend_time = 0.3 }
 	scale = 0.65
 }
@@ -433,56 +413,56 @@ entity = {
 	pdxmesh = "mo_air_f35_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.25
 }
 entity = {
 	name = "USA_fighter_equipment_entity"
 	pdxmesh = "mo_air_f35_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.25
 }
 entity = {
 	name = "USA_CAS_equipment_entity"
 	pdxmesh = "mo_air_a10_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.25
 }
 entity = {
 	name = "USA_medium_plane_airframe_entity"
 	pdxmesh = "mo_air_f15e_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.30
 }
 entity = {
 	name = "USA_tactical_bomber_equipment_entity"
 	pdxmesh = "mo_air_f15e_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.30
 }
 entity = {
 	name = "USA_large_plane_airframe_entity"
 	pdxmesh = "mo_air_b2_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.30
 }
 entity = {
 	name = "USA_strategic_bomber_equipment_entity"
 	pdxmesh = "mo_air_b2_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.30
 }
 entity = {
 	name = "USA_transport_plane_equipment_entity"
 	pdxmesh = "mo_air_c17_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.30
 }
 entity = {
 	name = "USA_destroyer_entity"
@@ -543,9 +523,7 @@ entity = {
 	state = { name = "idle"    animation = "idle"   animation_blend_time = 0.3 }
 	state = { name = "move"    animation = "move"   animation_blend_time = 0.3 }
 	state = { name = "retreat" animation = "move"   animation_blend_time = 0.3 }
-	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3
-		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_particle" keep_particle = yes }
-	}
+	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3	}
 	state = { name = "defend"  animation = "attack" animation_blend_time = 0.3 }
 	scale = 0.65
 }
@@ -555,9 +533,7 @@ entity = {
 	state = { name = "idle"    animation = "idle"   animation_blend_time = 0.3 }
 	state = { name = "move"    animation = "move"   animation_blend_time = 0.3 }
 	state = { name = "retreat" animation = "move"   animation_blend_time = 0.3 }
-	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3
-		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_particle" keep_particle = yes }
-	}
+	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3	}
 	state = { name = "defend"  animation = "attack" animation_blend_time = 0.3 }
 	scale = 0.65
 }
@@ -567,9 +543,7 @@ entity = {
 	state = { name = "idle"    animation = "idle"   animation_blend_time = 0.3 }
 	state = { name = "move"    animation = "move"   animation_blend_time = 0.3 }
 	state = { name = "retreat" animation = "move"   animation_blend_time = 0.3 }
-	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3
-		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_particle" keep_particle = yes }
-	}
+	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3	}
 	state = { name = "defend"  animation = "attack" animation_blend_time = 0.3 }
 	scale = 0.65
 }
@@ -596,56 +570,56 @@ entity = {
 	pdxmesh = "mo_air_mig29_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.25
 }
 entity = {
 	name = "UKR_fighter_equipment_entity"
 	pdxmesh = "mo_air_mig29_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.25
 }
 entity = {
 	name = "UKR_CAS_equipment_entity"
 	pdxmesh = "mo_air_su25_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.25
 }
 entity = {
 	name = "UKR_medium_plane_airframe_entity"
 	pdxmesh = "mo_air_su34_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.30
 }
 entity = {
 	name = "UKR_tactical_bomber_equipment_entity"
 	pdxmesh = "mo_air_su34_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.30
 }
 entity = {
 	name = "UKR_large_plane_airframe_entity"
 	pdxmesh = "mo_air_il76_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.30
 }
 entity = {
 	name = "UKR_strategic_bomber_equipment_entity"
 	pdxmesh = "mo_air_il76_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.30
 }
 entity = {
 	name = "UKR_transport_plane_equipment_entity"
 	pdxmesh = "mo_air_il76_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.30
 }
 entity = {
 	name = "UKR_destroyer_entity"
@@ -706,9 +680,7 @@ entity = {
 	state = { name = "idle"    animation = "idle"   animation_blend_time = 0.3 }
 	state = { name = "move"    animation = "move"   animation_blend_time = 0.3 }
 	state = { name = "retreat" animation = "move"   animation_blend_time = 0.3 }
-	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3
-		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_particle" keep_particle = yes }
-	}
+	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3	}
 	state = { name = "defend"  animation = "attack" animation_blend_time = 0.3 }
 	scale = 0.65
 }
@@ -718,9 +690,7 @@ entity = {
 	state = { name = "idle"    animation = "idle"   animation_blend_time = 0.3 }
 	state = { name = "move"    animation = "move"   animation_blend_time = 0.3 }
 	state = { name = "retreat" animation = "move"   animation_blend_time = 0.3 }
-	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3
-		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_particle" keep_particle = yes }
-	}
+	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3	}
 	state = { name = "defend"  animation = "attack" animation_blend_time = 0.3 }
 	scale = 0.65
 }
@@ -730,9 +700,7 @@ entity = {
 	state = { name = "idle"    animation = "idle"   animation_blend_time = 0.3 }
 	state = { name = "move"    animation = "move"   animation_blend_time = 0.3 }
 	state = { name = "retreat" animation = "move"   animation_blend_time = 0.3 }
-	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3
-		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_particle" keep_particle = yes }
-	}
+	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3	}
 	state = { name = "defend"  animation = "attack" animation_blend_time = 0.3 }
 	scale = 0.65
 }
@@ -759,56 +727,56 @@ entity = {
 	pdxmesh = "mo_air_j20_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.25
 }
 entity = {
 	name = "CHI_fighter_equipment_entity"
 	pdxmesh = "mo_air_j20_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.25
 }
 entity = {
 	name = "CHI_CAS_equipment_entity"
 	pdxmesh = "mo_air_j16_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.25
 }
 entity = {
 	name = "CHI_medium_plane_airframe_entity"
 	pdxmesh = "mo_air_j16_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.30
 }
 entity = {
 	name = "CHI_tactical_bomber_equipment_entity"
 	pdxmesh = "mo_air_j16_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.30
 }
 entity = {
 	name = "CHI_large_plane_airframe_entity"
 	pdxmesh = "mo_air_h6k_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.30
 }
 entity = {
 	name = "CHI_strategic_bomber_equipment_entity"
 	pdxmesh = "mo_air_h6k_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.30
 }
 entity = {
 	name = "CHI_transport_plane_equipment_entity"
 	pdxmesh = "mo_air_y20_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.30
 }
 entity = {
 	name = "CHI_destroyer_entity"
@@ -869,9 +837,7 @@ entity = {
 	state = { name = "idle"    animation = "idle"   animation_blend_time = 0.3 }
 	state = { name = "move"    animation = "move"   animation_blend_time = 0.3 }
 	state = { name = "retreat" animation = "move"   animation_blend_time = 0.3 }
-	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3
-		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_particle" keep_particle = yes }
-	}
+	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3	}
 	state = { name = "defend"  animation = "attack" animation_blend_time = 0.3 }
 	scale = 0.65
 }
@@ -881,9 +847,7 @@ entity = {
 	state = { name = "idle"    animation = "idle"   animation_blend_time = 0.3 }
 	state = { name = "move"    animation = "move"   animation_blend_time = 0.3 }
 	state = { name = "retreat" animation = "move"   animation_blend_time = 0.3 }
-	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3
-		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_particle" keep_particle = yes }
-	}
+	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3	}
 	state = { name = "defend"  animation = "attack" animation_blend_time = 0.3 }
 	scale = 0.65
 }
@@ -893,9 +857,7 @@ entity = {
 	state = { name = "idle"    animation = "idle"   animation_blend_time = 0.3 }
 	state = { name = "move"    animation = "move"   animation_blend_time = 0.3 }
 	state = { name = "retreat" animation = "move"   animation_blend_time = 0.3 }
-	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3
-		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_particle" keep_particle = yes }
-	}
+	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3	}
 	state = { name = "defend"  animation = "attack" animation_blend_time = 0.3 }
 	scale = 0.65
 }
@@ -922,56 +884,56 @@ entity = {
 	pdxmesh = "mo_air_typhoon_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.25
 }
 entity = {
 	name = "GER_fighter_equipment_entity"
 	pdxmesh = "mo_air_typhoon_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.25
 }
 entity = {
 	name = "GER_CAS_equipment_entity"
 	pdxmesh = "mo_air_typhoon_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.25
 }
 entity = {
 	name = "GER_medium_plane_airframe_entity"
 	pdxmesh = "mo_air_typhoon_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.30
 }
 entity = {
 	name = "GER_tactical_bomber_equipment_entity"
 	pdxmesh = "mo_air_typhoon_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.30
 }
 entity = {
 	name = "GER_large_plane_airframe_entity"
 	pdxmesh = "mo_air_c17_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.30
 }
 entity = {
 	name = "GER_strategic_bomber_equipment_entity"
 	pdxmesh = "mo_air_c17_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.30
 }
 entity = {
 	name = "GER_transport_plane_equipment_entity"
 	pdxmesh = "mo_air_c17_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.30
 }
 entity = {
 	name = "GER_destroyer_entity"
@@ -1032,9 +994,7 @@ entity = {
 	state = { name = "idle"    animation = "idle"   animation_blend_time = 0.3 }
 	state = { name = "move"    animation = "move"   animation_blend_time = 0.3 }
 	state = { name = "retreat" animation = "move"   animation_blend_time = 0.3 }
-	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3
-		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_particle" keep_particle = yes }
-	}
+	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3	}
 	state = { name = "defend"  animation = "attack" animation_blend_time = 0.3 }
 	scale = 0.65
 }
@@ -1044,9 +1004,7 @@ entity = {
 	state = { name = "idle"    animation = "idle"   animation_blend_time = 0.3 }
 	state = { name = "move"    animation = "move"   animation_blend_time = 0.3 }
 	state = { name = "retreat" animation = "move"   animation_blend_time = 0.3 }
-	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3
-		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_particle" keep_particle = yes }
-	}
+	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3	}
 	state = { name = "defend"  animation = "attack" animation_blend_time = 0.3 }
 	scale = 0.65
 }
@@ -1056,9 +1014,7 @@ entity = {
 	state = { name = "idle"    animation = "idle"   animation_blend_time = 0.3 }
 	state = { name = "move"    animation = "move"   animation_blend_time = 0.3 }
 	state = { name = "retreat" animation = "move"   animation_blend_time = 0.3 }
-	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3
-		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_particle" keep_particle = yes }
-	}
+	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3	}
 	state = { name = "defend"  animation = "attack" animation_blend_time = 0.3 }
 	scale = 0.65
 }
@@ -1085,56 +1041,56 @@ entity = {
 	pdxmesh = "mo_air_rafale_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.25
 }
 entity = {
 	name = "FRA_fighter_equipment_entity"
 	pdxmesh = "mo_air_rafale_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.25
 }
 entity = {
 	name = "FRA_CAS_equipment_entity"
 	pdxmesh = "mo_air_rafale_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.25
 }
 entity = {
 	name = "FRA_medium_plane_airframe_entity"
 	pdxmesh = "mo_air_rafale_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.30
 }
 entity = {
 	name = "FRA_tactical_bomber_equipment_entity"
 	pdxmesh = "mo_air_rafale_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.30
 }
 entity = {
 	name = "FRA_large_plane_airframe_entity"
 	pdxmesh = "mo_air_b2_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.30
 }
 entity = {
 	name = "FRA_strategic_bomber_equipment_entity"
 	pdxmesh = "mo_air_b2_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.30
 }
 entity = {
 	name = "FRA_transport_plane_equipment_entity"
 	pdxmesh = "mo_air_c17_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.30
 }
 entity = {
 	name = "FRA_destroyer_entity"
@@ -1195,9 +1151,7 @@ entity = {
 	state = { name = "idle"    animation = "idle"   animation_blend_time = 0.3 }
 	state = { name = "move"    animation = "move"   animation_blend_time = 0.3 }
 	state = { name = "retreat" animation = "move"   animation_blend_time = 0.3 }
-	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3
-		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_particle" keep_particle = yes }
-	}
+	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3	}
 	state = { name = "defend"  animation = "attack" animation_blend_time = 0.3 }
 	scale = 0.65
 }
@@ -1207,9 +1161,7 @@ entity = {
 	state = { name = "idle"    animation = "idle"   animation_blend_time = 0.3 }
 	state = { name = "move"    animation = "move"   animation_blend_time = 0.3 }
 	state = { name = "retreat" animation = "move"   animation_blend_time = 0.3 }
-	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3
-		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_particle" keep_particle = yes }
-	}
+	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3	}
 	state = { name = "defend"  animation = "attack" animation_blend_time = 0.3 }
 	scale = 0.65
 }
@@ -1219,9 +1171,7 @@ entity = {
 	state = { name = "idle"    animation = "idle"   animation_blend_time = 0.3 }
 	state = { name = "move"    animation = "move"   animation_blend_time = 0.3 }
 	state = { name = "retreat" animation = "move"   animation_blend_time = 0.3 }
-	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3
-		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_particle" keep_particle = yes }
-	}
+	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3	}
 	state = { name = "defend"  animation = "attack" animation_blend_time = 0.3 }
 	scale = 0.65
 }
@@ -1248,56 +1198,56 @@ entity = {
 	pdxmesh = "mo_air_f35_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.25
 }
 entity = {
 	name = "ENG_fighter_equipment_entity"
 	pdxmesh = "mo_air_f35_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.25
 }
 entity = {
 	name = "ENG_CAS_equipment_entity"
 	pdxmesh = "mo_air_typhoon_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.25
 }
 entity = {
 	name = "ENG_medium_plane_airframe_entity"
 	pdxmesh = "mo_air_typhoon_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.30
 }
 entity = {
 	name = "ENG_tactical_bomber_equipment_entity"
 	pdxmesh = "mo_air_typhoon_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.30
 }
 entity = {
 	name = "ENG_large_plane_airframe_entity"
 	pdxmesh = "mo_air_c17_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.30
 }
 entity = {
 	name = "ENG_strategic_bomber_equipment_entity"
 	pdxmesh = "mo_air_c17_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.30
 }
 entity = {
 	name = "ENG_transport_plane_equipment_entity"
 	pdxmesh = "mo_air_c17_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.30
 }
 entity = {
 	name = "ENG_destroyer_entity"
@@ -1358,9 +1308,7 @@ entity = {
 	state = { name = "idle"    animation = "idle"   animation_blend_time = 0.3 }
 	state = { name = "move"    animation = "move"   animation_blend_time = 0.3 }
 	state = { name = "retreat" animation = "move"   animation_blend_time = 0.3 }
-	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3
-		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_particle" keep_particle = yes }
-	}
+	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3	}
 	state = { name = "defend"  animation = "attack" animation_blend_time = 0.3 }
 	scale = 0.65
 }
@@ -1370,9 +1318,7 @@ entity = {
 	state = { name = "idle"    animation = "idle"   animation_blend_time = 0.3 }
 	state = { name = "move"    animation = "move"   animation_blend_time = 0.3 }
 	state = { name = "retreat" animation = "move"   animation_blend_time = 0.3 }
-	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3
-		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_particle" keep_particle = yes }
-	}
+	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3	}
 	state = { name = "defend"  animation = "attack" animation_blend_time = 0.3 }
 	scale = 0.65
 }
@@ -1382,9 +1328,7 @@ entity = {
 	state = { name = "idle"    animation = "idle"   animation_blend_time = 0.3 }
 	state = { name = "move"    animation = "move"   animation_blend_time = 0.3 }
 	state = { name = "retreat" animation = "move"   animation_blend_time = 0.3 }
-	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3
-		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_particle" keep_particle = yes }
-	}
+	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3	}
 	state = { name = "defend"  animation = "attack" animation_blend_time = 0.3 }
 	scale = 0.65
 }
@@ -1411,56 +1355,56 @@ entity = {
 	pdxmesh = "mo_air_f35_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.25
 }
 entity = {
 	name = "ISR_fighter_equipment_entity"
 	pdxmesh = "mo_air_f35_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.25
 }
 entity = {
 	name = "ISR_CAS_equipment_entity"
 	pdxmesh = "mo_air_f15e_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.25
 }
 entity = {
 	name = "ISR_medium_plane_airframe_entity"
 	pdxmesh = "mo_air_f15e_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.30
 }
 entity = {
 	name = "ISR_tactical_bomber_equipment_entity"
 	pdxmesh = "mo_air_f15e_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.30
 }
 entity = {
 	name = "ISR_large_plane_airframe_entity"
 	pdxmesh = "mo_air_f15e_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.30
 }
 entity = {
 	name = "ISR_strategic_bomber_equipment_entity"
 	pdxmesh = "mo_air_f15e_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.30
 }
 entity = {
 	name = "ISR_transport_plane_equipment_entity"
 	pdxmesh = "mo_air_c17_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.30
 }
 entity = {
 	name = "ISR_destroyer_entity"
@@ -1521,9 +1465,7 @@ entity = {
 	state = { name = "idle"    animation = "idle"   animation_blend_time = 0.3 }
 	state = { name = "move"    animation = "move"   animation_blend_time = 0.3 }
 	state = { name = "retreat" animation = "move"   animation_blend_time = 0.3 }
-	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3
-		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_particle" keep_particle = yes }
-	}
+	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3	}
 	state = { name = "defend"  animation = "attack" animation_blend_time = 0.3 }
 	scale = 0.65
 }
@@ -1533,9 +1475,7 @@ entity = {
 	state = { name = "idle"    animation = "idle"   animation_blend_time = 0.3 }
 	state = { name = "move"    animation = "move"   animation_blend_time = 0.3 }
 	state = { name = "retreat" animation = "move"   animation_blend_time = 0.3 }
-	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3
-		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_particle" keep_particle = yes }
-	}
+	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3	}
 	state = { name = "defend"  animation = "attack" animation_blend_time = 0.3 }
 	scale = 0.65
 }
@@ -1545,9 +1485,7 @@ entity = {
 	state = { name = "idle"    animation = "idle"   animation_blend_time = 0.3 }
 	state = { name = "move"    animation = "move"   animation_blend_time = 0.3 }
 	state = { name = "retreat" animation = "move"   animation_blend_time = 0.3 }
-	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3
-		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_particle" keep_particle = yes }
-	}
+	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3	}
 	state = { name = "defend"  animation = "attack" animation_blend_time = 0.3 }
 	scale = 0.65
 }
@@ -1574,56 +1512,56 @@ entity = {
 	pdxmesh = "mo_air_mig29_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.25
 }
 entity = {
 	name = "PER_fighter_equipment_entity"
 	pdxmesh = "mo_air_mig29_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.25
 }
 entity = {
 	name = "PER_CAS_equipment_entity"
 	pdxmesh = "mo_air_su25_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.25
 }
 entity = {
 	name = "PER_medium_plane_airframe_entity"
 	pdxmesh = "mo_air_su34_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.30
 }
 entity = {
 	name = "PER_tactical_bomber_equipment_entity"
 	pdxmesh = "mo_air_su34_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.30
 }
 entity = {
 	name = "PER_large_plane_airframe_entity"
 	pdxmesh = "mo_air_il76_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.30
 }
 entity = {
 	name = "PER_strategic_bomber_equipment_entity"
 	pdxmesh = "mo_air_il76_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.30
 }
 entity = {
 	name = "PER_transport_plane_equipment_entity"
 	pdxmesh = "mo_air_il76_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.30
 }
 entity = {
 	name = "PER_destroyer_entity"
@@ -1684,9 +1622,7 @@ entity = {
 	state = { name = "idle"    animation = "idle"   animation_blend_time = 0.3 }
 	state = { name = "move"    animation = "move"   animation_blend_time = 0.3 }
 	state = { name = "retreat" animation = "move"   animation_blend_time = 0.3 }
-	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3
-		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_particle" keep_particle = yes }
-	}
+	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3	}
 	state = { name = "defend"  animation = "attack" animation_blend_time = 0.3 }
 	scale = 0.65
 }
@@ -1696,9 +1632,7 @@ entity = {
 	state = { name = "idle"    animation = "idle"   animation_blend_time = 0.3 }
 	state = { name = "move"    animation = "move"   animation_blend_time = 0.3 }
 	state = { name = "retreat" animation = "move"   animation_blend_time = 0.3 }
-	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3
-		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_particle" keep_particle = yes }
-	}
+	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3	}
 	state = { name = "defend"  animation = "attack" animation_blend_time = 0.3 }
 	scale = 0.65
 }
@@ -1708,9 +1642,7 @@ entity = {
 	state = { name = "idle"    animation = "idle"   animation_blend_time = 0.3 }
 	state = { name = "move"    animation = "move"   animation_blend_time = 0.3 }
 	state = { name = "retreat" animation = "move"   animation_blend_time = 0.3 }
-	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3
-		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_particle" keep_particle = yes }
-	}
+	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3	}
 	state = { name = "defend"  animation = "attack" animation_blend_time = 0.3 }
 	scale = 0.65
 }
@@ -1737,56 +1669,56 @@ entity = {
 	pdxmesh = "mo_air_mig29_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.25
 }
 entity = {
 	name = "TAL_fighter_equipment_entity"
 	pdxmesh = "mo_air_mig29_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.25
 }
 entity = {
 	name = "TAL_CAS_equipment_entity"
 	pdxmesh = "mo_air_su25_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.25
 }
 entity = {
 	name = "TAL_medium_plane_airframe_entity"
 	pdxmesh = "mo_air_su25_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.30
 }
 entity = {
 	name = "TAL_tactical_bomber_equipment_entity"
 	pdxmesh = "mo_air_su25_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.30
 }
 entity = {
 	name = "TAL_large_plane_airframe_entity"
 	pdxmesh = "mo_air_il76_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.30
 }
 entity = {
 	name = "TAL_strategic_bomber_equipment_entity"
 	pdxmesh = "mo_air_il76_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.30
 }
 entity = {
 	name = "TAL_transport_plane_equipment_entity"
 	pdxmesh = "mo_air_il76_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.30
 }
 entity = {
 	name = "TAL_destroyer_entity"
@@ -1847,9 +1779,7 @@ entity = {
 	state = { name = "idle"    animation = "idle"   animation_blend_time = 0.3 }
 	state = { name = "move"    animation = "move"   animation_blend_time = 0.3 }
 	state = { name = "retreat" animation = "move"   animation_blend_time = 0.3 }
-	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3
-		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_particle" keep_particle = yes }
-	}
+	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3	}
 	state = { name = "defend"  animation = "attack" animation_blend_time = 0.3 }
 	scale = 0.65
 }
@@ -1859,9 +1789,7 @@ entity = {
 	state = { name = "idle"    animation = "idle"   animation_blend_time = 0.3 }
 	state = { name = "move"    animation = "move"   animation_blend_time = 0.3 }
 	state = { name = "retreat" animation = "move"   animation_blend_time = 0.3 }
-	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3
-		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_particle" keep_particle = yes }
-	}
+	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3	}
 	state = { name = "defend"  animation = "attack" animation_blend_time = 0.3 }
 	scale = 0.65
 }
@@ -1871,9 +1799,7 @@ entity = {
 	state = { name = "idle"    animation = "idle"   animation_blend_time = 0.3 }
 	state = { name = "move"    animation = "move"   animation_blend_time = 0.3 }
 	state = { name = "retreat" animation = "move"   animation_blend_time = 0.3 }
-	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3
-		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_particle" keep_particle = yes }
-	}
+	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3	}
 	state = { name = "defend"  animation = "attack" animation_blend_time = 0.3 }
 	scale = 0.65
 }
@@ -1900,56 +1826,56 @@ entity = {
 	pdxmesh = "mo_air_mig29_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.25
 }
 entity = {
 	name = "NKO_fighter_equipment_entity"
 	pdxmesh = "mo_air_mig29_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.25
 }
 entity = {
 	name = "NKO_CAS_equipment_entity"
 	pdxmesh = "mo_air_su25_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.25
 }
 entity = {
 	name = "NKO_medium_plane_airframe_entity"
 	pdxmesh = "mo_air_su25_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.30
 }
 entity = {
 	name = "NKO_tactical_bomber_equipment_entity"
 	pdxmesh = "mo_air_su25_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.30
 }
 entity = {
 	name = "NKO_large_plane_airframe_entity"
 	pdxmesh = "mo_air_h6k_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.30
 }
 entity = {
 	name = "NKO_strategic_bomber_equipment_entity"
 	pdxmesh = "mo_air_h6k_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.30
 }
 entity = {
 	name = "NKO_transport_plane_equipment_entity"
 	pdxmesh = "mo_air_il76_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.30
 }
 entity = {
 	name = "NKO_destroyer_entity"
@@ -2010,9 +1936,7 @@ entity = {
 	state = { name = "idle"    animation = "idle"   animation_blend_time = 0.3 }
 	state = { name = "move"    animation = "move"   animation_blend_time = 0.3 }
 	state = { name = "retreat" animation = "move"   animation_blend_time = 0.3 }
-	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3
-		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_particle" keep_particle = yes }
-	}
+	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3	}
 	state = { name = "defend"  animation = "attack" animation_blend_time = 0.3 }
 	scale = 0.65
 }
@@ -2022,9 +1946,7 @@ entity = {
 	state = { name = "idle"    animation = "idle"   animation_blend_time = 0.3 }
 	state = { name = "move"    animation = "move"   animation_blend_time = 0.3 }
 	state = { name = "retreat" animation = "move"   animation_blend_time = 0.3 }
-	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3
-		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_particle" keep_particle = yes }
-	}
+	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3	}
 	state = { name = "defend"  animation = "attack" animation_blend_time = 0.3 }
 	scale = 0.65
 }
@@ -2034,9 +1956,7 @@ entity = {
 	state = { name = "idle"    animation = "idle"   animation_blend_time = 0.3 }
 	state = { name = "move"    animation = "move"   animation_blend_time = 0.3 }
 	state = { name = "retreat" animation = "move"   animation_blend_time = 0.3 }
-	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3
-		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_particle" keep_particle = yes }
-	}
+	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3	}
 	state = { name = "defend"  animation = "attack" animation_blend_time = 0.3 }
 	scale = 0.65
 }
@@ -2063,56 +1983,56 @@ entity = {
 	pdxmesh = "mo_air_f35_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.25
 }
 entity = {
 	name = "POL_fighter_equipment_entity"
 	pdxmesh = "mo_air_f35_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.25
 }
 entity = {
 	name = "POL_CAS_equipment_entity"
 	pdxmesh = "mo_air_f16c_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.25
 }
 entity = {
 	name = "POL_medium_plane_airframe_entity"
 	pdxmesh = "mo_air_f16c_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.30
 }
 entity = {
 	name = "POL_tactical_bomber_equipment_entity"
 	pdxmesh = "mo_air_f16c_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.30
 }
 entity = {
 	name = "POL_large_plane_airframe_entity"
 	pdxmesh = "mo_air_c17_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.30
 }
 entity = {
 	name = "POL_strategic_bomber_equipment_entity"
 	pdxmesh = "mo_air_c17_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.30
 }
 entity = {
 	name = "POL_transport_plane_equipment_entity"
 	pdxmesh = "mo_air_c17_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.30
 }
 entity = {
 	name = "POL_destroyer_entity"
@@ -2173,9 +2093,7 @@ entity = {
 	state = { name = "idle"    animation = "idle"   animation_blend_time = 0.3 }
 	state = { name = "move"    animation = "move"   animation_blend_time = 0.3 }
 	state = { name = "retreat" animation = "move"   animation_blend_time = 0.3 }
-	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3
-		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_particle" keep_particle = yes }
-	}
+	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3	}
 	state = { name = "defend"  animation = "attack" animation_blend_time = 0.3 }
 	scale = 0.65
 }
@@ -2185,9 +2103,7 @@ entity = {
 	state = { name = "idle"    animation = "idle"   animation_blend_time = 0.3 }
 	state = { name = "move"    animation = "move"   animation_blend_time = 0.3 }
 	state = { name = "retreat" animation = "move"   animation_blend_time = 0.3 }
-	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3
-		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_particle" keep_particle = yes }
-	}
+	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3	}
 	state = { name = "defend"  animation = "attack" animation_blend_time = 0.3 }
 	scale = 0.65
 }
@@ -2197,9 +2113,7 @@ entity = {
 	state = { name = "idle"    animation = "idle"   animation_blend_time = 0.3 }
 	state = { name = "move"    animation = "move"   animation_blend_time = 0.3 }
 	state = { name = "retreat" animation = "move"   animation_blend_time = 0.3 }
-	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3
-		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_particle" keep_particle = yes }
-	}
+	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3	}
 	state = { name = "defend"  animation = "attack" animation_blend_time = 0.3 }
 	scale = 0.65
 }
@@ -2226,56 +2140,56 @@ entity = {
 	pdxmesh = "mo_air_f35_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.25
 }
 entity = {
 	name = "FIN_fighter_equipment_entity"
 	pdxmesh = "mo_air_f35_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.25
 }
 entity = {
 	name = "FIN_CAS_equipment_entity"
 	pdxmesh = "mo_air_f16c_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.25
 }
 entity = {
 	name = "FIN_medium_plane_airframe_entity"
 	pdxmesh = "mo_air_f16c_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.30
 }
 entity = {
 	name = "FIN_tactical_bomber_equipment_entity"
 	pdxmesh = "mo_air_f16c_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.30
 }
 entity = {
 	name = "FIN_large_plane_airframe_entity"
 	pdxmesh = "mo_air_c17_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.30
 }
 entity = {
 	name = "FIN_strategic_bomber_equipment_entity"
 	pdxmesh = "mo_air_c17_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.30
 }
 entity = {
 	name = "FIN_transport_plane_equipment_entity"
 	pdxmesh = "mo_air_c17_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.30
 }
 entity = {
 	name = "FIN_destroyer_entity"
@@ -2336,9 +2250,7 @@ entity = {
 	state = { name = "idle"    animation = "idle"   animation_blend_time = 0.3 }
 	state = { name = "move"    animation = "move"   animation_blend_time = 0.3 }
 	state = { name = "retreat" animation = "move"   animation_blend_time = 0.3 }
-	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3
-		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_particle" keep_particle = yes }
-	}
+	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3	}
 	state = { name = "defend"  animation = "attack" animation_blend_time = 0.3 }
 	scale = 0.65
 }
@@ -2348,9 +2260,7 @@ entity = {
 	state = { name = "idle"    animation = "idle"   animation_blend_time = 0.3 }
 	state = { name = "move"    animation = "move"   animation_blend_time = 0.3 }
 	state = { name = "retreat" animation = "move"   animation_blend_time = 0.3 }
-	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3
-		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_particle" keep_particle = yes }
-	}
+	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3	}
 	state = { name = "defend"  animation = "attack" animation_blend_time = 0.3 }
 	scale = 0.65
 }
@@ -2360,9 +2270,7 @@ entity = {
 	state = { name = "idle"    animation = "idle"   animation_blend_time = 0.3 }
 	state = { name = "move"    animation = "move"   animation_blend_time = 0.3 }
 	state = { name = "retreat" animation = "move"   animation_blend_time = 0.3 }
-	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3
-		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_particle" keep_particle = yes }
-	}
+	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3	}
 	state = { name = "defend"  animation = "attack" animation_blend_time = 0.3 }
 	scale = 0.65
 }
@@ -2389,56 +2297,56 @@ entity = {
 	pdxmesh = "mo_air_gripen_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.25
 }
 entity = {
 	name = "SWE_fighter_equipment_entity"
 	pdxmesh = "mo_air_gripen_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.25
 }
 entity = {
 	name = "SWE_CAS_equipment_entity"
 	pdxmesh = "mo_air_gripen_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.25
 }
 entity = {
 	name = "SWE_medium_plane_airframe_entity"
 	pdxmesh = "mo_air_gripen_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.30
 }
 entity = {
 	name = "SWE_tactical_bomber_equipment_entity"
 	pdxmesh = "mo_air_gripen_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.30
 }
 entity = {
 	name = "SWE_large_plane_airframe_entity"
 	pdxmesh = "mo_air_c17_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.30
 }
 entity = {
 	name = "SWE_strategic_bomber_equipment_entity"
 	pdxmesh = "mo_air_c17_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.30
 }
 entity = {
 	name = "SWE_transport_plane_equipment_entity"
 	pdxmesh = "mo_air_c17_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.30
 }
 entity = {
 	name = "SWE_destroyer_entity"
@@ -2499,9 +2407,7 @@ entity = {
 	state = { name = "idle"    animation = "idle"   animation_blend_time = 0.3 }
 	state = { name = "move"    animation = "move"   animation_blend_time = 0.3 }
 	state = { name = "retreat" animation = "move"   animation_blend_time = 0.3 }
-	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3
-		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_particle" keep_particle = yes }
-	}
+	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3	}
 	state = { name = "defend"  animation = "attack" animation_blend_time = 0.3 }
 	scale = 0.65
 }
@@ -2511,9 +2417,7 @@ entity = {
 	state = { name = "idle"    animation = "idle"   animation_blend_time = 0.3 }
 	state = { name = "move"    animation = "move"   animation_blend_time = 0.3 }
 	state = { name = "retreat" animation = "move"   animation_blend_time = 0.3 }
-	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3
-		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_particle" keep_particle = yes }
-	}
+	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3	}
 	state = { name = "defend"  animation = "attack" animation_blend_time = 0.3 }
 	scale = 0.65
 }
@@ -2523,9 +2427,7 @@ entity = {
 	state = { name = "idle"    animation = "idle"   animation_blend_time = 0.3 }
 	state = { name = "move"    animation = "move"   animation_blend_time = 0.3 }
 	state = { name = "retreat" animation = "move"   animation_blend_time = 0.3 }
-	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3
-		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_particle" keep_particle = yes }
-	}
+	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3	}
 	state = { name = "defend"  animation = "attack" animation_blend_time = 0.3 }
 	scale = 0.65
 }
@@ -2552,56 +2454,56 @@ entity = {
 	pdxmesh = "mo_air_f35_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.25
 }
 entity = {
 	name = "JAP_fighter_equipment_entity"
 	pdxmesh = "mo_air_f35_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.25
 }
 entity = {
 	name = "JAP_CAS_equipment_entity"
 	pdxmesh = "mo_air_f2_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.25
 }
 entity = {
 	name = "JAP_medium_plane_airframe_entity"
 	pdxmesh = "mo_air_f2_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.30
 }
 entity = {
 	name = "JAP_tactical_bomber_equipment_entity"
 	pdxmesh = "mo_air_f2_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.30
 }
 entity = {
 	name = "JAP_large_plane_airframe_entity"
 	pdxmesh = "mo_air_c17_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.30
 }
 entity = {
 	name = "JAP_strategic_bomber_equipment_entity"
 	pdxmesh = "mo_air_c17_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.30
 }
 entity = {
 	name = "JAP_transport_plane_equipment_entity"
 	pdxmesh = "mo_air_c17_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.30
 }
 entity = {
 	name = "JAP_destroyer_entity"
@@ -2662,9 +2564,7 @@ entity = {
 	state = { name = "idle"    animation = "idle"   animation_blend_time = 0.3 }
 	state = { name = "move"    animation = "move"   animation_blend_time = 0.3 }
 	state = { name = "retreat" animation = "move"   animation_blend_time = 0.3 }
-	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3
-		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_particle" keep_particle = yes }
-	}
+	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3	}
 	state = { name = "defend"  animation = "attack" animation_blend_time = 0.3 }
 	scale = 0.65
 }
@@ -2674,9 +2574,7 @@ entity = {
 	state = { name = "idle"    animation = "idle"   animation_blend_time = 0.3 }
 	state = { name = "move"    animation = "move"   animation_blend_time = 0.3 }
 	state = { name = "retreat" animation = "move"   animation_blend_time = 0.3 }
-	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3
-		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_particle" keep_particle = yes }
-	}
+	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3	}
 	state = { name = "defend"  animation = "attack" animation_blend_time = 0.3 }
 	scale = 0.65
 }
@@ -2686,9 +2584,7 @@ entity = {
 	state = { name = "idle"    animation = "idle"   animation_blend_time = 0.3 }
 	state = { name = "move"    animation = "move"   animation_blend_time = 0.3 }
 	state = { name = "retreat" animation = "move"   animation_blend_time = 0.3 }
-	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3
-		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_particle" keep_particle = yes }
-	}
+	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3	}
 	state = { name = "defend"  animation = "attack" animation_blend_time = 0.3 }
 	scale = 0.65
 }
@@ -2715,56 +2611,56 @@ entity = {
 	pdxmesh = "mo_air_f35_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.25
 }
 entity = {
 	name = "KOR_fighter_equipment_entity"
 	pdxmesh = "mo_air_f35_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.25
 }
 entity = {
 	name = "KOR_CAS_equipment_entity"
 	pdxmesh = "mo_air_f15e_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.25
 }
 entity = {
 	name = "KOR_medium_plane_airframe_entity"
 	pdxmesh = "mo_air_f15e_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.30
 }
 entity = {
 	name = "KOR_tactical_bomber_equipment_entity"
 	pdxmesh = "mo_air_f15e_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.30
 }
 entity = {
 	name = "KOR_large_plane_airframe_entity"
 	pdxmesh = "mo_air_c17_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.30
 }
 entity = {
 	name = "KOR_strategic_bomber_equipment_entity"
 	pdxmesh = "mo_air_c17_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.30
 }
 entity = {
 	name = "KOR_transport_plane_equipment_entity"
 	pdxmesh = "mo_air_c17_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.30
 }
 entity = {
 	name = "KOR_destroyer_entity"
@@ -2825,9 +2721,7 @@ entity = {
 	state = { name = "idle"    animation = "idle"   animation_blend_time = 0.3 }
 	state = { name = "move"    animation = "move"   animation_blend_time = 0.3 }
 	state = { name = "retreat" animation = "move"   animation_blend_time = 0.3 }
-	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3
-		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_particle" keep_particle = yes }
-	}
+	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3	}
 	state = { name = "defend"  animation = "attack" animation_blend_time = 0.3 }
 	scale = 0.65
 }
@@ -2837,9 +2731,7 @@ entity = {
 	state = { name = "idle"    animation = "idle"   animation_blend_time = 0.3 }
 	state = { name = "move"    animation = "move"   animation_blend_time = 0.3 }
 	state = { name = "retreat" animation = "move"   animation_blend_time = 0.3 }
-	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3
-		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_particle" keep_particle = yes }
-	}
+	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3	}
 	state = { name = "defend"  animation = "attack" animation_blend_time = 0.3 }
 	scale = 0.65
 }
@@ -2849,9 +2741,7 @@ entity = {
 	state = { name = "idle"    animation = "idle"   animation_blend_time = 0.3 }
 	state = { name = "move"    animation = "move"   animation_blend_time = 0.3 }
 	state = { name = "retreat" animation = "move"   animation_blend_time = 0.3 }
-	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3
-		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_particle" keep_particle = yes }
-	}
+	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3	}
 	state = { name = "defend"  animation = "attack" animation_blend_time = 0.3 }
 	scale = 0.65
 }
@@ -2878,56 +2768,56 @@ entity = {
 	pdxmesh = "mo_air_f16c_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.25
 }
 entity = {
 	name = "TAI_fighter_equipment_entity"
 	pdxmesh = "mo_air_f16c_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.25
 }
 entity = {
 	name = "TAI_CAS_equipment_entity"
 	pdxmesh = "mo_air_f16c_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.25
 }
 entity = {
 	name = "TAI_medium_plane_airframe_entity"
 	pdxmesh = "mo_air_f16c_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.30
 }
 entity = {
 	name = "TAI_tactical_bomber_equipment_entity"
 	pdxmesh = "mo_air_f16c_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.30
 }
 entity = {
 	name = "TAI_large_plane_airframe_entity"
 	pdxmesh = "mo_air_c17_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.30
 }
 entity = {
 	name = "TAI_strategic_bomber_equipment_entity"
 	pdxmesh = "mo_air_c17_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.30
 }
 entity = {
 	name = "TAI_transport_plane_equipment_entity"
 	pdxmesh = "mo_air_c17_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.30
 }
 entity = {
 	name = "TAI_destroyer_entity"
@@ -2988,9 +2878,7 @@ entity = {
 	state = { name = "idle"    animation = "idle"   animation_blend_time = 0.3 }
 	state = { name = "move"    animation = "move"   animation_blend_time = 0.3 }
 	state = { name = "retreat" animation = "move"   animation_blend_time = 0.3 }
-	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3
-		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_particle" keep_particle = yes }
-	}
+	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3	}
 	state = { name = "defend"  animation = "attack" animation_blend_time = 0.3 }
 	scale = 0.65
 }
@@ -3000,9 +2888,7 @@ entity = {
 	state = { name = "idle"    animation = "idle"   animation_blend_time = 0.3 }
 	state = { name = "move"    animation = "move"   animation_blend_time = 0.3 }
 	state = { name = "retreat" animation = "move"   animation_blend_time = 0.3 }
-	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3
-		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_particle" keep_particle = yes }
-	}
+	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3	}
 	state = { name = "defend"  animation = "attack" animation_blend_time = 0.3 }
 	scale = 0.65
 }
@@ -3012,9 +2898,7 @@ entity = {
 	state = { name = "idle"    animation = "idle"   animation_blend_time = 0.3 }
 	state = { name = "move"    animation = "move"   animation_blend_time = 0.3 }
 	state = { name = "retreat" animation = "move"   animation_blend_time = 0.3 }
-	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3
-		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_particle" keep_particle = yes }
-	}
+	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3	}
 	state = { name = "defend"  animation = "attack" animation_blend_time = 0.3 }
 	scale = 0.65
 }
@@ -3041,56 +2925,56 @@ entity = {
 	pdxmesh = "mo_air_f16c_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.25
 }
 entity = {
 	name = "TUR_fighter_equipment_entity"
 	pdxmesh = "mo_air_f16c_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.25
 }
 entity = {
 	name = "TUR_CAS_equipment_entity"
 	pdxmesh = "mo_air_tb2_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.25
 }
 entity = {
 	name = "TUR_medium_plane_airframe_entity"
 	pdxmesh = "mo_air_f16c_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.30
 }
 entity = {
 	name = "TUR_tactical_bomber_equipment_entity"
 	pdxmesh = "mo_air_f16c_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.30
 }
 entity = {
 	name = "TUR_large_plane_airframe_entity"
 	pdxmesh = "mo_air_c17_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.30
 }
 entity = {
 	name = "TUR_strategic_bomber_equipment_entity"
 	pdxmesh = "mo_air_c17_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.30
 }
 entity = {
 	name = "TUR_transport_plane_equipment_entity"
 	pdxmesh = "mo_air_c17_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.30
 }
 entity = {
 	name = "TUR_destroyer_entity"
@@ -3151,9 +3035,7 @@ entity = {
 	state = { name = "idle"    animation = "idle"   animation_blend_time = 0.3 }
 	state = { name = "move"    animation = "move"   animation_blend_time = 0.3 }
 	state = { name = "retreat" animation = "move"   animation_blend_time = 0.3 }
-	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3
-		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_particle" keep_particle = yes }
-	}
+	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3	}
 	state = { name = "defend"  animation = "attack" animation_blend_time = 0.3 }
 	scale = 0.65
 }
@@ -3163,9 +3045,7 @@ entity = {
 	state = { name = "idle"    animation = "idle"   animation_blend_time = 0.3 }
 	state = { name = "move"    animation = "move"   animation_blend_time = 0.3 }
 	state = { name = "retreat" animation = "move"   animation_blend_time = 0.3 }
-	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3
-		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_particle" keep_particle = yes }
-	}
+	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3	}
 	state = { name = "defend"  animation = "attack" animation_blend_time = 0.3 }
 	scale = 0.65
 }
@@ -3175,9 +3055,7 @@ entity = {
 	state = { name = "idle"    animation = "idle"   animation_blend_time = 0.3 }
 	state = { name = "move"    animation = "move"   animation_blend_time = 0.3 }
 	state = { name = "retreat" animation = "move"   animation_blend_time = 0.3 }
-	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3
-		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_particle" keep_particle = yes }
-	}
+	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3	}
 	state = { name = "defend"  animation = "attack" animation_blend_time = 0.3 }
 	scale = 0.65
 }
@@ -3204,56 +3082,56 @@ entity = {
 	pdxmesh = "mo_air_rafale_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.25
 }
 entity = {
 	name = "RAJ_fighter_equipment_entity"
 	pdxmesh = "mo_air_rafale_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.25
 }
 entity = {
 	name = "RAJ_CAS_equipment_entity"
 	pdxmesh = "mo_air_su30_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.25
 }
 entity = {
 	name = "RAJ_medium_plane_airframe_entity"
 	pdxmesh = "mo_air_su30_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.30
 }
 entity = {
 	name = "RAJ_tactical_bomber_equipment_entity"
 	pdxmesh = "mo_air_su30_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.30
 }
 entity = {
 	name = "RAJ_large_plane_airframe_entity"
 	pdxmesh = "mo_air_il76_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.30
 }
 entity = {
 	name = "RAJ_strategic_bomber_equipment_entity"
 	pdxmesh = "mo_air_il76_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.30
 }
 entity = {
 	name = "RAJ_transport_plane_equipment_entity"
 	pdxmesh = "mo_air_il76_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.30
 }
 entity = {
 	name = "RAJ_destroyer_entity"
@@ -3314,9 +3192,7 @@ entity = {
 	state = { name = "idle"    animation = "idle"   animation_blend_time = 0.3 }
 	state = { name = "move"    animation = "move"   animation_blend_time = 0.3 }
 	state = { name = "retreat" animation = "move"   animation_blend_time = 0.3 }
-	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3
-		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_particle" keep_particle = yes }
-	}
+	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3	}
 	state = { name = "defend"  animation = "attack" animation_blend_time = 0.3 }
 	scale = 0.65
 }
@@ -3326,9 +3202,7 @@ entity = {
 	state = { name = "idle"    animation = "idle"   animation_blend_time = 0.3 }
 	state = { name = "move"    animation = "move"   animation_blend_time = 0.3 }
 	state = { name = "retreat" animation = "move"   animation_blend_time = 0.3 }
-	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3
-		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_particle" keep_particle = yes }
-	}
+	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3	}
 	state = { name = "defend"  animation = "attack" animation_blend_time = 0.3 }
 	scale = 0.65
 }
@@ -3338,9 +3212,7 @@ entity = {
 	state = { name = "idle"    animation = "idle"   animation_blend_time = 0.3 }
 	state = { name = "move"    animation = "move"   animation_blend_time = 0.3 }
 	state = { name = "retreat" animation = "move"   animation_blend_time = 0.3 }
-	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3
-		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_particle" keep_particle = yes }
-	}
+	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3	}
 	state = { name = "defend"  animation = "attack" animation_blend_time = 0.3 }
 	scale = 0.65
 }
@@ -3367,56 +3239,56 @@ entity = {
 	pdxmesh = "mo_air_j10_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.25
 }
 entity = {
 	name = "PAK_fighter_equipment_entity"
 	pdxmesh = "mo_air_j10_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.25
 }
 entity = {
 	name = "PAK_CAS_equipment_entity"
 	pdxmesh = "mo_air_j10_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.25
 }
 entity = {
 	name = "PAK_medium_plane_airframe_entity"
 	pdxmesh = "mo_air_f16c_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.30
 }
 entity = {
 	name = "PAK_tactical_bomber_equipment_entity"
 	pdxmesh = "mo_air_f16c_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.30
 }
 entity = {
 	name = "PAK_large_plane_airframe_entity"
 	pdxmesh = "mo_air_h6k_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.30
 }
 entity = {
 	name = "PAK_strategic_bomber_equipment_entity"
 	pdxmesh = "mo_air_h6k_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.30
 }
 entity = {
 	name = "PAK_transport_plane_equipment_entity"
 	pdxmesh = "mo_air_il76_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.30
 }
 entity = {
 	name = "PAK_destroyer_entity"
@@ -3477,9 +3349,7 @@ entity = {
 	state = { name = "idle"    animation = "idle"   animation_blend_time = 0.3 }
 	state = { name = "move"    animation = "move"   animation_blend_time = 0.3 }
 	state = { name = "retreat" animation = "move"   animation_blend_time = 0.3 }
-	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3
-		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_particle" keep_particle = yes }
-	}
+	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3	}
 	state = { name = "defend"  animation = "attack" animation_blend_time = 0.3 }
 	scale = 0.65
 }
@@ -3489,9 +3359,7 @@ entity = {
 	state = { name = "idle"    animation = "idle"   animation_blend_time = 0.3 }
 	state = { name = "move"    animation = "move"   animation_blend_time = 0.3 }
 	state = { name = "retreat" animation = "move"   animation_blend_time = 0.3 }
-	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3
-		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_particle" keep_particle = yes }
-	}
+	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3	}
 	state = { name = "defend"  animation = "attack" animation_blend_time = 0.3 }
 	scale = 0.65
 }
@@ -3501,9 +3369,7 @@ entity = {
 	state = { name = "idle"    animation = "idle"   animation_blend_time = 0.3 }
 	state = { name = "move"    animation = "move"   animation_blend_time = 0.3 }
 	state = { name = "retreat" animation = "move"   animation_blend_time = 0.3 }
-	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3
-		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_particle" keep_particle = yes }
-	}
+	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3	}
 	state = { name = "defend"  animation = "attack" animation_blend_time = 0.3 }
 	scale = 0.65
 }
@@ -3530,56 +3396,56 @@ entity = {
 	pdxmesh = "mo_air_f35_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.25
 }
 entity = {
 	name = "ITA_fighter_equipment_entity"
 	pdxmesh = "mo_air_f35_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.25
 }
 entity = {
 	name = "ITA_CAS_equipment_entity"
 	pdxmesh = "mo_air_typhoon_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.25
 }
 entity = {
 	name = "ITA_medium_plane_airframe_entity"
 	pdxmesh = "mo_air_typhoon_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.30
 }
 entity = {
 	name = "ITA_tactical_bomber_equipment_entity"
 	pdxmesh = "mo_air_typhoon_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.30
 }
 entity = {
 	name = "ITA_large_plane_airframe_entity"
 	pdxmesh = "mo_air_c17_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.30
 }
 entity = {
 	name = "ITA_strategic_bomber_equipment_entity"
 	pdxmesh = "mo_air_c17_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.30
 }
 entity = {
 	name = "ITA_transport_plane_equipment_entity"
 	pdxmesh = "mo_air_c17_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.30
 }
 entity = {
 	name = "ITA_destroyer_entity"
@@ -3640,9 +3506,7 @@ entity = {
 	state = { name = "idle"    animation = "idle"   animation_blend_time = 0.3 }
 	state = { name = "move"    animation = "move"   animation_blend_time = 0.3 }
 	state = { name = "retreat" animation = "move"   animation_blend_time = 0.3 }
-	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3
-		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_particle" keep_particle = yes }
-	}
+	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3	}
 	state = { name = "defend"  animation = "attack" animation_blend_time = 0.3 }
 	scale = 0.65
 }
@@ -3652,9 +3516,7 @@ entity = {
 	state = { name = "idle"    animation = "idle"   animation_blend_time = 0.3 }
 	state = { name = "move"    animation = "move"   animation_blend_time = 0.3 }
 	state = { name = "retreat" animation = "move"   animation_blend_time = 0.3 }
-	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3
-		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_particle" keep_particle = yes }
-	}
+	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3	}
 	state = { name = "defend"  animation = "attack" animation_blend_time = 0.3 }
 	scale = 0.65
 }
@@ -3664,9 +3526,7 @@ entity = {
 	state = { name = "idle"    animation = "idle"   animation_blend_time = 0.3 }
 	state = { name = "move"    animation = "move"   animation_blend_time = 0.3 }
 	state = { name = "retreat" animation = "move"   animation_blend_time = 0.3 }
-	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3
-		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_particle" keep_particle = yes }
-	}
+	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3	}
 	state = { name = "defend"  animation = "attack" animation_blend_time = 0.3 }
 	scale = 0.65
 }
@@ -3693,56 +3553,56 @@ entity = {
 	pdxmesh = "mo_air_f35_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.25
 }
 entity = {
 	name = "AST_fighter_equipment_entity"
 	pdxmesh = "mo_air_f35_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.25
 }
 entity = {
 	name = "AST_CAS_equipment_entity"
 	pdxmesh = "mo_air_f15e_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.25
 }
 entity = {
 	name = "AST_medium_plane_airframe_entity"
 	pdxmesh = "mo_air_f15e_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.30
 }
 entity = {
 	name = "AST_tactical_bomber_equipment_entity"
 	pdxmesh = "mo_air_f15e_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.30
 }
 entity = {
 	name = "AST_large_plane_airframe_entity"
 	pdxmesh = "mo_air_c17_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.30
 }
 entity = {
 	name = "AST_strategic_bomber_equipment_entity"
 	pdxmesh = "mo_air_c17_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.30
 }
 entity = {
 	name = "AST_transport_plane_equipment_entity"
 	pdxmesh = "mo_air_c17_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.30
 }
 entity = {
 	name = "AST_destroyer_entity"
@@ -3803,9 +3663,7 @@ entity = {
 	state = { name = "idle"    animation = "idle"   animation_blend_time = 0.3 }
 	state = { name = "move"    animation = "move"   animation_blend_time = 0.3 }
 	state = { name = "retreat" animation = "move"   animation_blend_time = 0.3 }
-	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3
-		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_particle" keep_particle = yes }
-	}
+	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3	}
 	state = { name = "defend"  animation = "attack" animation_blend_time = 0.3 }
 	scale = 0.65
 }
@@ -3815,9 +3673,7 @@ entity = {
 	state = { name = "idle"    animation = "idle"   animation_blend_time = 0.3 }
 	state = { name = "move"    animation = "move"   animation_blend_time = 0.3 }
 	state = { name = "retreat" animation = "move"   animation_blend_time = 0.3 }
-	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3
-		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_particle" keep_particle = yes }
-	}
+	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3	}
 	state = { name = "defend"  animation = "attack" animation_blend_time = 0.3 }
 	scale = 0.65
 }
@@ -3827,9 +3683,7 @@ entity = {
 	state = { name = "idle"    animation = "idle"   animation_blend_time = 0.3 }
 	state = { name = "move"    animation = "move"   animation_blend_time = 0.3 }
 	state = { name = "retreat" animation = "move"   animation_blend_time = 0.3 }
-	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3
-		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_particle" keep_particle = yes }
-	}
+	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3	}
 	state = { name = "defend"  animation = "attack" animation_blend_time = 0.3 }
 	scale = 0.65
 }
@@ -3856,56 +3710,56 @@ entity = {
 	pdxmesh = "mo_air_su30_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.25
 }
 entity = {
 	name = "BLR_fighter_equipment_entity"
 	pdxmesh = "mo_air_su30_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.25
 }
 entity = {
 	name = "BLR_CAS_equipment_entity"
 	pdxmesh = "mo_air_su25_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.25
 }
 entity = {
 	name = "BLR_medium_plane_airframe_entity"
 	pdxmesh = "mo_air_su34_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.30
 }
 entity = {
 	name = "BLR_tactical_bomber_equipment_entity"
 	pdxmesh = "mo_air_su34_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.30
 }
 entity = {
 	name = "BLR_large_plane_airframe_entity"
 	pdxmesh = "mo_air_il76_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.30
 }
 entity = {
 	name = "BLR_strategic_bomber_equipment_entity"
 	pdxmesh = "mo_air_il76_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.30
 }
 entity = {
 	name = "BLR_transport_plane_equipment_entity"
 	pdxmesh = "mo_air_il76_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" }
-	scale = 0.85
+	scale = 0.30
 }
 entity = {
 	name = "BLR_destroyer_entity"
