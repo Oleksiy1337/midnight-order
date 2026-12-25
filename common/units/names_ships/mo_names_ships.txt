@@ -1,0 +1,278 @@
+﻿# Midnight Order: названия кораблей, которые страны построят после 1 января 2027 года.
+# Корабли в строю названы в history/units. Здесь те, что заложены или объявлены, и запасные имена.
+
+# Россия
+RUS_DD_2027 = {
+	name = "Фрегаты и эсминцы"
+
+	for_countries = { RUS }
+
+	type = ship
+	ship_types = { ship_hull_light destroyer }
+
+	fallback_name = "Сторожевой корабль %d"
+
+	unique = {
+		"Адмирал Амелько" "Адмирал Чичагов" "Адмирал Юмашев" "Адмирал Спиридонов" "Вице-адмирал Жандаров" "Достойный"
+		"Строгий" "Буйный" "Бравый" "Ретивый" "Провидение" "Шторм"
+		"Пассат" "Циклон"
+	}
+}
+
+RUS_CG_2027 = {
+	name = "Крейсера"
+
+	for_countries = { RUS }
+
+	type = ship
+	ship_types = { ship_hull_cruiser light_cruiser heavy_cruiser }
+
+	fallback_name = "Крейсер %d"
+
+	unique = {
+		"Адмирал Ушаков" "Дмитрий Донской" "Михаил Кутузов"
+	}
+}
+
+RUS_CV_2027 = {
+	name = "Авианосцы"
+
+	for_countries = { RUS }
+
+	type = ship
+	ship_types = { ship_hull_carrier carrier }
+
+	fallback_name = "Авианосец %d"
+
+	unique = {
+		"Севастополь" "Владивосток"
+	}
+}
+
+RUS_SS_2027 = {
+	name = "Подводные лодки"
+
+	for_countries = { RUS }
+
+	type = ship
+	ship_types = { ship_hull_submarine submarine }
+
+	fallback_name = "Подводная лодка Б-%d"
+
+	unique = {
+		"Ульяновск" "Воронеж" "Владивосток" "Братск" "Дмитрий Донской" "Князь Потёмкин"
+		"Вологда" "Ярославль"
+	}
+}
+
+# Украина
+UKR_DD_2027 = {
+	name = "Фрегаты и эсминцы"
+
+	for_countries = { UKR }
+
+	type = ship
+	ship_types = { ship_hull_light destroyer }
+
+	fallback_name = "Корвет %d"
+
+	unique = {
+		"Гетман Иван Выговский" "Гетман Пётр Сагайдачный" "Владимир Великий" "Лубны" "Бровары"
+	}
+}
+
+UKR_SS_2027 = {
+	name = "Подводные лодки"
+
+	for_countries = { UKR }
+
+	type = ship
+	ship_types = { ship_hull_submarine submarine }
+
+	fallback_name = "Подводная лодка %d"
+
+	unique = {
+		"Запорожье"
+	}
+}
+
+# США
+USA_DD_2027 = {
+	name = "Фрегаты и эсминцы"
+
+	for_countries = { USA }
+
+	type = ship
+	ship_types = { ship_hull_light destroyer }
+	prefix = "USS "
+
+	fallback_name = "DDG-%d"
+
+	unique = {
+		"William Charette" "Quentin Walsh" "John E. Kilmer" "Richard G. Lugar" "J. William Middendorf" "Telesforo Trinidad"
+		"Ernest E. Evans" "Charles J. French" "Thad Cochran" "Jeremiah Denton" "Patrick Gallagher" "Harvey C. Barnum Jr."
+		"George M. Neal" "Sam Nunn"
+	}
+}
+
+USA_CV_2027 = {
+	name = "Авианосцы"
+
+	for_countries = { USA }
+
+	type = ship
+	ship_types = { ship_hull_carrier carrier }
+	prefix = "USS "
+
+	fallback_name = "CVN-%d"
+
+	unique = {
+		"John F. Kennedy" "Enterprise" "Doris Miller" "William J. Clinton" "George W. Bush" "Bougainville"
+		"Fallujah"
+	}
+}
+
+USA_SS_2027 = {
+	name = "Подводные лодки"
+
+	for_countries = { USA }
+
+	type = ship
+	ship_types = { ship_hull_submarine submarine }
+	prefix = "USS "
+
+	fallback_name = "SSN-%d"
+
+	unique = {
+		"Massachusetts" "Idaho" "Arkansas" "Utah" "Oklahoma" "Arizona"
+		"Barb" "Tang" "Wahoo" "Silversides" "District of Columbia" "Wisconsin"
+		"Groton"
+	}
+}
+
+# Китай
+CHI_DD_2027 = {
+	name = "Фрегаты и эсминцы"
+
+	for_countries = { CHI }
+
+	type = ship
+	ship_types = { ship_hull_light destroyer }
+
+	fallback_name = "Фрегат %d"
+
+	unique = {
+		"Дунгуань" "Аньцин" "Лоян" "Лоудин" "Хуайбэй" "Цзиньхуа"
+		"Чжучжоу" "Ляоян" "Саньмин" "Нинбо" "Вэньчжоу" "Наньян"
+		"Баоцзи"
+	}
+}
+
+CHI_CG_2027 = {
+	name = "Крейсера"
+
+	for_countries = { CHI }
+
+	type = ship
+	ship_types = { ship_hull_cruiser light_cruiser heavy_cruiser }
+
+	fallback_name = "Эсминец %d"
+
+	unique = {
+		"Аньцин" "Дунъян" "Сямэнь"
+	}
+}
+
+CHI_CV_2027 = {
+	name = "Авианосцы"
+
+	for_countries = { CHI }
+
+	type = ship
+	ship_types = { ship_hull_carrier carrier }
+
+	fallback_name = "Авианосец %d"
+
+	unique = {
+		"Тайвань" "Цзянсу" "Чжэцзян" "Гуандун"
+	}
+}
+
+CHI_SS_2027 = {
+	name = "Подводные лодки"
+
+	for_countries = { CHI }
+
+	type = ship
+	ship_types = { ship_hull_submarine submarine }
+
+	fallback_name = "Чанчжэн-%d"
+}
+
+# Индия
+RAJ_DD_2027 = {
+	name = "Фрегаты и эсминцы"
+
+	for_countries = { RAJ }
+
+	type = ship
+	ship_types = { ship_hull_light destroyer }
+	prefix = "INS "
+
+	fallback_name = "Фрегат %d"
+
+	unique = {
+		"Dunagiri" "Mahendragiri" "Vindhyagiri" "Androth" "Anjadip" "Amini"
+		"Mahe" "Malvan" "Mangrol"
+	}
+}
+
+RAJ_SS_2027 = {
+	name = "Подводные лодки"
+
+	for_countries = { RAJ }
+
+	type = ship
+	ship_types = { ship_hull_submarine submarine }
+	prefix = "INS "
+
+	fallback_name = "Подводная лодка S-%d"
+
+	unique = {
+		"Arisudan"
+	}
+}
+
+# Япония
+JAP_DD_2027 = {
+	name = "Фрегаты и эсминцы"
+
+	for_countries = { JAP }
+
+	type = ship
+	ship_types = { ship_hull_light destroyer }
+	prefix = "JS "
+
+	fallback_name = "Фрегат %d"
+
+	unique = {
+		"Ёсии" "Тацута" "Мацухидэ" "Таканаси"
+	}
+}
+
+JAP_SS_2027 = {
+	name = "Подводные лодки"
+
+	for_countries = { JAP }
+
+	type = ship
+	ship_types = { ship_hull_submarine submarine }
+	prefix = "JS "
+
+	fallback_name = "Подводная лодка SS-%d"
+
+	unique = {
+		"Согэй" "Дзюгэй"
+	}
+}
+

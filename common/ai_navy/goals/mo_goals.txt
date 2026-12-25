@@ -1,0 +1,113 @@
+# Midnight Order: чем занимается флот под управлением ИИ.
+# Запись одна для всех стран. Базовый файл игры исключает державы 1936 года, которым там даны отдельные цели.
+# Ватикан в списке исключений стоит потому, что пустой список движок трактует непредсказуемо, а флота у него нет.
+
+mo_naval_invasion_support = {
+	objective_type = naval_invasion_support
+
+	blocked_for = {
+		HLS
+	}
+
+	min_priority = 4
+	max_priority = 14
+}
+
+mo_mines_sweeping = {
+	objective_type = mines_sweeping
+
+	blocked_for = {
+		HLS
+	}
+
+	min_priority = 2
+	max_priority = 8
+}
+
+mo_naval_invasion_defense = {
+	objective_type = naval_invasion_defense
+
+	blocked_for = {
+		HLS
+	}
+
+	min_priority = 15
+	max_priority = 25
+}
+
+mo_coast_defense = {
+	objective_type = coast_defense
+
+	blocked_for = {
+		HLS
+	}
+
+	min_priority = 4
+	max_priority = 18
+}
+
+mo_convoy_protection = {
+	objective_type = convoy_protection
+
+	blocked_for = {
+		HLS
+	}
+
+	min_priority = 2
+	max_priority = 8
+}
+
+mo_convoy_raiding = {
+	objective_type = convoy_raiding
+
+	blocked_for = {
+		HLS
+	}
+
+	min_priority = 3
+	max_priority = 8
+}
+
+mo_naval_dominance = {
+	objective_type = naval_dominance
+
+	blocked_for = {
+		HLS
+	}
+
+	min_priority = 1
+	max_priority = 13
+}
+
+mo_mines_planting = {
+	objective_type = mines_planting
+
+	blocked_for = {
+		HLS
+	}
+
+	min_priority = 2
+	max_priority = 8
+}
+
+mo_training = {
+	objective_type = training
+
+	blocked_for = {
+		HLS
+	}
+
+	min_priority = 8
+	max_priority = 16
+}
+
+mo_naval_blockade = {
+	objective_type = naval_blockade
+
+	blocked_for = {
+		HLS
+	}
+
+	min_priority = 8
+	max_priority = 18
+}

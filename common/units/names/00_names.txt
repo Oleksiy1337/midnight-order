@@ -1,0 +1,224 @@
+﻿# Midnight Order: названия частей и кораблей для стран, у которых нет своих списков.
+# Имена стартовых соединений заданы в history/units, здесь только то, что появится по ходу игры.
+generic = {
+	submarine = {
+		prefix = ""
+		generic = { "Подводная лодка" }
+		unique = {}
+	}
+	destroyer = {
+		prefix = ""
+		generic = { "Фрегат" }
+		unique = {}
+	}
+	light_cruiser = {
+		prefix = ""
+		generic = { "Крейсер" }
+		unique = {}
+	}
+	heavy_cruiser = {
+		prefix = ""
+		generic = { "Ракетный крейсер" }
+		unique = {}
+	}
+	battle_cruiser = {
+		prefix = ""
+		generic = { "Линейный крейсер" }
+		unique = {}
+	}
+	battleship = {
+		prefix = ""
+		generic = { "Линкор" }
+		unique = {}
+	}
+	SH_battleship = {
+		prefix = ""
+		generic = { "Сверхтяжёлый линкор" }
+		unique = {}
+	}
+	carrier = {
+		prefix = ""
+		generic = { "Авианосец" }
+		unique = {}
+	}
+	infantry = {
+		prefix = ""
+		generic = { "пехотная бригада" }
+		generic_pattern = "UNIT_GENERIC_NAME_GENERIC_INFANTRY"
+		unique = {}
+	}
+	marine = {
+		prefix = ""
+		generic = { "бригада морской пехоты" }
+		generic_pattern = "UNIT_GENERIC_NAME_GENERIC_INFANTRY"
+		unique = {}
+	}
+	mountaineers = {
+		prefix = ""
+		generic = { "горная бригада" }
+		generic_pattern = "UNIT_GENERIC_NAME_GENERIC_INFANTRY"
+		unique = {}
+	}
+	paratrooper = {
+		prefix = ""
+		generic = { "воздушно-десантная бригада" }
+		generic_pattern = "UNIT_GENERIC_NAME_GENERIC_INFANTRY"
+		unique = {}
+	}
+	motorized = {
+		prefix = ""
+		generic = { "моторизованная бригада" }
+		generic_pattern = "UNIT_GENERIC_NAME_GENERIC_INFANTRY"
+		unique = {}
+	}
+	mechanized = {
+		prefix = ""
+		generic = { "механизированная бригада" }
+		generic_pattern = "UNIT_GENERIC_NAME_GENERIC_INFANTRY"
+		unique = {}
+	}
+	artillery_brigade = {
+		prefix = ""
+		generic = { "артиллерийская бригада" }
+		generic_pattern = "UNIT_GENERIC_NAME_GENERIC_INFANTRY"
+		unique = {}
+	}
+	anti_tank_brigade = {
+		prefix = ""
+		generic = { "противотанковая бригада" }
+		generic_pattern = "UNIT_GENERIC_NAME_GENERIC_INFANTRY"
+		unique = {}
+	}
+	anti_air_brigade = {
+		prefix = ""
+		generic = { "зенитная бригада" }
+		generic_pattern = "UNIT_GENERIC_NAME_GENERIC_INFANTRY"
+		unique = {}
+	}
+	engineer = {
+		prefix = ""
+		generic = { "инженерная рота" }
+		generic_pattern = "UNIT_GENERIC_NAME_GENERIC_INFANTRY"
+		unique = {}
+	}
+	recon = {
+		prefix = ""
+		generic = { "разведывательная рота" }
+		generic_pattern = "UNIT_GENERIC_NAME_GENERIC_INFANTRY"
+		unique = {}
+	}
+	field_hospital = {
+		prefix = ""
+		generic = { "полевой госпиталь" }
+		generic_pattern = "UNIT_GENERIC_NAME_GENERIC_INFANTRY"
+		unique = {}
+	}
+	logistics_company = {
+		prefix = ""
+		generic = { "рота снабжения" }
+		generic_pattern = "UNIT_GENERIC_NAME_GENERIC_INFANTRY"
+		unique = {}
+	}
+	military_police = {
+		prefix = ""
+		generic = { "комендантская рота" }
+		generic_pattern = "UNIT_GENERIC_NAME_GENERIC_INFANTRY"
+		unique = {}
+	}
+	signal_company = {
+		prefix = ""
+		generic = { "рота связи" }
+		generic_pattern = "UNIT_GENERIC_NAME_GENERIC_INFANTRY"
+		unique = {}
+	}
+	maintenance_company = {
+		prefix = ""
+		generic = { "ремонтная рота" }
+		generic_pattern = "UNIT_GENERIC_NAME_GENERIC_INFANTRY"
+		unique = {}
+	}
+	cavalry = {
+		prefix = ""
+		generic = { "кавалерийская бригада" }
+		generic_pattern = "UNIT_GENERIC_NAME_GENERIC_INFANTRY"
+		unique = {}
+	}
+	light_armor = {
+		prefix = ""
+		generic = { "танковая бригада" }
+		generic_pattern = "UNIT_GENERIC_NAME_GENERIC_INFANTRY"
+		unique = {}
+	}
+	medium_armor = {
+		prefix = ""
+		generic = { "танковая бригада" }
+		generic_pattern = "UNIT_GENERIC_NAME_GENERIC_INFANTRY"
+		unique = {}
+	}
+	heavy_armor = {
+		prefix = ""
+		generic = { "танковая бригада" }
+		generic_pattern = "UNIT_GENERIC_NAME_GENERIC_INFANTRY"
+		unique = {}
+	}
+	modern_armor = {
+		prefix = ""
+		generic = { "танковая бригада" }
+		generic_pattern = "UNIT_GENERIC_NAME_GENERIC_INFANTRY"
+		unique = {}
+	}
+	super_heavy_armor = {
+		prefix = ""
+		generic = { "танковая бригада" }
+		generic_pattern = "UNIT_GENERIC_NAME_GENERIC_INFANTRY"
+		unique = {}
+	}
+	mo_apc_infantry = {
+		prefix = ""
+		generic = { "бригада на бронетранспортёрах" }
+		generic_pattern = "UNIT_GENERIC_NAME_GENERIC_INFANTRY"
+		unique = {}
+	}
+	mo_mrap_infantry = {
+		prefix = ""
+		generic = { "бригада на бронемашинах" }
+		generic_pattern = "UNIT_GENERIC_NAME_GENERIC_INFANTRY"
+		unique = {}
+	}
+	mo_assault_infantry = {
+		prefix = ""
+		generic = { "штурмовая бригада" }
+		generic_pattern = "UNIT_GENERIC_NAME_GENERIC_INFANTRY"
+		unique = {}
+	}
+	mo_territorial = {
+		prefix = ""
+		generic = { "территориальная бригада" }
+		generic_pattern = "UNIT_GENERIC_NAME_GENERIC_INFANTRY"
+		unique = {}
+	}
+	mo_spg_battalion = {
+		prefix = ""
+		generic = { "самоходная артиллерийская бригада" }
+		generic_pattern = "UNIT_GENERIC_NAME_GENERIC_INFANTRY"
+		unique = {}
+	}
+	mo_mlrs_battalion = {
+		prefix = ""
+		generic = { "ракетная артиллерийская бригада" }
+		generic_pattern = "UNIT_GENERIC_NAME_GENERIC_INFANTRY"
+		unique = {}
+	}
+	mo_sam_battalion = {
+		prefix = ""
+		generic = { "зенитная ракетная бригада" }
+		generic_pattern = "UNIT_GENERIC_NAME_GENERIC_INFANTRY"
+		unique = {}
+	}
+	mo_drone_battalion = {
+		prefix = ""
+		generic = { "бригада беспилотных систем" }
+		generic_pattern = "UNIT_GENERIC_NAME_GENERIC_INFANTRY"
+		unique = {}
+	}
+}

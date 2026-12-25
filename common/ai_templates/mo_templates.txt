@@ -1,0 +1,4212 @@
+# Midnight Order: к каким шаблонам дивизий стремится ИИ.
+# Цель каждой страны равна её стартовому шаблону, поэтому ИИ пополняет и достраивает настоящую структуру армии,
+# а не сворачивает её в одинаковые дивизии. Страны с одинаковым шаблоном объединены в одну запись.
+# Файл собран из тех же таблиц, что и армии в history/units. Замысел: docs/ARMIES.md
+
+# Механизированные соединения
+mo_mechanized_1 = {
+	available_for = {
+		RUS
+	}
+
+	role = mechanized
+
+	upgrade_prio = {
+		base = 3
+	}
+
+	mo_mechanized_1_target = {
+		upgrade_prio = {
+			base = 1
+		}
+
+		target_template = {
+			support = {
+				engineer = 1
+				mo_drone_company = 1
+				mo_ew_company = 1
+				recon = 1
+			}
+			regiments = {
+				mechanized = 1
+				medium_armor = 1
+				mo_apc_infantry = 3
+				mo_spg_battalion = 1
+			}
+		}
+	}
+}
+
+# Танковые соединения
+mo_armor_1 = {
+	available_for = {
+		RUS
+	}
+
+	role = armor
+
+	upgrade_prio = {
+		base = 3
+	}
+
+	mo_armor_1_target = {
+		reinforce_prio = 2
+
+		upgrade_prio = {
+			base = 1
+		}
+
+		target_template = {
+			support = {
+				engineer = 1
+				maintenance_company = 1
+				mo_drone_company = 1
+				mo_ew_company = 1
+				recon = 1
+			}
+			regiments = {
+				mechanized = 3
+				medium_armor = 4
+				mo_sam_battalion = 1
+				mo_spg_battalion = 2
+			}
+		}
+	}
+}
+
+# Основа армии
+mo_infantry_1 = {
+	available_for = {
+		RUS
+	}
+
+	role = infantry
+
+	upgrade_prio = {
+		base = 5
+	}
+
+	mo_infantry_1_target = {
+		upgrade_prio = {
+			base = 1
+		}
+
+		target_template = {
+			support = {
+				engineer = 1
+				mo_antidrone_company = 1
+				mo_drone_company = 1
+			}
+			regiments = {
+				artillery_brigade = 1
+				infantry = 3
+				mo_assault_infantry = 1
+				motorized = 1
+			}
+		}
+	}
+}
+
+# Десант
+mo_paratroopers_1 = {
+	available_for = {
+		RUS
+	}
+
+	role = paratroopers
+
+	upgrade_prio = {
+		base = 1
+	}
+
+	mo_paratroopers_1_target = {
+		reinforce_prio = 2
+
+		upgrade_prio = {
+			base = 1
+		}
+
+		target_template = {
+			support = {
+				engineer = 1
+				logistics_company = 1
+				mo_drone_company = 1
+				mo_ew_company = 1
+				recon = 1
+			}
+			regiments = {
+				mechanized = 3
+				medium_armor = 1
+				mo_sam_battalion = 1
+				mo_spg_battalion = 2
+				paratrooper = 4
+			}
+		}
+	}
+}
+
+# Морская пехота
+mo_marines_1 = {
+	available_for = {
+		RUS
+	}
+
+	role = marines
+
+	upgrade_prio = {
+		base = 1
+	}
+
+	mo_marines_1_target = {
+		reinforce_prio = 2
+
+		upgrade_prio = {
+			base = 1
+		}
+
+		target_template = {
+			support = {
+				engineer = 1
+				mo_drone_company = 1
+				mo_usv_company = 1
+				recon = 1
+			}
+			regiments = {
+				marine = 3
+				mo_apc_infantry = 2
+				mo_spg_battalion = 1
+			}
+		}
+	}
+}
+
+# Горные части
+mo_mountaineers_1 = {
+	available_for = {
+		RUS
+	}
+
+	role = mountaineers
+
+	upgrade_prio = {
+		base = 1
+	}
+
+	mo_mountaineers_1_target = {
+		upgrade_prio = {
+			base = 1
+		}
+
+		target_template = {
+			support = {
+				engineer = 1
+				mo_drone_company = 1
+				recon = 1
+			}
+			regiments = {
+				mo_apc_infantry = 1
+				mo_spg_battalion = 1
+				mountaineers = 4
+			}
+		}
+	}
+}
+
+# Механизированные соединения
+mo_mechanized_2 = {
+	available_for = {
+		UKR
+	}
+
+	role = mechanized
+
+	upgrade_prio = {
+		base = 3
+	}
+
+	mo_mechanized_2_target = {
+		upgrade_prio = {
+			base = 1
+		}
+
+		target_template = {
+			support = {
+				engineer = 1
+				mo_drone_company = 1
+				mo_ew_company = 1
+				mo_shorad_company = 1
+				recon = 1
+			}
+			regiments = {
+				infantry = 2
+				mechanized = 2
+				medium_armor = 1
+				mo_apc_infantry = 1
+				mo_drone_battalion = 1
+				mo_spg_battalion = 1
+			}
+		}
+	}
+}
+
+# Основа армии
+mo_infantry_2 = {
+	available_for = {
+		UKR
+	}
+
+	role = infantry
+
+	upgrade_prio = {
+		base = 5
+	}
+
+	mo_infantry_2_target = {
+		upgrade_prio = {
+			base = 1
+		}
+
+		target_template = {
+			support = {
+				engineer = 1
+				mo_drone_company = 1
+				mo_ew_company = 1
+				recon = 1
+			}
+			regiments = {
+				artillery_brigade = 1
+				infantry = 2
+				mo_assault_infantry = 1
+				mo_drone_battalion = 1
+				mo_mrap_infantry = 2
+			}
+		}
+	}
+}
+
+# Десант
+mo_paratroopers_2 = {
+	available_for = {
+		UKR
+	}
+
+	role = paratroopers
+
+	upgrade_prio = {
+		base = 1
+	}
+
+	mo_paratroopers_2_target = {
+		reinforce_prio = 2
+
+		upgrade_prio = {
+			base = 1
+		}
+
+		target_template = {
+			support = {
+				engineer = 1
+				field_hospital = 1
+				mo_drone_company = 1
+				mo_ew_company = 1
+				recon = 1
+			}
+			regiments = {
+				mo_apc_infantry = 2
+				mo_assault_infantry = 1
+				mo_drone_battalion = 1
+				mo_spg_battalion = 1
+				paratrooper = 2
+			}
+		}
+	}
+}
+
+# Горные части
+mo_mountaineers_2 = {
+	available_for = {
+		UKR
+	}
+
+	role = mountaineers
+
+	upgrade_prio = {
+		base = 1
+	}
+
+	mo_mountaineers_2_target = {
+		upgrade_prio = {
+			base = 1
+		}
+
+		target_template = {
+			support = {
+				engineer = 1
+				mo_drone_company = 1
+				mo_ew_company = 1
+				recon = 1
+			}
+			regiments = {
+				artillery_brigade = 1
+				mo_drone_battalion = 1
+				mo_mrap_infantry = 2
+				mountaineers = 3
+			}
+		}
+	}
+}
+
+# Морская пехота
+mo_marines_2 = {
+	available_for = {
+		UKR
+	}
+
+	role = marines
+
+	upgrade_prio = {
+		base = 1
+	}
+
+	mo_marines_2_target = {
+		reinforce_prio = 2
+
+		upgrade_prio = {
+			base = 1
+		}
+
+		target_template = {
+			support = {
+				engineer = 1
+				mo_drone_company = 1
+				mo_ew_company = 1
+				mo_usv_company = 1
+				recon = 1
+			}
+			regiments = {
+				artillery_brigade = 1
+				marine = 3
+				mo_drone_battalion = 1
+				mo_mrap_infantry = 2
+			}
+		}
+	}
+}
+
+# Территориальные части
+mo_garrison_1 = {
+	available_for = {
+		UKR
+	}
+
+	role = garrison
+
+	upgrade_prio = {
+		base = 0.5
+	}
+
+	mo_garrison_1_target = {
+		reinforce_prio = 0
+
+		upgrade_prio = {
+			base = 1
+		}
+
+		target_template = {
+			support = {
+				engineer = 1
+				mo_drone_company = 1
+			}
+			regiments = {
+				artillery_brigade = 1
+				mo_territorial = 5
+			}
+		}
+	}
+}
+
+# Танковые соединения
+mo_armor_2 = {
+	available_for = {
+		USA
+	}
+
+	role = armor
+
+	upgrade_prio = {
+		base = 3
+	}
+
+	mo_armor_2_target = {
+		reinforce_prio = 2
+
+		upgrade_prio = {
+			base = 1
+		}
+
+		target_template = {
+			support = {
+				engineer = 1
+				logistics_company = 1
+				mo_drone_company = 1
+				mo_ew_company = 1
+				recon = 1
+			}
+			regiments = {
+				mechanized = 5
+				medium_armor = 4
+				mo_mlrs_battalion = 1
+				mo_sam_battalion = 1
+				mo_spg_battalion = 2
+			}
+		}
+	}
+}
+
+# Основа армии
+mo_infantry_3 = {
+	available_for = {
+		USA
+	}
+
+	role = infantry
+
+	upgrade_prio = {
+		base = 5
+	}
+
+	mo_infantry_3_target = {
+		upgrade_prio = {
+			base = 1
+		}
+
+		target_template = {
+			support = {
+				engineer = 1
+				field_hospital = 1
+				recon = 1
+			}
+			regiments = {
+				infantry = 5
+				mechanized = 1
+				medium_armor = 1
+				mo_mrap_infantry = 3
+				mo_spg_battalion = 2
+			}
+		}
+	}
+}
+
+# Горные части
+mo_mountaineers_3 = {
+	available_for = {
+		USA
+	}
+
+	role = mountaineers
+
+	upgrade_prio = {
+		base = 1
+	}
+
+	mo_mountaineers_3_target = {
+		upgrade_prio = {
+			base = 1
+		}
+
+		target_template = {
+			support = {
+				engineer = 1
+				logistics_company = 1
+				mo_drone_company = 1
+				mo_heli_attack_company = 1
+				recon = 1
+			}
+			regiments = {
+				artillery_brigade = 3
+				mo_mrap_infantry = 3
+				mountaineers = 5
+			}
+		}
+	}
+}
+
+# Десант
+mo_paratroopers_3 = {
+	available_for = {
+		USA
+	}
+
+	role = paratroopers
+
+	upgrade_prio = {
+		base = 1
+	}
+
+	mo_paratroopers_3_target = {
+		reinforce_prio = 2
+
+		upgrade_prio = {
+			base = 1
+		}
+
+		target_template = {
+			support = {
+				engineer = 1
+				field_hospital = 1
+				mo_drone_company = 1
+				mo_heli_attack_company = 1
+				recon = 1
+			}
+			regiments = {
+				artillery_brigade = 3
+				mo_mrap_infantry = 3
+				paratrooper = 5
+			}
+		}
+	}
+}
+
+# Морская пехота
+mo_marines_3 = {
+	available_for = {
+		USA
+	}
+
+	role = marines
+
+	upgrade_prio = {
+		base = 1
+	}
+
+	mo_marines_3_target = {
+		reinforce_prio = 2
+
+		upgrade_prio = {
+			base = 1
+		}
+
+		target_template = {
+			support = {
+				engineer = 1
+				logistics_company = 1
+				mo_drone_company = 1
+				mo_heli_transport_company = 1
+				recon = 1
+			}
+			regiments = {
+				marine = 5
+				mo_apc_infantry = 3
+				mo_mlrs_battalion = 1
+				mo_spg_battalion = 2
+			}
+		}
+	}
+}
+
+# Механизированные соединения
+mo_mechanized_3 = {
+	available_for = {
+		USA
+	}
+
+	role = mechanized
+
+	upgrade_prio = {
+		base = 3
+	}
+
+	mo_mechanized_3_target = {
+		upgrade_prio = {
+			base = 1
+		}
+
+		target_template = {
+			support = {
+				engineer = 1
+				mo_drone_company = 1
+				mo_ew_company = 1
+				recon = 1
+			}
+			regiments = {
+				mo_apc_infantry = 4
+				mo_spg_battalion = 1
+			}
+		}
+	}
+}
+
+# Танковые соединения
+mo_armor_3 = {
+	available_for = {
+		CHI
+	}
+
+	role = armor
+
+	upgrade_prio = {
+		base = 3
+	}
+
+	mo_armor_3_target = {
+		reinforce_prio = 2
+
+		upgrade_prio = {
+			base = 1
+		}
+
+		target_template = {
+			support = {
+				engineer = 1
+				logistics_company = 1
+				mo_drone_company = 1
+				mo_ew_company = 1
+				recon = 1
+			}
+			regiments = {
+				mechanized = 4
+				medium_armor = 3
+				mo_sam_battalion = 1
+				mo_spg_battalion = 2
+			}
+		}
+	}
+}
+
+# Механизированные соединения
+mo_mechanized_4 = {
+	available_for = {
+		CHI
+	}
+
+	role = mechanized
+
+	upgrade_prio = {
+		base = 3
+	}
+
+	mo_mechanized_4_target = {
+		upgrade_prio = {
+			base = 1
+		}
+
+		target_template = {
+			support = {
+				engineer = 1
+				logistics_company = 1
+				mo_drone_company = 1
+				mo_ew_company = 1
+				recon = 1
+			}
+			regiments = {
+				infantry = 1
+				mo_apc_infantry = 5
+				mo_sam_battalion = 1
+				mo_spg_battalion = 2
+			}
+		}
+	}
+}
+
+# Горные части
+mo_mountaineers_4 = {
+	available_for = {
+		CHI
+	}
+
+	role = mountaineers
+
+	upgrade_prio = {
+		base = 1
+	}
+
+	mo_mountaineers_4_target = {
+		upgrade_prio = {
+			base = 1
+		}
+
+		target_template = {
+			support = {
+				engineer = 1
+				logistics_company = 1
+				mo_drone_company = 1
+				recon = 1
+			}
+			regiments = {
+				artillery_brigade = 2
+				mo_mrap_infantry = 2
+				mountaineers = 4
+			}
+		}
+	}
+}
+
+# Морская пехота
+mo_marines_4 = {
+	available_for = {
+		CHI
+	}
+
+	role = marines
+
+	upgrade_prio = {
+		base = 1
+	}
+
+	mo_marines_4_target = {
+		reinforce_prio = 2
+
+		upgrade_prio = {
+			base = 1
+		}
+
+		target_template = {
+			support = {
+				engineer = 1
+				mo_drone_company = 1
+				mo_ew_company = 1
+				recon = 1
+			}
+			regiments = {
+				marine = 3
+				mechanized = 3
+				medium_armor = 1
+				mo_spg_battalion = 2
+			}
+		}
+	}
+}
+
+# Десант
+mo_paratroopers_4 = {
+	available_for = {
+		CHI
+	}
+
+	role = paratroopers
+
+	upgrade_prio = {
+		base = 1
+	}
+
+	mo_paratroopers_4_target = {
+		reinforce_prio = 2
+
+		upgrade_prio = {
+			base = 1
+		}
+
+		target_template = {
+			support = {
+				engineer = 1
+				mo_drone_company = 1
+				mo_heli_transport_company = 1
+				recon = 1
+			}
+			regiments = {
+				artillery_brigade = 1
+				mechanized = 2
+				paratrooper = 4
+			}
+		}
+	}
+}
+
+# Основа армии
+mo_infantry_4 = {
+	available_for = {
+		CHI
+	}
+
+	role = infantry
+
+	upgrade_prio = {
+		base = 5
+	}
+
+	mo_infantry_4_target = {
+		upgrade_prio = {
+			base = 1
+		}
+
+		target_template = {
+			support = {
+				engineer = 1
+				recon = 1
+			}
+			regiments = {
+				artillery_brigade = 1
+				infantry = 5
+			}
+		}
+	}
+}
+
+# Танковые соединения
+mo_armor_4 = {
+	available_for = {
+		TAI GER FRA ENG ITA POL TUR SPR GRE ROM FIN SWE
+		NRY DEN HOL HUN SLO AUS SWI POR SAU UAE QAT KUW
+		BHR JOR SIN AST CAN BRA CHL
+	}
+
+	role = armor
+
+	upgrade_prio = {
+		base = 3
+	}
+
+	mo_armor_4_target = {
+		reinforce_prio = 2
+
+		upgrade_prio = {
+			base = 1
+		}
+
+		target_template = {
+			support = {
+				engineer = 1
+				maintenance_company = 1
+				mo_drone_company = 1
+				recon = 1
+			}
+			regiments = {
+				mechanized = 2
+				medium_armor = 2
+				mo_spg_battalion = 1
+			}
+		}
+	}
+}
+
+# Механизированные соединения
+mo_mechanized_5 = {
+	available_for = {
+		TAI ITA POL TUR SPR GRE HUN ISR UAE JOR
+	}
+
+	role = mechanized
+
+	upgrade_prio = {
+		base = 3
+	}
+
+	mo_mechanized_5_target = {
+		upgrade_prio = {
+			base = 1
+		}
+
+		target_template = {
+			support = {
+				engineer = 1
+				logistics_company = 1
+				mo_drone_company = 1
+				recon = 1
+			}
+			regiments = {
+				mechanized = 3
+				medium_armor = 1
+				mo_spg_battalion = 1
+			}
+		}
+	}
+}
+
+# Территориальные части
+mo_garrison_2 = {
+	available_for = {
+		TAI GER FRA ENG POL GRE BLR FIN SWE NRY DEN BUL
+		SWI EST LAT LIT ISR GEO KAZ SIN AST CAN
+	}
+
+	role = garrison
+
+	upgrade_prio = {
+		base = 0.5
+	}
+
+	mo_garrison_2_target = {
+		reinforce_prio = 0
+
+		upgrade_prio = {
+			base = 1
+		}
+
+		target_template = {
+			support = {
+				engineer = 1
+			}
+			regiments = {
+				artillery_brigade = 1
+				mo_territorial = 4
+			}
+		}
+	}
+}
+
+# Морская пехота
+mo_marines_5 = {
+	available_for = {
+		TAI ENG ITA TUR SPR GRE FIN SWE HOL SAU AZE KAZ
+		AST BRA CHL
+	}
+
+	role = marines
+
+	upgrade_prio = {
+		base = 1
+	}
+
+	mo_marines_5_target = {
+		reinforce_prio = 2
+
+		upgrade_prio = {
+			base = 1
+		}
+
+		target_template = {
+			support = {
+				engineer = 1
+				mo_drone_company = 1
+				recon = 1
+			}
+			regiments = {
+				artillery_brigade = 1
+				marine = 3
+				mo_apc_infantry = 1
+			}
+		}
+	}
+}
+
+# Десант
+mo_paratroopers_5 = {
+	available_for = {
+		TAI GER FRA ENG ITA POL TUR SPR GRE BLR SWE BEL
+		CZE POR SER ISR SAU UAE QAT JOR AZE ARM KAZ SIN
+		AST BRA CHL
+	}
+
+	role = paratroopers
+
+	upgrade_prio = {
+		base = 1
+	}
+
+	mo_paratroopers_5_target = {
+		reinforce_prio = 2
+
+		upgrade_prio = {
+			base = 1
+		}
+
+		target_template = {
+			support = {
+				engineer = 1
+				mo_drone_company = 1
+				recon = 1
+			}
+			regiments = {
+				artillery_brigade = 1
+				mo_mrap_infantry = 1
+				paratrooper = 3
+			}
+		}
+	}
+}
+
+# Основа армии
+mo_infantry_5 = {
+	available_for = {
+		TAI
+	}
+
+	role = infantry
+
+	upgrade_prio = {
+		base = 5
+	}
+
+	mo_infantry_5_target = {
+		upgrade_prio = {
+			base = 1
+		}
+
+		target_template = {
+			support = {
+				anti_tank = 1
+				engineer = 1
+			}
+			regiments = {
+				artillery_brigade = 2
+				infantry = 4
+			}
+		}
+	}
+}
+
+# Танковые соединения
+mo_armor_5 = {
+	available_for = {
+		KOR
+	}
+
+	role = armor
+
+	upgrade_prio = {
+		base = 3
+	}
+
+	mo_armor_5_target = {
+		reinforce_prio = 2
+
+		upgrade_prio = {
+			base = 1
+		}
+
+		target_template = {
+			support = {
+				engineer = 1
+				maintenance_company = 1
+				mo_drone_company = 1
+				recon = 1
+			}
+			regiments = {
+				mechanized = 1
+				medium_armor = 3
+				mo_spg_battalion = 1
+			}
+		}
+	}
+}
+
+# Основа армии
+mo_infantry_6 = {
+	available_for = {
+		KOR
+	}
+
+	role = infantry
+
+	upgrade_prio = {
+		base = 5
+	}
+
+	mo_infantry_6_target = {
+		upgrade_prio = {
+			base = 1
+		}
+
+		target_template = {
+			support = {
+				engineer = 1
+				mo_drone_company = 1
+				mo_ew_company = 1
+				recon = 1
+			}
+			regiments = {
+				infantry = 7
+				medium_armor = 1
+				mo_mrap_infantry = 1
+				mo_spg_battalion = 2
+			}
+		}
+	}
+}
+
+# Территориальные части
+mo_garrison_3 = {
+	available_for = {
+		KOR
+	}
+
+	role = garrison
+
+	upgrade_prio = {
+		base = 0.5
+	}
+
+	mo_garrison_3_target = {
+		reinforce_prio = 0
+
+		upgrade_prio = {
+			base = 1
+		}
+
+		target_template = {
+			support = {
+				engineer = 1
+				military_police = 1
+			}
+			regiments = {
+				artillery_brigade = 1
+				infantry = 2
+				mo_territorial = 5
+			}
+		}
+	}
+}
+
+# Морская пехота
+mo_marines_6 = {
+	available_for = {
+		KOR
+	}
+
+	role = marines
+
+	upgrade_prio = {
+		base = 1
+	}
+
+	mo_marines_6_target = {
+		reinforce_prio = 2
+
+		upgrade_prio = {
+			base = 1
+		}
+
+		target_template = {
+			support = {
+				engineer = 1
+				mo_drone_company = 1
+				recon = 1
+			}
+			regiments = {
+				marine = 5
+				mechanized = 2
+				medium_armor = 1
+				mo_spg_battalion = 2
+			}
+		}
+	}
+}
+
+# Десант
+mo_paratroopers_6 = {
+	available_for = {
+		KOR
+	}
+
+	role = paratroopers
+
+	upgrade_prio = {
+		base = 1
+	}
+
+	mo_paratroopers_6_target = {
+		reinforce_prio = 2
+
+		upgrade_prio = {
+			base = 1
+		}
+
+		target_template = {
+			support = {
+				engineer = 1
+				mo_drone_company = 1
+				recon = 1
+			}
+			regiments = {
+				paratrooper = 4
+			}
+		}
+	}
+}
+
+# Основа армии
+mo_infantry_7 = {
+	available_for = {
+		NKO
+	}
+
+	role = infantry
+
+	upgrade_prio = {
+		base = 5
+	}
+
+	mo_infantry_7_target = {
+		upgrade_prio = {
+			base = 1
+		}
+
+		target_template = {
+			support = {
+				artillery = 1
+				engineer = 1
+				recon = 1
+			}
+			regiments = {
+				infantry = 9
+				mo_spg_battalion = 3
+			}
+		}
+	}
+}
+
+# Танковые соединения
+mo_armor_6 = {
+	available_for = {
+		NKO
+	}
+
+	role = armor
+
+	upgrade_prio = {
+		base = 3
+	}
+
+	mo_armor_6_target = {
+		reinforce_prio = 2
+
+		upgrade_prio = {
+			base = 1
+		}
+
+		target_template = {
+			support = {
+				engineer = 1
+				maintenance_company = 1
+				recon = 1
+			}
+			regiments = {
+				mechanized = 2
+				medium_armor = 5
+				mo_spg_battalion = 1
+			}
+		}
+	}
+}
+
+# Механизированные соединения
+mo_mechanized_6 = {
+	available_for = {
+		NKO
+	}
+
+	role = mechanized
+
+	upgrade_prio = {
+		base = 3
+	}
+
+	mo_mechanized_6_target = {
+		upgrade_prio = {
+			base = 1
+		}
+
+		target_template = {
+			support = {
+				engineer = 1
+				recon = 1
+			}
+			regiments = {
+				medium_armor = 1
+				mo_apc_infantry = 4
+				mo_spg_battalion = 1
+			}
+		}
+	}
+}
+
+# Десант
+mo_paratroopers_7 = {
+	available_for = {
+		NKO
+	}
+
+	role = paratroopers
+
+	upgrade_prio = {
+		base = 1
+	}
+
+	mo_paratroopers_7_target = {
+		reinforce_prio = 2
+
+		upgrade_prio = {
+			base = 1
+		}
+
+		target_template = {
+			support = {
+				engineer = 1
+				mo_drone_company = 1
+				recon = 1
+			}
+			regiments = {
+				artillery_brigade = 1
+				mo_assault_infantry = 2
+				mo_drone_battalion = 1
+				paratrooper = 3
+			}
+		}
+	}
+}
+
+# Территориальные части
+mo_garrison_4 = {
+	available_for = {
+		NKO BRM VEN
+	}
+
+	role = garrison
+
+	upgrade_prio = {
+		base = 0.5
+	}
+
+	mo_garrison_4_target = {
+		reinforce_prio = 0
+
+		upgrade_prio = {
+			base = 1
+		}
+
+		target_template = {
+			support = {
+				military_police = 1
+			}
+			regiments = {
+				mo_territorial = 5
+			}
+		}
+	}
+}
+
+# Танковые соединения
+mo_armor_7 = {
+	available_for = {
+		JAP
+	}
+
+	role = armor
+
+	upgrade_prio = {
+		base = 3
+	}
+
+	mo_armor_7_target = {
+		reinforce_prio = 2
+
+		upgrade_prio = {
+			base = 1
+		}
+
+		target_template = {
+			support = {
+				engineer = 1
+				logistics_company = 1
+				mo_drone_company = 1
+				mo_ew_company = 1
+				recon = 1
+			}
+			regiments = {
+				mechanized = 3
+				medium_armor = 4
+				mo_spg_battalion = 2
+			}
+		}
+	}
+}
+
+# Механизированные соединения
+mo_mechanized_7 = {
+	available_for = {
+		JAP
+	}
+
+	role = mechanized
+
+	upgrade_prio = {
+		base = 3
+	}
+
+	mo_mechanized_7_target = {
+		upgrade_prio = {
+			base = 1
+		}
+
+		target_template = {
+			support = {
+				engineer = 1
+				logistics_company = 1
+				mo_drone_company = 1
+				mo_ew_company = 1
+				recon = 1
+			}
+			regiments = {
+				infantry = 3
+				mo_apc_infantry = 4
+				mo_spg_battalion = 2
+			}
+		}
+	}
+}
+
+# Основа армии
+mo_infantry_8 = {
+	available_for = {
+		JAP
+	}
+
+	role = infantry
+
+	upgrade_prio = {
+		base = 5
+	}
+
+	mo_infantry_8_target = {
+		upgrade_prio = {
+			base = 1
+		}
+
+		target_template = {
+			support = {
+				engineer = 1
+				mo_drone_company = 1
+				recon = 1
+			}
+			regiments = {
+				artillery_brigade = 1
+				infantry = 4
+				mo_mrap_infantry = 1
+			}
+		}
+	}
+}
+
+# Морская пехота
+mo_marines_7 = {
+	available_for = {
+		JAP
+	}
+
+	role = marines
+
+	upgrade_prio = {
+		base = 1
+	}
+
+	mo_marines_7_target = {
+		reinforce_prio = 2
+
+		upgrade_prio = {
+			base = 1
+		}
+
+		target_template = {
+			support = {
+				engineer = 1
+				mo_drone_company = 1
+				mo_heli_transport_company = 1
+				recon = 1
+			}
+			regiments = {
+				artillery_brigade = 1
+				marine = 4
+				mechanized = 1
+			}
+		}
+	}
+}
+
+# Десант
+mo_paratroopers_8 = {
+	available_for = {
+		JAP RAJ PAK PER
+	}
+
+	role = paratroopers
+
+	upgrade_prio = {
+		base = 1
+	}
+
+	mo_paratroopers_8_target = {
+		reinforce_prio = 2
+
+		upgrade_prio = {
+			base = 1
+		}
+
+		target_template = {
+			support = {
+				engineer = 1
+				mo_drone_company = 1
+				recon = 1
+			}
+			regiments = {
+				artillery_brigade = 1
+				paratrooper = 4
+			}
+		}
+	}
+}
+
+# Танковые соединения
+mo_armor_8 = {
+	available_for = {
+		RAJ PAK
+	}
+
+	role = armor
+
+	upgrade_prio = {
+		base = 3
+	}
+
+	mo_armor_8_target = {
+		reinforce_prio = 2
+
+		upgrade_prio = {
+			base = 1
+		}
+
+		target_template = {
+			support = {
+				engineer = 1
+				logistics_company = 1
+				maintenance_company = 1
+				mo_drone_company = 1
+				recon = 1
+			}
+			regiments = {
+				mechanized = 3
+				medium_armor = 5
+				mo_spg_battalion = 3
+			}
+		}
+	}
+}
+
+# Основа армии
+mo_infantry_9 = {
+	available_for = {
+		RAJ PAK
+	}
+
+	role = infantry
+
+	upgrade_prio = {
+		base = 5
+	}
+
+	mo_infantry_9_target = {
+		upgrade_prio = {
+			base = 1
+		}
+
+		target_template = {
+			support = {
+				engineer = 1
+				logistics_company = 1
+				mo_drone_company = 1
+				recon = 1
+			}
+			regiments = {
+				artillery_brigade = 3
+				infantry = 9
+				medium_armor = 1
+			}
+		}
+	}
+}
+
+# Горные части
+mo_mountaineers_5 = {
+	available_for = {
+		RAJ
+	}
+
+	role = mountaineers
+
+	upgrade_prio = {
+		base = 1
+	}
+
+	mo_mountaineers_5_target = {
+		upgrade_prio = {
+			base = 1
+		}
+
+		target_template = {
+			support = {
+				engineer = 1
+				logistics_company = 1
+				mo_drone_company = 1
+				recon = 1
+			}
+			regiments = {
+				artillery_brigade = 3
+				mountaineers = 9
+			}
+		}
+	}
+}
+
+# Механизированные соединения
+mo_mechanized_8 = {
+	available_for = {
+		PAK
+	}
+
+	role = mechanized
+
+	upgrade_prio = {
+		base = 3
+	}
+
+	mo_mechanized_8_target = {
+		upgrade_prio = {
+			base = 1
+		}
+
+		target_template = {
+			support = {
+				engineer = 1
+				logistics_company = 1
+				mo_drone_company = 1
+				recon = 1
+			}
+			regiments = {
+				infantry = 2
+				mechanized = 4
+				medium_armor = 2
+				mo_spg_battalion = 2
+			}
+		}
+	}
+}
+
+# Горные части
+mo_mountaineers_6 = {
+	available_for = {
+		PAK
+	}
+
+	role = mountaineers
+
+	upgrade_prio = {
+		base = 1
+	}
+
+	mo_mountaineers_6_target = {
+		upgrade_prio = {
+			base = 1
+		}
+
+		target_template = {
+			support = {
+				engineer = 1
+				logistics_company = 1
+				recon = 1
+			}
+			regiments = {
+				artillery_brigade = 2
+				mountaineers = 5
+			}
+		}
+	}
+}
+
+# Горные части
+mo_mountaineers_7 = {
+	available_for = {
+		GER FRA ITA GRE ROM AUS SWI CHL
+	}
+
+	role = mountaineers
+
+	upgrade_prio = {
+		base = 1
+	}
+
+	mo_mountaineers_7_target = {
+		upgrade_prio = {
+			base = 1
+		}
+
+		target_template = {
+			support = {
+				engineer = 1
+				mo_drone_company = 1
+				recon = 1
+			}
+			regiments = {
+				artillery_brigade = 1
+				mo_mrap_infantry = 1
+				mountaineers = 3
+			}
+		}
+	}
+}
+
+# Основа армии
+mo_infantry_10 = {
+	available_for = {
+		GER DEN BEL POR BHR AST CAN CHL
+	}
+
+	role = infantry
+
+	upgrade_prio = {
+		base = 5
+	}
+
+	mo_infantry_10_target = {
+		upgrade_prio = {
+			base = 1
+		}
+
+		target_template = {
+			support = {
+				engineer = 1
+				logistics_company = 1
+				mo_drone_company = 1
+				recon = 1
+			}
+			regiments = {
+				infantry = 1
+				mo_apc_infantry = 3
+				mo_spg_battalion = 1
+			}
+		}
+	}
+}
+
+# Механизированные соединения
+mo_mechanized_9 = {
+	available_for = {
+		FRA ENG FIN SWE NRY HOL AUS EST LIT SAU SIN NZL
+		BRA
+	}
+
+	role = mechanized
+
+	upgrade_prio = {
+		base = 3
+	}
+
+	mo_mechanized_9_target = {
+		upgrade_prio = {
+			base = 1
+		}
+
+		target_template = {
+			support = {
+				engineer = 1
+				logistics_company = 1
+				mo_drone_company = 1
+				recon = 1
+			}
+			regiments = {
+				infantry = 1
+				mo_apc_infantry = 3
+				mo_spg_battalion = 1
+			}
+		}
+	}
+}
+
+# Основа армии
+mo_infantry_11 = {
+	available_for = {
+		FRA ENG ITA POL TUR SPR GRE FIN SWE NRY HOL HUN
+		AUS EST LIT SAU UAE JOR SIN NZL BRA
+	}
+
+	role = infantry
+
+	upgrade_prio = {
+		base = 5
+	}
+
+	mo_infantry_11_target = {
+		upgrade_prio = {
+			base = 1
+		}
+
+		target_template = {
+			support = {
+				engineer = 1
+				field_hospital = 1
+				mo_drone_company = 1
+				recon = 1
+			}
+			regiments = {
+				artillery_brigade = 1
+				infantry = 3
+				mo_mrap_infantry = 1
+			}
+		}
+	}
+}
+
+# Морская пехота
+mo_marines_8 = {
+	available_for = {
+		FRA
+	}
+
+	role = marines
+
+	upgrade_prio = {
+		base = 1
+	}
+
+	mo_marines_8_target = {
+		reinforce_prio = 2
+
+		upgrade_prio = {
+			base = 1
+		}
+
+		target_template = {
+			support = {
+				engineer = 1
+				logistics_company = 1
+				mo_drone_company = 1
+				recon = 1
+			}
+			regiments = {
+				marine = 2
+				mo_apc_infantry = 3
+				mo_spg_battalion = 1
+			}
+		}
+	}
+}
+
+# Горные части
+mo_mountaineers_8 = {
+	available_for = {
+		TUR
+	}
+
+	role = mountaineers
+
+	upgrade_prio = {
+		base = 1
+	}
+
+	mo_mountaineers_8_target = {
+		upgrade_prio = {
+			base = 1
+		}
+
+		target_template = {
+			support = {
+				engineer = 1
+				mo_drone_company = 1
+				recon = 1
+			}
+			regiments = {
+				artillery_brigade = 1
+				mo_mrap_infantry = 1
+				mountaineers = 4
+			}
+		}
+	}
+}
+
+# Основа армии
+mo_infantry_12 = {
+	available_for = {
+		ROM CZE SLO CRO QAT KUW AZE
+	}
+
+	role = infantry
+
+	upgrade_prio = {
+		base = 5
+	}
+
+	mo_infantry_12_target = {
+		upgrade_prio = {
+			base = 1
+		}
+
+		target_template = {
+			support = {
+				engineer = 1
+				logistics_company = 1
+				mo_drone_company = 1
+				recon = 1
+			}
+			regiments = {
+				mechanized = 3
+				medium_armor = 1
+				mo_spg_battalion = 1
+			}
+		}
+	}
+}
+
+# Основа армии
+mo_infantry_13 = {
+	available_for = {
+		BLR
+	}
+
+	role = infantry
+
+	upgrade_prio = {
+		base = 5
+	}
+
+	mo_infantry_13_target = {
+		upgrade_prio = {
+			base = 1
+		}
+
+		target_template = {
+			support = {
+				engineer = 1
+				mo_drone_company = 1
+				mo_ew_company = 1
+				recon = 1
+			}
+			regiments = {
+				mechanized = 3
+				medium_armor = 1
+				mo_apc_infantry = 1
+				mo_spg_battalion = 2
+			}
+		}
+	}
+}
+
+# Десант
+mo_paratroopers_9 = {
+	available_for = {
+		BUL GEO SIA
+	}
+
+	role = paratroopers
+
+	upgrade_prio = {
+		base = 1
+	}
+
+	mo_paratroopers_9_target = {
+		reinforce_prio = 2
+
+		upgrade_prio = {
+			base = 1
+		}
+
+		target_template = {
+			support = {
+				engineer = 1
+				recon = 1
+			}
+			regiments = {
+				artillery_brigade = 1
+				mo_mrap_infantry = 1
+				paratrooper = 3
+			}
+		}
+	}
+}
+
+# Основа армии
+mo_infantry_14 = {
+	available_for = {
+		BUL
+	}
+
+	role = infantry
+
+	upgrade_prio = {
+		base = 5
+	}
+
+	mo_infantry_14_target = {
+		upgrade_prio = {
+			base = 1
+		}
+
+		target_template = {
+			support = {
+				engineer = 1
+				logistics_company = 1
+				recon = 1
+			}
+			regiments = {
+				mechanized = 3
+				medium_armor = 1
+				mo_spg_battalion = 1
+			}
+		}
+	}
+}
+
+# Основа армии
+mo_infantry_15 = {
+	available_for = {
+		SWI
+	}
+
+	role = infantry
+
+	upgrade_prio = {
+		base = 5
+	}
+
+	mo_infantry_15_target = {
+		upgrade_prio = {
+			base = 1
+		}
+
+		target_template = {
+			support = {
+				engineer = 1
+			}
+			regiments = {
+				artillery_brigade = 1
+				mo_territorial = 4
+			}
+		}
+	}
+}
+
+# Основа армии
+mo_infantry_16 = {
+	available_for = {
+		LAT
+	}
+
+	role = infantry
+
+	upgrade_prio = {
+		base = 5
+	}
+
+	mo_infantry_16_target = {
+		upgrade_prio = {
+			base = 1
+		}
+
+		target_template = {
+			support = {
+				engineer = 1
+				mo_drone_company = 1
+				recon = 1
+			}
+			regiments = {
+				infantry = 2
+				mo_mrap_infantry = 3
+				mo_spg_battalion = 1
+			}
+		}
+	}
+}
+
+# Основа армии
+mo_infantry_17 = {
+	available_for = {
+		SER
+	}
+
+	role = infantry
+
+	upgrade_prio = {
+		base = 5
+	}
+
+	mo_infantry_17_target = {
+		upgrade_prio = {
+			base = 1
+		}
+
+		target_template = {
+			support = {
+				engineer = 1
+				mo_drone_company = 1
+				recon = 1
+			}
+			regiments = {
+				infantry = 2
+				mechanized = 2
+				medium_armor = 1
+				mo_spg_battalion = 1
+			}
+		}
+	}
+}
+
+# Основа армии
+mo_infantry_18 = {
+	available_for = {
+		ISR
+	}
+
+	role = infantry
+
+	upgrade_prio = {
+		base = 5
+	}
+
+	mo_infantry_18_target = {
+		upgrade_prio = {
+			base = 1
+		}
+
+		target_template = {
+			support = {
+				engineer = 1
+				mo_drone_company = 1
+				recon = 1
+			}
+			regiments = {
+				artillery_brigade = 1
+				infantry = 4
+				mechanized = 1
+			}
+		}
+	}
+}
+
+# Танковые соединения
+mo_armor_9 = {
+	available_for = {
+		ISR
+	}
+
+	role = armor
+
+	upgrade_prio = {
+		base = 3
+	}
+
+	mo_armor_9_target = {
+		reinforce_prio = 2
+
+		upgrade_prio = {
+			base = 1
+		}
+
+		target_template = {
+			support = {
+				engineer = 1
+				mo_drone_company = 1
+				recon = 1
+			}
+			regiments = {
+				mechanized = 1
+				medium_armor = 3
+				mo_spg_battalion = 1
+			}
+		}
+	}
+}
+
+# Танковые соединения
+mo_armor_10 = {
+	available_for = {
+		PER
+	}
+
+	role = armor
+
+	upgrade_prio = {
+		base = 3
+	}
+
+	mo_armor_10_target = {
+		reinforce_prio = 2
+
+		upgrade_prio = {
+			base = 1
+		}
+
+		target_template = {
+			support = {
+				engineer = 1
+				maintenance_company = 1
+				recon = 1
+			}
+			regiments = {
+				mechanized = 3
+				medium_armor = 4
+				mo_spg_battalion = 2
+			}
+		}
+	}
+}
+
+# Основа армии
+mo_infantry_19 = {
+	available_for = {
+		PER
+	}
+
+	role = infantry
+
+	upgrade_prio = {
+		base = 5
+	}
+
+	mo_infantry_19_target = {
+		upgrade_prio = {
+			base = 1
+		}
+
+		target_template = {
+			support = {
+				engineer = 1
+				mo_drone_company = 1
+				recon = 1
+			}
+			regiments = {
+				artillery_brigade = 2
+				infantry = 5
+				mo_drone_battalion = 1
+				mo_mlrs_battalion = 1
+				motorized = 2
+			}
+		}
+	}
+}
+
+# Морская пехота
+mo_marines_9 = {
+	available_for = {
+		PER
+	}
+
+	role = marines
+
+	upgrade_prio = {
+		base = 1
+	}
+
+	mo_marines_9_target = {
+		reinforce_prio = 2
+
+		upgrade_prio = {
+			base = 1
+		}
+
+		target_template = {
+			support = {
+				engineer = 1
+				mo_drone_company = 1
+				mo_usv_company = 1
+				recon = 1
+			}
+			regiments = {
+				artillery_brigade = 1
+				marine = 4
+			}
+		}
+	}
+}
+
+# Танковые соединения
+mo_armor_11 = {
+	available_for = {
+		OMA SIA
+	}
+
+	role = armor
+
+	upgrade_prio = {
+		base = 3
+	}
+
+	mo_armor_11_target = {
+		reinforce_prio = 2
+
+		upgrade_prio = {
+			base = 1
+		}
+
+		target_template = {
+			support = {
+				engineer = 1
+				maintenance_company = 1
+				recon = 1
+			}
+			regiments = {
+				mechanized = 2
+				medium_armor = 2
+				mo_spg_battalion = 1
+			}
+		}
+	}
+}
+
+# Основа армии
+mo_infantry_20 = {
+	available_for = {
+		OMA SIA
+	}
+
+	role = infantry
+
+	upgrade_prio = {
+		base = 5
+	}
+
+	mo_infantry_20_target = {
+		upgrade_prio = {
+			base = 1
+		}
+
+		target_template = {
+			support = {
+				engineer = 1
+				field_hospital = 1
+				recon = 1
+			}
+			regiments = {
+				artillery_brigade = 1
+				infantry = 3
+				mo_mrap_infantry = 1
+			}
+		}
+	}
+}
+
+# Танковые соединения
+mo_armor_12 = {
+	available_for = {
+		IRQ
+	}
+
+	role = armor
+
+	upgrade_prio = {
+		base = 3
+	}
+
+	mo_armor_12_target = {
+		reinforce_prio = 2
+
+		upgrade_prio = {
+			base = 1
+		}
+
+		target_template = {
+			support = {
+				engineer = 1
+				maintenance_company = 1
+				recon = 1
+			}
+			regiments = {
+				mechanized = 2
+				medium_armor = 3
+				mo_spg_battalion = 1
+			}
+		}
+	}
+}
+
+# Основа армии
+mo_infantry_21 = {
+	available_for = {
+		IRQ
+	}
+
+	role = infantry
+
+	upgrade_prio = {
+		base = 5
+	}
+
+	mo_infantry_21_target = {
+		upgrade_prio = {
+			base = 1
+		}
+
+		target_template = {
+			support = {
+				engineer = 1
+				recon = 1
+			}
+			regiments = {
+				artillery_brigade = 1
+				infantry = 7
+				mo_mrap_infantry = 1
+			}
+		}
+	}
+}
+
+# Десант
+mo_paratroopers_10 = {
+	available_for = {
+		IRQ
+	}
+
+	role = paratroopers
+
+	upgrade_prio = {
+		base = 1
+	}
+
+	mo_paratroopers_10_target = {
+		reinforce_prio = 2
+
+		upgrade_prio = {
+			base = 1
+		}
+
+		target_template = {
+			support = {
+				engineer = 1
+				mo_drone_company = 1
+				recon = 1
+			}
+			regiments = {
+				mo_mrap_infantry = 2
+				paratrooper = 3
+			}
+		}
+	}
+}
+
+# Основа армии
+mo_infantry_22 = {
+	available_for = {
+		SYR
+	}
+
+	role = infantry
+
+	upgrade_prio = {
+		base = 5
+	}
+
+	mo_infantry_22_target = {
+		upgrade_prio = {
+			base = 1
+		}
+
+		target_template = {
+			support = {
+				mo_drone_company = 1
+				recon = 1
+			}
+			regiments = {
+				artillery_brigade = 1
+				infantry = 4
+				motorized = 2
+			}
+		}
+	}
+}
+
+# Танковые соединения
+mo_armor_13 = {
+	available_for = {
+		SYR CBD
+	}
+
+	role = armor
+
+	upgrade_prio = {
+		base = 3
+	}
+
+	mo_armor_13_target = {
+		reinforce_prio = 2
+
+		upgrade_prio = {
+			base = 1
+		}
+
+		target_template = {
+			support = {
+				recon = 1
+			}
+			regiments = {
+				artillery_brigade = 1
+				medium_armor = 3
+				motorized = 1
+			}
+		}
+	}
+}
+
+# Основа армии
+mo_infantry_23 = {
+	available_for = {
+		LEB
+	}
+
+	role = infantry
+
+	upgrade_prio = {
+		base = 5
+	}
+
+	mo_infantry_23_target = {
+		upgrade_prio = {
+			base = 1
+		}
+
+		target_template = {
+			support = {
+				engineer = 1
+				recon = 1
+			}
+			regiments = {
+				artillery_brigade = 1
+				infantry = 2
+				medium_armor = 1
+				mo_apc_infantry = 2
+			}
+		}
+	}
+}
+
+# Десант
+mo_paratroopers_11 = {
+	available_for = {
+		LEB CBD CUB ALB FYR CYP GUA NIC
+	}
+
+	role = paratroopers
+
+	upgrade_prio = {
+		base = 1
+	}
+
+	mo_paratroopers_11_target = {
+		reinforce_prio = 2
+
+		upgrade_prio = {
+			base = 1
+		}
+
+		target_template = {
+			support = {
+				recon = 1
+			}
+			regiments = {
+				paratrooper = 3
+			}
+		}
+	}
+}
+
+# Основа армии
+mo_infantry_24 = {
+	available_for = {
+		HEZ KUR
+	}
+
+	role = infantry
+
+	upgrade_prio = {
+		base = 5
+	}
+
+	mo_infantry_24_target = {
+		upgrade_prio = {
+			base = 1
+		}
+
+		target_template = {
+			support = {
+				anti_tank = 1
+				recon = 1
+			}
+			regiments = {
+				artillery_brigade = 1
+				infantry = 4
+			}
+		}
+	}
+}
+
+# Основа армии
+mo_infantry_25 = {
+	available_for = {
+		YEM
+	}
+
+	role = infantry
+
+	upgrade_prio = {
+		base = 5
+	}
+
+	mo_infantry_25_target = {
+		upgrade_prio = {
+			base = 1
+		}
+
+		target_template = {
+			support = {
+				anti_tank = 1
+				recon = 1
+			}
+			regiments = {
+				artillery_brigade = 1
+				infantry = 4
+				motorized = 1
+			}
+		}
+	}
+}
+
+# Механизированные соединения
+mo_mechanized_10 = {
+	available_for = {
+		YEM
+	}
+
+	role = mechanized
+
+	upgrade_prio = {
+		base = 3
+	}
+
+	mo_mechanized_10_target = {
+		upgrade_prio = {
+			base = 1
+		}
+
+		target_template = {
+			support = {
+				recon = 1
+			}
+			regiments = {
+				artillery_brigade = 1
+				infantry = 1
+				motorized = 3
+			}
+		}
+	}
+}
+
+# Основа армии
+mo_infantry_26 = {
+	available_for = {
+		TAL WAA
+	}
+
+	role = infantry
+
+	upgrade_prio = {
+		base = 5
+	}
+
+	mo_infantry_26_target = {
+		upgrade_prio = {
+			base = 1
+		}
+
+		target_template = {
+			support = {
+				recon = 1
+			}
+			regiments = {
+				artillery_brigade = 1
+				infantry = 4
+				motorized = 1
+			}
+		}
+	}
+}
+
+# Горные части
+mo_mountaineers_9 = {
+	available_for = {
+		AZE
+	}
+
+	role = mountaineers
+
+	upgrade_prio = {
+		base = 1
+	}
+
+	mo_mountaineers_9_target = {
+		upgrade_prio = {
+			base = 1
+		}
+
+		target_template = {
+			support = {
+				engineer = 1
+				mo_drone_company = 1
+				recon = 1
+			}
+			regiments = {
+				artillery_brigade = 1
+				mountaineers = 4
+			}
+		}
+	}
+}
+
+# Горные части
+mo_mountaineers_10 = {
+	available_for = {
+		ARM KAZ UZB ARG PRU
+	}
+
+	role = mountaineers
+
+	upgrade_prio = {
+		base = 1
+	}
+
+	mo_mountaineers_10_target = {
+		upgrade_prio = {
+			base = 1
+		}
+
+		target_template = {
+			support = {
+				engineer = 1
+				recon = 1
+			}
+			regiments = {
+				artillery_brigade = 1
+				mountaineers = 4
+			}
+		}
+	}
+}
+
+# Основа армии
+mo_infantry_27 = {
+	available_for = {
+		ARM
+	}
+
+	role = infantry
+
+	upgrade_prio = {
+		base = 5
+	}
+
+	mo_infantry_27_target = {
+		upgrade_prio = {
+			base = 1
+		}
+
+		target_template = {
+			support = {
+				engineer = 1
+				recon = 1
+			}
+			regiments = {
+				infantry = 1
+				mechanized = 1
+				medium_armor = 1
+				mo_apc_infantry = 2
+				mo_spg_battalion = 1
+			}
+		}
+	}
+}
+
+# Основа армии
+mo_infantry_28 = {
+	available_for = {
+		GEO
+	}
+
+	role = infantry
+
+	upgrade_prio = {
+		base = 5
+	}
+
+	mo_infantry_28_target = {
+		upgrade_prio = {
+			base = 1
+		}
+
+		target_template = {
+			support = {
+				anti_tank = 1
+				engineer = 1
+				recon = 1
+			}
+			regiments = {
+				artillery_brigade = 1
+				infantry = 3
+				medium_armor = 1
+			}
+		}
+	}
+}
+
+# Основа армии
+mo_infantry_29 = {
+	available_for = {
+		KAZ
+	}
+
+	role = infantry
+
+	upgrade_prio = {
+		base = 5
+	}
+
+	mo_infantry_29_target = {
+		upgrade_prio = {
+			base = 1
+		}
+
+		target_template = {
+			support = {
+				engineer = 1
+				recon = 1
+			}
+			regiments = {
+				mechanized = 2
+				medium_armor = 1
+				mo_apc_infantry = 1
+				mo_spg_battalion = 1
+			}
+		}
+	}
+}
+
+# Десант
+mo_paratroopers_12 = {
+	available_for = {
+		UZB TAJ MEX ARG COL VEN PRU ECU BOL
+	}
+
+	role = paratroopers
+
+	upgrade_prio = {
+		base = 1
+	}
+
+	mo_paratroopers_12_target = {
+		reinforce_prio = 2
+
+		upgrade_prio = {
+			base = 1
+		}
+
+		target_template = {
+			support = {
+				recon = 1
+			}
+			regiments = {
+				artillery_brigade = 1
+				paratrooper = 3
+			}
+		}
+	}
+}
+
+# Основа армии
+mo_infantry_30 = {
+	available_for = {
+		UZB TRK
+	}
+
+	role = infantry
+
+	upgrade_prio = {
+		base = 5
+	}
+
+	mo_infantry_30_target = {
+		upgrade_prio = {
+			base = 1
+		}
+
+		target_template = {
+			support = {
+				engineer = 1
+				recon = 1
+			}
+			regiments = {
+				artillery_brigade = 1
+				infantry = 1
+				mechanized = 1
+				medium_armor = 1
+				mo_apc_infantry = 2
+			}
+		}
+	}
+}
+
+# Горные части
+mo_mountaineers_11 = {
+	available_for = {
+		TAJ
+	}
+
+	role = mountaineers
+
+	upgrade_prio = {
+		base = 1
+	}
+
+	mo_mountaineers_11_target = {
+		upgrade_prio = {
+			base = 1
+		}
+
+		target_template = {
+			support = {
+				recon = 1
+			}
+			regiments = {
+				artillery_brigade = 1
+				mountaineers = 3
+			}
+		}
+	}
+}
+
+# Основа армии
+mo_infantry_31 = {
+	available_for = {
+		TAJ KYR MON
+	}
+
+	role = infantry
+
+	upgrade_prio = {
+		base = 5
+	}
+
+	mo_infantry_31_target = {
+		upgrade_prio = {
+			base = 1
+		}
+
+		target_template = {
+			support = {
+				recon = 1
+			}
+			regiments = {
+				artillery_brigade = 1
+				medium_armor = 1
+				motorized = 3
+			}
+		}
+	}
+}
+
+# Горные части
+mo_mountaineers_12 = {
+	available_for = {
+		KYR
+	}
+
+	role = mountaineers
+
+	upgrade_prio = {
+		base = 1
+	}
+
+	mo_mountaineers_12_target = {
+		upgrade_prio = {
+			base = 1
+		}
+
+		target_template = {
+			support = {
+				mo_drone_company = 1
+				recon = 1
+			}
+			regiments = {
+				artillery_brigade = 1
+				mountaineers = 3
+			}
+		}
+	}
+}
+
+# Десант
+mo_paratroopers_13 = {
+	available_for = {
+		KYR
+	}
+
+	role = paratroopers
+
+	upgrade_prio = {
+		base = 1
+	}
+
+	mo_paratroopers_13_target = {
+		reinforce_prio = 2
+
+		upgrade_prio = {
+			base = 1
+		}
+
+		target_template = {
+			support = {
+				mo_drone_company = 1
+				recon = 1
+			}
+			regiments = {
+				paratrooper = 3
+			}
+		}
+	}
+}
+
+# Основа армии
+mo_infantry_32 = {
+	available_for = {
+		HAM
+	}
+
+	role = infantry
+
+	upgrade_prio = {
+		base = 5
+	}
+
+	mo_infantry_32_target = {
+		upgrade_prio = {
+			base = 1
+		}
+
+		target_template = {
+			regiments = {
+				infantry = 4
+			}
+		}
+	}
+}
+
+# Танковые соединения
+mo_armor_14 = {
+	available_for = {
+		VIE
+	}
+
+	role = armor
+
+	upgrade_prio = {
+		base = 3
+	}
+
+	mo_armor_14_target = {
+		reinforce_prio = 2
+
+		upgrade_prio = {
+			base = 1
+		}
+
+		target_template = {
+			support = {
+				engineer = 1
+				maintenance_company = 1
+				recon = 1
+			}
+			regiments = {
+				mechanized = 1
+				medium_armor = 3
+				mo_spg_battalion = 1
+			}
+		}
+	}
+}
+
+# Основа армии
+mo_infantry_33 = {
+	available_for = {
+		VIE BAN
+	}
+
+	role = infantry
+
+	upgrade_prio = {
+		base = 5
+	}
+
+	mo_infantry_33_target = {
+		upgrade_prio = {
+			base = 1
+		}
+
+		target_template = {
+			support = {
+				anti_tank = 1
+				engineer = 1
+				recon = 1
+			}
+			regiments = {
+				anti_air_brigade = 1
+				artillery_brigade = 2
+				infantry = 8
+			}
+		}
+	}
+}
+
+# Механизированные соединения
+mo_mechanized_11 = {
+	available_for = {
+		VIE
+	}
+
+	role = mechanized
+
+	upgrade_prio = {
+		base = 3
+	}
+
+	mo_mechanized_11_target = {
+		upgrade_prio = {
+			base = 1
+		}
+
+		target_template = {
+			support = {
+				engineer = 1
+				logistics_company = 1
+				recon = 1
+			}
+			regiments = {
+				artillery_brigade = 2
+				infantry = 3
+				mechanized = 2
+				medium_armor = 1
+				mo_apc_infantry = 3
+			}
+		}
+	}
+}
+
+# Морская пехота
+mo_marines_10 = {
+	available_for = {
+		VIE IND PHI
+	}
+
+	role = marines
+
+	upgrade_prio = {
+		base = 1
+	}
+
+	mo_marines_10_target = {
+		reinforce_prio = 2
+
+		upgrade_prio = {
+			base = 1
+		}
+
+		target_template = {
+			support = {
+				engineer = 1
+				recon = 1
+			}
+			regiments = {
+				artillery_brigade = 1
+				marine = 4
+				medium_armor = 1
+			}
+		}
+	}
+}
+
+# Десант
+mo_paratroopers_14 = {
+	available_for = {
+		VIE IND MAY PHI BAN SRI
+	}
+
+	role = paratroopers
+
+	upgrade_prio = {
+		base = 1
+	}
+
+	mo_paratroopers_14_target = {
+		reinforce_prio = 2
+
+		upgrade_prio = {
+			base = 1
+		}
+
+		target_template = {
+			support = {
+				engineer = 1
+				recon = 1
+			}
+			regiments = {
+				artillery_brigade = 1
+				paratrooper = 4
+			}
+		}
+	}
+}
+
+# Механизированные соединения
+mo_mechanized_12 = {
+	available_for = {
+		SIA
+	}
+
+	role = mechanized
+
+	upgrade_prio = {
+		base = 3
+	}
+
+	mo_mechanized_12_target = {
+		upgrade_prio = {
+			base = 1
+		}
+
+		target_template = {
+			support = {
+				engineer = 1
+				logistics_company = 1
+				recon = 1
+			}
+			regiments = {
+				infantry = 1
+				mo_apc_infantry = 3
+				mo_spg_battalion = 1
+			}
+		}
+	}
+}
+
+# Морская пехота
+mo_marines_11 = {
+	available_for = {
+		SIA
+	}
+
+	role = marines
+
+	upgrade_prio = {
+		base = 1
+	}
+
+	mo_marines_11_target = {
+		reinforce_prio = 2
+
+		upgrade_prio = {
+			base = 1
+		}
+
+		target_template = {
+			support = {
+				engineer = 1
+				recon = 1
+			}
+			regiments = {
+				artillery_brigade = 1
+				marine = 3
+				mo_apc_infantry = 1
+			}
+		}
+	}
+}
+
+# Основа армии
+mo_infantry_34 = {
+	available_for = {
+		BRM
+	}
+
+	role = infantry
+
+	upgrade_prio = {
+		base = 5
+	}
+
+	mo_infantry_34_target = {
+		upgrade_prio = {
+			base = 1
+		}
+
+		target_template = {
+			support = {
+				engineer = 1
+				recon = 1
+			}
+			regiments = {
+				artillery_brigade = 2
+				infantry = 7
+			}
+		}
+	}
+}
+
+# Танковые соединения
+mo_armor_15 = {
+	available_for = {
+		BRM
+	}
+
+	role = armor
+
+	upgrade_prio = {
+		base = 3
+	}
+
+	mo_armor_15_target = {
+		reinforce_prio = 2
+
+		upgrade_prio = {
+			base = 1
+		}
+
+		target_template = {
+			support = {
+				engineer = 1
+				recon = 1
+			}
+			regiments = {
+				artillery_brigade = 1
+				medium_armor = 3
+				mo_apc_infantry = 1
+			}
+		}
+	}
+}
+
+# Основа армии
+mo_infantry_35 = {
+	available_for = {
+		IND MAY PHI
+	}
+
+	role = infantry
+
+	upgrade_prio = {
+		base = 5
+	}
+
+	mo_infantry_35_target = {
+		upgrade_prio = {
+			base = 1
+		}
+
+		target_template = {
+			support = {
+				engineer = 1
+				recon = 1
+			}
+			regiments = {
+				artillery_brigade = 1
+				infantry = 4
+				mo_mrap_infantry = 1
+			}
+		}
+	}
+}
+
+# Танковые соединения
+mo_armor_16 = {
+	available_for = {
+		IND MAY PHI
+	}
+
+	role = armor
+
+	upgrade_prio = {
+		base = 3
+	}
+
+	mo_armor_16_target = {
+		reinforce_prio = 2
+
+		upgrade_prio = {
+			base = 1
+		}
+
+		target_template = {
+			support = {
+				engineer = 1
+				recon = 1
+			}
+			regiments = {
+				mechanized = 1
+				medium_armor = 2
+				mo_apc_infantry = 1
+				mo_spg_battalion = 1
+			}
+		}
+	}
+}
+
+# Основа армии
+mo_infantry_36 = {
+	available_for = {
+		SRI
+	}
+
+	role = infantry
+
+	upgrade_prio = {
+		base = 5
+	}
+
+	mo_infantry_36_target = {
+		upgrade_prio = {
+			base = 1
+		}
+
+		target_template = {
+			support = {
+				engineer = 1
+				recon = 1
+			}
+			regiments = {
+				artillery_brigade = 2
+				infantry = 5
+			}
+		}
+	}
+}
+
+# Основа армии
+mo_infantry_37 = {
+	available_for = {
+		CBD
+	}
+
+	role = infantry
+
+	upgrade_prio = {
+		base = 5
+	}
+
+	mo_infantry_37_target = {
+		upgrade_prio = {
+			base = 1
+		}
+
+		target_template = {
+			support = {
+				recon = 1
+			}
+			regiments = {
+				artillery_brigade = 1
+				infantry = 4
+			}
+		}
+	}
+}
+
+# Основа армии
+mo_infantry_38 = {
+	available_for = {
+		LAO NEP
+	}
+
+	role = infantry
+
+	upgrade_prio = {
+		base = 5
+	}
+
+	mo_infantry_38_target = {
+		upgrade_prio = {
+			base = 1
+		}
+
+		target_template = {
+			support = {
+				recon = 1
+			}
+			regiments = {
+				artillery_brigade = 1
+				infantry = 5
+			}
+		}
+	}
+}
+
+# Основа армии
+mo_infantry_39 = {
+	available_for = {
+		MEX ARG COL VEN PRU ECU CUB BOL
+	}
+
+	role = infantry
+
+	upgrade_prio = {
+		base = 5
+	}
+
+	mo_infantry_39_target = {
+		upgrade_prio = {
+			base = 1
+		}
+
+		target_template = {
+			support = {
+				engineer = 1
+				recon = 1
+			}
+			regiments = {
+				artillery_brigade = 1
+				infantry = 4
+				motorized = 1
+			}
+		}
+	}
+}
+
+# Механизированные соединения
+mo_mechanized_13 = {
+	available_for = {
+		MEX ARG COL VEN PRU BOL
+	}
+
+	role = mechanized
+
+	upgrade_prio = {
+		base = 3
+	}
+
+	mo_mechanized_13_target = {
+		upgrade_prio = {
+			base = 1
+		}
+
+		target_template = {
+			support = {
+				engineer = 1
+				recon = 1
+			}
+			regiments = {
+				artillery_brigade = 1
+				medium_armor = 1
+				mo_apc_infantry = 3
+			}
+		}
+	}
+}
+
+# Морская пехота
+mo_marines_12 = {
+	available_for = {
+		MEX ARG COL VEN
+	}
+
+	role = marines
+
+	upgrade_prio = {
+		base = 1
+	}
+
+	mo_marines_12_target = {
+		reinforce_prio = 2
+
+		upgrade_prio = {
+			base = 1
+		}
+
+		target_template = {
+			support = {
+				recon = 1
+			}
+			regiments = {
+				artillery_brigade = 1
+				marine = 4
+			}
+		}
+	}
+}
+
+# Танковые соединения
+mo_armor_17 = {
+	available_for = {
+		CUB
+	}
+
+	role = armor
+
+	upgrade_prio = {
+		base = 3
+	}
+
+	mo_armor_17_target = {
+		reinforce_prio = 2
+
+		upgrade_prio = {
+			base = 1
+		}
+
+		target_template = {
+			support = {
+				engineer = 1
+			}
+			regiments = {
+				artillery_brigade = 1
+				medium_armor = 3
+				mo_apc_infantry = 1
+			}
+		}
+	}
+}
+
+# Территориальные части
+mo_garrison_5 = {
+	available_for = {
+		CUB
+	}
+
+	role = garrison
+
+	upgrade_prio = {
+		base = 0.5
+	}
+
+	mo_garrison_5_target = {
+		reinforce_prio = 0
+
+		upgrade_prio = {
+			base = 1
+		}
+
+		target_template = {
+			regiments = {
+				mo_territorial = 5
+			}
+		}
+	}
+}
+
+# Основа армии
+mo_infantry_40 = {
+	available_for = {
+		KAC SHN KAR
+	}
+
+	role = infantry
+
+	upgrade_prio = {
+		base = 5
+	}
+
+	mo_infantry_40_target = {
+		upgrade_prio = {
+			base = 1
+		}
+
+		target_template = {
+			support = {
+				mo_drone_company = 1
+				recon = 1
+			}
+			regiments = {
+				artillery_brigade = 1
+				infantry = 4
+			}
+		}
+	}
+}
+
+# Основа армии
+mo_infantry_41 = {
+	available_for = {
+		ALB MNT LUX MLT PAL BHU TIM TON PAN HAI BLZ GAM
+		GUB LES SWA COM MRT VER SEY
+	}
+
+	role = infantry
+
+	upgrade_prio = {
+		base = 5
+	}
+
+	mo_infantry_41_target = {
+		upgrade_prio = {
+			base = 1
+		}
+
+		target_template = {
+			support = {
+				recon = 1
+			}
+			regiments = {
+				infantry = 3
+			}
+		}
+	}
+}
+
+# Основа армии
+mo_infantry_42 = {
+	available_for = {
+		FYR MLV
+	}
+
+	role = infantry
+
+	upgrade_prio = {
+		base = 5
+	}
+
+	mo_infantry_42_target = {
+		upgrade_prio = {
+			base = 1
+		}
+
+		target_template = {
+			support = {
+				engineer = 1
+				recon = 1
+			}
+			regiments = {
+				artillery_brigade = 1
+				medium_armor = 1
+				motorized = 3
+			}
+		}
+	}
+}
+
+# Основа армии
+mo_infantry_43 = {
+	available_for = {
+		SLV BOS KOS PMR ABK SOO CYP NCY IRE PAP FIJ BRU
+		PAR URG GUA HON ELS NIC DOM JAM TRI GUY SUR LIB
+		EGU
+	}
+
+	role = infantry
+
+	upgrade_prio = {
+		base = 5
+	}
+
+	mo_infantry_43_target = {
+		upgrade_prio = {
+			base = 1
+		}
+
+		target_template = {
+			support = {
+				engineer = 1
+				recon = 1
+			}
+			regiments = {
+				artillery_brigade = 1
+				infantry = 4
+			}
+		}
+	}
+}
+
+# Горные части
+mo_mountaineers_13 = {
+	available_for = {
+		SLV
+	}
+
+	role = mountaineers
+
+	upgrade_prio = {
+		base = 1
+	}
+
+	mo_mountaineers_13_target = {
+		upgrade_prio = {
+			base = 1
+		}
+
+		target_template = {
+			support = {
+				recon = 1
+			}
+			regiments = {
+				artillery_brigade = 1
+				mountaineers = 4
+			}
+		}
+	}
+}
+
+# Механизированные соединения
+mo_mechanized_14 = {
+	available_for = {
+		PMR ABK CYP PAR URG NIC
+	}
+
+	role = mechanized
+
+	upgrade_prio = {
+		base = 3
+	}
+
+	mo_mechanized_14_target = {
+		upgrade_prio = {
+			base = 1
+		}
+
+		target_template = {
+			support = {
+				engineer = 1
+				recon = 1
+			}
+			regiments = {
+				artillery_brigade = 1
+				medium_armor = 1
+				motorized = 3
+			}
+		}
+	}
+}
+
+# Территориальные части
+mo_garrison_6 = {
+	available_for = {
+		COS PAN HAI
+	}
+
+	role = garrison
+
+	upgrade_prio = {
+		base = 0.5
+	}
+
+	mo_garrison_6_target = {
+		reinforce_prio = 0
+
+		upgrade_prio = {
+			base = 1
+		}
+
+		target_template = {
+			support = {
+				military_police = 1
+			}
+			regiments = {
+				mo_territorial = 4
+			}
+		}
+	}
+}
+
+# Основа армии
+mo_infantry_44 = {
+	available_for = {
+		COS
+	}
+
+	role = infantry
+
+	upgrade_prio = {
+		base = 5
+	}
+
+	mo_infantry_44_target = {
+		upgrade_prio = {
+			base = 1
+		}
+
+		target_template = {
+			support = {
+				military_police = 1
+			}
+			regiments = {
+				mo_territorial = 4
+			}
+		}
+	}
+}
+
+# Основа армии: все остальные страны, в том числе возникшие по ходу игры
+mo_infantry_generic = {
+	blocked_for = {
+		ABK ALB ARG ARM AST AUS AZE BAN BEL BHR BHU BLR
+		BLZ BOL BOS BRA BRM BRU BUL CAN CBD CHI CHL COL
+		COM COS CRO CUB CYP CZE DEN DOM ECU EGU ELS ENG
+		EST FIJ FIN FRA FYR GAM GEO GER GRE GUA GUB GUY
+		HAI HAM HEZ HOL HON HUN IND IRE IRQ ISR ITA JAM
+		JAP JOR KAC KAR KAZ KOR KOS KUR KUW KYR LAO LAT
+		LEB LES LIB LIT LUX MAY MEX MLT MLV MNT MON MRT
+		NCY NEP NIC NKO NRY NZL OMA PAK PAL PAN PAP PAR
+		PER PHI PMR POL POR PRU QAT RAJ ROM RUS SAU SER
+		SEY SHN SIA SIN SLO SLV SOO SPR SRI SUR SWA SWE
+		SWI SYR TAI TAJ TAL TIM TON TRI TRK TUR UAE UKR
+		URG USA UZB VEN VER VIE WAA YEM
+	}
+
+	role = infantry
+
+	upgrade_prio = {
+		base = 5
+	}
+
+	mo_infantry_generic_target = {
+		upgrade_prio = {
+			base = 1
+		}
+
+		target_template = {
+			support = {
+				engineer = 1
+				recon = 1
+				mo_drone_company = 1
+			}
+			regiments = {
+				infantry = 4
+				mo_apc_infantry = 1
+				mo_spg_battalion = 1
+			}
+		}
+	}
+}
+
+# Механизированные соединения: все остальные страны, в том числе возникшие по ходу игры
+mo_mechanized_generic = {
+	blocked_for = {
+		ABK ARG AUS BOL BRA CHI COL CYP ENG EST FIN FRA
+		GRE HOL HUN ISR ITA JAP JOR LIT MEX NIC NKO NRY
+		NZL PAK PAR PMR POL PRU RUS SAU SIA SIN SPR SWE
+		TAI TUR UAE UKR URG USA VEN VIE YEM
+	}
+
+	role = mechanized
+
+	upgrade_prio = {
+		base = 3
+	}
+
+	mo_mechanized_generic_target = {
+		upgrade_prio = {
+			base = 1
+		}
+
+		target_template = {
+			support = {
+				engineer = 1
+				recon = 1
+				mo_drone_company = 1
+				logistics_company = 1
+			}
+			regiments = {
+				mechanized = 3
+				medium_armor = 1
+				mo_spg_battalion = 1
+			}
+		}
+	}
+}
+
+# Танковые соединения: все остальные страны, в том числе возникшие по ходу игры
+mo_armor_generic = {
+	blocked_for = {
+		AST AUS BHR BRA BRM CAN CBD CHI CHL CUB DEN ENG
+		FIN FRA GER GRE HOL HUN IND IRQ ISR ITA JAP JOR
+		KOR KUW MAY NKO NRY OMA PAK PER PHI POL POR QAT
+		RAJ ROM RUS SAU SIA SIN SLO SPR SWE SWI SYR TAI
+		TUR UAE USA VIE
+	}
+
+	role = armor
+
+	upgrade_prio = {
+		base = 3
+	}
+
+	mo_armor_generic_target = {
+		reinforce_prio = 2
+
+		upgrade_prio = {
+			base = 1
+		}
+
+		target_template = {
+			support = {
+				engineer = 1
+				recon = 1
+				mo_drone_company = 1
+				maintenance_company = 1
+			}
+			regiments = {
+				mechanized = 2
+				medium_armor = 3
+				mo_spg_battalion = 1
+			}
+		}
+	}
+}
+
+# Горные части: все остальные страны, в том числе возникшие по ходу игры
+mo_mountaineers_generic = {
+	blocked_for = {
+		ARG ARM AUS AZE CHI CHL FRA GER GRE ITA KAZ KYR
+		PAK PRU RAJ ROM RUS SLV SWI TAJ TUR UKR USA UZB
+	}
+
+	role = mountaineers
+
+	upgrade_prio = {
+		base = 1
+	}
+
+	mo_mountaineers_generic_target = {
+		upgrade_prio = {
+			base = 1
+		}
+
+		target_template = {
+			support = {
+				engineer = 1
+				recon = 1
+				mo_drone_company = 1
+			}
+			regiments = {
+				artillery_brigade = 1
+				mo_mrap_infantry = 1
+				mountaineers = 3
+			}
+		}
+	}
+}
+
+# Морская пехота: все остальные страны, в том числе возникшие по ходу игры
+mo_marines_generic = {
+	blocked_for = {
+		ARG AST AZE BRA CHI CHL COL ENG FIN FRA GRE HOL
+		IND ITA JAP KAZ KOR MEX PER PHI RUS SAU SIA SPR
+		SWE TAI TUR UKR USA VEN VIE
+	}
+
+	role = marines
+
+	upgrade_prio = {
+		base = 1
+	}
+
+	mo_marines_generic_target = {
+		reinforce_prio = 2
+
+		upgrade_prio = {
+			base = 1
+		}
+
+		target_template = {
+			support = {
+				engineer = 1
+				recon = 1
+				mo_drone_company = 1
+			}
+			regiments = {
+				artillery_brigade = 1
+				marine = 3
+				mo_apc_infantry = 1
+			}
+		}
+	}
+}
+
+# Десант: все остальные страны, в том числе возникшие по ходу игры
+mo_paratroopers_generic = {
+	blocked_for = {
+		ALB ARG ARM AST AZE BAN BEL BLR BOL BRA BUL CBD
+		CHI CHL COL CUB CYP CZE ECU ENG FRA FYR GEO GER
+		GRE GUA IND IRQ ISR ITA JAP JOR KAZ KOR KYR LEB
+		MAY MEX NIC NKO PAK PER PHI POL POR PRU QAT RAJ
+		RUS SAU SER SIA SIN SPR SRI SWE TAI TAJ TUR UAE
+		UKR USA UZB VEN VIE
+	}
+
+	role = paratroopers
+
+	upgrade_prio = {
+		base = 1
+	}
+
+	mo_paratroopers_generic_target = {
+		reinforce_prio = 2
+
+		upgrade_prio = {
+			base = 1
+		}
+
+		target_template = {
+			support = {
+				engineer = 1
+				recon = 1
+				mo_drone_company = 1
+			}
+			regiments = {
+				artillery_brigade = 1
+				paratrooper = 3
+			}
+		}
+	}
+}
+
+# Территориальные части: все остальные страны, в том числе возникшие по ходу игры
+mo_garrison_generic = {
+	blocked_for = {
+		AST BLR BRM BUL CAN COS CUB DEN ENG EST FIN FRA
+		GEO GER GRE HAI ISR KAZ KOR LAT LIT NKO NRY PAN
+		POL SIN SWE SWI TAI UKR VEN
+	}
+
+	role = garrison
+
+	upgrade_prio = {
+		base = 0.5
+	}
+
+	mo_garrison_generic_target = {
+		reinforce_prio = 0
+
+		upgrade_prio = {
+			base = 1
+		}
+
+		target_template = {
+			support = {
+				engineer = 1
+			}
+			regiments = {
+				mo_territorial = 4
+			}
+		}
+	}
+}
+
+# Подавление сопротивления на занятой земле
+mo_suppression_generic = {
+	blocked_for = {
+		HLS
+	}
+
+	role = suppression
+
+	upgrade_prio = {
+		base = 0.5
+		modifier = {
+			factor = 10
+			has_war = yes
+		}
+	}
+
+	mo_suppression_target = {
+		reinforce_prio = 0
+
+		upgrade_prio = {
+			base = 1
+		}
+
+		target_template = {
+			support = {
+				military_police = 1
+			}
+			regiments = {
+				mo_territorial = 5
+			}
+		}
+	}
+}

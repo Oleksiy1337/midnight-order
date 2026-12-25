@@ -1,0 +1,1249 @@
+# Midnight Order: как ИИ набирает войска, распределяет заводы и держит фронт.
+# Базовые стратегии игры в мод не входят, поэтому без этого файла ИИ не строил бы ни дивизий, ни самолётов, ни кораблей.
+# Стратегии одного вида складываются: общая запись задаёт основу, остальные добавляют к ней поправки.
+# Роли дивизий описаны в common/ai_templates/mo_templates.txt, проекты техники в common/ai_equipment.
+
+# ===== СОСТАВ АРМИИ =====
+
+# Основа любой армии: пехота, за ней механизированные и танковые части
+mo_army_core = {
+	enable = {
+		always = yes
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = role_ratio
+		id = infantry
+		value = 60
+	}
+
+	ai_strategy = {
+		type = role_ratio
+		id = mechanized
+		value = 18
+	}
+
+	ai_strategy = {
+		type = role_ratio
+		id = armor
+		value = 8
+	}
+
+	ai_strategy = {
+		type = role_ratio
+		id = mountaineers
+		value = 2
+	}
+
+	ai_strategy = {
+		type = role_ratio
+		id = garrison
+		value = 3
+	}
+}
+
+# Есть заводы: больше брони и механизированных частей
+mo_army_industrial = {
+	enable = {
+		num_of_military_factories > 14
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = role_ratio
+		id = mechanized
+		value = 12
+	}
+
+	ai_strategy = {
+		type = role_ratio
+		id = armor
+		value = 6
+	}
+}
+
+# Почти нет заводов: только пехота
+mo_army_poor = {
+	enable = {
+		num_of_military_factories < 3
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = role_ratio
+		id = mechanized
+		value = -14
+	}
+
+	ai_strategy = {
+		type = role_ratio
+		id = armor
+		value = -8
+	}
+}
+
+# Морские державы и страны с островами держат морскую пехоту
+mo_army_marines = {
+	allowed = {
+		OR = {
+			tag = USA
+			tag = CHI
+			tag = RUS
+			tag = ENG
+			tag = FRA
+			tag = JAP
+			tag = KOR
+			tag = TAI
+			tag = TUR
+			tag = ITA
+			tag = SPR
+			tag = RAJ
+			tag = IND
+			tag = PHI
+			tag = VIE
+			tag = BRA
+			tag = PER
+		}
+	}
+	enable = {
+		num_of_naval_factories > 2
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = role_ratio
+		id = marines
+		value = 5
+	}
+}
+
+# Страны с большими десантными войсками
+mo_army_airborne = {
+	allowed = {
+		OR = {
+			tag = USA
+			tag = CHI
+			tag = RUS
+			tag = UKR
+			tag = FRA
+			tag = ENG
+			tag = TUR
+			tag = ISR
+		}
+	}
+	enable = {
+		num_of_military_factories > 9
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = role_ratio
+		id = paratroopers
+		value = 4
+	}
+}
+
+# Горные страны
+mo_army_mountains = {
+	allowed = {
+		OR = {
+			tag = RAJ
+			tag = PAK
+			tag = SWI
+			tag = AUS
+			tag = KYR
+			tag = TAJ
+			tag = ARM
+			tag = ITA
+			tag = FRA
+			tag = CHI
+			tag = TUR
+		}
+	}
+	enable = {
+		always = yes
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = role_ratio
+		id = mountaineers
+		value = 10
+	}
+}
+
+# Враг на своей земле: территориальные бригады
+mo_army_home_defence = {
+	enable = {
+		has_defensive_war = yes
+		surrender_progress > 0.02
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = role_ratio
+		id = garrison
+		value = 8
+	}
+}
+
+# ===== РАЗМЕР АРМИИ =====
+# ИИ распускает дивизии, если их больше, чем нужно по его расчёту, и растит армию без меры, если меньше.
+
+# Воюющие и осаждённые страны не распускают армию
+mo_army_size_frontline = {
+	allowed = {
+		OR = {
+			tag = RUS
+			tag = UKR
+			tag = ISR
+			tag = PER
+			tag = SYR
+			tag = IRQ
+			tag = TAL
+			tag = YEM
+			tag = HEZ
+		}
+	}
+	enable = {
+		always = yes
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = ai_wanted_divisions_factor
+		value = 80
+	}
+}
+
+# Страны, где мобилизация длится десятилетиями
+mo_army_size_standoff = {
+	allowed = {
+		OR = {
+			tag = NKO
+			tag = KOR
+			tag = TAI
+			tag = VIE
+			tag = GRE
+			tag = AZE
+			tag = ARM
+		}
+	}
+	enable = {
+		has_war = no
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = ai_wanted_divisions_factor
+		value = 60
+	}
+}
+
+# Крупные страны в мирное время не разворачивают массовую армию
+mo_army_size_peace = {
+	allowed = {
+		OR = {
+			tag = USA
+			tag = CHI
+			tag = RAJ
+			tag = IND
+			tag = BRA
+			tag = GER
+			tag = JAP
+			tag = FRA
+			tag = ENG
+			tag = ITA
+			tag = MEX
+			tag = PAK
+		}
+	}
+	enable = {
+		has_war = no
+		threat < 0.6
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = ai_wanted_divisions_factor
+		value = -45
+	}
+}
+
+# Большая война: мобилизация
+mo_army_size_big_war = {
+	enable = {
+		has_war = yes
+		num_of_military_factories > 25
+		threat > 0.6
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = ai_wanted_divisions_factor
+		value = 40
+	}
+}
+
+# ===== ВЫПУСК ДЛЯ СУХОПУТНЫХ ВОЙСК =====
+
+# Стрелковое оружие, артиллерия и снаряжение в первую очередь
+mo_production_core = {
+	enable = {
+		always = yes
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = equipment_production_factor
+		id = infantry
+		value = 40
+	}
+
+	ai_strategy = {
+		type = equipment_production_factor
+		id = artillery
+		value = 30
+	}
+
+	ai_strategy = {
+		type = equipment_production_factor
+		id = support
+		value = 20
+	}
+}
+
+# Война: потери считают тысячами стволов и дронов
+mo_production_war = {
+	enable = {
+		has_war = yes
+		num_of_military_factories > 4
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = equipment_production_factor
+		id = infantry
+		value = 20
+	}
+
+	ai_strategy = {
+		type = equipment_production_factor
+		id = artillery
+		value = 35
+	}
+
+	ai_strategy = {
+		type = equipment_production_factor
+		id = support
+		value = 25
+	}
+
+	ai_strategy = {
+		type = equipment_production_factor
+		id = anti_air
+		value = 20
+	}
+
+	ai_strategy = {
+		type = equipment_production_min_factories_archetype
+		id = mo_drone_eq
+		value = 1
+	}
+}
+
+# Крупная война дронов: отдельные линии под беспилотники
+mo_production_drones = {
+	enable = {
+		has_war = yes
+		num_of_military_factories > 14
+		has_tech = mo_fpv_drones_2023
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = equipment_production_min_factories_archetype
+		id = mo_drone_eq
+		value = 2
+	}
+}
+
+# Запас грузовиков для снабжения
+mo_production_trucks = {
+	enable = {
+		num_of_military_factories > 11
+		has_equipment = { motorized_equipment < 3000 }
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = equipment_production_min_factories_archetype
+		id = motorized_equipment
+		value = 1
+	}
+}
+
+# Всего хватает: чем занять свободные заводы
+mo_production_surplus = {
+	enable = {
+		always = yes
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = equipment_production_surplus_management
+		id = infantry_equipment
+		value = 10
+	}
+
+	ai_strategy = {
+		type = equipment_production_surplus_management
+		id = support_equipment
+		value = 5
+	}
+
+	ai_strategy = {
+		type = equipment_production_surplus_management
+		id = artillery_equipment
+		value = 6
+	}
+
+	ai_strategy = {
+		type = equipment_production_surplus_management
+		id = mo_drone_eq
+		value = 8
+	}
+
+	ai_strategy = {
+		type = equipment_production_surplus_management
+		id = anti_air_equipment
+		value = 3
+	}
+
+	ai_strategy = {
+		type = equipment_production_surplus_management
+		id = anti_tank_equipment
+		value = 2
+	}
+
+	ai_strategy = {
+		type = equipment_production_surplus_management
+		id = convoy
+		value = 4
+	}
+}
+
+# Большим армиям нужен большой запас
+mo_production_reserve = {
+	enable = {
+		num_divisions > 60
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = equipment_stockpile_surplus_ratio
+		value = 30
+	}
+}
+
+# ===== АВИАЦИЯ =====
+
+# Истребители, за ними штурмовики
+mo_air_core = {
+	enable = {
+		num_of_military_factories > 2
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = unit_ratio
+		id = fighter
+		value = 120
+	}
+
+	ai_strategy = {
+		type = unit_ratio
+		id = cas
+		value = 25
+	}
+
+	ai_strategy = {
+		type = unit_ratio
+		id = tactical_bomber
+		value = 8
+	}
+
+	ai_strategy = {
+		type = equipment_production_factor
+		id = fighter
+		value = 15
+	}
+
+	ai_strategy = {
+		type = equipment_production_factor
+		id = cas
+		value = 5
+	}
+}
+
+# Развитая промышленность: ударная авиация и транспорт
+mo_air_industrial = {
+	enable = {
+		num_of_military_factories > 14
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = unit_ratio
+		id = tactical_bomber
+		value = 15
+	}
+
+	ai_strategy = {
+		type = unit_ratio
+		id = heavy_fighter
+		value = 5
+	}
+
+	ai_strategy = {
+		type = unit_ratio
+		id = naval_bomber
+		value = 8
+	}
+
+	ai_strategy = {
+		type = equipment_production_min_factories
+		id = fighter
+		value = 1
+	}
+}
+
+# Дальняя авиация есть только у трёх держав
+mo_air_strategic = {
+	allowed = {
+		OR = {
+			tag = USA
+			tag = RUS
+			tag = CHI
+		}
+	}
+	enable = {
+		num_of_military_factories > 29
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = unit_ratio
+		id = strategic_bomber
+		value = 10
+	}
+}
+
+# Морские державы держат патрульную авиацию
+mo_air_patrol = {
+	enable = {
+		has_navy_size = { size > 12 }
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = unit_ratio
+		id = maritime_patrol_plane
+		value = 3
+	}
+
+	ai_strategy = {
+		type = unit_ratio
+		id = naval_bomber
+		value = 5
+	}
+}
+
+# Палубная авиация
+mo_air_carriers = {
+	enable = {
+		has_navy_size = { type = carrier size > 0 }
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = unit_ratio
+		id = cv_fighter
+		value = 25
+	}
+
+	ai_strategy = {
+		type = unit_ratio
+		id = cv_naval_bomber
+		value = 4
+	}
+}
+
+# ===== ФЛОТ =====
+
+# Флот из фрегатов, эсминцев и подводных лодок, без линкоров
+mo_navy_core = {
+	enable = {
+		num_of_naval_factories > 1
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = unit_ratio
+		id = screen_ship
+		value = 40
+	}
+
+	ai_strategy = {
+		type = unit_ratio
+		id = submarine
+		value = 15
+	}
+
+	ai_strategy = {
+		type = unit_ratio
+		id = capital_ship
+		value = 2
+	}
+
+	ai_strategy = {
+		type = unit_ratio
+		id = convoy
+		value = 12
+	}
+
+	ai_strategy = {
+		type = role_ratio
+		id = naval_screen
+		value = 50
+	}
+
+	ai_strategy = {
+		type = role_ratio
+		id = naval_escort
+		value = 40
+	}
+
+	ai_strategy = {
+		type = role_ratio
+		id = naval_submarine
+		value = 100
+	}
+
+	ai_strategy = {
+		type = role_ratio
+		id = naval_mine_sweeper
+		value = 6
+	}
+
+	ai_strategy = {
+		type = role_ratio
+		id = naval_carrier
+		value = -90
+	}
+}
+
+# Транспорты: хотя бы одна верфь
+mo_navy_convoys = {
+	enable = {
+		num_of_naval_factories > 0
+		has_war = yes
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = equipment_production_min_factories
+		id = convoy
+		value = 1
+	}
+}
+
+# Океанские флоты: крейсера и авианосцы
+mo_navy_ocean = {
+	allowed = {
+		OR = {
+			tag = USA
+			tag = CHI
+			tag = JAP
+			tag = ENG
+			tag = FRA
+			tag = RAJ
+			tag = KOR
+		}
+	}
+	enable = {
+		num_of_naval_factories > 14
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = unit_ratio
+		id = capital_ship
+		value = 8
+	}
+
+	ai_strategy = {
+		type = unit_ratio
+		id = screen_ship
+		value = 15
+	}
+
+	ai_strategy = {
+		type = role_ratio
+		id = naval_cruiser_heavy
+		value = 25
+	}
+
+	ai_strategy = {
+		type = role_ratio
+		id = naval_cruiser_light
+		value = 10
+	}
+
+	ai_strategy = {
+		type = role_ratio
+		id = naval_carrier
+		value = 110
+	}
+}
+
+# Страны, которые делают ставку на подводные лодки
+mo_navy_submarines = {
+	allowed = {
+		OR = {
+			tag = RUS
+			tag = NKO
+			tag = PER
+			tag = GER
+			tag = SWE
+			tag = KOR
+			tag = VIE
+			tag = AST
+		}
+	}
+	enable = {
+		num_of_naval_factories > 1
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = unit_ratio
+		id = submarine
+		value = 20
+	}
+}
+
+# Конвои топят: больше сторожевых кораблей и транспортов
+mo_navy_convoy_threat = {
+	enable = {
+		num_of_naval_factories > 1
+		convoy_threat > 0.2
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = role_ratio
+		id = naval_escort
+		value = 30
+	}
+
+	ai_strategy = {
+		type = unit_ratio
+		id = screen_ship
+		value = 25
+	}
+
+	ai_strategy = {
+		type = unit_ratio
+		id = convoy
+		value = 50
+	}
+}
+
+# Мины у берегов
+mo_navy_mine_threat = {
+	enable = {
+		num_of_naval_factories > 1
+		mine_threat > 0.2
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = role_ratio
+		id = naval_mine_sweeper
+		value = 30
+	}
+}
+
+# ===== ГДЕ ДЕРЖАТЬ ВОЙСКА =====
+
+# Европа: своя часть света важнее остальных
+mo_area_europe = {
+	allowed = {
+		capital_scope = { is_on_continent = europe }
+	}
+	enable = {
+		always = yes
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = area_priority
+		id = europe
+		value = 100
+	}
+}
+
+# Азия: своя часть света важнее остальных
+mo_area_asia = {
+	allowed = {
+		capital_scope = { is_on_continent = asia }
+	}
+	enable = {
+		always = yes
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = area_priority
+		id = asia
+		value = 100
+	}
+}
+
+# Ближний Восток: своя часть света важнее остальных
+mo_area_middle_east = {
+	allowed = {
+		capital_scope = { is_on_continent = middle_east }
+	}
+	enable = {
+		always = yes
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = area_priority
+		id = middle_east
+		value = 100
+	}
+}
+
+# Северная Америка: своя часть света важнее остальных
+mo_area_north_america = {
+	allowed = {
+		capital_scope = { is_on_continent = north_america }
+	}
+	enable = {
+		always = yes
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = area_priority
+		id = north_america
+		value = 100
+	}
+}
+
+# Южная Америка: своя часть света важнее остальных
+mo_area_south_america = {
+	allowed = {
+		capital_scope = { is_on_continent = south_america }
+	}
+	enable = {
+		always = yes
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = area_priority
+		id = south_america
+		value = 100
+	}
+}
+
+# Африка: своя часть света важнее остальных
+mo_area_africa = {
+	allowed = {
+		capital_scope = { is_on_continent = africa }
+	}
+	enable = {
+		always = yes
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = area_priority
+		id = africa
+		value = 100
+	}
+}
+
+# Австралия и Океания
+mo_area_oceania = {
+	allowed = {
+		capital_scope = { is_on_continent = australia }
+	}
+	enable = {
+		always = yes
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = area_priority
+		id = oceania
+		value = 100
+	}
+
+	ai_strategy = {
+		type = area_priority
+		id = pacific
+		value = 50
+	}
+}
+
+# США держат силы на трёх театрах сразу
+mo_area_usa = {
+	allowed = {
+		tag = USA
+	}
+	enable = {
+		always = yes
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = area_priority
+		id = europe
+		value = 50
+	}
+
+	ai_strategy = {
+		type = area_priority
+		id = middle_east
+		value = 60
+	}
+
+	ai_strategy = {
+		type = area_priority
+		id = pacific
+		value = 60
+	}
+
+	ai_strategy = {
+		type = area_priority
+		id = asia
+		value = 50
+	}
+}
+
+# Европейские державы смотрят и на Ближний Восток
+mo_area_powers = {
+	allowed = {
+		OR = {
+			tag = ENG
+			tag = FRA
+			tag = ITA
+			tag = TUR
+		}
+	}
+	enable = {
+		always = yes
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = area_priority
+		id = middle_east
+		value = 20
+	}
+
+	ai_strategy = {
+		type = area_priority
+		id = africa
+		value = 10
+	}
+}
+
+# Гарнизоны на занятой земле пополняются первыми
+mo_garrison_reinforcement = {
+	enable = {
+		always = yes
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = garrison_reinforcement_priority
+		value = 100
+	}
+}
+
+# ===== ВОЙНА В УКРАИНЕ =====
+# Фронт вязкий по канону (docs/BALANCE.md). Дух mo_positional_war_spirit режет наступление, а здесь ИИ не бросает армии в лоб.
+
+# Россия давит медленно и только там, где есть перевес
+mo_ukr_war_russia = {
+	allowed = {
+		tag = RUS
+	}
+	enable = {
+		has_war_with = UKR
+		UKR = { has_idea = mo_positional_war_spirit }
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = front_control
+		tag = UKR
+		ratio = 0.0
+		priority = 90
+		ordertype = front
+		execution_type = careful
+		execute_order = yes
+		manual_attack = no
+	}
+
+	ai_strategy = {
+		type = front_unit_request
+		tag = UKR
+		value = 100
+	}
+}
+
+# Украина держит линию и копит резервы
+mo_ukr_war_ukraine = {
+	allowed = {
+		tag = UKR
+	}
+	enable = {
+		has_war_with = RUS
+		has_idea = mo_positional_war_spirit
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = front_control
+		tag = RUS
+		ratio = 0.0
+		priority = 90
+		ordertype = front
+		execution_type = careful
+		execute_order = no
+		manual_attack = no
+	}
+
+	ai_strategy = {
+		type = front_unit_request
+		tag = RUS
+		value = 100
+	}
+}
+
+# ===== ОСТАЛЬНОЕ =====
+
+# Политическая власть идёт и на законы, и на решения
+mo_pp_spending = {
+	enable = {
+		always = yes
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = pp_spend_amount
+		id = idea
+		value = 100
+	}
+
+	ai_strategy = {
+		type = pp_spend_amount
+		id = decision
+		value = 100
+	}
+}
+
+# Опыт армии тратится на основные шаблоны
+mo_template_priority = {
+	enable = {
+		always = yes
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = template_prio
+		id = infantry
+		value = 40
+	}
+
+	ai_strategy = {
+		type = template_prio
+		id = mechanized
+		value = 30
+	}
+
+	ai_strategy = {
+		type = template_prio
+		id = armor
+		value = 30
+	}
+
+	ai_strategy = {
+		type = template_prio
+		id = paratroopers
+		value = -30
+	}
+}
+
+# Воюющая страна не распродаёт то, что нужно фронту
+mo_market_keep_at_war = {
+	enable = {
+		has_war = yes
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = equipment_market_for_sale_threshold
+		id = infantry
+		value = 20000
+	}
+
+	ai_strategy = {
+		type = equipment_market_for_sale_threshold
+		id = support
+		value = 6000
+	}
+
+	ai_strategy = {
+		type = equipment_market_for_sale_threshold
+		id = artillery
+		value = 1500
+	}
+
+	ai_strategy = {
+		type = equipment_market_for_sale_threshold
+		id = fighter
+		value = 200
+	}
+
+	ai_strategy = {
+		type = equipment_market_for_sale_threshold
+		id = motorized
+		value = 1000
+	}
+
+	ai_strategy = {
+		type = equipment_market_for_sale_threshold
+		id = train
+		value = 50
+	}
+
+	ai_strategy = {
+		type = equipment_market_for_sale_threshold
+		id = convoy
+		value = 50
+	}
+}
+
+# В мирное время страна оставляет себе хотя бы одно авиакрыло и поезда
+mo_market_keep = {
+	enable = {
+		has_war = no
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = equipment_market_for_sale_threshold
+		id = fighter
+		value = 100
+	}
+
+	ai_strategy = {
+		type = equipment_market_for_sale_threshold
+		id = cas
+		value = 100
+	}
+
+	ai_strategy = {
+		type = equipment_market_for_sale_threshold
+		id = cv_fighter
+		value = 100
+	}
+
+	ai_strategy = {
+		type = equipment_market_for_sale_threshold
+		id = tactical_bomber
+		value = 100
+	}
+
+	ai_strategy = {
+		type = equipment_market_for_sale_threshold
+		id = strategic_bomber
+		value = 100
+	}
+
+	ai_strategy = {
+		type = equipment_market_for_sale_threshold
+		id = train
+		value = 20
+	}
+
+	ai_strategy = {
+		type = equipment_market_for_sale_threshold
+		id = convoy
+		value = 30
+	}
+}
+
+# Разведка по средствам
+mo_intelligence = {
+	enable = {
+		num_of_civilian_factories > 25
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = intelligence_agency_usable_factories
+		value = 5
+	}
+}
+
+# Какие отделы разведки развивать
+mo_intelligence_branches = {
+	allowed = {
+		has_dlc = "La Resistance"
+	}
+	enable = {
+		always = yes
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = intelligence_agency_branch_desire_factor
+		id = branch_intelligence
+		value = 1000
+	}
+
+	ai_strategy = {
+		type = intelligence_agency_branch_desire_factor
+		id = branch_defense
+		value = 1000
+	}
+
+	ai_strategy = {
+		type = intelligence_agency_branch_desire_factor
+		id = branch_operation
+		value = 500
+	}
+
+	ai_strategy = {
+		type = intelligence_agency_branch_desire_factor
+		id = branch_operative
+		value = 100
+	}
+
+	ai_strategy = {
+		type = intelligence_agency_branch_desire_factor
+		id = branch_crypto
+		value = 1500
+	}
+}

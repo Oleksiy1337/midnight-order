@@ -1,0 +1,1143 @@
+# Midnight Order: какие корабли ИИ проектирует сам.
+# В слотах указаны категории: ИИ берёт лучший открытый модуль. Линкоров в мире 2027 года нет.
+
+mo_ai_escort_destroyer = {
+	category = naval
+
+	blocked_for = { }
+	available_for = { }
+
+	roles = {
+		naval_screen
+	}
+
+	priority = {
+		factor = 2500
+	}
+
+	mo_ai_escort_destroyer_1 = {
+		priority = {
+			factor = 100
+			modifier = {
+				has_tech = basic_ship_hull_light
+				factor = 0
+			}
+		}
+
+		role_icon_index = 2
+
+		history = yes
+		target_variant = {
+			match_value = 1000
+			type = ship_hull_light_1
+			modules = {
+				fixed_ship_battery_slot = ship_light_battery
+				fixed_ship_anti_air_slot = ship_anti_air
+				fixed_ship_fire_control_system_slot = ship_fire_control_system
+				fixed_ship_radar_slot = ship_radar
+				fixed_ship_torpedo_slot = ship_torpedo
+				fixed_ship_engine_slot = light_ship_engine
+				mid_1_custom_slot = ship_torpedo
+				rear_1_custom_slot = ship_depth_charge
+			}
+		}
+
+		allowed_modules = {
+			ship_light_battery
+			ship_anti_air
+			ship_fire_control_system
+			ship_radar
+			ship_torpedo
+			light_ship_engine
+			ship_depth_charge
+		}
+	}
+
+	mo_ai_escort_destroyer_2 = {
+		priority = {
+			factor = 200
+			modifier = {
+				has_tech = improved_ship_hull_light
+				factor = 0
+			}
+		}
+
+		role_icon_index = 2
+
+		history = yes
+		target_variant = {
+			match_value = 2000
+			type = ship_hull_light_2
+			modules = {
+				fixed_ship_battery_slot = ship_light_battery
+				fixed_ship_anti_air_slot = ship_anti_air
+				fixed_ship_fire_control_system_slot = ship_fire_control_system
+				fixed_ship_radar_slot = ship_radar
+				fixed_ship_torpedo_slot = ship_torpedo
+				fixed_ship_engine_slot = light_ship_engine
+				mid_1_custom_slot = ship_torpedo
+				rear_1_custom_slot = ship_depth_charge
+			}
+		}
+
+		allowed_modules = {
+			ship_light_battery
+			ship_anti_air
+			ship_fire_control_system
+			ship_radar
+			ship_torpedo
+			light_ship_engine
+			ship_depth_charge
+		}
+	}
+
+	mo_ai_escort_destroyer_3 = {
+		priority = {
+			factor = 300
+			modifier = {
+				has_tech = advanced_ship_hull_light
+				factor = 0
+			}
+		}
+
+		role_icon_index = 2
+
+		history = yes
+		target_variant = {
+			match_value = 3000
+			type = ship_hull_light_3
+			modules = {
+				fixed_ship_battery_slot = dp_light_battery
+				fixed_ship_anti_air_slot = ship_anti_air
+				fixed_ship_fire_control_system_slot = ship_fire_control_system
+				fixed_ship_radar_slot = ship_radar
+				fixed_ship_torpedo_slot = ship_torpedo
+				fixed_ship_engine_slot = light_ship_engine
+				front_1_custom_slot = ship_anti_air
+				mid_1_custom_slot = ship_torpedo
+				rear_1_custom_slot = ship_depth_charge
+			}
+		}
+
+		allowed_modules = {
+			dp_light_battery
+			ship_anti_air
+			ship_fire_control_system
+			ship_radar
+			ship_torpedo
+			light_ship_engine
+			ship_depth_charge
+		}
+	}
+
+	mo_ai_escort_destroyer_4 = {
+		priority = {
+			factor = 400
+		}
+
+		role_icon_index = 2
+
+		history = yes
+		target_variant = {
+			match_value = 4000
+			type = ship_hull_light_4
+			modules = {
+				fixed_ship_battery_slot = dp_light_battery
+				fixed_ship_anti_air_slot = ship_anti_air
+				fixed_ship_fire_control_system_slot = ship_fire_control_system
+				fixed_ship_radar_slot = ship_radar
+				fixed_ship_torpedo_slot = ship_torpedo
+				fixed_ship_engine_slot = light_ship_engine
+				front_1_custom_slot = ship_anti_air
+				mid_1_custom_slot = ship_torpedo
+				mid_2_custom_slot = ship_torpedo
+				rear_1_custom_slot = ship_depth_charge
+			}
+		}
+
+		allowed_modules = {
+			dp_light_battery
+			ship_anti_air
+			ship_fire_control_system
+			ship_radar
+			ship_torpedo
+			light_ship_engine
+			ship_depth_charge
+		}
+	}
+}
+
+mo_ai_frigate = {
+	category = naval
+
+	blocked_for = { }
+	available_for = { }
+
+	roles = {
+		naval_escort
+	}
+
+	priority = {
+		factor = 1500
+	}
+
+	mo_ai_frigate_1 = {
+		priority = {
+			factor = 100
+			modifier = {
+				has_tech = basic_ship_hull_light
+				factor = 0
+			}
+		}
+
+		role_icon_index = 2
+
+		history = yes
+		target_variant = {
+			match_value = 1000
+			type = ship_hull_light_1
+			modules = {
+				fixed_ship_battery_slot = ship_light_battery
+				fixed_ship_anti_air_slot = ship_anti_air
+				fixed_ship_fire_control_system_slot = ship_fire_control_system
+				fixed_ship_radar_slot = ship_sonar
+				fixed_ship_torpedo_slot = ship_torpedo
+				fixed_ship_engine_slot = light_ship_engine
+				mid_1_custom_slot = ship_torpedo
+				rear_1_custom_slot = ship_depth_charge
+			}
+		}
+
+		allowed_modules = {
+			ship_light_battery
+			ship_anti_air
+			ship_fire_control_system
+			ship_sonar
+			ship_torpedo
+			light_ship_engine
+			ship_depth_charge
+		}
+	}
+
+	mo_ai_frigate_2 = {
+		priority = {
+			factor = 200
+			modifier = {
+				has_tech = improved_ship_hull_light
+				factor = 0
+			}
+		}
+
+		role_icon_index = 2
+
+		history = yes
+		target_variant = {
+			match_value = 2000
+			type = ship_hull_light_2
+			modules = {
+				fixed_ship_battery_slot = ship_light_battery
+				fixed_ship_anti_air_slot = ship_anti_air
+				fixed_ship_fire_control_system_slot = ship_fire_control_system
+				fixed_ship_radar_slot = ship_sonar
+				fixed_ship_torpedo_slot = ship_torpedo
+				fixed_ship_engine_slot = light_ship_engine
+				mid_1_custom_slot = ship_torpedo
+				rear_1_custom_slot = ship_depth_charge
+			}
+		}
+
+		allowed_modules = {
+			ship_light_battery
+			ship_anti_air
+			ship_fire_control_system
+			ship_sonar
+			ship_torpedo
+			light_ship_engine
+			ship_depth_charge
+		}
+	}
+
+	mo_ai_frigate_3 = {
+		priority = {
+			factor = 300
+			modifier = {
+				has_tech = advanced_ship_hull_light
+				factor = 0
+			}
+		}
+
+		role_icon_index = 2
+
+		history = yes
+		target_variant = {
+			match_value = 3000
+			type = ship_hull_light_3
+			modules = {
+				fixed_ship_battery_slot = dp_light_battery
+				fixed_ship_anti_air_slot = ship_anti_air
+				fixed_ship_fire_control_system_slot = ship_fire_control_system
+				fixed_ship_radar_slot = ship_sonar
+				fixed_ship_torpedo_slot = ship_torpedo
+				fixed_ship_engine_slot = light_ship_engine
+				front_1_custom_slot = ship_anti_air
+				mid_1_custom_slot = ship_torpedo
+				rear_1_custom_slot = ship_depth_charge
+			}
+		}
+
+		allowed_modules = {
+			dp_light_battery
+			ship_anti_air
+			ship_fire_control_system
+			ship_sonar
+			ship_torpedo
+			light_ship_engine
+			ship_depth_charge
+		}
+	}
+
+	mo_ai_frigate_4 = {
+		priority = {
+			factor = 400
+		}
+
+		role_icon_index = 2
+
+		history = yes
+		target_variant = {
+			match_value = 4000
+			type = ship_hull_light_4
+			modules = {
+				fixed_ship_battery_slot = dp_light_battery
+				fixed_ship_anti_air_slot = ship_anti_air
+				fixed_ship_fire_control_system_slot = ship_fire_control_system
+				fixed_ship_radar_slot = ship_sonar
+				fixed_ship_torpedo_slot = ship_torpedo
+				fixed_ship_engine_slot = light_ship_engine
+				front_1_custom_slot = ship_anti_air
+				mid_1_custom_slot = ship_torpedo
+				mid_2_custom_slot = ship_torpedo
+				rear_1_custom_slot = ship_depth_charge
+			}
+		}
+
+		allowed_modules = {
+			dp_light_battery
+			ship_anti_air
+			ship_fire_control_system
+			ship_sonar
+			ship_torpedo
+			light_ship_engine
+			ship_depth_charge
+		}
+	}
+}
+
+mo_ai_minesweeper = {
+	category = naval
+
+	blocked_for = { }
+	available_for = { }
+
+	roles = {
+		naval_mine_sweeper
+	}
+
+	priority = {
+		factor = 60
+		modifier = {
+			num_of_naval_factories < 10
+			factor = 0
+		}
+	}
+
+	mo_ai_minesweeper_1 = {
+		priority = {
+			factor = 100
+			modifier = {
+				has_tech = basic_ship_hull_light
+				factor = 0
+			}
+		}
+
+		role_icon_index = 5
+
+		history = yes
+		target_variant = {
+			match_value = 1000
+			type = ship_hull_light_1
+			modules = {
+				fixed_ship_battery_slot = ship_light_battery
+				fixed_ship_anti_air_slot = ship_anti_air
+				fixed_ship_fire_control_system_slot = ship_fire_control_system
+				fixed_ship_radar_slot = ship_radar
+				fixed_ship_torpedo_slot = ship_torpedo
+				fixed_ship_engine_slot = light_ship_engine
+				mid_1_custom_slot = ship_mine_warfare
+				rear_1_custom_slot = ship_depth_charge
+			}
+		}
+
+		allowed_modules = {
+			ship_light_battery
+			ship_anti_air
+			ship_fire_control_system
+			ship_radar
+			ship_torpedo
+			light_ship_engine
+			ship_mine_warfare
+			ship_depth_charge
+		}
+	}
+
+	mo_ai_minesweeper_2 = {
+		priority = {
+			factor = 200
+			modifier = {
+				has_tech = improved_ship_hull_light
+				factor = 0
+			}
+		}
+
+		role_icon_index = 5
+
+		history = yes
+		target_variant = {
+			match_value = 2000
+			type = ship_hull_light_2
+			modules = {
+				fixed_ship_battery_slot = ship_light_battery
+				fixed_ship_anti_air_slot = ship_anti_air
+				fixed_ship_fire_control_system_slot = ship_fire_control_system
+				fixed_ship_radar_slot = ship_radar
+				fixed_ship_torpedo_slot = ship_torpedo
+				fixed_ship_engine_slot = light_ship_engine
+				mid_1_custom_slot = ship_mine_warfare
+				rear_1_custom_slot = ship_depth_charge
+			}
+		}
+
+		allowed_modules = {
+			ship_light_battery
+			ship_anti_air
+			ship_fire_control_system
+			ship_radar
+			ship_torpedo
+			light_ship_engine
+			ship_mine_warfare
+			ship_depth_charge
+		}
+	}
+
+	mo_ai_minesweeper_3 = {
+		priority = {
+			factor = 300
+			modifier = {
+				has_tech = advanced_ship_hull_light
+				factor = 0
+			}
+		}
+
+		role_icon_index = 5
+
+		history = yes
+		target_variant = {
+			match_value = 3000
+			type = ship_hull_light_3
+			modules = {
+				fixed_ship_battery_slot = dp_light_battery
+				fixed_ship_anti_air_slot = ship_anti_air
+				fixed_ship_fire_control_system_slot = ship_fire_control_system
+				fixed_ship_radar_slot = ship_radar
+				fixed_ship_torpedo_slot = ship_torpedo
+				fixed_ship_engine_slot = light_ship_engine
+				front_1_custom_slot = ship_anti_air
+				mid_1_custom_slot = ship_mine_warfare
+				rear_1_custom_slot = ship_depth_charge
+			}
+		}
+
+		allowed_modules = {
+			dp_light_battery
+			ship_anti_air
+			ship_fire_control_system
+			ship_radar
+			ship_torpedo
+			light_ship_engine
+			ship_mine_warfare
+			ship_depth_charge
+		}
+	}
+
+	mo_ai_minesweeper_4 = {
+		priority = {
+			factor = 400
+		}
+
+		role_icon_index = 5
+
+		history = yes
+		target_variant = {
+			match_value = 4000
+			type = ship_hull_light_4
+			modules = {
+				fixed_ship_battery_slot = dp_light_battery
+				fixed_ship_anti_air_slot = ship_anti_air
+				fixed_ship_fire_control_system_slot = ship_fire_control_system
+				fixed_ship_radar_slot = ship_radar
+				fixed_ship_torpedo_slot = ship_torpedo
+				fixed_ship_engine_slot = light_ship_engine
+				front_1_custom_slot = ship_anti_air
+				mid_1_custom_slot = ship_mine_warfare
+				mid_2_custom_slot = ship_torpedo
+				rear_1_custom_slot = ship_depth_charge
+			}
+		}
+
+		allowed_modules = {
+			dp_light_battery
+			ship_anti_air
+			ship_fire_control_system
+			ship_radar
+			ship_torpedo
+			light_ship_engine
+			ship_mine_warfare
+			ship_depth_charge
+		}
+	}
+}
+
+mo_ai_missile_cruiser = {
+	category = naval
+
+	blocked_for = { }
+	available_for = { }
+
+	roles = {
+		naval_cruiser_heavy
+	}
+
+	priority = {
+		factor = 400
+		modifier = {
+			num_of_naval_factories < 12
+			factor = 0
+		}
+	}
+
+	mo_ai_missile_cruiser_1 = {
+		priority = {
+			factor = 100
+			modifier = {
+				has_tech = basic_ship_hull_cruiser
+				factor = 0
+			}
+		}
+
+		role_icon_index = 1
+
+		history = yes
+		target_variant = {
+			match_value = 1000
+			type = ship_hull_cruiser_1
+			modules = {
+				fixed_ship_battery_slot = ship_medium_battery
+				fixed_ship_anti_air_slot = ship_anti_air
+				fixed_ship_fire_control_system_slot = ship_fire_control_system
+				fixed_ship_radar_slot = ship_radar
+				fixed_ship_engine_slot = cruiser_ship_engine
+				fixed_ship_secondaries_slot = ship_dp_secondaries
+				fixed_ship_armor_slot = ship_cruiser_armor
+				mid_1_custom_slot = ship_torpedo
+				mid_2_custom_slot = ship_torpedo
+				rear_1_custom_slot = ship_airplane_launcher
+			}
+		}
+
+		allowed_modules = {
+			ship_medium_battery
+			ship_anti_air
+			ship_fire_control_system
+			ship_radar
+			cruiser_ship_engine
+			ship_dp_secondaries
+			ship_cruiser_armor
+			ship_torpedo
+			ship_airplane_launcher
+		}
+	}
+
+	mo_ai_missile_cruiser_2 = {
+		priority = {
+			factor = 200
+			modifier = {
+				has_tech = improved_ship_hull_cruiser
+				factor = 0
+			}
+		}
+
+		role_icon_index = 1
+
+		history = yes
+		target_variant = {
+			match_value = 2000
+			type = ship_hull_cruiser_2
+			modules = {
+				fixed_ship_battery_slot = ship_medium_battery
+				fixed_ship_anti_air_slot = ship_anti_air
+				fixed_ship_fire_control_system_slot = ship_fire_control_system
+				fixed_ship_radar_slot = ship_radar
+				fixed_ship_engine_slot = cruiser_ship_engine
+				fixed_ship_secondaries_slot = ship_dp_secondaries
+				fixed_ship_armor_slot = ship_cruiser_armor
+				front_1_custom_slot = ship_anti_air
+				mid_1_custom_slot = ship_torpedo
+				mid_2_custom_slot = ship_torpedo
+				rear_1_custom_slot = ship_airplane_launcher
+			}
+		}
+
+		allowed_modules = {
+			ship_medium_battery
+			ship_anti_air
+			ship_fire_control_system
+			ship_radar
+			cruiser_ship_engine
+			ship_dp_secondaries
+			ship_cruiser_armor
+			ship_torpedo
+			ship_airplane_launcher
+		}
+	}
+
+	mo_ai_missile_cruiser_3 = {
+		priority = {
+			factor = 300
+			modifier = {
+				has_tech = advanced_ship_hull_cruiser
+				factor = 0
+			}
+		}
+
+		role_icon_index = 1
+
+		history = yes
+		target_variant = {
+			match_value = 3000
+			type = ship_hull_cruiser_3
+			modules = {
+				fixed_ship_battery_slot = ship_medium_battery
+				fixed_ship_anti_air_slot = ship_anti_air
+				fixed_ship_fire_control_system_slot = ship_fire_control_system
+				fixed_ship_radar_slot = ship_radar
+				fixed_ship_engine_slot = cruiser_ship_engine
+				fixed_ship_secondaries_slot = ship_dp_secondaries
+				fixed_ship_armor_slot = ship_cruiser_armor
+				front_1_custom_slot = ship_anti_air
+				mid_1_custom_slot = ship_torpedo
+				mid_2_custom_slot = ship_torpedo
+				rear_1_custom_slot = ship_airplane_launcher
+				rear_2_custom_slot = ship_depth_charge
+			}
+		}
+
+		allowed_modules = {
+			ship_medium_battery
+			ship_anti_air
+			ship_fire_control_system
+			ship_radar
+			cruiser_ship_engine
+			ship_dp_secondaries
+			ship_cruiser_armor
+			ship_torpedo
+			ship_airplane_launcher
+			ship_depth_charge
+		}
+	}
+
+	mo_ai_missile_cruiser_4 = {
+		priority = {
+			factor = 400
+		}
+
+		role_icon_index = 1
+
+		history = yes
+		target_variant = {
+			match_value = 4000
+			type = ship_hull_cruiser_4
+			modules = {
+				fixed_ship_battery_slot = ship_medium_battery
+				fixed_ship_anti_air_slot = ship_anti_air
+				fixed_ship_fire_control_system_slot = ship_fire_control_system
+				fixed_ship_radar_slot = ship_radar
+				fixed_ship_engine_slot = cruiser_ship_engine
+				fixed_ship_secondaries_slot = ship_dp_secondaries
+				fixed_ship_armor_slot = ship_cruiser_armor
+				front_1_custom_slot = ship_anti_air
+				mid_1_custom_slot = ship_torpedo
+				mid_2_custom_slot = ship_torpedo
+				rear_1_custom_slot = ship_airplane_launcher
+				rear_2_custom_slot = ship_depth_charge
+			}
+		}
+
+		allowed_modules = {
+			ship_medium_battery
+			ship_anti_air
+			ship_fire_control_system
+			ship_radar
+			cruiser_ship_engine
+			ship_dp_secondaries
+			ship_cruiser_armor
+			ship_torpedo
+			ship_airplane_launcher
+			ship_depth_charge
+		}
+	}
+}
+
+mo_ai_cruiser = {
+	category = naval
+
+	blocked_for = { }
+	available_for = { }
+
+	roles = {
+		naval_cruiser_light
+	}
+
+	priority = {
+		factor = 300
+		modifier = {
+			num_of_naval_factories < 12
+			factor = 0
+		}
+	}
+
+	mo_ai_cruiser_1 = {
+		priority = {
+			factor = 100
+			modifier = {
+				has_tech = basic_ship_hull_cruiser
+				factor = 0
+			}
+		}
+
+		role_icon_index = 2
+
+		history = yes
+		target_variant = {
+			match_value = 1000
+			type = ship_hull_cruiser_1
+			modules = {
+				fixed_ship_battery_slot = ship_light_medium_battery
+				fixed_ship_anti_air_slot = ship_anti_air
+				fixed_ship_fire_control_system_slot = ship_fire_control_system
+				fixed_ship_radar_slot = ship_radar
+				fixed_ship_engine_slot = cruiser_ship_engine
+				fixed_ship_secondaries_slot = ship_dp_secondaries
+				fixed_ship_armor_slot = ship_cruiser_armor
+				mid_1_custom_slot = ship_torpedo
+				mid_2_custom_slot = empty
+				rear_1_custom_slot = ship_airplane_launcher
+			}
+		}
+
+		allowed_modules = {
+			ship_light_medium_battery
+			ship_anti_air
+			ship_fire_control_system
+			ship_radar
+			cruiser_ship_engine
+			ship_dp_secondaries
+			ship_cruiser_armor
+			ship_torpedo
+			ship_airplane_launcher
+		}
+	}
+
+	mo_ai_cruiser_2 = {
+		priority = {
+			factor = 200
+			modifier = {
+				has_tech = improved_ship_hull_cruiser
+				factor = 0
+			}
+		}
+
+		role_icon_index = 2
+
+		history = yes
+		target_variant = {
+			match_value = 2000
+			type = ship_hull_cruiser_2
+			modules = {
+				fixed_ship_battery_slot = ship_light_medium_battery
+				fixed_ship_anti_air_slot = ship_anti_air
+				fixed_ship_fire_control_system_slot = ship_fire_control_system
+				fixed_ship_radar_slot = ship_radar
+				fixed_ship_engine_slot = cruiser_ship_engine
+				fixed_ship_secondaries_slot = ship_dp_secondaries
+				fixed_ship_armor_slot = ship_cruiser_armor
+				front_1_custom_slot = ship_anti_air
+				mid_1_custom_slot = ship_torpedo
+				mid_2_custom_slot = empty
+				rear_1_custom_slot = ship_airplane_launcher
+			}
+		}
+
+		allowed_modules = {
+			ship_light_medium_battery
+			ship_anti_air
+			ship_fire_control_system
+			ship_radar
+			cruiser_ship_engine
+			ship_dp_secondaries
+			ship_cruiser_armor
+			ship_torpedo
+			ship_airplane_launcher
+		}
+	}
+
+	mo_ai_cruiser_3 = {
+		priority = {
+			factor = 300
+			modifier = {
+				has_tech = advanced_ship_hull_cruiser
+				factor = 0
+			}
+		}
+
+		role_icon_index = 2
+
+		history = yes
+		target_variant = {
+			match_value = 3000
+			type = ship_hull_cruiser_3
+			modules = {
+				fixed_ship_battery_slot = ship_light_medium_battery
+				fixed_ship_anti_air_slot = ship_anti_air
+				fixed_ship_fire_control_system_slot = ship_fire_control_system
+				fixed_ship_radar_slot = ship_radar
+				fixed_ship_engine_slot = cruiser_ship_engine
+				fixed_ship_secondaries_slot = ship_dp_secondaries
+				fixed_ship_armor_slot = ship_cruiser_armor
+				front_1_custom_slot = ship_anti_air
+				mid_1_custom_slot = ship_torpedo
+				mid_2_custom_slot = empty
+				rear_1_custom_slot = ship_airplane_launcher
+				rear_2_custom_slot = ship_depth_charge
+			}
+		}
+
+		allowed_modules = {
+			ship_light_medium_battery
+			ship_anti_air
+			ship_fire_control_system
+			ship_radar
+			cruiser_ship_engine
+			ship_dp_secondaries
+			ship_cruiser_armor
+			ship_torpedo
+			ship_airplane_launcher
+			ship_depth_charge
+		}
+	}
+
+	mo_ai_cruiser_4 = {
+		priority = {
+			factor = 400
+		}
+
+		role_icon_index = 2
+
+		history = yes
+		target_variant = {
+			match_value = 4000
+			type = ship_hull_cruiser_4
+			modules = {
+				fixed_ship_battery_slot = ship_light_medium_battery
+				fixed_ship_anti_air_slot = ship_anti_air
+				fixed_ship_fire_control_system_slot = ship_fire_control_system
+				fixed_ship_radar_slot = ship_radar
+				fixed_ship_engine_slot = cruiser_ship_engine
+				fixed_ship_secondaries_slot = ship_dp_secondaries
+				fixed_ship_armor_slot = ship_cruiser_armor
+				front_1_custom_slot = ship_anti_air
+				mid_1_custom_slot = ship_torpedo
+				mid_2_custom_slot = empty
+				rear_1_custom_slot = ship_airplane_launcher
+				rear_2_custom_slot = ship_depth_charge
+			}
+		}
+
+		allowed_modules = {
+			ship_light_medium_battery
+			ship_anti_air
+			ship_fire_control_system
+			ship_radar
+			cruiser_ship_engine
+			ship_dp_secondaries
+			ship_cruiser_armor
+			ship_torpedo
+			ship_airplane_launcher
+			ship_depth_charge
+		}
+	}
+}
+
+mo_ai_submarine = {
+	category = naval
+
+	blocked_for = { }
+	available_for = { }
+
+	roles = {
+		naval_submarine
+	}
+
+	priority = {
+		factor = 1200
+	}
+
+	mo_ai_submarine_1 = {
+		priority = {
+			factor = 100
+			modifier = {
+				has_tech = basic_ship_hull_submarine
+				factor = 0
+			}
+		}
+
+		role_icon_index = 6
+
+		history = yes
+		target_variant = {
+			match_value = 1000
+			type = ship_hull_submarine_1
+			modules = {
+				fixed_ship_torpedo_slot = ship_torpedo_sub
+				fixed_ship_engine_slot = sub_ship_engine
+				rear_1_custom_slot = empty
+			}
+		}
+
+		allowed_modules = {
+			ship_torpedo_sub
+			sub_ship_engine
+		}
+	}
+
+	mo_ai_submarine_2 = {
+		priority = {
+			factor = 200
+			modifier = {
+				has_tech = improved_ship_hull_submarine
+				factor = 0
+			}
+		}
+
+		role_icon_index = 6
+
+		history = yes
+		target_variant = {
+			match_value = 2000
+			type = ship_hull_submarine_2
+			modules = {
+				fixed_ship_torpedo_slot = ship_torpedo_sub
+				fixed_ship_engine_slot = sub_ship_engine
+				rear_1_custom_slot = ship_torpedo_sub
+			}
+		}
+
+		allowed_modules = {
+			ship_torpedo_sub
+			sub_ship_engine
+		}
+	}
+
+	mo_ai_submarine_3 = {
+		priority = {
+			factor = 300
+			modifier = {
+				has_tech = advanced_ship_hull_submarine
+				factor = 0
+			}
+		}
+
+		role_icon_index = 6
+
+		history = yes
+		target_variant = {
+			match_value = 3000
+			type = ship_hull_submarine_3
+			modules = {
+				fixed_ship_torpedo_slot = ship_torpedo_sub
+				fixed_ship_engine_slot = sub_ship_engine
+				rear_1_custom_slot = ship_torpedo_sub
+				front_1_custom_slot = ship_torpedo_sub
+				mid_1_custom_slot = ship_sub_snorkel
+			}
+		}
+
+		allowed_modules = {
+			ship_torpedo_sub
+			sub_ship_engine
+			ship_sub_snorkel
+		}
+	}
+
+	mo_ai_submarine_4 = {
+		priority = {
+			factor = 400
+		}
+
+		role_icon_index = 6
+
+		history = yes
+		target_variant = {
+			match_value = 4000
+			type = ship_hull_submarine_4
+			modules = {
+				fixed_ship_torpedo_slot = ship_torpedo_sub
+				fixed_ship_engine_slot = sub_ship_engine
+				rear_1_custom_slot = ship_torpedo_sub
+				front_1_custom_slot = ship_torpedo_sub
+				mid_1_custom_slot = ship_sub_snorkel
+			}
+		}
+
+		allowed_modules = {
+			ship_torpedo_sub
+			sub_ship_engine
+			ship_sub_snorkel
+		}
+	}
+}
+
+mo_ai_carrier = {
+	category = naval
+
+	blocked_for = { }
+	available_for = { }
+
+	roles = {
+		naval_carrier
+	}
+
+	priority = {
+		factor = 200
+		modifier = {
+			num_of_naval_factories < 20
+			factor = 0
+		}
+	}
+
+	mo_ai_carrier_1 = {
+		priority = {
+			factor = 100
+			modifier = {
+				has_tech = improved_ship_hull_carrier
+				factor = 0
+			}
+		}
+
+		role_icon_index = 7
+
+		history = yes
+		target_variant = {
+			match_value = 1000
+			type = ship_hull_carrier_1
+			modules = {
+				fixed_ship_deck_slot_1 = ship_deck_space
+				fixed_ship_deck_slot_2 = ship_deck_space
+				fixed_ship_anti_air_slot = ship_anti_air
+				fixed_ship_radar_slot = ship_radar
+				fixed_ship_engine_slot = carrier_ship_engine
+				fixed_ship_secondaries_slot = ship_dp_secondaries
+				front_1_custom_slot = ship_deck_space
+				mid_1_custom_slot = empty
+			}
+		}
+
+		allowed_modules = {
+			ship_deck_space
+			ship_anti_air
+			ship_radar
+			carrier_ship_engine
+			ship_dp_secondaries
+		}
+	}
+
+	mo_ai_carrier_2 = {
+		priority = {
+			factor = 200
+			modifier = {
+				has_tech = advanced_ship_hull_carrier
+				factor = 0
+			}
+		}
+
+		role_icon_index = 7
+
+		history = yes
+		target_variant = {
+			match_value = 2000
+			type = ship_hull_carrier_2
+			modules = {
+				fixed_ship_deck_slot_1 = ship_deck_space
+				fixed_ship_deck_slot_2 = ship_deck_space
+				fixed_ship_anti_air_slot = ship_anti_air
+				fixed_ship_radar_slot = ship_radar
+				fixed_ship_engine_slot = carrier_ship_engine
+				fixed_ship_secondaries_slot = ship_dp_secondaries
+				front_1_custom_slot = ship_deck_space
+				mid_1_custom_slot = empty
+				mid_2_custom_slot = empty
+			}
+		}
+
+		allowed_modules = {
+			ship_deck_space
+			ship_anti_air
+			ship_radar
+			carrier_ship_engine
+			ship_dp_secondaries
+		}
+	}
+
+	mo_ai_carrier_3 = {
+		priority = {
+			factor = 300
+		}
+
+		role_icon_index = 7
+
+		history = yes
+		target_variant = {
+			match_value = 3000
+			type = ship_hull_carrier_3
+			modules = {
+				fixed_ship_deck_slot_1 = ship_deck_space
+				fixed_ship_deck_slot_2 = ship_deck_space
+				fixed_ship_anti_air_slot = ship_anti_air
+				fixed_ship_radar_slot = ship_radar
+				fixed_ship_engine_slot = carrier_ship_engine
+				fixed_ship_secondaries_slot = ship_dp_secondaries
+				front_1_custom_slot = ship_deck_space
+				mid_1_custom_slot = empty
+				mid_2_custom_slot = empty
+				rear_1_custom_slot = empty
+			}
+		}
+
+		allowed_modules = {
+			ship_deck_space
+			ship_anti_air
+			ship_radar
+			carrier_ship_engine
+			ship_dp_secondaries
+		}
+	}
+}

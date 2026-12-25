@@ -1,0 +1,1288 @@
+# Midnight Order: какие самолёты ИИ проектирует сам.
+# Без этого файла ИИ выпускал бы до конца кампании только стартовые машины.
+# В каждом слоте список от лучшего к простому: ИИ ставит первое, что у него открыто.
+# Устаревший планер получает вес 0, как только открыт следующий: опыт не тратится зря.
+
+mo_ai_fighter = {
+	category = air
+
+	blocked_for = { }
+	available_for = { }
+
+	roles = {
+		air_fighter
+	}
+
+	priority = {
+		factor = 1000
+	}
+
+	mo_ai_fighter_0 = {
+		priority = {
+			factor = 10
+			modifier = {
+				has_tech = basic_small_airframe
+				factor = 0
+			}
+		}
+
+		history = yes
+		target_variant = {
+			match_value = 1000
+			type = small_plane_airframe_0
+			modules = {
+				fixed_main_weapon_slot = { any_of = { mo_aam_bvr_1 mo_aam_ir_2 mo_aam_ir_1 mo_autocannon_modern } }
+				fixed_auxiliary_weapon_slot_1 = { any_of = { mo_aam_ir_1 mo_autocannon_modern } }
+				engine_type_slot = { any_of = { mo_jet_engine_3_1x mo_jet_engine_2_1x mo_jet_engine_1_1x } }
+			}
+		}
+
+		allowed_modules = {
+			mo_aam_bvr_1
+			mo_aam_ir_2
+			mo_aam_ir_1
+			mo_autocannon_modern
+			mo_jet_engine_3_1x
+			mo_jet_engine_2_1x
+			mo_jet_engine_1_1x
+		}
+	}
+
+	mo_ai_fighter_1 = {
+		priority = {
+			factor = 20
+			modifier = {
+				has_tech = improved_small_airframe
+				factor = 0
+			}
+		}
+
+		history = yes
+		target_variant = {
+			match_value = 2000
+			type = small_plane_airframe_1
+			modules = {
+				fixed_main_weapon_slot = { any_of = { mo_aam_bvr_2 mo_aam_bvr_1 mo_aam_ir_2 mo_aam_ir_1 mo_autocannon_modern } }
+				fixed_auxiliary_weapon_slot_1 = { any_of = { mo_aam_ir_2 mo_aam_ir_1 mo_autocannon_modern } }
+				engine_type_slot = { any_of = { mo_jet_engine_4_1x mo_jet_engine_3_1x mo_jet_engine_2_1x mo_jet_engine_1_1x } }
+			}
+		}
+
+		allowed_modules = {
+			mo_aam_bvr_2
+			mo_aam_bvr_1
+			mo_aam_ir_2
+			mo_aam_ir_1
+			mo_autocannon_modern
+			mo_jet_engine_4_1x
+			mo_jet_engine_3_1x
+			mo_jet_engine_2_1x
+			mo_jet_engine_1_1x
+		}
+	}
+
+	mo_ai_fighter_2 = {
+		priority = {
+			factor = 30
+			modifier = {
+				has_tech = advanced_small_airframe
+				factor = 0
+			}
+		}
+
+		history = yes
+		target_variant = {
+			match_value = 3000
+			type = small_plane_airframe_2
+			modules = {
+				fixed_main_weapon_slot = { any_of = { mo_aam_bvr_3 mo_aam_bvr_2 mo_aam_bvr_1 mo_aam_ir_2 mo_aam_ir_1 mo_autocannon_modern } }
+				fixed_auxiliary_weapon_slot_1 = { any_of = { mo_agm_3 mo_agm_2 mo_agm_1 } }
+				fixed_auxiliary_weapon_slot_2 = { any_of = { mo_aam_ir_3 mo_aam_ir_2 mo_aam_ir_1 mo_autocannon_modern } }
+				engine_type_slot = { any_of = { mo_jet_engine_5_1x mo_jet_engine_4_1x mo_jet_engine_3_1x mo_jet_engine_2_1x mo_jet_engine_1_1x } }
+			}
+		}
+
+		allowed_modules = {
+			mo_aam_bvr_3
+			mo_aam_bvr_2
+			mo_aam_bvr_1
+			mo_aam_ir_2
+			mo_aam_ir_1
+			mo_autocannon_modern
+			mo_agm_3
+			mo_agm_2
+			mo_agm_1
+			mo_aam_ir_3
+			mo_jet_engine_5_1x
+			mo_jet_engine_4_1x
+			mo_jet_engine_3_1x
+			mo_jet_engine_2_1x
+			mo_jet_engine_1_1x
+		}
+	}
+
+	mo_ai_fighter_3 = {
+		priority = {
+			factor = 40
+			modifier = {
+				has_tech = modern_small_airframe
+				factor = 0
+			}
+		}
+
+		history = yes
+		target_variant = {
+			match_value = 4000
+			type = small_plane_airframe_3
+			modules = {
+				fixed_main_weapon_slot = { any_of = { mo_aam_bvr_3 mo_aam_bvr_2 mo_aam_bvr_1 mo_aam_ir_2 mo_aam_ir_1 mo_autocannon_modern } }
+				fixed_auxiliary_weapon_slot_1 = { any_of = { mo_agm_3 mo_agm_2 mo_agm_1 } }
+				fixed_auxiliary_weapon_slot_2 = { any_of = { mo_kab_3 mo_kab_2 mo_kab_1 } }
+				fixed_auxiliary_weapon_slot_3 = empty
+				engine_type_slot = { any_of = { mo_jet_engine_6_2x mo_jet_engine_5_2x mo_jet_engine_4_2x mo_jet_engine_3_2x mo_jet_engine_2_2x mo_jet_engine_1_2x } }
+			}
+		}
+
+		allowed_modules = {
+			mo_aam_bvr_3
+			mo_aam_bvr_2
+			mo_aam_bvr_1
+			mo_aam_ir_2
+			mo_aam_ir_1
+			mo_autocannon_modern
+			mo_agm_3
+			mo_agm_2
+			mo_agm_1
+			mo_kab_3
+			mo_kab_2
+			mo_kab_1
+			mo_jet_engine_6_2x
+			mo_jet_engine_5_2x
+			mo_jet_engine_4_2x
+			mo_jet_engine_3_2x
+			mo_jet_engine_2_2x
+			mo_jet_engine_1_2x
+		}
+	}
+
+	mo_ai_fighter_4 = {
+		priority = {
+			factor = 50
+		}
+
+		history = yes
+		target_variant = {
+			match_value = 5000
+			type = small_plane_airframe_4
+			modules = {
+				fixed_main_weapon_slot = { any_of = { mo_aam_bvr_4 mo_aam_bvr_3 mo_aam_bvr_2 mo_aam_bvr_1 mo_aam_ir_2 mo_aam_ir_1 mo_autocannon_modern } }
+				fixed_auxiliary_weapon_slot_1 = { any_of = { mo_agm_3 mo_agm_2 mo_agm_1 } }
+				fixed_auxiliary_weapon_slot_2 = { any_of = { mo_kab_3 mo_kab_2 mo_kab_1 } }
+				fixed_auxiliary_weapon_slot_3 = empty
+				engine_type_slot = { any_of = { mo_jet_engine_6_2x mo_jet_engine_5_2x mo_jet_engine_4_2x mo_jet_engine_3_2x mo_jet_engine_2_2x mo_jet_engine_1_2x } }
+			}
+		}
+
+		allowed_modules = {
+			mo_aam_bvr_4
+			mo_aam_bvr_3
+			mo_aam_bvr_2
+			mo_aam_bvr_1
+			mo_aam_ir_2
+			mo_aam_ir_1
+			mo_autocannon_modern
+			mo_agm_3
+			mo_agm_2
+			mo_agm_1
+			mo_kab_3
+			mo_kab_2
+			mo_kab_1
+			mo_jet_engine_6_2x
+			mo_jet_engine_5_2x
+			mo_jet_engine_4_2x
+			mo_jet_engine_3_2x
+			mo_jet_engine_2_2x
+			mo_jet_engine_1_2x
+		}
+	}
+}
+
+mo_ai_cas = {
+	category = air
+
+	blocked_for = { }
+	available_for = { }
+
+	roles = {
+		air_cas
+	}
+
+	priority = {
+		factor = 500
+	}
+
+	mo_ai_cas_1 = {
+		priority = {
+			factor = 10
+			modifier = {
+				has_tech = improved_small_airframe
+				factor = 0
+			}
+		}
+
+		history = yes
+		target_variant = {
+			match_value = 1000
+			type = small_plane_cas_airframe_1
+			modules = {
+				fixed_main_weapon_slot = { any_of = { mo_agm_3 mo_agm_2 mo_agm_1 } }
+				fixed_auxiliary_weapon_slot_1 = { any_of = { mo_kab_3 mo_kab_2 mo_kab_1 } }
+				engine_type_slot = { any_of = { mo_jet_engine_4_1x mo_jet_engine_3_1x mo_jet_engine_2_1x mo_jet_engine_1_1x } }
+			}
+		}
+
+		allowed_modules = {
+			mo_agm_3
+			mo_agm_2
+			mo_agm_1
+			mo_kab_3
+			mo_kab_2
+			mo_kab_1
+			mo_jet_engine_4_1x
+			mo_jet_engine_3_1x
+			mo_jet_engine_2_1x
+			mo_jet_engine_1_1x
+		}
+	}
+
+	mo_ai_cas_2 = {
+		priority = {
+			factor = 20
+			modifier = {
+				has_tech = advanced_small_airframe
+				factor = 0
+			}
+		}
+
+		history = yes
+		target_variant = {
+			match_value = 2000
+			type = small_plane_cas_airframe_2
+			modules = {
+				fixed_main_weapon_slot = { any_of = { mo_agm_3 mo_agm_2 mo_agm_1 } }
+				fixed_auxiliary_weapon_slot_1 = { any_of = { mo_kab_3 mo_kab_2 mo_kab_1 } }
+				fixed_auxiliary_weapon_slot_2 = mo_autocannon_modern
+				engine_type_slot = { any_of = { mo_jet_engine_5_2x mo_jet_engine_4_2x mo_jet_engine_3_2x mo_jet_engine_2_2x mo_jet_engine_1_2x } }
+			}
+		}
+
+		allowed_modules = {
+			mo_agm_3
+			mo_agm_2
+			mo_agm_1
+			mo_kab_3
+			mo_kab_2
+			mo_kab_1
+			mo_autocannon_modern
+			mo_jet_engine_5_2x
+			mo_jet_engine_4_2x
+			mo_jet_engine_3_2x
+			mo_jet_engine_2_2x
+			mo_jet_engine_1_2x
+		}
+	}
+
+	mo_ai_cas_3 = {
+		priority = {
+			factor = 30
+		}
+
+		history = yes
+		target_variant = {
+			match_value = 3000
+			type = small_plane_cas_airframe_3
+			modules = {
+				fixed_main_weapon_slot = { any_of = { mo_agm_3 mo_agm_2 mo_agm_1 } }
+				fixed_auxiliary_weapon_slot_1 = { any_of = { mo_kab_3 mo_kab_2 mo_kab_1 } }
+				fixed_auxiliary_weapon_slot_2 = mo_autocannon_modern
+				fixed_auxiliary_weapon_slot_3 = empty
+				engine_type_slot = { any_of = { mo_jet_engine_6_2x mo_jet_engine_5_2x mo_jet_engine_4_2x mo_jet_engine_3_2x mo_jet_engine_2_2x mo_jet_engine_1_2x } }
+			}
+		}
+
+		allowed_modules = {
+			mo_agm_3
+			mo_agm_2
+			mo_agm_1
+			mo_kab_3
+			mo_kab_2
+			mo_kab_1
+			mo_autocannon_modern
+			mo_jet_engine_6_2x
+			mo_jet_engine_5_2x
+			mo_jet_engine_4_2x
+			mo_jet_engine_3_2x
+			mo_jet_engine_2_2x
+			mo_jet_engine_1_2x
+		}
+	}
+}
+
+mo_ai_naval_strike = {
+	category = air
+
+	blocked_for = { }
+	available_for = { }
+
+	roles = {
+		air_naval_bomber
+	}
+
+	priority = {
+		factor = 150
+		modifier = {
+			num_of_naval_factories < 5
+			factor = 0
+		}
+	}
+
+	mo_ai_naval_strike_1 = {
+		priority = {
+			factor = 10
+			modifier = {
+				has_tech = improved_small_airframe
+				factor = 0
+			}
+		}
+
+		history = yes
+		target_variant = {
+			match_value = 1000
+			type = small_plane_naval_bomber_airframe_1
+			modules = {
+				fixed_main_weapon_slot = { any_of = { mo_ashm_3 mo_ashm_2 mo_ashm_1 } }
+				fixed_auxiliary_weapon_slot_1 = { any_of = { mo_aam_ir_2 mo_aam_ir_1 mo_autocannon_modern } }
+				engine_type_slot = { any_of = { mo_jet_engine_4_1x mo_jet_engine_3_1x mo_jet_engine_2_1x mo_jet_engine_1_1x } }
+			}
+		}
+
+		allowed_modules = {
+			mo_ashm_3
+			mo_ashm_2
+			mo_ashm_1
+			mo_aam_ir_2
+			mo_aam_ir_1
+			mo_autocannon_modern
+			mo_jet_engine_4_1x
+			mo_jet_engine_3_1x
+			mo_jet_engine_2_1x
+			mo_jet_engine_1_1x
+		}
+	}
+
+	mo_ai_naval_strike_2 = {
+		priority = {
+			factor = 20
+			modifier = {
+				has_tech = advanced_small_airframe
+				factor = 0
+			}
+		}
+
+		history = yes
+		target_variant = {
+			match_value = 2000
+			type = small_plane_naval_bomber_airframe_2
+			modules = {
+				fixed_main_weapon_slot = { any_of = { mo_ashm_3 mo_ashm_2 mo_ashm_1 } }
+				fixed_auxiliary_weapon_slot_1 = { any_of = { mo_aam_ir_3 mo_aam_ir_2 mo_aam_ir_1 mo_autocannon_modern } }
+				fixed_auxiliary_weapon_slot_2 = empty
+				engine_type_slot = { any_of = { mo_jet_engine_5_2x mo_jet_engine_4_2x mo_jet_engine_3_2x mo_jet_engine_2_2x mo_jet_engine_1_2x } }
+			}
+		}
+
+		allowed_modules = {
+			mo_ashm_3
+			mo_ashm_2
+			mo_ashm_1
+			mo_aam_ir_3
+			mo_aam_ir_2
+			mo_aam_ir_1
+			mo_autocannon_modern
+			mo_jet_engine_5_2x
+			mo_jet_engine_4_2x
+			mo_jet_engine_3_2x
+			mo_jet_engine_2_2x
+			mo_jet_engine_1_2x
+		}
+	}
+
+	mo_ai_naval_strike_3 = {
+		priority = {
+			factor = 30
+		}
+
+		history = yes
+		target_variant = {
+			match_value = 3000
+			type = small_plane_naval_bomber_airframe_3
+			modules = {
+				fixed_main_weapon_slot = { any_of = { mo_ashm_3 mo_ashm_2 mo_ashm_1 } }
+				fixed_auxiliary_weapon_slot_1 = { any_of = { mo_aam_ir_3 mo_aam_ir_2 mo_aam_ir_1 mo_autocannon_modern } }
+				fixed_auxiliary_weapon_slot_2 = empty
+				fixed_auxiliary_weapon_slot_3 = empty
+				engine_type_slot = { any_of = { mo_jet_engine_6_2x mo_jet_engine_5_2x mo_jet_engine_4_2x mo_jet_engine_3_2x mo_jet_engine_2_2x mo_jet_engine_1_2x } }
+			}
+		}
+
+		allowed_modules = {
+			mo_ashm_3
+			mo_ashm_2
+			mo_ashm_1
+			mo_aam_ir_3
+			mo_aam_ir_2
+			mo_aam_ir_1
+			mo_autocannon_modern
+			mo_jet_engine_6_2x
+			mo_jet_engine_5_2x
+			mo_jet_engine_4_2x
+			mo_jet_engine_3_2x
+			mo_jet_engine_2_2x
+			mo_jet_engine_1_2x
+		}
+	}
+}
+
+mo_ai_heavy_fighter = {
+	category = air
+
+	blocked_for = { }
+	available_for = { }
+
+	roles = {
+		air_heavy_fighter
+	}
+
+	priority = {
+		factor = 100
+		modifier = {
+			num_of_military_factories < 25
+			factor = 0
+		}
+	}
+
+	mo_ai_heavy_fighter_1 = {
+		priority = {
+			factor = 10
+			modifier = {
+				has_tech = improved_medium_airframe
+				factor = 0
+			}
+		}
+
+		history = yes
+		target_variant = {
+			match_value = 1000
+			type = medium_plane_fighter_airframe_1
+			modules = {
+				fixed_main_weapon_slot = { any_of = { mo_aam_bvr_2 mo_aam_bvr_1 mo_aam_ir_2 mo_aam_ir_1 mo_autocannon_modern } }
+				fixed_auxiliary_weapon_slot_1 = { any_of = { mo_aam_bvr_2 mo_aam_bvr_1 mo_aam_ir_2 mo_aam_ir_1 mo_autocannon_modern } }
+				fixed_auxiliary_weapon_slot_2 = { any_of = { mo_aam_ir_2 mo_aam_ir_1 mo_autocannon_modern } }
+				fixed_auxiliary_weapon_slot_3 = empty
+				engine_type_slot = { any_of = { mo_jet_engine_4_2x mo_jet_engine_3_2x mo_jet_engine_2_2x mo_jet_engine_1_2x } }
+			}
+		}
+
+		allowed_modules = {
+			mo_aam_bvr_2
+			mo_aam_bvr_1
+			mo_aam_ir_2
+			mo_aam_ir_1
+			mo_autocannon_modern
+			mo_jet_engine_4_2x
+			mo_jet_engine_3_2x
+			mo_jet_engine_2_2x
+			mo_jet_engine_1_2x
+		}
+	}
+
+	mo_ai_heavy_fighter_2 = {
+		priority = {
+			factor = 20
+			modifier = {
+				has_tech = advanced_medium_airframe
+				factor = 0
+			}
+		}
+
+		history = yes
+		target_variant = {
+			match_value = 2000
+			type = medium_plane_fighter_airframe_2
+			modules = {
+				fixed_main_weapon_slot = { any_of = { mo_aam_bvr_3 mo_aam_bvr_2 mo_aam_bvr_1 mo_aam_ir_2 mo_aam_ir_1 mo_autocannon_modern } }
+				fixed_auxiliary_weapon_slot_1 = { any_of = { mo_aam_bvr_3 mo_aam_bvr_2 mo_aam_bvr_1 mo_aam_ir_2 mo_aam_ir_1 mo_autocannon_modern } }
+				fixed_auxiliary_weapon_slot_2 = { any_of = { mo_aam_ir_3 mo_aam_ir_2 mo_aam_ir_1 mo_autocannon_modern } }
+				fixed_auxiliary_weapon_slot_3 = empty
+				engine_type_slot = { any_of = { mo_jet_engine_5_2x mo_jet_engine_4_2x mo_jet_engine_3_2x mo_jet_engine_2_2x mo_jet_engine_1_2x } }
+			}
+		}
+
+		allowed_modules = {
+			mo_aam_bvr_3
+			mo_aam_bvr_2
+			mo_aam_bvr_1
+			mo_aam_ir_2
+			mo_aam_ir_1
+			mo_autocannon_modern
+			mo_aam_ir_3
+			mo_jet_engine_5_2x
+			mo_jet_engine_4_2x
+			mo_jet_engine_3_2x
+			mo_jet_engine_2_2x
+			mo_jet_engine_1_2x
+		}
+	}
+
+	mo_ai_heavy_fighter_3 = {
+		priority = {
+			factor = 30
+		}
+
+		history = yes
+		target_variant = {
+			match_value = 3000
+			type = medium_plane_fighter_airframe_3
+			modules = {
+				fixed_main_weapon_slot = { any_of = { mo_aam_bvr_3 mo_aam_bvr_2 mo_aam_bvr_1 mo_aam_ir_2 mo_aam_ir_1 mo_autocannon_modern } }
+				fixed_auxiliary_weapon_slot_1 = { any_of = { mo_aam_bvr_3 mo_aam_bvr_2 mo_aam_bvr_1 mo_aam_ir_2 mo_aam_ir_1 mo_autocannon_modern } }
+				fixed_auxiliary_weapon_slot_2 = { any_of = { mo_aam_ir_3 mo_aam_ir_2 mo_aam_ir_1 mo_autocannon_modern } }
+				fixed_auxiliary_weapon_slot_3 = empty
+				fixed_auxiliary_weapon_slot_4 = empty
+				engine_type_slot = { any_of = { mo_jet_engine_6_2x mo_jet_engine_5_2x mo_jet_engine_4_2x mo_jet_engine_3_2x mo_jet_engine_2_2x mo_jet_engine_1_2x } }
+			}
+		}
+
+		allowed_modules = {
+			mo_aam_bvr_3
+			mo_aam_bvr_2
+			mo_aam_bvr_1
+			mo_aam_ir_2
+			mo_aam_ir_1
+			mo_autocannon_modern
+			mo_aam_ir_3
+			mo_jet_engine_6_2x
+			mo_jet_engine_5_2x
+			mo_jet_engine_4_2x
+			mo_jet_engine_3_2x
+			mo_jet_engine_2_2x
+			mo_jet_engine_1_2x
+		}
+	}
+}
+
+mo_ai_strike = {
+	category = air
+
+	blocked_for = { }
+	available_for = { }
+
+	roles = {
+		air_tactical_bomber
+	}
+
+	priority = {
+		factor = 250
+		modifier = {
+			num_of_military_factories < 15
+			factor = 0
+		}
+	}
+
+	mo_ai_strike_0 = {
+		priority = {
+			factor = 10
+			modifier = {
+				has_tech = basic_medium_airframe
+				factor = 0
+			}
+		}
+
+		history = yes
+		target_variant = {
+			match_value = 1000
+			type = medium_plane_airframe_0
+			modules = {
+				fixed_main_weapon_slot = medium_bomb_bay
+				fixed_auxiliary_weapon_slot_1 = { any_of = { mo_kab_3 mo_kab_2 mo_kab_1 } }
+				fixed_auxiliary_weapon_slot_2 = { any_of = { mo_agm_3 mo_agm_2 mo_agm_1 } }
+				fixed_auxiliary_weapon_slot_3 = empty
+				engine_type_slot = { any_of = { mo_jet_engine_3_2x mo_jet_engine_2_2x mo_jet_engine_1_2x } }
+			}
+		}
+
+		allowed_modules = {
+			medium_bomb_bay
+			mo_kab_3
+			mo_kab_2
+			mo_kab_1
+			mo_agm_3
+			mo_agm_2
+			mo_agm_1
+			mo_jet_engine_3_2x
+			mo_jet_engine_2_2x
+			mo_jet_engine_1_2x
+		}
+	}
+
+	mo_ai_strike_1 = {
+		priority = {
+			factor = 20
+			modifier = {
+				has_tech = improved_medium_airframe
+				factor = 0
+			}
+		}
+
+		history = yes
+		target_variant = {
+			match_value = 2000
+			type = medium_plane_airframe_1
+			modules = {
+				fixed_main_weapon_slot = medium_bomb_bay
+				fixed_auxiliary_weapon_slot_1 = { any_of = { mo_kab_3 mo_kab_2 mo_kab_1 } }
+				fixed_auxiliary_weapon_slot_2 = { any_of = { mo_agm_3 mo_agm_2 mo_agm_1 } }
+				fixed_auxiliary_weapon_slot_3 = empty
+				engine_type_slot = { any_of = { mo_jet_engine_4_2x mo_jet_engine_3_2x mo_jet_engine_2_2x mo_jet_engine_1_2x } }
+			}
+		}
+
+		allowed_modules = {
+			medium_bomb_bay
+			mo_kab_3
+			mo_kab_2
+			mo_kab_1
+			mo_agm_3
+			mo_agm_2
+			mo_agm_1
+			mo_jet_engine_4_2x
+			mo_jet_engine_3_2x
+			mo_jet_engine_2_2x
+			mo_jet_engine_1_2x
+		}
+	}
+
+	mo_ai_strike_2 = {
+		priority = {
+			factor = 30
+			modifier = {
+				has_tech = advanced_medium_airframe
+				factor = 0
+			}
+		}
+
+		history = yes
+		target_variant = {
+			match_value = 3000
+			type = medium_plane_airframe_2
+			modules = {
+				fixed_main_weapon_slot = medium_bomb_bay
+				fixed_auxiliary_weapon_slot_1 = { any_of = { mo_kab_3 mo_kab_2 mo_kab_1 } }
+				fixed_auxiliary_weapon_slot_2 = { any_of = { mo_agm_3 mo_agm_2 mo_agm_1 } }
+				fixed_auxiliary_weapon_slot_3 = empty
+				engine_type_slot = { any_of = { mo_jet_engine_5_2x mo_jet_engine_4_2x mo_jet_engine_3_2x mo_jet_engine_2_2x mo_jet_engine_1_2x } }
+			}
+		}
+
+		allowed_modules = {
+			medium_bomb_bay
+			mo_kab_3
+			mo_kab_2
+			mo_kab_1
+			mo_agm_3
+			mo_agm_2
+			mo_agm_1
+			mo_jet_engine_5_2x
+			mo_jet_engine_4_2x
+			mo_jet_engine_3_2x
+			mo_jet_engine_2_2x
+			mo_jet_engine_1_2x
+		}
+	}
+
+	mo_ai_strike_3 = {
+		priority = {
+			factor = 40
+		}
+
+		history = yes
+		target_variant = {
+			match_value = 4000
+			type = medium_plane_airframe_3
+			modules = {
+				fixed_main_weapon_slot = medium_bomb_bay
+				fixed_auxiliary_weapon_slot_1 = { any_of = { mo_kab_3 mo_kab_2 mo_kab_1 } }
+				fixed_auxiliary_weapon_slot_2 = { any_of = { mo_agm_3 mo_agm_2 mo_agm_1 } }
+				fixed_auxiliary_weapon_slot_3 = { any_of = { mo_agm_3 mo_agm_2 mo_agm_1 } }
+				fixed_auxiliary_weapon_slot_4 = empty
+				engine_type_slot = { any_of = { mo_jet_engine_6_2x mo_jet_engine_5_2x mo_jet_engine_4_2x mo_jet_engine_3_2x mo_jet_engine_2_2x mo_jet_engine_1_2x } }
+			}
+		}
+
+		allowed_modules = {
+			medium_bomb_bay
+			mo_kab_3
+			mo_kab_2
+			mo_kab_1
+			mo_agm_3
+			mo_agm_2
+			mo_agm_1
+			mo_jet_engine_6_2x
+			mo_jet_engine_5_2x
+			mo_jet_engine_4_2x
+			mo_jet_engine_3_2x
+			mo_jet_engine_2_2x
+			mo_jet_engine_1_2x
+		}
+	}
+}
+
+mo_ai_missile_carrier = {
+	category = air
+
+	blocked_for = { }
+	available_for = { }
+
+	roles = {
+		air_strategic_bomber
+	}
+
+	priority = {
+		factor = 100
+		modifier = {
+			num_of_military_factories < 40
+			factor = 0
+		}
+	}
+
+	mo_ai_missile_carrier_1 = {
+		priority = {
+			factor = 10
+			modifier = {
+				has_tech = improved_large_airframe
+				factor = 0
+			}
+		}
+
+		history = yes
+		target_variant = {
+			match_value = 1000
+			type = large_plane_airframe_1
+			modules = {
+				fixed_main_weapon_slot = large_bomb_bay
+				fixed_auxiliary_weapon_slot_1 = large_bomb_bay
+				fixed_auxiliary_weapon_slot_2 = { any_of = { mo_ashm_3 mo_ashm_2 mo_ashm_1 } }
+				fixed_auxiliary_weapon_slot_3 = empty
+				engine_type_slot = { any_of = { mo_jet_engine_4_4x mo_jet_engine_3_4x mo_jet_engine_2_4x mo_jet_engine_1_4x } }
+			}
+		}
+
+		allowed_modules = {
+			large_bomb_bay
+			mo_ashm_3
+			mo_ashm_2
+			mo_ashm_1
+			mo_jet_engine_4_4x
+			mo_jet_engine_3_4x
+			mo_jet_engine_2_4x
+			mo_jet_engine_1_4x
+		}
+	}
+
+	mo_ai_missile_carrier_2 = {
+		priority = {
+			factor = 20
+			modifier = {
+				has_tech = advanced_large_airframe
+				factor = 0
+			}
+		}
+
+		history = yes
+		target_variant = {
+			match_value = 2000
+			type = large_plane_airframe_2
+			modules = {
+				fixed_main_weapon_slot = large_bomb_bay
+				fixed_auxiliary_weapon_slot_1 = large_bomb_bay
+				fixed_auxiliary_weapon_slot_2 = { any_of = { mo_ashm_3 mo_ashm_2 mo_ashm_1 } }
+				fixed_auxiliary_weapon_slot_3 = empty
+				fixed_auxiliary_weapon_slot_4 = empty
+				engine_type_slot = { any_of = { mo_jet_engine_5_4x mo_jet_engine_4_4x mo_jet_engine_3_4x mo_jet_engine_2_4x mo_jet_engine_1_4x } }
+			}
+		}
+
+		allowed_modules = {
+			large_bomb_bay
+			mo_ashm_3
+			mo_ashm_2
+			mo_ashm_1
+			mo_jet_engine_5_4x
+			mo_jet_engine_4_4x
+			mo_jet_engine_3_4x
+			mo_jet_engine_2_4x
+			mo_jet_engine_1_4x
+		}
+	}
+
+	mo_ai_missile_carrier_3 = {
+		priority = {
+			factor = 30
+		}
+
+		history = yes
+		target_variant = {
+			match_value = 3000
+			type = large_plane_airframe_3
+			modules = {
+				fixed_main_weapon_slot = large_bomb_bay
+				fixed_auxiliary_weapon_slot_1 = large_bomb_bay
+				fixed_auxiliary_weapon_slot_2 = large_bomb_bay
+				fixed_auxiliary_weapon_slot_3 = empty
+				fixed_auxiliary_weapon_slot_4 = empty
+				engine_type_slot = { any_of = { mo_jet_engine_6_4x mo_jet_engine_5_4x mo_jet_engine_4_4x mo_jet_engine_3_4x mo_jet_engine_2_4x mo_jet_engine_1_4x } }
+			}
+		}
+
+		allowed_modules = {
+			large_bomb_bay
+			mo_jet_engine_6_4x
+			mo_jet_engine_5_4x
+			mo_jet_engine_4_4x
+			mo_jet_engine_3_4x
+			mo_jet_engine_2_4x
+			mo_jet_engine_1_4x
+		}
+	}
+}
+
+mo_ai_patrol = {
+	category = air
+
+	blocked_for = { }
+	available_for = { }
+
+	roles = {
+		air_maritime_patrol
+	}
+
+	priority = {
+		factor = 80
+		modifier = {
+			num_of_naval_factories < 10
+			factor = 0
+		}
+	}
+
+	mo_ai_patrol_1 = {
+		priority = {
+			factor = 10
+			modifier = {
+				has_tech = improved_large_airframe
+				factor = 0
+			}
+		}
+
+		history = yes
+		target_variant = {
+			match_value = 1000
+			type = large_plane_maritime_patrol_plane_airframe_1
+			modules = {
+				fixed_main_weapon_slot = { any_of = { mo_ashm_3 mo_ashm_2 mo_ashm_1 } }
+				fixed_auxiliary_weapon_slot_1 = { any_of = { mo_ashm_3 mo_ashm_2 mo_ashm_1 } }
+				fixed_auxiliary_weapon_slot_2 = empty
+				fixed_auxiliary_weapon_slot_3 = empty
+				engine_type_slot = { any_of = { mo_jet_engine_4_4x mo_jet_engine_3_4x mo_jet_engine_2_4x mo_jet_engine_1_4x } }
+			}
+		}
+
+		allowed_modules = {
+			mo_ashm_3
+			mo_ashm_2
+			mo_ashm_1
+			mo_jet_engine_4_4x
+			mo_jet_engine_3_4x
+			mo_jet_engine_2_4x
+			mo_jet_engine_1_4x
+		}
+	}
+
+	mo_ai_patrol_2 = {
+		priority = {
+			factor = 20
+			modifier = {
+				has_tech = advanced_large_airframe
+				factor = 0
+			}
+		}
+
+		history = yes
+		target_variant = {
+			match_value = 2000
+			type = large_plane_maritime_patrol_plane_airframe_2
+			modules = {
+				fixed_main_weapon_slot = { any_of = { mo_ashm_3 mo_ashm_2 mo_ashm_1 } }
+				fixed_auxiliary_weapon_slot_1 = { any_of = { mo_ashm_3 mo_ashm_2 mo_ashm_1 } }
+				fixed_auxiliary_weapon_slot_2 = empty
+				fixed_auxiliary_weapon_slot_3 = empty
+				fixed_auxiliary_weapon_slot_4 = empty
+				engine_type_slot = { any_of = { mo_jet_engine_5_4x mo_jet_engine_4_4x mo_jet_engine_3_4x mo_jet_engine_2_4x mo_jet_engine_1_4x } }
+			}
+		}
+
+		allowed_modules = {
+			mo_ashm_3
+			mo_ashm_2
+			mo_ashm_1
+			mo_jet_engine_5_4x
+			mo_jet_engine_4_4x
+			mo_jet_engine_3_4x
+			mo_jet_engine_2_4x
+			mo_jet_engine_1_4x
+		}
+	}
+
+	mo_ai_patrol_3 = {
+		priority = {
+			factor = 30
+		}
+
+		history = yes
+		target_variant = {
+			match_value = 3000
+			type = large_plane_maritime_patrol_plane_airframe_3
+			modules = {
+				fixed_main_weapon_slot = { any_of = { mo_ashm_3 mo_ashm_2 mo_ashm_1 } }
+				fixed_auxiliary_weapon_slot_1 = { any_of = { mo_ashm_3 mo_ashm_2 mo_ashm_1 } }
+				fixed_auxiliary_weapon_slot_2 = empty
+				fixed_auxiliary_weapon_slot_3 = empty
+				fixed_auxiliary_weapon_slot_4 = empty
+				engine_type_slot = { any_of = { mo_jet_engine_6_4x mo_jet_engine_5_4x mo_jet_engine_4_4x mo_jet_engine_3_4x mo_jet_engine_2_4x mo_jet_engine_1_4x } }
+			}
+		}
+
+		allowed_modules = {
+			mo_ashm_3
+			mo_ashm_2
+			mo_ashm_1
+			mo_jet_engine_6_4x
+			mo_jet_engine_5_4x
+			mo_jet_engine_4_4x
+			mo_jet_engine_3_4x
+			mo_jet_engine_2_4x
+			mo_jet_engine_1_4x
+		}
+	}
+}
+
+mo_ai_deck_fighter = {
+	category = air
+
+	blocked_for = { }
+	available_for = { }
+
+	roles = {
+		air_cv_fighter
+	}
+
+	priority = {
+		factor = 300
+		modifier = {
+			num_of_naval_factories < 10
+			factor = 0
+		}
+	}
+
+	mo_ai_deck_fighter_1 = {
+		priority = {
+			factor = 10
+			modifier = {
+				has_tech = improved_small_airframe
+				factor = 0
+			}
+		}
+
+		history = yes
+		target_variant = {
+			match_value = 1000
+			type = cv_small_plane_airframe_1
+			modules = {
+				fixed_main_weapon_slot = { any_of = { mo_aam_bvr_2 mo_aam_bvr_1 mo_aam_ir_2 mo_aam_ir_1 mo_autocannon_modern } }
+				fixed_auxiliary_weapon_slot_1 = { any_of = { mo_aam_ir_2 mo_aam_ir_1 mo_autocannon_modern } }
+				engine_type_slot = { any_of = { mo_jet_engine_4_1x mo_jet_engine_3_1x mo_jet_engine_2_1x mo_jet_engine_1_1x } }
+			}
+		}
+
+		allowed_modules = {
+			mo_aam_bvr_2
+			mo_aam_bvr_1
+			mo_aam_ir_2
+			mo_aam_ir_1
+			mo_autocannon_modern
+			mo_jet_engine_4_1x
+			mo_jet_engine_3_1x
+			mo_jet_engine_2_1x
+			mo_jet_engine_1_1x
+		}
+	}
+
+	mo_ai_deck_fighter_2 = {
+		priority = {
+			factor = 20
+			modifier = {
+				has_tech = advanced_small_airframe
+				factor = 0
+			}
+		}
+
+		history = yes
+		target_variant = {
+			match_value = 2000
+			type = cv_small_plane_airframe_2
+			modules = {
+				fixed_main_weapon_slot = { any_of = { mo_aam_bvr_3 mo_aam_bvr_2 mo_aam_bvr_1 mo_aam_ir_2 mo_aam_ir_1 mo_autocannon_modern } }
+				fixed_auxiliary_weapon_slot_1 = { any_of = { mo_agm_3 mo_agm_2 mo_agm_1 } }
+				fixed_auxiliary_weapon_slot_2 = { any_of = { mo_aam_ir_3 mo_aam_ir_2 mo_aam_ir_1 mo_autocannon_modern } }
+				engine_type_slot = { any_of = { mo_jet_engine_5_2x mo_jet_engine_4_2x mo_jet_engine_3_2x mo_jet_engine_2_2x mo_jet_engine_1_2x } }
+			}
+		}
+
+		allowed_modules = {
+			mo_aam_bvr_3
+			mo_aam_bvr_2
+			mo_aam_bvr_1
+			mo_aam_ir_2
+			mo_aam_ir_1
+			mo_autocannon_modern
+			mo_agm_3
+			mo_agm_2
+			mo_agm_1
+			mo_aam_ir_3
+			mo_jet_engine_5_2x
+			mo_jet_engine_4_2x
+			mo_jet_engine_3_2x
+			mo_jet_engine_2_2x
+			mo_jet_engine_1_2x
+		}
+	}
+
+	mo_ai_deck_fighter_3 = {
+		priority = {
+			factor = 30
+			modifier = {
+				has_tech = modern_small_airframe
+				factor = 0
+			}
+		}
+
+		history = yes
+		target_variant = {
+			match_value = 3000
+			type = cv_small_plane_airframe_3
+			modules = {
+				fixed_main_weapon_slot = { any_of = { mo_aam_bvr_3 mo_aam_bvr_2 mo_aam_bvr_1 mo_aam_ir_2 mo_aam_ir_1 mo_autocannon_modern } }
+				fixed_auxiliary_weapon_slot_1 = { any_of = { mo_agm_3 mo_agm_2 mo_agm_1 } }
+				fixed_auxiliary_weapon_slot_2 = { any_of = { mo_kab_3 mo_kab_2 mo_kab_1 } }
+				fixed_auxiliary_weapon_slot_3 = empty
+				engine_type_slot = { any_of = { mo_jet_engine_6_2x mo_jet_engine_5_2x mo_jet_engine_4_2x mo_jet_engine_3_2x mo_jet_engine_2_2x mo_jet_engine_1_2x } }
+			}
+		}
+
+		allowed_modules = {
+			mo_aam_bvr_3
+			mo_aam_bvr_2
+			mo_aam_bvr_1
+			mo_aam_ir_2
+			mo_aam_ir_1
+			mo_autocannon_modern
+			mo_agm_3
+			mo_agm_2
+			mo_agm_1
+			mo_kab_3
+			mo_kab_2
+			mo_kab_1
+			mo_jet_engine_6_2x
+			mo_jet_engine_5_2x
+			mo_jet_engine_4_2x
+			mo_jet_engine_3_2x
+			mo_jet_engine_2_2x
+			mo_jet_engine_1_2x
+		}
+	}
+
+	mo_ai_deck_fighter_4 = {
+		priority = {
+			factor = 40
+		}
+
+		history = yes
+		target_variant = {
+			match_value = 4000
+			type = cv_small_plane_airframe_4
+			modules = {
+				fixed_main_weapon_slot = { any_of = { mo_aam_bvr_4 mo_aam_bvr_3 mo_aam_bvr_2 mo_aam_bvr_1 mo_aam_ir_2 mo_aam_ir_1 mo_autocannon_modern } }
+				fixed_auxiliary_weapon_slot_1 = { any_of = { mo_agm_3 mo_agm_2 mo_agm_1 } }
+				fixed_auxiliary_weapon_slot_2 = { any_of = { mo_kab_3 mo_kab_2 mo_kab_1 } }
+				fixed_auxiliary_weapon_slot_3 = empty
+				engine_type_slot = { any_of = { mo_jet_engine_6_2x mo_jet_engine_5_2x mo_jet_engine_4_2x mo_jet_engine_3_2x mo_jet_engine_2_2x mo_jet_engine_1_2x } }
+			}
+		}
+
+		allowed_modules = {
+			mo_aam_bvr_4
+			mo_aam_bvr_3
+			mo_aam_bvr_2
+			mo_aam_bvr_1
+			mo_aam_ir_2
+			mo_aam_ir_1
+			mo_autocannon_modern
+			mo_agm_3
+			mo_agm_2
+			mo_agm_1
+			mo_kab_3
+			mo_kab_2
+			mo_kab_1
+			mo_jet_engine_6_2x
+			mo_jet_engine_5_2x
+			mo_jet_engine_4_2x
+			mo_jet_engine_3_2x
+			mo_jet_engine_2_2x
+			mo_jet_engine_1_2x
+		}
+	}
+}
+
+mo_ai_deck_strike = {
+	category = air
+
+	blocked_for = { }
+	available_for = { }
+
+	roles = {
+		air_cv_naval_bomber
+	}
+
+	priority = {
+		factor = 60
+		modifier = {
+			num_of_naval_factories < 10
+			factor = 0
+		}
+	}
+
+	mo_ai_deck_strike_1 = {
+		priority = {
+			factor = 10
+			modifier = {
+				has_tech = improved_small_airframe
+				factor = 0
+			}
+		}
+
+		history = yes
+		target_variant = {
+			match_value = 1000
+			type = cv_small_plane_naval_bomber_airframe_1
+			modules = {
+				fixed_main_weapon_slot = { any_of = { mo_ashm_3 mo_ashm_2 mo_ashm_1 } }
+				fixed_auxiliary_weapon_slot_1 = { any_of = { mo_aam_ir_2 mo_aam_ir_1 mo_autocannon_modern } }
+				engine_type_slot = { any_of = { mo_jet_engine_4_1x mo_jet_engine_3_1x mo_jet_engine_2_1x mo_jet_engine_1_1x } }
+			}
+		}
+
+		allowed_modules = {
+			mo_ashm_3
+			mo_ashm_2
+			mo_ashm_1
+			mo_aam_ir_2
+			mo_aam_ir_1
+			mo_autocannon_modern
+			mo_jet_engine_4_1x
+			mo_jet_engine_3_1x
+			mo_jet_engine_2_1x
+			mo_jet_engine_1_1x
+		}
+	}
+
+	mo_ai_deck_strike_2 = {
+		priority = {
+			factor = 20
+			modifier = {
+				has_tech = advanced_small_airframe
+				factor = 0
+			}
+		}
+
+		history = yes
+		target_variant = {
+			match_value = 2000
+			type = cv_small_plane_naval_bomber_airframe_2
+			modules = {
+				fixed_main_weapon_slot = { any_of = { mo_ashm_3 mo_ashm_2 mo_ashm_1 } }
+				fixed_auxiliary_weapon_slot_1 = { any_of = { mo_aam_ir_3 mo_aam_ir_2 mo_aam_ir_1 mo_autocannon_modern } }
+				fixed_auxiliary_weapon_slot_2 = empty
+				engine_type_slot = { any_of = { mo_jet_engine_5_2x mo_jet_engine_4_2x mo_jet_engine_3_2x mo_jet_engine_2_2x mo_jet_engine_1_2x } }
+			}
+		}
+
+		allowed_modules = {
+			mo_ashm_3
+			mo_ashm_2
+			mo_ashm_1
+			mo_aam_ir_3
+			mo_aam_ir_2
+			mo_aam_ir_1
+			mo_autocannon_modern
+			mo_jet_engine_5_2x
+			mo_jet_engine_4_2x
+			mo_jet_engine_3_2x
+			mo_jet_engine_2_2x
+			mo_jet_engine_1_2x
+		}
+	}
+
+	mo_ai_deck_strike_3 = {
+		priority = {
+			factor = 30
+		}
+
+		history = yes
+		target_variant = {
+			match_value = 3000
+			type = cv_small_plane_naval_bomber_airframe_3
+			modules = {
+				fixed_main_weapon_slot = { any_of = { mo_ashm_3 mo_ashm_2 mo_ashm_1 } }
+				fixed_auxiliary_weapon_slot_1 = { any_of = { mo_aam_ir_3 mo_aam_ir_2 mo_aam_ir_1 mo_autocannon_modern } }
+				fixed_auxiliary_weapon_slot_2 = empty
+				fixed_auxiliary_weapon_slot_3 = empty
+				engine_type_slot = { any_of = { mo_jet_engine_6_2x mo_jet_engine_5_2x mo_jet_engine_4_2x mo_jet_engine_3_2x mo_jet_engine_2_2x mo_jet_engine_1_2x } }
+			}
+		}
+
+		allowed_modules = {
+			mo_ashm_3
+			mo_ashm_2
+			mo_ashm_1
+			mo_aam_ir_3
+			mo_aam_ir_2
+			mo_aam_ir_1
+			mo_autocannon_modern
+			mo_jet_engine_6_2x
+			mo_jet_engine_5_2x
+			mo_jet_engine_4_2x
+			mo_jet_engine_3_2x
+			mo_jet_engine_2_2x
+			mo_jet_engine_1_2x
+		}
+	}
+}
