@@ -273,17 +273,10 @@ objectTypes = {
 	}
 	pdxmesh = {
 		name = "mo_truck_ural_mesh"
-		file = "gfx/models/units/vehicles/USA/M35.mesh"
+		file = "gfx/models/units/vehicles/SOV/ural.mesh"
 
-		animation = { id = "idle"			type = "generic_motorized_01_idle_animation" }
-		animation = { id = "move"			type = "generic_motorized_01_move_animation" }
-		meshsettings = {
-			index = 0
-			texture_diffuse = "M35_diffuse.dds"
-			texture_normal = "USA_vehicle_normaltex.dds"
-			texture_specular = "USA_vehicle_speculartex.dds"
-			shader = "PdxMeshAdvanced"
-		}
+		animation = { id = "idle"			type = "SOV_ural_idle_animation" }
+		animation = { id = "move"			type = "SOV_ural_moving_animation" }
 	}
 	pdxmesh = {
 		name = "mo_ifv_bradley_mesh"
@@ -306,9 +299,6 @@ objectTypes = {
 	pdxmesh = {
 		name = "mo_truck_m35_mesh"
 		file = "gfx/models/units/vehicles/USA/M35.mesh"
-
-		animation = { id = "idle"			type = "generic_motorized_01_idle_animation" }
-		animation = { id = "move"			type = "generic_motorized_01_move_animation" }
 	}
 	pdxmesh = {
 		name = "mo_apc_btr4_mesh"
