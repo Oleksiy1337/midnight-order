@@ -1,7 +1,7 @@
 # Индия: военно-воздушные силы на 1 января 2027 года
 air_wings = {
 	429 = { # Eastern Punjab
-		small_plane_airframe_3 = { owner = "RAJ" amount = 24 version_name = "Rafale F4" }
+		small_plane_airframe_2 = { owner = "RAJ" amount = 24 version_name = "Rafale F4" }
 		small_plane_airframe_2 = { owner = "RAJ" amount = 48 version_name = "Су-30МКИ" }
 		small_plane_airframe_1 = { owner = "RAJ" amount = 24 version_name = "МиГ-29" }
 	}
@@ -28,7 +28,7 @@ air_wings = {
 		small_plane_airframe_2 = { owner = "RAJ" amount = 72 version_name = "Су-30МКИ" }
 	}
 	455 = { # Gorkhaland
-		small_plane_airframe_3 = { owner = "RAJ" amount = 24 version_name = "Rafale F4" }
+		small_plane_airframe_2 = { owner = "RAJ" amount = 24 version_name = "Rafale F4" }
 	}
 	469 = { # Maharashtra
 		small_plane_airframe_2 = { owner = "RAJ" amount = 48 version_name = "Су-30МКИ" }

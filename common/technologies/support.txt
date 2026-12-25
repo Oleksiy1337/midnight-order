@@ -1432,7 +1432,7 @@ technologies = {
 			if = {
 				limit = {
 					has_dlc = "Thunder at Our Gates"
-					tag = SOV
+					tag = RUS
 					is_ai = yes
 				}
 				add_units_to_division_template = {
@@ -1934,7 +1934,7 @@ technologies = {
 			modifier = {
 				OR = {
 					TAG = GER
-					tag = SOV
+					tag = RUS
 				}
 				factor = 1.5
 			}

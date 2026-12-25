@@ -28,6 +28,7 @@ set_popularities = {
 recruit_character = TAI_lai_ching_te
 
 set_technology = {
+	mo_dome_ew_2025 = 1
 	engines_1 = 1
 	engines_2 = 1
 	engines_3 = 1
@@ -238,7 +239,6 @@ if = {
 		improved_medium_airframe = 1
 		improved_small_airframe = 1
 		survivability_studies = 1
-		advanced_small_airframe = 1
 	}
 	else = {
 		set_technology = {
@@ -258,7 +258,6 @@ if = {
 			CAS3 = 1
 			fighter2 = 1
 			tactical_bomber2 = 1
-			fighter3 = 1
 			heavy_fighter2 = 1
 			improved_transport_plane = 1
 			naval_bomber2 = 1

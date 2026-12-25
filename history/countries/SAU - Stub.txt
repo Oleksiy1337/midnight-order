@@ -39,6 +39,11 @@ if = {
 	else = { set_naval_oob = "MO_SAU_2027_naval_legacy" }
 }
 set_technology = {
+	mo_mbt_gen1_1960 = 1
+	mo_mbt_gen2_1980 = 1
+	mo_mbt_gen3_2000 = 1
+	mo_mbt_gen3p_2024 = 1
+	mo_fpv_drones_2023 = 1
 	gw_artillery = 1
 	interwar_antitank = 1
 	rocket_artillery = 1
@@ -224,7 +229,6 @@ if = {
 		improved_medium_airframe = 1
 		improved_small_airframe = 1
 		survivability_studies = 1
-		advanced_small_airframe = 1
 		air_torpedoe_2 = 1
 		aa_cannon_2 = 1
 	}
@@ -246,7 +250,6 @@ if = {
 			CAS3 = 1
 			fighter2 = 1
 			tactical_bomber2 = 1
-			fighter3 = 1
 			heavy_fighter2 = 1
 			improved_transport_plane = 1
 			naval_bomber2 = 1
@@ -376,13 +379,12 @@ if = {
 	}
 	create_equipment_variant = {
 		name = "Typhoon"
-		type = small_plane_airframe_3
+		type = small_plane_airframe_2
 		parent_version = 0
 		modules = {
 			fixed_main_weapon_slot = mo_aam_bvr_3
 			fixed_auxiliary_weapon_slot_1 = mo_agm_2
 			fixed_auxiliary_weapon_slot_2 = mo_kab_1
-			fixed_auxiliary_weapon_slot_3 = empty
 			engine_type_slot = mo_jet_engine_4_2x
 		}
 	}

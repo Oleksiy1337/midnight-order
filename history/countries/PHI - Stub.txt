@@ -40,6 +40,9 @@ if = {
 	else = { set_naval_oob = "MO_PHI_2027_naval_legacy" }
 }
 set_technology = {
+	mo_mbt_gen1_1960 = 1
+	mo_mbt_gen2_1980 = 1
+	mo_heli_util_2015 = 1
 	gw_artillery = 1
 	interwar_antitank = 1
 	rocket_artillery = 1
@@ -115,7 +118,6 @@ set_technology = {
 	mo_coastal_ashm_1990 = 1
 	mo_heli_atk_1980 = 1
 	mo_inf_small_arms_1980 = 1
-	mo_sam_long_range_2024 = 1
 	mo_apc_1990 = 1
 	mo_arty_spg_1990 = 1
 	mo_inf_atgm_1990 = 1
@@ -124,7 +126,6 @@ set_technology = {
 	mo_heli_atk_1995 = 1
 	mo_heli_util_1995 = 1
 	mo_inf_small_arms_2000 = 1
-	mo_heli_atk_2010 = 1
 	mo_inf_manpads_2010 = 1
 	mo_uav_recon_2020 = 1
 	mo_mot_log_2015 = 1
@@ -167,7 +168,6 @@ if = {
 		engine_tech_2 = 1
 		armor_tech_3 = 1
 		engine_tech_3 = 1
-		improved_medium_tank_chassis = 1
 	}
 	else = {
 		set_technology = {
@@ -201,9 +201,7 @@ if = {
 		aa_cannon_1 = 1
 		bba_improved_transport_plane = 1
 		improved_large_airframe = 1
-		engines_4 = 1
 		improved_medium_airframe = 1
-		improved_small_airframe = 1
 		survivability_studies = 1
 	}
 	else = {

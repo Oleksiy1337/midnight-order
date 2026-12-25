@@ -1,24 +1,24 @@
 # Франция: военно-воздушные силы на 1 января 2027 года
 air_wings = {
 	305 = { # Champagne-Ardennes
-		small_plane_airframe_3 = { owner = "FRA" amount = 48 version_name = "Rafale F4" }
+		small_plane_airframe_2 = { owner = "FRA" amount = 48 version_name = "Rafale F4" }
 		small_plane_airframe_1 = { owner = "FRA" amount = 24 version_name = "Mirage 2000" }
 	}
 	58 = { # Bourgogne
 		small_plane_airframe_1 = { owner = "FRA" amount = 24 version_name = "Mirage 2000" }
 	}
 	60 = { # Aquitaine
-		small_plane_airframe_3 = { owner = "FRA" amount = 48 version_name = "Rafale F4" }
+		small_plane_airframe_2 = { owner = "FRA" amount = 48 version_name = "Rafale F4" }
 	}
 	59 = { # Loire
 		transport_plane_equipment_2 = { owner = "FRA" amount = 36 }
 	}
 	64 = { # Bretagne
 		large_plane_maritime_patrol_plane_airframe_1 = { owner = "FRA" amount = 18 version_name = "P-3C Orion" }
-		small_plane_airframe_3 = { owner = "FRA" amount = 12 version_name = "Rafale F4" }
+		small_plane_airframe_2 = { owner = "FRA" amount = 12 version_name = "Rafale F4" }
 	}
 	63 = { # Provence
-		small_plane_airframe_3 = { owner = "FRA" amount = 48 version_name = "Rafale F4" }
+		small_plane_airframe_2 = { owner = "FRA" amount = 48 version_name = "Rafale F4" }
 	}
 	69 = { # French Polynesia
 		transport_plane_equipment_2 = { owner = "FRA" amount = 4 }

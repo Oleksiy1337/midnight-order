@@ -1,83 +1,90 @@
-# Копия базового файла игры 1.20.2: ресурсы переведены на экономику Midnight Order (взрывчатка, микросхемы, редкие металлы).
+# Копия базового файла игры 1.20.2: ПТРК Midnight Order (1970–2027), пробитие откалибровано под современные ОБТ.
 equipments = {
 
 	anti_tank_equipment = {
-		year = 1934
+		year = 1970
 
 		is_archetype = yes
-		picture = archetype_anti_tank_equipment		
-		type = { 
+		picture = archetype_anti_tank_equipment
+		type = {
 			anti_tank
-			infantry #adding infantry type
+			infantry
 		}
 		group_by = archetype
-		
+
 		interface_category = interface_category_land
 
 		#Misc Abilities
-		reliability = 0.8
+		reliability = 0.82
 		maximum_speed = 4
 		#Defensive Abilities
-		defense = 4
-		breakthrough = 0
+		defense = 5
+		breakthrough = 1
 		hardness = 0.1
 		armor_value = 0
 
 		#Offensive Abilities
 		soft_attack = 4
 		hard_attack = 20
-		ap_attack = 60
+		ap_attack = 70
 		air_attack = 0
 
 		#Space taken in convoy
 		lend_lease_cost = 3
-				
-		build_cost_ic = 4
+
+		build_cost_ic = 4.0
 		resources = {
 			steel = 1
 			mo_explosives = 1
 		}
 	}
 
+	# ПТРК I (~1970: Фагот / TOW / Milan)
 	anti_tank_equipment_1 = {
-		year = 1936
+		year = 1970
 
 		archetype = anti_tank_equipment
 		priority = 90
 		visual_level = 0
 	}
-	
+
+	# ПТРК II (~1990: Конкурс-М / TOW-2 / Метис)
 	anti_tank_equipment_2 = {
-		year = 1940
+		year = 1990
 
 		archetype = anti_tank_equipment
 		parent = anti_tank_equipment_1
 		priority = 90
 		visual_level = 1
-		
-		hard_attack = 22
-		ap_attack = 90
-		
-		build_cost_ic = 5
+
+		reliability = 0.84
+		defense = 6
+		hard_attack = 26
+		ap_attack = 100
+
+		build_cost_ic = 5.0
 		resources = {
 			steel = 1
 			mo_explosives = 1
 			mo_microchips = 1
 		}
 	}
-	
+
+	# ПТРК III (~2000–2010: Корнет / Javelin / Spike / Стугна-П)
 	anti_tank_equipment_3 = {
-		year = 1943
+		year = 2000
 
 		archetype = anti_tank_equipment
 		parent = anti_tank_equipment_2
 		priority = 90
 		visual_level = 2
-		
-		hard_attack = 30
-		ap_attack = 125
-		
-		build_cost_ic = 6
+
+		reliability = 0.85
+		defense = 7
+		hard_attack = 33
+		ap_attack = 130
+
+		build_cost_ic = 6.2
 		resources = {
 			tungsten = 1
 			mo_explosives = 1

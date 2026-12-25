@@ -28,6 +28,9 @@ set_popularities = {
 recruit_character = TUR_recep_tayyip_erdogan
 
 set_technology = {
+	mo_fiber_swarm_2026 = 1
+	mo_dome_ew_2025 = 1
+	mo_cruise_missiles_2025 = 1
 	engines_1 = 1
 	engines_2 = 1
 	engines_3 = 1
@@ -234,7 +237,6 @@ if = {
 		improved_large_airframe = 1
 		improved_medium_airframe = 1
 		survivability_studies = 1
-		advanced_small_airframe = 1
 	}
 	else = {
 		set_technology = {
@@ -254,7 +256,6 @@ if = {
 			CAS3 = 1
 			fighter2 = 1
 			tactical_bomber2 = 1
-			fighter3 = 1
 			heavy_fighter2 = 1
 			improved_transport_plane = 1
 			naval_bomber2 = 1

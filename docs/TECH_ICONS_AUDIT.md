@@ -1,1297 +1,1298 @@
-# Аудит иконок технологий, техники и авиационных модулей Midnight Order
+# Визуальный аудит иконок технологий, техники и модулей — Midnight Order
 
-Полная проверка всех спрайтов, привязок 	exturefile, заголовков DDS и соответствия исходным моделям техники по MD5-индексу библиотеки (11 616 файлов .dds, лицензия CC BY-SA 4.0).
+Двухпроходная **реальная визуальная проверка** всех спрайтов (interface/zz_mo_technologies.gfx, interface/zz_mo_country_icons.gfx, interface/zz_mo_plane_modules.gfx) по отрендеренным PNG контакт-листам с композитингом альфа-канала на тёмном фоне HOI4.
 
-## Сводка проверки
+## Итоги двух визуальных проходов
 
-- **Всего проверено спрайтов:** 1267
-- **Файлов .dds в gfx/interface/technologies/:** 968
-- **Невалидных заголовков DDS:** 0
-- **Отсутствующих текстур:** 0
-- **Дубликатов имён GFX_*:** 0
-- **Ошибок баланса скобок {/}:** 0
-- **Устаревших тегов SOV/PRK в именах спрайтов:** 0
-- **Оборудование mo_modern_equipment.txt:** 73 / 73 (без спрайтов: 0)
-- **Статус MATCH:** 1267 / 1267
+- **Всего спрайтов проверено глазами:** 1267 (Проход №1: 45 контакт-листов; Проход №2 после исправлений: повторная проверка 24 изменённых листов).
+- **Исправлено в Проходе №1:** 155 файлов .dds + 4 перепривязки shared_* (25 категорий визуальных несоответствий).
+- **Статус VERIFIED_VISUAL:** 1241 / 1267
+- **Статус PROXY_OK (корректный класс, но желателен отдельный уникальный арт в будущем):** 26
+- **Межклассовых MD5-пересечений (осознанных/допустимых):** 34
 
-## Ключевые исправления последнего аудита
+## Что именно выявлено глазами и исправлено
 
-- **Развязка shared_* привязок (interface/zz_mo_technologies.gfx):** перевязаны 127+ устаревших ссылок, из-за которых разные классы техники делили одну и ту же иконку (M4SOPMOD, M2A1, microchip_production_4, AbramsX, patriot, M142).
-- **Бронетехника и ОБТ:** убраны утечки M1A2/AbramsX с базовых слотов; mo_mbt_2027_cages исправлен с BMP-2M_Cage на T-80BVMCG; убраны Bradley с танков и грузовиков; USA — линейка M60A1TTS → M1A1HA → M1A2_SepV3 → M1A2_SEPTuskIII → AbramsX; RUS — T-72A → T-80BVM → T-90A → T-90M_2020; UKR — T-64BV-Mod2017 → T-84-120 → Oplot-M, BTR-3E1/BTR-4E вместо вымышленных BTR-36/BTR-40; GER — реальные Leopard-2A4/2A6/2A7V/2A8 вместо BoxerLeopard; ENG — Challenger-2/Challenger_3C; CHI — ZTZ-88A/96A/99A; JAP — MBT3/5/6 и IFV4 вместо ПТРК 	ype01; ISR — Merkava2D/3D/MBT6; AST — MBT3 (Abrams) вместо Challenger-2; POL — исправлен порядок BWP-1 → Borsuk_IFV_A1.
-- **Артиллерия, РСЗО, ПТРК, ППО и БПЛА:** разделены буксируемая артиллерия (D-30, 2A65, M198, M777), САУ (2S1, 2S3, 2S19M2, M109A6/A7, PzH-2000, K9/SPG3, CAESAR/SPG3, ART3) и РСЗО (BM-21, 9A52-4, Tornado_9A53G, Vilkha, PHL-16, M142/M270). Исправлены RUS/UKR высокоточные РСЗО (были САУ 2S19M3 и Bohdana-4.0), CHI/PAK/TAI ЗРК (были БПЛА NavalSkyWing-3 и самолёт skyhawk), TUR ЗРК (HisarA/HisarO), USA ПТРК 1970 (TOW) и FPV (Switchblade вместо Dragoon), ntitank3 (был дрон), mo_ew_pack_eq_2030 (был ПЗРК MANPADS8), mo_inf_* (была винтовка M4SOPMOD).
-- **Пехота, авиация, флот, поезда и научная достоверность:** убраны sci-fi экзоскелеты (exoskeleton_*.dds); исправлены RAJ авианосец (была винтовка INSAS), UKR эсминец (была ракета GLCM_2055) и винтовка (была BMP-1AK), ITA истребитель 5-го пок. (был инженерный инструмент), FRA истребитель (была винтовка INF4), ISR истребитель (была ракета MIM23), USA винтовки (были F-16D, FGM148, M72) и поезда (были БМП Bradley → EMD_SD40-2/GE_ES44AC_Evo), TUR винтовка (был танк M48A5T1), FIN истребители (F-18C/F-35A вместо JA-37DI), PAK истребитель (J-10C вместо Su-35S), PER истребитель (MiG-29 вместо макета F-313), транспортники (C-130E/C-17A/C-5M вместо AC-130/MQ-9B), стратегические бомбардировщики (B-52H/B-1B вместо AC-130), корабли БЭК (убраны авианосец 1143 и DDGX).
-- **Добавлены недостающие спрайты (24 шт.):** 8 базовых архетипов mo_modern_equipment.txt (mo_apc_eq, mo_mrap_eq, mo_mlrs_eq, mo_usv_eq, mo_ugv_eq, mo_inf_antidrone_eq, mo_heli_atk_eq, mo_heli_util_eq), 12 карточек вертолётов (mo_heli_atk_* и mo_heli_util_*), а также mo_mot_log_2015, 	ech_trucks, 
-ight_vision, 
-ight_vision2.
+1. **Базовые винтовки 1960–2018 (infantry_weapons*, mo_infantry_eq_*):** стояли зелёные приборы ночного видения (Gen1..4.dds) вместо стрелкового оружия — заменены на нейтральные винтовки (AKM, G3A3A1, Beryl A/B).
+2. **Ракетные крейсеры (early/basic/improved/advanced_ship_hull_heavy):** стояли иконки шифровального замка (CG1..6.dds) — заменены на реальные крейсеры (Slava, Ticonderoga, CGX).
+3. **Базовые ОБТ и броня:** убраны коллаж из 3 танков (MBT_Startup), sci-fi прототипы (MBT7/MBT8), ч/б схема (mbt_tech_ops) и мини-иконки 40×27 (imv_subtechnology, SPA_Small, MLRS_Small) — заменены на реальные силуэты 144×68 (T-55AM2B, T-72M4CZ, Strv 122, PT-91AM, Pandur IFV, DANA, SPG2). У rmor_tech_1..4 исправлена нумерация (I–IV вместо I, III, V, VII).
+4. **Убраны sci-fi роботы, киборги, броня и заглушки:** заменены робот ASIMO (mo_dome_ew_2025, ire_control_methods_2), голова киборга (mo_network_ew_2029, ire_control_methods_3), инопланетянин (improved_computing_machine), андроид (phased_array), фиолетовый мозг (dvanced_computing_machine), кирка (computing_machine), силовая броня (	ech_mountaineers*, marines3, paratroopers3), а также жёлто-чёрные заглушки Z на всех ЗРК и ракетах (SAM1..5, TEL_3..8) — поставлены реальные комплексы HQ-7A, Бук-М1, С-300В, IRIS-T, NASAMS, Patriot, Command_Control, computing_2/4/6/8, AGM136 и ody_armor_1..3 / special_forces_tech_1..6.
+5. **БПЛА и антидрон:** убраны гусеничные роботы (fs_drone_2/3) и артефактные HUD-рамки (UAV_*_small) — поставлены летающие БПЛА (Pchela, MQ-1, DFX-50, Harop, SpyX, An-196, Shahed).
+6. **Страновые ошибки:** CHI/PAK винтовки (был РПГ Type-69 → INF1/G3A3A1); CHI PLZ-05 (была РСЗО → PLZ-45); FRA Rafale (был концепт FCAS → MR4 Rafale) и SAMP/T (была заглушка Z → IRIS-T); AST Super Hornet (был sci-fi дрон Superb → F-18F); FIN K9 Moukari (была буксируемая → SPG3 K9); POL Rosomak (был БМП-1 → колёсный Rosomak-ZSSW-30); JAP Type 16 MCV (была гусеничная Type 89 → колёсная REC5 8×8); RUS БРДМ-2М (был гусеничный Tigr_APC → колёсный BRDM-2M), АКМ (чистый силуэт), Су-57М (Su-57M); USA M109A7, M142, M270, FIM-92, LAW, M14/M16A2; UKR Su-27-1M, An-196, IRIS-T; PER Shahed-136 дельта-крыло и С-300В; RAJ/BLR разведены Бук и С-400, INSAS и AK-203; ISR военный CH-53K вместо береговой охраны.
 
-## Полная таблица спрайтов
+## Что честно остаётся в очереди на отдельный кастомный арт (PROXY_OK)
 
-| Файл GFX | Sprite ID | Путь в моде | Исходная модель (MD5) | Статус |
-|---|---|---|---|---|
-| `interface/zz_mo_country_icons.gfx` | `GFX_AST_advanced_ship_hull_light_medium` | `gfx/interface/technologies/mo_countries/AST/ship_hull_light_3.dds` | `AST\NAV\DDG3.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_AST_improved_medium_tank_chassis_medium` | `gfx/interface/technologies/mo_countries/AST/medium_tank_chassis_2.dds` | `AST\LAND\MBT3.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_AST_improved_small_airframe_medium` | `gfx/interface/technologies/mo_countries/AST/small_plane_airframe_2.dds` | `ENG\AIR\Superb.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_AST_infantry_equipment_2_medium` | `gfx/interface/technologies/mo_countries/AST/infantry_equipment_2.dds` | `CAN\INF\INF3.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_AST_infantry_weapons2_medium` | `gfx/interface/technologies/mo_countries/AST/infantry_equipment_2.dds` | `CAN\INF\INF3.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_AST_mechanized_equipment_2_medium` | `gfx/interface/technologies/mo_countries/AST/mechanized_equipment_2.dds` | `AST\LAND\IFV4.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_AST_medium_tank_chassis_2_medium` | `gfx/interface/technologies/mo_countries/AST/medium_tank_chassis_2.dds` | `AST\LAND\MBT3.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_AST_modern_small_airframe_medium` | `gfx/interface/technologies/mo_countries/AST/small_plane_airframe_4.dds` | `ENG\AIR\F-35A.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_AST_ship_hull_light_3_medium` | `gfx/interface/technologies/mo_countries/AST/ship_hull_light_3.dds` | `AST\NAV\DDG3.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_AST_small_plane_airframe_2_medium` | `gfx/interface/technologies/mo_countries/AST/small_plane_airframe_2.dds` | `ENG\AIR\Superb.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_AST_small_plane_airframe_4_medium` | `gfx/interface/technologies/mo_countries/AST/small_plane_airframe_4.dds` | `ENG\AIR\F-35A.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_BLR_anti_air_equipment_2_medium` | `gfx/interface/technologies/mo_countries/BLR/anti_air_equipment_2.dds` | `SOV\LAND\Buk-M1.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_BLR_anti_air_equipment_3_medium` | `gfx/interface/technologies/mo_countries/BLR/anti_air_equipment_3.dds` | `SOV\LAND\Buk-M1.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_BLR_basic_medium_tank_chassis_medium` | `gfx/interface/technologies/mo_countries/BLR/medium_tank_chassis_1.dds` | `SOV\LAND\T-72B3.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_BLR_improved_small_airframe_medium` | `gfx/interface/technologies/mo_countries/BLR/small_plane_airframe_2.dds` | `SOV\AIR\Su-30M2.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_BLR_infantry_equipment_1_medium` | `gfx/interface/technologies/mo_countries/BLR/infantry_equipment_1.dds` | `SOV\INF\INF2.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_BLR_infantry_weapons1_medium` | `gfx/interface/technologies/mo_countries/BLR/infantry_equipment_1.dds` | `SOV\INF\INF2.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_BLR_medium_tank_chassis_1_medium` | `gfx/interface/technologies/mo_countries/BLR/medium_tank_chassis_1.dds` | `SOV\LAND\T-72B3.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_BLR_mo_arty_2024_gmlrs_medium` | `gfx/interface/technologies/mo_countries/BLR/mo_arty_2024_gmlrs.dds` | `SOV\LAND\Kamaz230MLRS.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_BLR_mo_precision_mlrs_2021_medium` | `gfx/interface/technologies/mo_countries/BLR/mo_arty_2024_gmlrs.dds` | `SOV\LAND\Kamaz230MLRS.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_BLR_rocket_artillery_equipment_2_medium` | `gfx/interface/technologies/mo_countries/BLR/rocket_artillery_equipment_2.dds` | `SOV\LAND\Kamaz230MLRS.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_BLR_small_plane_airframe_2_medium` | `gfx/interface/technologies/mo_countries/BLR/small_plane_airframe_2.dds` | `SOV\AIR\Su-30M2.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_CHI_advanced_infantry_weapons_medium` | `gfx/interface/technologies/mo_countries/CHI/infantry_equipment_3.dds` | `CHI\INF\INF5.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_CHI_advanced_medium_tank_chassis_medium` | `gfx/interface/technologies/mo_countries/CHI/medium_tank_chassis_3.dds` | `CHI\LAND\MBT5.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_CHI_advanced_ship_hull_light_medium` | `gfx/interface/technologies/mo_countries/CHI/ship_hull_light_3.dds` | `CHI\NAV\055.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_CHI_advanced_small_airframe_medium` | `gfx/interface/technologies/mo_countries/CHI/small_plane_airframe_3.dds` | `CHI\AIR\J-20.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_CHI_anti_air_equipment_1_medium` | `gfx/interface/technologies/mo_countries/CHI/anti_air_equipment_1.dds` | `CHI\LAND\HQ-17A.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_CHI_anti_air_equipment_2_medium` | `gfx/interface/technologies/mo_countries/CHI/anti_air_equipment_2.dds` | `CHI\LAND\HQ-16B.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_CHI_anti_air_equipment_3_medium` | `gfx/interface/technologies/mo_countries/CHI/anti_air_equipment_3.dds` | `CHI\LAND\HQ-16FE.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_CHI_anti_tank_equipment_1_medium` | `gfx/interface/technologies/mo_countries/CHI/anti_tank_equipment_1.dds` | `CHI\INF\HJ-12.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_CHI_artillery_equipment_1_medium` | `gfx/interface/technologies/mo_countries/CHI/artillery_equipment_1.dds` | `CHI\LAND\PLZ-83.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_CHI_artillery_equipment_2_medium` | `gfx/interface/technologies/mo_countries/CHI/artillery_equipment_2.dds` | `CHI\LAND\SPR2.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_CHI_basic_medium_tank_chassis_medium` | `gfx/interface/technologies/mo_countries/CHI/medium_tank_chassis_1.dds` | `CHI\LAND\ZTZ-88A.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_CHI_basic_small_airframe_medium` | `gfx/interface/technologies/mo_countries/CHI/small_plane_airframe_1.dds` | `CHI\AIR\J-10A.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_CHI_basic_train_medium` | `gfx/interface/technologies/mo_countries/CHI/train_equipment_1.dds` | `CHI\TRAIN\HXD1.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_CHI_improved_large_airframe_medium` | `gfx/interface/technologies/mo_countries/CHI/large_plane_airframe_1.dds` | `CHI\AIR\B1.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_CHI_improved_medium_tank_chassis_medium` | `gfx/interface/technologies/mo_countries/CHI/medium_tank_chassis_2.dds` | `CHI\LAND\ZTZ-96A.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_CHI_improved_ship_hull_submarine_medium` | `gfx/interface/technologies/mo_countries/CHI/ship_hull_submarine_2.dds` | `CHI\NAV\093B.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_CHI_improved_small_airframe_medium` | `gfx/interface/technologies/mo_countries/CHI/small_plane_airframe_2.dds` | `CHI\AIR\J-10C.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_CHI_infantry_equipment_0_medium` | `gfx/interface/technologies/mo_countries/CHI/infantry_equipment_0.dds` | `CHI\INF\Type-69.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_CHI_infantry_equipment_1_medium` | `gfx/interface/technologies/mo_countries/CHI/infantry_equipment_1.dds` | `CHI\INF\INF2.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_CHI_infantry_equipment_2_medium` | `gfx/interface/technologies/mo_countries/CHI/infantry_equipment_2.dds` | `CHI\INF\INF4.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_CHI_infantry_equipment_3_medium` | `gfx/interface/technologies/mo_countries/CHI/infantry_equipment_3.dds` | `CHI\INF\INF5.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_CHI_infantry_weapons_medium` | `gfx/interface/technologies/mo_countries/CHI/infantry_equipment_0.dds` | `CHI\INF\Type-69.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_CHI_infantry_weapons1_medium` | `gfx/interface/technologies/mo_countries/CHI/infantry_equipment_1.dds` | `CHI\INF\INF2.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_CHI_infantry_weapons2_medium` | `gfx/interface/technologies/mo_countries/CHI/infantry_equipment_2.dds` | `CHI\INF\INF4.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_CHI_iw_small_airframe_medium` | `gfx/interface/technologies/mo_countries/CHI/small_plane_airframe_0.dds` | `CHI\AIR\J-7B.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_CHI_large_plane_airframe_1_medium` | `gfx/interface/technologies/mo_countries/CHI/large_plane_airframe_1.dds` | `CHI\AIR\B1.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_CHI_mechanized_equipment_1_medium` | `gfx/interface/technologies/mo_countries/CHI/mechanized_equipment_1.dds` | `CHI\LAND\ZBD-04.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_CHI_mechanized_equipment_2_medium` | `gfx/interface/technologies/mo_countries/CHI/mechanized_equipment_2.dds` | `CHI\LAND\ZBD-04A.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_CHI_medium_tank_chassis_1_medium` | `gfx/interface/technologies/mo_countries/CHI/medium_tank_chassis_1.dds` | `CHI\LAND\ZTZ-88A.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_CHI_medium_tank_chassis_2_medium` | `gfx/interface/technologies/mo_countries/CHI/medium_tank_chassis_2.dds` | `CHI\LAND\ZTZ-96A.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_CHI_medium_tank_chassis_3_medium` | `gfx/interface/technologies/mo_countries/CHI/medium_tank_chassis_3.dds` | `CHI\LAND\MBT5.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_CHI_mo_arty_1990_medium` | `gfx/interface/technologies/mo_countries/CHI/mo_arty_1990.dds` | `CHI\LAND\PLZ-89.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_CHI_mo_arty_2024_gmlrs_medium` | `gfx/interface/technologies/mo_countries/CHI/mo_arty_2024_gmlrs.dds` | `CHI\LAND\PHL-16.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_CHI_mo_arty_spg_1990_medium` | `gfx/interface/technologies/mo_countries/CHI/mo_arty_1990.dds` | `CHI\LAND\PLZ-89.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_CHI_mo_drone_fpv_2024_medium` | `gfx/interface/technologies/mo_countries/CHI/mo_drone_fpv_2024.dds` | `CHI\AIR\GJ-11.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_CHI_mo_drone_recon_2010_medium` | `gfx/interface/technologies/mo_countries/CHI/mo_drone_recon_2010.dds` | `CHI\AIR\NavalSkyWing-3.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_CHI_mo_fpv_drones_2023_medium` | `gfx/interface/technologies/mo_countries/CHI/mo_drone_fpv_2024.dds` | `CHI\AIR\GJ-11.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_CHI_mo_heli_atk_eq_1967_medium` | `gfx/interface/technologies/mo_countries/CHI/mo_heli_atk_eq_1967.dds` | `CHI\HELI\Z-11W.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_CHI_mo_heli_atk_eq_1980_medium` | `gfx/interface/technologies/mo_countries/CHI/mo_heli_atk_eq_1980.dds` | `CHI\HELI\Z-11WA.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_CHI_mo_heli_atk_eq_1995_medium` | `gfx/interface/technologies/mo_countries/CHI/mo_heli_atk_eq_1995.dds` | `CHI\HELI\Z-10A.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_CHI_mo_heli_atk_eq_2010_medium` | `gfx/interface/technologies/mo_countries/CHI/mo_heli_atk_eq_2010.dds` | `CHI\HELI\Z-19A.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_CHI_mo_heli_atk_eq_2024_medium` | `gfx/interface/technologies/mo_countries/CHI/mo_heli_atk_eq_2024.dds` | `CHI\HELI\Z-10K.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_CHI_mo_heli_atk_eq_2032_medium` | `gfx/interface/technologies/mo_countries/CHI/mo_heli_atk_eq_2032.dds` | `CHI\HELI\Z-19M.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_CHI_mo_heli_util_eq_1960_medium` | `gfx/interface/technologies/mo_countries/CHI/mo_heli_util_eq_1960.dds` | `CHI\HELI\Z-18A.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_CHI_mo_heli_util_eq_1978_medium` | `gfx/interface/technologies/mo_countries/CHI/mo_heli_util_eq_1978.dds` | `CHI\HELI\Z-20.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_CHI_mo_heli_util_eq_1995_medium` | `gfx/interface/technologies/mo_countries/CHI/mo_heli_util_eq_1995.dds` | `CHI\HELI\Z-20B.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_CHI_mo_heli_util_eq_2015_medium` | `gfx/interface/technologies/mo_countries/CHI/mo_heli_util_eq_2015.dds` | `CHI\HELI\Z-20C.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_CHI_mo_integrated_bmd_2028_medium` | `gfx/interface/technologies/mo_countries/CHI/mo_sam_2027.dds` | `CHI\LAND\HQ-16FE.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_CHI_mo_mbt_2000_medium` | `gfx/interface/technologies/mo_countries/CHI/mo_mbt_2000.dds` | `CHI\LAND\ZTZ-96A.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_CHI_mo_mbt_2024_medium` | `gfx/interface/technologies/mo_countries/CHI/mo_mbt_2024.dds` | `CHI\LAND\MBT5.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_CHI_mo_mbt_gen3_2000_medium` | `gfx/interface/technologies/mo_countries/CHI/mo_mbt_2000.dds` | `CHI\LAND\ZTZ-96A.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_CHI_mo_mbt_gen3p_2024_medium` | `gfx/interface/technologies/mo_countries/CHI/mo_mbt_2024.dds` | `CHI\LAND\MBT5.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_CHI_mo_precision_mlrs_2021_medium` | `gfx/interface/technologies/mo_countries/CHI/mo_arty_2024_gmlrs.dds` | `CHI\LAND\PHL-16.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_CHI_mo_sam_2000_medium` | `gfx/interface/technologies/mo_countries/CHI/mo_sam_2000.dds` | `CHI\LAND\HQ-16A.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_CHI_mo_sam_2027_medium` | `gfx/interface/technologies/mo_countries/CHI/mo_sam_2027.dds` | `CHI\LAND\HQ-16FE.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_CHI_mo_sam_long_range_2024_medium` | `gfx/interface/technologies/mo_countries/CHI/mo_sam_2000.dds` | `CHI\LAND\HQ-16A.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_CHI_mo_uav_recon_2020_medium` | `gfx/interface/technologies/mo_countries/CHI/mo_drone_recon_2010.dds` | `CHI\AIR\NavalSkyWing-3.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_CHI_modern_small_airframe_medium` | `gfx/interface/technologies/mo_countries/CHI/small_plane_airframe_4.dds` | `CHI\AIR\J-20A.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_CHI_motorized_equipment_1_medium` | `gfx/interface/technologies/mo_countries/CHI/motorized_equipment_1.dds` | `SOV\LAND\Ural-375D.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_CHI_rocket_artillery_equipment_2_medium` | `gfx/interface/technologies/mo_countries/CHI/rocket_artillery_equipment_2.dds` | `CHI\LAND\PHL-16.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_CHI_ship_hull_light_3_medium` | `gfx/interface/technologies/mo_countries/CHI/ship_hull_light_3.dds` | `CHI\NAV\055.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_CHI_ship_hull_submarine_2_medium` | `gfx/interface/technologies/mo_countries/CHI/ship_hull_submarine_2.dds` | `CHI\NAV\093B.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_CHI_small_plane_airframe_0_medium` | `gfx/interface/technologies/mo_countries/CHI/small_plane_airframe_0.dds` | `CHI\AIR\J-7B.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_CHI_small_plane_airframe_1_medium` | `gfx/interface/technologies/mo_countries/CHI/small_plane_airframe_1.dds` | `CHI\AIR\J-10A.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_CHI_small_plane_airframe_2_medium` | `gfx/interface/technologies/mo_countries/CHI/small_plane_airframe_2.dds` | `CHI\AIR\J-10C.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_CHI_small_plane_airframe_3_medium` | `gfx/interface/technologies/mo_countries/CHI/small_plane_airframe_3.dds` | `CHI\AIR\J-20.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_CHI_small_plane_airframe_4_medium` | `gfx/interface/technologies/mo_countries/CHI/small_plane_airframe_4.dds` | `CHI\AIR\J-20A.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_CHI_train_equipment_1_medium` | `gfx/interface/technologies/mo_countries/CHI/train_equipment_1.dds` | `CHI\TRAIN\HXD1.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_CHI_train_equipment_2_medium` | `gfx/interface/technologies/mo_countries/CHI/train_equipment_2.dds` | `CHI\TRAIN\CR400AF.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_CHI_wartime_train_medium` | `gfx/interface/technologies/mo_countries/CHI/train_equipment_2.dds` | `CHI\TRAIN\CR400AF.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_ENG_advanced_medium_tank_chassis_medium` | `gfx/interface/technologies/mo_countries/ENG/medium_tank_chassis_3.dds` | `ENG\LAND\Challenger_3C.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_ENG_basic_train_medium` | `gfx/interface/technologies/mo_countries/ENG/train_equipment_1.dds` | `ENG\TRAIN\Class66.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_ENG_improved_medium_tank_chassis_medium` | `gfx/interface/technologies/mo_countries/ENG/medium_tank_chassis_2.dds` | `ENG\LAND\Challenger-2.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_ENG_improved_ship_hull_carrier_medium` | `gfx/interface/technologies/mo_countries/ENG/ship_hull_carrier_3.dds` | `ENG\NAV\CV1.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_ENG_improved_small_airframe_medium` | `gfx/interface/technologies/mo_countries/ENG/small_plane_airframe_2.dds` | `ENG\AIR\NavalTyphoon.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_ENG_infantry_equipment_1_medium` | `gfx/interface/technologies/mo_countries/ENG/infantry_equipment_1.dds` | `ENG\INF\L85A2.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_ENG_infantry_equipment_2_medium` | `gfx/interface/technologies/mo_countries/ENG/infantry_equipment_2.dds` | `ENG\INF\L85A3.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_ENG_infantry_weapons1_medium` | `gfx/interface/technologies/mo_countries/ENG/infantry_equipment_1.dds` | `ENG\INF\L85A2.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_ENG_infantry_weapons2_medium` | `gfx/interface/technologies/mo_countries/ENG/infantry_equipment_2.dds` | `ENG\INF\L85A3.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_ENG_mechanized_equipment_1_medium` | `gfx/interface/technologies/mo_countries/ENG/mechanized_equipment_1.dds` | `ENG\LAND\DesertWarrior90.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_ENG_mechanized_equipment_2_medium` | `gfx/interface/technologies/mo_countries/ENG/mechanized_equipment_2.dds` | `ENG\LAND\AjaxLT_A2.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_ENG_medium_tank_chassis_2_medium` | `gfx/interface/technologies/mo_countries/ENG/medium_tank_chassis_2.dds` | `ENG\LAND\Challenger-2.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_ENG_medium_tank_chassis_3_medium` | `gfx/interface/technologies/mo_countries/ENG/medium_tank_chassis_3.dds` | `ENG\LAND\Challenger_3C.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_ENG_mo_heli_atk_eq_1995_medium` | `gfx/interface/technologies/mo_countries/ENG/mo_heli_atk_eq_1995.dds` | `ENG\AIR\Apache-AH1.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_ENG_mo_heli_atk_eq_2024_medium` | `gfx/interface/technologies/mo_countries/ENG/mo_heli_atk_eq_2024.dds` | `ENG\AIR\AH3.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_ENG_mo_heli_util_eq_1995_medium` | `gfx/interface/technologies/mo_countries/ENG/mo_heli_util_eq_1995.dds` | `ENG\HELI\Chinook-HC4.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_ENG_mo_heli_util_eq_2015_medium` | `gfx/interface/technologies/mo_countries/ENG/mo_heli_util_eq_2015.dds` | `ENG\HELI\Chinook-HC6.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_ENG_mo_mbt_2024_medium` | `gfx/interface/technologies/mo_countries/ENG/mo_mbt_2024.dds` | `ENG\LAND\Challenger_3C.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_ENG_mo_mbt_gen3p_2024_medium` | `gfx/interface/technologies/mo_countries/ENG/mo_mbt_2024.dds` | `ENG\LAND\Challenger_3C.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_ENG_modern_small_airframe_medium` | `gfx/interface/technologies/mo_countries/ENG/small_plane_airframe_4.dds` | `ENG\AIR\F-35B.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_ENG_ship_hull_carrier_3_medium` | `gfx/interface/technologies/mo_countries/ENG/ship_hull_carrier_3.dds` | `ENG\NAV\CV1.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_ENG_small_plane_airframe_2_medium` | `gfx/interface/technologies/mo_countries/ENG/small_plane_airframe_2.dds` | `ENG\AIR\NavalTyphoon.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_ENG_small_plane_airframe_4_medium` | `gfx/interface/technologies/mo_countries/ENG/small_plane_airframe_4.dds` | `ENG\AIR\F-35B.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_ENG_train_equipment_1_medium` | `gfx/interface/technologies/mo_countries/ENG/train_equipment_1.dds` | `ENG\TRAIN\Class66.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_ENG_train_equipment_2_medium` | `gfx/interface/technologies/mo_countries/ENG/train_equipment_2.dds` | `ENG\TRAIN\Class93.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_ENG_wartime_train_medium` | `gfx/interface/technologies/mo_countries/ENG/train_equipment_2.dds` | `ENG\TRAIN\Class93.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_FIN_artillery_equipment_2_medium` | `gfx/interface/technologies/mo_countries/FIN/artillery_equipment_2.dds` | `FIN\LAND\ART3.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_FIN_improved_medium_tank_chassis_medium` | `gfx/interface/technologies/mo_countries/FIN/medium_tank_chassis_2.dds` | `SWE\LAND\MBT4.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_FIN_improved_small_airframe_medium` | `gfx/interface/technologies/mo_countries/FIN/small_plane_airframe_2.dds` | `USA\AIR\CVMR2.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_FIN_infantry_equipment_1_medium` | `gfx/interface/technologies/mo_countries/FIN/infantry_equipment_1.dds` | `FIN\INF\INF2.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_FIN_infantry_equipment_2_medium` | `gfx/interface/technologies/mo_countries/FIN/infantry_equipment_2.dds` | `FIN\INF\INF3.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_FIN_infantry_weapons1_medium` | `gfx/interface/technologies/mo_countries/FIN/infantry_equipment_1.dds` | `FIN\INF\INF2.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_FIN_infantry_weapons2_medium` | `gfx/interface/technologies/mo_countries/FIN/infantry_equipment_2.dds` | `FIN\INF\INF3.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_FIN_mechanized_equipment_1_medium` | `gfx/interface/technologies/mo_countries/FIN/mechanized_equipment_1.dds` | `FIN\LAND\APC3.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_FIN_medium_tank_chassis_2_medium` | `gfx/interface/technologies/mo_countries/FIN/medium_tank_chassis_2.dds` | `SWE\LAND\MBT4.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_FIN_mo_mbt_2024_medium` | `gfx/interface/technologies/mo_countries/FIN/mo_mbt_2024.dds` | `SWE\LAND\MBT7.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_FIN_mo_mbt_gen3p_2024_medium` | `gfx/interface/technologies/mo_countries/FIN/mo_mbt_2024.dds` | `SWE\LAND\MBT7.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_FIN_modern_small_airframe_medium` | `gfx/interface/technologies/mo_countries/FIN/small_plane_airframe_4.dds` | `USA\AIR\F-35A.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_FIN_small_plane_airframe_2_medium` | `gfx/interface/technologies/mo_countries/FIN/small_plane_airframe_2.dds` | `USA\AIR\CVMR2.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_FIN_small_plane_airframe_4_medium` | `gfx/interface/technologies/mo_countries/FIN/small_plane_airframe_4.dds` | `USA\AIR\F-35A.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_FRA_advanced_medium_tank_chassis_medium` | `gfx/interface/technologies/mo_countries/FRA/medium_tank_chassis_3.dds` | `FRA\LAND\MBT6.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_FRA_advanced_ship_hull_light_medium` | `gfx/interface/technologies/mo_countries/FRA/ship_hull_light_3.dds` | `FRA\NAV\F3_FREMM.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_FRA_anti_air_equipment_3_medium` | `gfx/interface/technologies/mo_countries/FRA/anti_air_equipment_3.dds` | `0_generic\Missiles\SAM3.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_FRA_artillery_equipment_2_medium` | `gfx/interface/technologies/mo_countries/FRA/artillery_equipment_2.dds` | `FRA\LAND\SPG3.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_FRA_basic_train_medium` | `gfx/interface/technologies/mo_countries/FRA/train_equipment_1.dds` | `FRA\TRAIN\BB27000.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_FRA_improved_medium_tank_chassis_medium` | `gfx/interface/technologies/mo_countries/FRA/medium_tank_chassis_2.dds` | `FRA\LAND\MBT4.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_FRA_improved_small_airframe_medium` | `gfx/interface/technologies/mo_countries/FRA/small_plane_airframe_2.dds` | `FRA\AIR\MR5.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_FRA_infantry_equipment_1_medium` | `gfx/interface/technologies/mo_countries/FRA/infantry_equipment_1.dds` | `FRA\INF\FAMASF1.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_FRA_infantry_equipment_2_medium` | `gfx/interface/technologies/mo_countries/FRA/infantry_equipment_2.dds` | `FRA\INF\INF4.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_FRA_infantry_weapons1_medium` | `gfx/interface/technologies/mo_countries/FRA/infantry_equipment_1.dds` | `FRA\INF\FAMASF1.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_FRA_infantry_weapons2_medium` | `gfx/interface/technologies/mo_countries/FRA/infantry_equipment_2.dds` | `FRA\INF\INF4.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_FRA_mechanized_equipment_1_medium` | `gfx/interface/technologies/mo_countries/FRA/mechanized_equipment_1.dds` | `FRA\LAND\IFV1.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_FRA_mechanized_equipment_2_medium` | `gfx/interface/technologies/mo_countries/FRA/mechanized_equipment_2.dds` | `FRA\LAND\IFV3.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_FRA_medium_tank_chassis_2_medium` | `gfx/interface/technologies/mo_countries/FRA/medium_tank_chassis_2.dds` | `FRA\LAND\MBT4.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_FRA_medium_tank_chassis_3_medium` | `gfx/interface/technologies/mo_countries/FRA/medium_tank_chassis_3.dds` | `FRA\LAND\MBT6.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_FRA_mo_heli_atk_eq_2010_medium` | `gfx/interface/technologies/mo_countries/FRA/mo_heli_atk_eq_2010.dds` | `FRA\AIR\AH4.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_FRA_mo_heli_util_eq_2015_medium` | `gfx/interface/technologies/mo_countries/FRA/mo_heli_util_eq_2015.dds` | `GER\AIR\NH90.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_FRA_mo_integrated_bmd_2028_medium` | `gfx/interface/technologies/mo_countries/FRA/mo_sam_2027.dds` | `0_generic\Missiles\SAM3.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_FRA_mo_mbt_2024_medium` | `gfx/interface/technologies/mo_countries/FRA/mo_mbt_2024.dds` | `FRA\LAND\MBT6.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_FRA_mo_mbt_gen3p_2024_medium` | `gfx/interface/technologies/mo_countries/FRA/mo_mbt_2024.dds` | `FRA\LAND\MBT6.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_FRA_mo_sam_2027_medium` | `gfx/interface/technologies/mo_countries/FRA/mo_sam_2027.dds` | `0_generic\Missiles\SAM3.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_FRA_ship_hull_light_3_medium` | `gfx/interface/technologies/mo_countries/FRA/ship_hull_light_3.dds` | `FRA\NAV\F3_FREMM.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_FRA_small_plane_airframe_2_medium` | `gfx/interface/technologies/mo_countries/FRA/small_plane_airframe_2.dds` | `FRA\AIR\MR5.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_FRA_train_equipment_1_medium` | `gfx/interface/technologies/mo_countries/FRA/train_equipment_1.dds` | `FRA\TRAIN\BB27000.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_FRA_train_equipment_2_medium` | `gfx/interface/technologies/mo_countries/FRA/train_equipment_2.dds` | `FRA\TRAIN\BB22200.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_FRA_wartime_train_medium` | `gfx/interface/technologies/mo_countries/FRA/train_equipment_2.dds` | `FRA\TRAIN\BB22200.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_GER_advanced_medium_tank_chassis_medium` | `gfx/interface/technologies/mo_countries/GER/medium_tank_chassis_3.dds` | `GER\LAND\Leopard-2A7V.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_GER_anti_air_equipment_2_medium` | `gfx/interface/technologies/mo_countries/GER/anti_air_equipment_2.dds` | `GER\LAND\IRIS-T.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_GER_artillery_equipment_2_medium` | `gfx/interface/technologies/mo_countries/GER/artillery_equipment_2.dds` | `GER\LAND\PzH-2000_A1.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_GER_basic_medium_tank_chassis_medium` | `gfx/interface/technologies/mo_countries/GER/medium_tank_chassis_1.dds` | `GER\LAND\Leopard-2A4.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_GER_basic_train_medium` | `gfx/interface/technologies/mo_countries/GER/train_equipment_1.dds` | `GER\TRAIN\BR-193.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_GER_improved_medium_tank_chassis_medium` | `gfx/interface/technologies/mo_countries/GER/medium_tank_chassis_2.dds` | `GER\LAND\Leopard-2A6.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_GER_improved_small_airframe_medium` | `gfx/interface/technologies/mo_countries/GER/small_plane_airframe_2.dds` | `GER\AIR\Typhoon-IDS_A1.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_GER_infantry_equipment_1_medium` | `gfx/interface/technologies/mo_countries/GER/infantry_equipment_1.dds` | `GER\INF\INF2.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_GER_infantry_equipment_2_medium` | `gfx/interface/technologies/mo_countries/GER/infantry_equipment_2.dds` | `GER\INF\INF4.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_GER_infantry_weapons1_medium` | `gfx/interface/technologies/mo_countries/GER/infantry_equipment_1.dds` | `GER\INF\INF2.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_GER_infantry_weapons2_medium` | `gfx/interface/technologies/mo_countries/GER/infantry_equipment_2.dds` | `GER\INF\INF4.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_GER_mechanized_equipment_1_medium` | `gfx/interface/technologies/mo_countries/GER/mechanized_equipment_1.dds` | `GER\LAND\IFV2.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_GER_mechanized_equipment_2_medium` | `gfx/interface/technologies/mo_countries/GER/mechanized_equipment_2.dds` | `GER\LAND\IFV6.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_GER_medium_tank_chassis_1_medium` | `gfx/interface/technologies/mo_countries/GER/medium_tank_chassis_1.dds` | `GER\LAND\Leopard-2A4.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_GER_medium_tank_chassis_2_medium` | `gfx/interface/technologies/mo_countries/GER/medium_tank_chassis_2.dds` | `GER\LAND\Leopard-2A6.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_GER_medium_tank_chassis_3_medium` | `gfx/interface/technologies/mo_countries/GER/medium_tank_chassis_3.dds` | `GER\LAND\Leopard-2A7V.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_GER_mo_heli_atk_eq_1980_medium` | `gfx/interface/technologies/mo_countries/GER/mo_heli_atk_eq_1980.dds` | `GER\AIR\Bo-105P.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_GER_mo_heli_atk_eq_2010_medium` | `gfx/interface/technologies/mo_countries/GER/mo_heli_atk_eq_2010.dds` | `GER\AIR\AH2.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_GER_mo_heli_util_eq_1995_medium` | `gfx/interface/technologies/mo_countries/GER/mo_heli_util_eq_1995.dds` | `GER\AIR\CH53G.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_GER_mo_heli_util_eq_2015_medium` | `gfx/interface/technologies/mo_countries/GER/mo_heli_util_eq_2015.dds` | `GER\AIR\NH90.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_GER_mo_integrated_bmd_2028_medium` | `gfx/interface/technologies/mo_countries/GER/mo_sam_2027.dds` | `GER\LAND\IRIS-T.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_GER_mo_mbt_2024_medium` | `gfx/interface/technologies/mo_countries/GER/mo_mbt_2024.dds` | `GER\LAND\Leopard-2A8.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_GER_mo_mbt_gen3p_2024_medium` | `gfx/interface/technologies/mo_countries/GER/mo_mbt_2024.dds` | `GER\LAND\Leopard-2A8.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_GER_mo_sam_2027_medium` | `gfx/interface/technologies/mo_countries/GER/mo_sam_2027.dds` | `GER\LAND\IRIS-T.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_GER_modern_small_airframe_medium` | `gfx/interface/technologies/mo_countries/GER/small_plane_airframe_4.dds` | `GER\AIR\F-35A.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_GER_small_plane_airframe_2_medium` | `gfx/interface/technologies/mo_countries/GER/small_plane_airframe_2.dds` | `GER\AIR\Typhoon-IDS_A1.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_GER_small_plane_airframe_4_medium` | `gfx/interface/technologies/mo_countries/GER/small_plane_airframe_4.dds` | `GER\AIR\F-35A.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_GER_train_equipment_1_medium` | `gfx/interface/technologies/mo_countries/GER/train_equipment_1.dds` | `GER\TRAIN\BR-193.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_GER_train_equipment_2_medium` | `gfx/interface/technologies/mo_countries/GER/train_equipment_2.dds` | `GER\TRAIN\BR-218.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_GER_wartime_train_medium` | `gfx/interface/technologies/mo_countries/GER/train_equipment_2.dds` | `GER\TRAIN\BR-218.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_ISR_advanced_medium_tank_chassis_medium` | `gfx/interface/technologies/mo_countries/ISR/medium_tank_chassis_3.dds` | `ISR\LAND\Merkava3D.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_ISR_anti_air_equipment_1_medium` | `gfx/interface/technologies/mo_countries/ISR/anti_air_equipment_1.dds` | `USA\LAND\IronDome.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_ISR_anti_air_equipment_2_medium` | `gfx/interface/technologies/mo_countries/ISR/anti_air_equipment_2.dds` | `USA\LAND\patriot.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_ISR_anti_air_equipment_3_medium` | `gfx/interface/technologies/mo_countries/ISR/anti_air_equipment_3.dds` | `USA\LAND\patriot.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_ISR_anti_tank_equipment_1_medium` | `gfx/interface/technologies/mo_countries/ISR/anti_tank_equipment_1.dds` | `CAN\INF\SPIKE.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_ISR_improved_medium_tank_chassis_medium` | `gfx/interface/technologies/mo_countries/ISR/medium_tank_chassis_2.dds` | `ISR\LAND\Merkava2D.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_ISR_improved_small_airframe_medium` | `gfx/interface/technologies/mo_countries/ISR/small_plane_airframe_2.dds` | `ISR\AIR\MR2.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_ISR_infantry_equipment_1_medium` | `gfx/interface/technologies/mo_countries/ISR/infantry_equipment_1.dds` | `ISR\INF\INF2.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_ISR_infantry_weapons1_medium` | `gfx/interface/technologies/mo_countries/ISR/infantry_equipment_1.dds` | `ISR\INF\INF2.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_ISR_mechanized_equipment_2_medium` | `gfx/interface/technologies/mo_countries/ISR/mechanized_equipment_2.dds` | `ISR\LAND\IFV3.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_ISR_medium_tank_chassis_2_medium` | `gfx/interface/technologies/mo_countries/ISR/medium_tank_chassis_2.dds` | `ISR\LAND\Merkava2D.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_ISR_medium_tank_chassis_3_medium` | `gfx/interface/technologies/mo_countries/ISR/medium_tank_chassis_3.dds` | `ISR\LAND\Merkava3D.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_ISR_mo_heli_atk_eq_1995_medium` | `gfx/interface/technologies/mo_countries/ISR/mo_heli_atk_eq_1995.dds` | `USA\HELI\AH-64A.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_ISR_mo_heli_atk_eq_2010_medium` | `gfx/interface/technologies/mo_countries/ISR/mo_heli_atk_eq_2010.dds` | `USA\AIR\AH2.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_ISR_mo_heli_util_eq_1995_medium` | `gfx/interface/technologies/mo_countries/ISR/mo_heli_util_eq_1995.dds` | `USA\AIR\UH2.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_ISR_mo_heli_util_eq_2027_medium` | `gfx/interface/technologies/mo_countries/ISR/mo_heli_util_eq_2027.dds` | `USA\AIR\UH2_alt2.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_ISR_mo_integrated_bmd_2028_medium` | `gfx/interface/technologies/mo_countries/ISR/mo_sam_2027.dds` | `USA\LAND\IronDome.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_ISR_mo_mbt_2024_medium` | `gfx/interface/technologies/mo_countries/ISR/mo_mbt_2024.dds` | `ISR\LAND\MBT6.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_ISR_mo_mbt_gen3p_2024_medium` | `gfx/interface/technologies/mo_countries/ISR/mo_mbt_2024.dds` | `ISR\LAND\MBT6.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_ISR_mo_sam_2027_medium` | `gfx/interface/technologies/mo_countries/ISR/mo_sam_2027.dds` | `USA\LAND\IronDome.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_ISR_modern_small_airframe_medium` | `gfx/interface/technologies/mo_countries/ISR/small_plane_airframe_4.dds` | `USA\AIR\F-35A.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_ISR_small_plane_airframe_2_medium` | `gfx/interface/technologies/mo_countries/ISR/small_plane_airframe_2.dds` | `ISR\AIR\MR2.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_ISR_small_plane_airframe_4_medium` | `gfx/interface/technologies/mo_countries/ISR/small_plane_airframe_4.dds` | `USA\AIR\F-35A.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_ITA_improved_medium_tank_chassis_medium` | `gfx/interface/technologies/mo_countries/ITA/medium_tank_chassis_2.dds` | `ITA\LAND\MBT5.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_ITA_improved_small_airframe_medium` | `gfx/interface/technologies/mo_countries/ITA/small_plane_airframe_2.dds` | `ITA\AIR\MR3.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_ITA_infantry_equipment_2_medium` | `gfx/interface/technologies/mo_countries/ITA/infantry_equipment_2.dds` | `ITA\INF\ARX160.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_ITA_infantry_weapons2_medium` | `gfx/interface/technologies/mo_countries/ITA/infantry_equipment_2.dds` | `ITA\INF\ARX160.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_ITA_mechanized_equipment_1_medium` | `gfx/interface/technologies/mo_countries/ITA/mechanized_equipment_1.dds` | `AST\LAND\APC7.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_ITA_mechanized_equipment_2_medium` | `gfx/interface/technologies/mo_countries/ITA/mechanized_equipment_2.dds` | `ITA\LAND\IFV3.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_ITA_medium_tank_chassis_2_medium` | `gfx/interface/technologies/mo_countries/ITA/medium_tank_chassis_2.dds` | `ITA\LAND\MBT5.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_ITA_modern_small_airframe_medium` | `gfx/interface/technologies/mo_countries/ITA/small_plane_airframe_4.dds` | `ITA\AIR\MR4.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_ITA_small_plane_airframe_2_medium` | `gfx/interface/technologies/mo_countries/ITA/small_plane_airframe_2.dds` | `ITA\AIR\MR3.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_ITA_small_plane_airframe_4_medium` | `gfx/interface/technologies/mo_countries/ITA/small_plane_airframe_4.dds` | `ITA\AIR\MR4.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_JAP_advanced_ship_hull_light_medium` | `gfx/interface/technologies/mo_countries/JAP/ship_hull_light_3.dds` | `JAP\NAV\DDG1.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_JAP_basic_medium_tank_chassis_medium` | `gfx/interface/technologies/mo_countries/JAP/medium_tank_chassis_1.dds` | `JAP\LAND\MBT3.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_JAP_basic_small_airframe_medium` | `gfx/interface/technologies/mo_countries/JAP/small_plane_airframe_1.dds` | `JAP\AIR\CVMR2.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_JAP_improved_medium_tank_chassis_medium` | `gfx/interface/technologies/mo_countries/JAP/medium_tank_chassis_2.dds` | `JAP\LAND\MBT5.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_JAP_improved_ship_hull_submarine_medium` | `gfx/interface/technologies/mo_countries/JAP/ship_hull_submarine_2.dds` | `USA\NAV\SSNS.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_JAP_improved_small_airframe_medium` | `gfx/interface/technologies/mo_countries/JAP/small_plane_airframe_2.dds` | `JAP\AIR\CVMR3.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_JAP_infantry_equipment_1_medium` | `gfx/interface/technologies/mo_countries/JAP/infantry_equipment_1.dds` | `JAP\INF\INF3.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_JAP_infantry_equipment_2_medium` | `gfx/interface/technologies/mo_countries/JAP/infantry_equipment_2.dds` | `JAP\INF\INF5.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_JAP_infantry_weapons1_medium` | `gfx/interface/technologies/mo_countries/JAP/infantry_equipment_1.dds` | `JAP\INF\INF3.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_JAP_infantry_weapons2_medium` | `gfx/interface/technologies/mo_countries/JAP/infantry_equipment_2.dds` | `JAP\INF\INF5.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_JAP_mechanized_equipment_1_medium` | `gfx/interface/technologies/mo_countries/JAP/mechanized_equipment_1.dds` | `JAP\LAND\IFV4.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_JAP_medium_tank_chassis_1_medium` | `gfx/interface/technologies/mo_countries/JAP/medium_tank_chassis_1.dds` | `JAP\LAND\MBT3.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_JAP_medium_tank_chassis_2_medium` | `gfx/interface/technologies/mo_countries/JAP/medium_tank_chassis_2.dds` | `JAP\LAND\MBT5.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_JAP_mo_mbt_2024_medium` | `gfx/interface/technologies/mo_countries/JAP/mo_mbt_2024.dds` | `JAP\LAND\MBT6.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_JAP_mo_mbt_gen3p_2024_medium` | `gfx/interface/technologies/mo_countries/JAP/mo_mbt_2024.dds` | `JAP\LAND\MBT6.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_JAP_modern_small_airframe_medium` | `gfx/interface/technologies/mo_countries/JAP/small_plane_airframe_4.dds` | `USA\AIR\F-35A.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_JAP_ship_hull_light_3_medium` | `gfx/interface/technologies/mo_countries/JAP/ship_hull_light_3.dds` | `JAP\NAV\DDG1.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_JAP_ship_hull_submarine_2_medium` | `gfx/interface/technologies/mo_countries/JAP/ship_hull_submarine_2.dds` | `USA\NAV\SSNS.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_JAP_small_plane_airframe_1_medium` | `gfx/interface/technologies/mo_countries/JAP/small_plane_airframe_1.dds` | `JAP\AIR\CVMR2.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_JAP_small_plane_airframe_2_medium` | `gfx/interface/technologies/mo_countries/JAP/small_plane_airframe_2.dds` | `JAP\AIR\CVMR3.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_JAP_small_plane_airframe_4_medium` | `gfx/interface/technologies/mo_countries/JAP/small_plane_airframe_4.dds` | `USA\AIR\F-35A.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_KOR_advanced_ship_hull_light_medium` | `gfx/interface/technologies/mo_countries/KOR/ship_hull_light_3.dds` | `KOR\NAV\DDG2.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_KOR_artillery_equipment_2_medium` | `gfx/interface/technologies/mo_countries/KOR/artillery_equipment_2.dds` | `KOR\LAND\SPG3.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_KOR_improved_medium_tank_chassis_medium` | `gfx/interface/technologies/mo_countries/KOR/medium_tank_chassis_2.dds` | `KOR\LAND\MBT4.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_KOR_improved_small_airframe_medium` | `gfx/interface/technologies/mo_countries/KOR/small_plane_airframe_2.dds` | `KOR\AIR\MR3.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_KOR_infantry_equipment_1_medium` | `gfx/interface/technologies/mo_countries/KOR/infantry_equipment_1.dds` | `KOR\INF\INF4.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_KOR_infantry_weapons1_medium` | `gfx/interface/technologies/mo_countries/KOR/infantry_equipment_1.dds` | `KOR\INF\INF4.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_KOR_mechanized_equipment_2_medium` | `gfx/interface/technologies/mo_countries/KOR/mechanized_equipment_2.dds` | `KOR\LAND\IFV4.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_KOR_medium_tank_chassis_2_medium` | `gfx/interface/technologies/mo_countries/KOR/medium_tank_chassis_2.dds` | `KOR\LAND\MBT4.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_KOR_mo_mbt_2024_medium` | `gfx/interface/technologies/mo_countries/KOR/mo_mbt_2024.dds` | `KOR\LAND\MBT6.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_KOR_mo_mbt_gen3p_2024_medium` | `gfx/interface/technologies/mo_countries/KOR/mo_mbt_2024.dds` | `KOR\LAND\MBT6.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_KOR_modern_small_airframe_medium` | `gfx/interface/technologies/mo_countries/KOR/small_plane_airframe_4.dds` | `KOR\AIR\MR5.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_KOR_ship_hull_light_3_medium` | `gfx/interface/technologies/mo_countries/KOR/ship_hull_light_3.dds` | `KOR\NAV\DDG2.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_KOR_small_plane_airframe_2_medium` | `gfx/interface/technologies/mo_countries/KOR/small_plane_airframe_2.dds` | `KOR\AIR\MR3.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_KOR_small_plane_airframe_4_medium` | `gfx/interface/technologies/mo_countries/KOR/small_plane_airframe_4.dds` | `KOR\AIR\MR5.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_NKO_artillery_equipment_1_medium` | `gfx/interface/technologies/mo_countries/NKO/artillery_equipment_1.dds` | `NKO\LAND\SPG2_Koksan_1989.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_NKO_basic_medium_tank_chassis_medium` | `gfx/interface/technologies/mo_countries/NKO/medium_tank_chassis_1.dds` | `NKO\LAND\MBT1.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_NKO_basic_small_airframe_medium` | `gfx/interface/technologies/mo_countries/NKO/small_plane_airframe_1.dds` | `NKO\AIR\MR2.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_NKO_improved_medium_tank_chassis_medium` | `gfx/interface/technologies/mo_countries/NKO/medium_tank_chassis_2.dds` | `NKO\LAND\MBT4.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_NKO_infantry_equipment_0_medium` | `gfx/interface/technologies/mo_countries/NKO/infantry_equipment_0.dds` | `NKO\INF\TP58.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_NKO_infantry_equipment_1_medium` | `gfx/interface/technologies/mo_countries/NKO/infantry_equipment_1.dds` | `NKO\INF\TP88.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_NKO_infantry_weapons_medium` | `gfx/interface/technologies/mo_countries/NKO/infantry_equipment_0.dds` | `NKO\INF\TP58.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_NKO_infantry_weapons1_medium` | `gfx/interface/technologies/mo_countries/NKO/infantry_equipment_1.dds` | `NKO\INF\TP88.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_NKO_iw_small_airframe_medium` | `gfx/interface/technologies/mo_countries/NKO/small_plane_airframe_0.dds` | `NKO\AIR\MR1.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_NKO_medium_tank_chassis_1_medium` | `gfx/interface/technologies/mo_countries/NKO/medium_tank_chassis_1.dds` | `NKO\LAND\MBT1.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_NKO_medium_tank_chassis_2_medium` | `gfx/interface/technologies/mo_countries/NKO/medium_tank_chassis_2.dds` | `NKO\LAND\MBT4.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_NKO_mo_arty_2024_gmlrs_medium` | `gfx/interface/technologies/mo_countries/NKO/mo_arty_2024_gmlrs.dds` | `SOV\LAND\Kamaz230MLRS.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_NKO_mo_mbt_2000_medium` | `gfx/interface/technologies/mo_countries/NKO/mo_mbt_2000.dds` | `NKO\LAND\MBT4.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_NKO_mo_mbt_gen3_2000_medium` | `gfx/interface/technologies/mo_countries/NKO/mo_mbt_2000.dds` | `NKO\LAND\MBT4.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_NKO_mo_precision_mlrs_2021_medium` | `gfx/interface/technologies/mo_countries/NKO/mo_arty_2024_gmlrs.dds` | `SOV\LAND\Kamaz230MLRS.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_NKO_rocket_artillery_equipment_2_medium` | `gfx/interface/technologies/mo_countries/NKO/rocket_artillery_equipment_2.dds` | `SOV\LAND\Kamaz230MLRS.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_NKO_small_plane_airframe_0_medium` | `gfx/interface/technologies/mo_countries/NKO/small_plane_airframe_0.dds` | `NKO\AIR\MR1.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_NKO_small_plane_airframe_1_medium` | `gfx/interface/technologies/mo_countries/NKO/small_plane_airframe_1.dds` | `NKO\AIR\MR2.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_PAK_anti_air_equipment_3_medium` | `gfx/interface/technologies/mo_countries/PAK/anti_air_equipment_3.dds` | `CHI\LAND\HQ-16FE.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_PAK_basic_medium_tank_chassis_medium` | `gfx/interface/technologies/mo_countries/PAK/medium_tank_chassis_1.dds` | `PAK\LAND\MBT1.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_PAK_improved_medium_tank_chassis_medium` | `gfx/interface/technologies/mo_countries/PAK/medium_tank_chassis_2.dds` | `CHI\LAND\VT-4.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_PAK_improved_small_airframe_medium` | `gfx/interface/technologies/mo_countries/PAK/small_plane_airframe_2.dds` | `CHI\AIR\J-10C.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_PAK_infantry_equipment_1_medium` | `gfx/interface/technologies/mo_countries/PAK/infantry_equipment_1.dds` | `CHI\INF\Type-69.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_PAK_infantry_weapons1_medium` | `gfx/interface/technologies/mo_countries/PAK/infantry_equipment_1.dds` | `CHI\INF\Type-69.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_PAK_medium_tank_chassis_1_medium` | `gfx/interface/technologies/mo_countries/PAK/medium_tank_chassis_1.dds` | `PAK\LAND\MBT1.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_PAK_medium_tank_chassis_2_medium` | `gfx/interface/technologies/mo_countries/PAK/medium_tank_chassis_2.dds` | `CHI\LAND\VT-4.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_PAK_mo_mbt_2024_medium` | `gfx/interface/technologies/mo_countries/PAK/mo_mbt_2024.dds` | `CHI\LAND\VT-4.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_PAK_mo_mbt_gen3p_2024_medium` | `gfx/interface/technologies/mo_countries/PAK/mo_mbt_2024.dds` | `CHI\LAND\VT-4.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_PAK_rocket_artillery_equipment_2_medium` | `gfx/interface/technologies/mo_countries/PAK/rocket_artillery_equipment_2.dds` | `CHI\LAND\SPR2.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_PAK_small_plane_airframe_2_medium` | `gfx/interface/technologies/mo_countries/PAK/small_plane_airframe_2.dds` | `CHI\AIR\J-10C.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_PER_anti_air_equipment_2_medium` | `gfx/interface/technologies/mo_countries/PER/anti_air_equipment_2.dds` | `SOV\LAND\Buk-M1.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_PER_anti_air_equipment_3_medium` | `gfx/interface/technologies/mo_countries/PER/anti_air_equipment_3.dds` | `SOV\LAND\Buk-M1.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_PER_anti_tank_equipment_1_medium` | `gfx/interface/technologies/mo_countries/PER/anti_tank_equipment_1.dds` | `PER\INF\AT3.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_PER_basic_medium_tank_chassis_medium` | `gfx/interface/technologies/mo_countries/PER/medium_tank_chassis_1.dds` | `PER\LAND\Zulfiqar-3.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_PER_basic_small_airframe_medium` | `gfx/interface/technologies/mo_countries/PER/small_plane_airframe_1.dds` | `PER\AIR\F-14A.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_PER_improved_medium_tank_chassis_medium` | `gfx/interface/technologies/mo_countries/PER/medium_tank_chassis_2.dds` | `PER\LAND\Karrar_A1.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_PER_improved_small_airframe_medium` | `gfx/interface/technologies/mo_countries/PER/small_plane_airframe_2.dds` | `PER\AIR\MiG-29.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_PER_infantry_equipment_1_medium` | `gfx/interface/technologies/mo_countries/PER/infantry_equipment_1.dds` | `PER\INF\INF4.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_PER_infantry_weapons1_medium` | `gfx/interface/technologies/mo_countries/PER/infantry_equipment_1.dds` | `PER\INF\INF4.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_PER_medium_tank_chassis_1_medium` | `gfx/interface/technologies/mo_countries/PER/medium_tank_chassis_1.dds` | `PER\LAND\Zulfiqar-3.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_PER_medium_tank_chassis_2_medium` | `gfx/interface/technologies/mo_countries/PER/medium_tank_chassis_2.dds` | `PER\LAND\Karrar_A1.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_PER_mo_drone_fpv_2024_medium` | `gfx/interface/technologies/mo_countries/PER/mo_drone_fpv_2024.dds` | `PER\AIR\Shahed-129.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_PER_mo_drone_recon_2010_medium` | `gfx/interface/technologies/mo_countries/PER/mo_drone_recon_2010.dds` | `PER\AIR\Mohajer-6.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_PER_mo_fpv_drones_2023_medium` | `gfx/interface/technologies/mo_countries/PER/mo_drone_fpv_2024.dds` | `PER\AIR\Shahed-129.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_PER_mo_integrated_bmd_2028_medium` | `gfx/interface/technologies/mo_countries/PER/mo_sam_2027.dds` | `SOV\LAND\Buk-M1.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_PER_mo_mbt_2024_medium` | `gfx/interface/technologies/mo_countries/PER/mo_mbt_2024.dds` | `PER\LAND\Karrar_A1.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_PER_mo_mbt_gen3p_2024_medium` | `gfx/interface/technologies/mo_countries/PER/mo_mbt_2024.dds` | `PER\LAND\Karrar_A1.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_PER_mo_sam_2027_medium` | `gfx/interface/technologies/mo_countries/PER/mo_sam_2027.dds` | `SOV\LAND\Buk-M1.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_PER_mo_uav_recon_2020_medium` | `gfx/interface/technologies/mo_countries/PER/mo_drone_recon_2010.dds` | `PER\AIR\Mohajer-6.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_PER_rocket_artillery_equipment_2_medium` | `gfx/interface/technologies/mo_countries/PER/rocket_artillery_equipment_2.dds` | `SOV\LAND\Kamaz230MLRS.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_PER_small_plane_airframe_1_medium` | `gfx/interface/technologies/mo_countries/PER/small_plane_airframe_1.dds` | `PER\AIR\F-14A.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_PER_small_plane_airframe_2_medium` | `gfx/interface/technologies/mo_countries/PER/small_plane_airframe_2.dds` | `PER\AIR\MiG-29.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_POL_advanced_medium_tank_chassis_medium` | `gfx/interface/technologies/mo_countries/POL/medium_tank_chassis_3.dds` | `POL\LAND\K2PL_A1.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_POL_artillery_equipment_2_medium` | `gfx/interface/technologies/mo_countries/POL/artillery_equipment_2.dds` | `POL\LAND\Krab_A1.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_POL_basic_medium_tank_chassis_medium` | `gfx/interface/technologies/mo_countries/POL/medium_tank_chassis_1.dds` | `POL\LAND\PT-91A.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_POL_improved_medium_tank_chassis_medium` | `gfx/interface/technologies/mo_countries/POL/medium_tank_chassis_2.dds` | `POL\LAND\M1A2_SepV1.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_POL_improved_small_airframe_medium` | `gfx/interface/technologies/mo_countries/POL/small_plane_airframe_2.dds` | `POL\AIR\F-16C.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_POL_infantry_equipment_2_medium` | `gfx/interface/technologies/mo_countries/POL/infantry_equipment_2.dds` | `POL\INF\MSBS556.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_POL_infantry_weapons2_medium` | `gfx/interface/technologies/mo_countries/POL/infantry_equipment_2.dds` | `POL\INF\MSBS556.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_POL_mechanized_equipment_1_medium` | `gfx/interface/technologies/mo_countries/POL/mechanized_equipment_1.dds` | `POL\LAND\BWP-1.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_POL_mechanized_equipment_2_medium` | `gfx/interface/technologies/mo_countries/POL/mechanized_equipment_2.dds` | `POL\LAND\Borsuk_IFV_A1.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_POL_medium_tank_chassis_1_medium` | `gfx/interface/technologies/mo_countries/POL/medium_tank_chassis_1.dds` | `POL\LAND\PT-91A.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_POL_medium_tank_chassis_2_medium` | `gfx/interface/technologies/mo_countries/POL/medium_tank_chassis_2.dds` | `POL\LAND\M1A2_SepV1.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_POL_medium_tank_chassis_3_medium` | `gfx/interface/technologies/mo_countries/POL/medium_tank_chassis_3.dds` | `POL\LAND\K2PL_A1.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_POL_mo_mbt_2024_medium` | `gfx/interface/technologies/mo_countries/POL/mo_mbt_2024.dds` | `POL\LAND\K2PL_A1.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_POL_mo_mbt_gen3p_2024_medium` | `gfx/interface/technologies/mo_countries/POL/mo_mbt_2024.dds` | `POL\LAND\K2PL_A1.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_POL_modern_small_airframe_medium` | `gfx/interface/technologies/mo_countries/POL/small_plane_airframe_4.dds` | `POL\AIR\F-35M.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_POL_small_plane_airframe_2_medium` | `gfx/interface/technologies/mo_countries/POL/small_plane_airframe_2.dds` | `POL\AIR\F-16C.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_POL_small_plane_airframe_4_medium` | `gfx/interface/technologies/mo_countries/POL/small_plane_airframe_4.dds` | `POL\AIR\F-35M.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_RAJ_anti_air_equipment_2_medium` | `gfx/interface/technologies/mo_countries/RAJ/anti_air_equipment_2.dds` | `SOV\LAND\Buk-M1.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_RAJ_anti_air_equipment_3_medium` | `gfx/interface/technologies/mo_countries/RAJ/anti_air_equipment_3.dds` | `SOV\LAND\Buk-M1.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_RAJ_basic_medium_tank_chassis_medium` | `gfx/interface/technologies/mo_countries/RAJ/medium_tank_chassis_1.dds` | `RAJ\LAND\MBT1.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_RAJ_improved_medium_tank_chassis_medium` | `gfx/interface/technologies/mo_countries/RAJ/medium_tank_chassis_2.dds` | `RAJ\LAND\MBT4.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_RAJ_improved_ship_hull_carrier_medium` | `gfx/interface/technologies/mo_countries/RAJ/ship_hull_carrier_3.dds` | `RAJ\NAV\CV3.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_RAJ_improved_small_airframe_medium` | `gfx/interface/technologies/mo_countries/RAJ/small_plane_airframe_2.dds` | `RAJ\AIR\MR3.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_RAJ_infantry_equipment_1_medium` | `gfx/interface/technologies/mo_countries/RAJ/infantry_equipment_1.dds` | `RAJ\INF\INSAS.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_RAJ_infantry_equipment_2_medium` | `gfx/interface/technologies/mo_countries/RAJ/infantry_equipment_2.dds` | `RAJ\INF\INSAS.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_RAJ_infantry_weapons1_medium` | `gfx/interface/technologies/mo_countries/RAJ/infantry_equipment_1.dds` | `RAJ\INF\INSAS.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_RAJ_infantry_weapons2_medium` | `gfx/interface/technologies/mo_countries/RAJ/infantry_equipment_2.dds` | `RAJ\INF\INSAS.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_RAJ_medium_tank_chassis_1_medium` | `gfx/interface/technologies/mo_countries/RAJ/medium_tank_chassis_1.dds` | `RAJ\LAND\MBT1.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_RAJ_medium_tank_chassis_2_medium` | `gfx/interface/technologies/mo_countries/RAJ/medium_tank_chassis_2.dds` | `RAJ\LAND\MBT4.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_RAJ_mo_mbt_2024_medium` | `gfx/interface/technologies/mo_countries/RAJ/mo_mbt_2024.dds` | `RAJ\LAND\MBT6.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_RAJ_mo_mbt_gen3p_2024_medium` | `gfx/interface/technologies/mo_countries/RAJ/mo_mbt_2024.dds` | `RAJ\LAND\MBT6.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_RAJ_rocket_artillery_equipment_2_medium` | `gfx/interface/technologies/mo_countries/RAJ/rocket_artillery_equipment_2.dds` | `SOV\LAND\Kamaz230MLRS.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_RAJ_ship_hull_carrier_3_medium` | `gfx/interface/technologies/mo_countries/RAJ/ship_hull_carrier_3.dds` | `RAJ\NAV\CV3.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_RAJ_small_plane_airframe_2_medium` | `gfx/interface/technologies/mo_countries/RAJ/small_plane_airframe_2.dds` | `RAJ\AIR\MR3.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_advanced_infantry_weapons_medium` | `gfx/interface/technologies/mo_countries/RUS/infantry_equipment_3.dds` | `SOV\INF\INF6.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_advanced_medium_tank_chassis_medium` | `gfx/interface/technologies/mo_countries/RUS/medium_tank_chassis_3.dds` | `SOV\LAND\T-90A.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_advanced_ship_hull_light_medium` | `gfx/interface/technologies/mo_countries/RUS/ship_hull_light_3.dds` | `SOV\NAV\Gorshkov.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_advanced_small_airframe_medium` | `gfx/interface/technologies/mo_countries/RUS/small_plane_airframe_3.dds` | `SOV\AIR\Su-57.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_anti_air_equipment_1_medium` | `gfx/interface/technologies/mo_countries/RUS/anti_air_equipment_1.dds` | `SOV\LAND\Buk-M1.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_anti_air_equipment_2_medium` | `gfx/interface/technologies/mo_countries/RUS/anti_air_equipment_2.dds` | `SOV\LAND\Buk-M3.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_anti_air_equipment_3_medium` | `gfx/interface/technologies/mo_countries/RUS/anti_air_equipment_3.dds` | `SOV\LAND\S-300V.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_anti_tank_equipment_1_medium` | `gfx/interface/technologies/mo_countries/RUS/anti_tank_equipment_1.dds` | `POL\INF\9K111.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_anti_tank_equipment_2_medium` | `gfx/interface/technologies/mo_countries/RUS/anti_tank_equipment_2.dds` | `SOV\INF\9M113M.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_anti_tank_equipment_3_medium` | `gfx/interface/technologies/mo_countries/RUS/anti_tank_equipment_3.dds` | `SOV\INF\9M133.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_artillery_equipment_1_medium` | `gfx/interface/technologies/mo_countries/RUS/artillery_equipment_1.dds` | `SOV\INF\D-30.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_artillery_equipment_2_medium` | `gfx/interface/technologies/mo_countries/RUS/artillery_equipment_2.dds` | `SOV\INF\2A65.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_artillery_equipment_3_medium` | `gfx/interface/technologies/mo_countries/RUS/artillery_equipment_3.dds` | `SOV\INF\2A36.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_basic_medium_tank_chassis_medium` | `gfx/interface/technologies/mo_countries/RUS/medium_tank_chassis_1.dds` | `SOV\LAND\T-72A.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_basic_small_airframe_medium` | `gfx/interface/technologies/mo_countries/RUS/small_plane_airframe_1.dds` | `SOV\AIR\Su-27.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_basic_train_medium` | `gfx/interface/technologies/mo_countries/RUS/train_equipment_1.dds` | `SOV\TRAIN\2ES10.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_improved_large_airframe_medium` | `gfx/interface/technologies/mo_countries/RUS/large_plane_airframe_1.dds` | `SOV\AIR\Tu-95.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_improved_medium_airframe_medium` | `gfx/interface/technologies/mo_countries/RUS/medium_plane_airframe_1.dds` | `SOV\AIR\Su-34.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_improved_medium_tank_chassis_medium` | `gfx/interface/technologies/mo_countries/RUS/medium_tank_chassis_2.dds` | `SOV\LAND\T-80BVM.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_improved_ship_hull_submarine_medium` | `gfx/interface/technologies/mo_countries/RUS/ship_hull_submarine_2.dds` | `SOV\NAV\SSN4.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_improved_small_airframe_medium` | `gfx/interface/technologies/mo_countries/RUS/small_plane_airframe_2.dds` | `SOV\AIR\Su-30M2.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_infantry_equipment_0_medium` | `gfx/interface/technologies/mo_countries/RUS/infantry_equipment_0.dds` | `SOV\INF\AKMS.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_infantry_equipment_1_medium` | `gfx/interface/technologies/mo_countries/RUS/infantry_equipment_1.dds` | `SOV\INF\INF2.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_infantry_equipment_2_medium` | `gfx/interface/technologies/mo_countries/RUS/infantry_equipment_2.dds` | `SOV\INF\INF5.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_infantry_equipment_3_medium` | `gfx/interface/technologies/mo_countries/RUS/infantry_equipment_3.dds` | `SOV\INF\INF6.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_infantry_weapons_medium` | `gfx/interface/technologies/mo_countries/RUS/infantry_equipment_0.dds` | `SOV\INF\AKMS.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_infantry_weapons1_medium` | `gfx/interface/technologies/mo_countries/RUS/infantry_equipment_1.dds` | `SOV\INF\INF2.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_infantry_weapons2_medium` | `gfx/interface/technologies/mo_countries/RUS/infantry_equipment_2.dds` | `SOV\INF\INF5.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_iw_small_airframe_medium` | `gfx/interface/technologies/mo_countries/RUS/small_plane_airframe_0.dds` | `SOV\AIR\MiG-21Bis.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_large_plane_airframe_1_medium` | `gfx/interface/technologies/mo_countries/RUS/large_plane_airframe_1.dds` | `SOV\AIR\Tu-95.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_mechanized_equipment_1_medium` | `gfx/interface/technologies/mo_countries/RUS/mechanized_equipment_1.dds` | `SOV\LAND\BMP-2.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_mechanized_equipment_2_medium` | `gfx/interface/technologies/mo_countries/RUS/mechanized_equipment_2.dds` | `SOV\LAND\BMP-3.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_mechanized_equipment_3_medium` | `gfx/interface/technologies/mo_countries/RUS/mechanized_equipment_3.dds` | `SOV\LAND\BMP-3ME.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_medium_plane_airframe_1_medium` | `gfx/interface/technologies/mo_countries/RUS/medium_plane_airframe_1.dds` | `SOV\AIR\Su-34.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_medium_tank_chassis_1_medium` | `gfx/interface/technologies/mo_countries/RUS/medium_tank_chassis_1.dds` | `SOV\LAND\T-72A.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_medium_tank_chassis_2_medium` | `gfx/interface/technologies/mo_countries/RUS/medium_tank_chassis_2.dds` | `SOV\LAND\T-80BVM.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_medium_tank_chassis_3_medium` | `gfx/interface/technologies/mo_countries/RUS/medium_tank_chassis_3.dds` | `SOV\LAND\T-90A.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_mo_apc_eq_1978_medium` | `gfx/interface/technologies/mo_countries/RUS/mo_apc_eq_1978.dds` | `SOV\LAND\APC2.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_mo_apc_eq_1990_medium` | `gfx/interface/technologies/mo_countries/RUS/mo_apc_eq_1990.dds` | `SOV\LAND\APC4.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_mo_apc_eq_2015_medium` | `gfx/interface/technologies/mo_countries/RUS/mo_apc_eq_2015.dds` | `SOV\LAND\BTR-82A_1.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_mo_apc_eq_2027_medium` | `gfx/interface/technologies/mo_countries/RUS/mo_apc_eq_2027.dds` | `SOV\LAND\BTR-82AT.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_mo_arty_1960_medium` | `gfx/interface/technologies/mo_countries/RUS/mo_arty_1960.dds` | `SOV\LAND\2S3.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_mo_arty_1990_medium` | `gfx/interface/technologies/mo_countries/RUS/mo_arty_1990.dds` | `SOV\LAND\2S19M2.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_mo_arty_2024_gmlrs_medium` | `gfx/interface/technologies/mo_countries/RUS/mo_arty_2024_gmlrs.dds` | `SOV\LAND\9A52-4.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_mo_arty_2035_cheap_medium` | `gfx/interface/technologies/mo_countries/RUS/mo_arty_2035_cheap.dds` | `SOV\LAND\2S35.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_mo_arty_spg_1990_medium` | `gfx/interface/technologies/mo_countries/RUS/mo_arty_1990.dds` | `SOV\LAND\2S19M2.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_mo_atgm_2027_medium` | `gfx/interface/technologies/mo_countries/RUS/mo_atgm_2027.dds` | `SOV\INF\9M133.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_mo_drone_fpv_2024_medium` | `gfx/interface/technologies/mo_countries/RUS/mo_drone_fpv_2024.dds` | `0_generic\loitering_drones\Lancet.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_mo_drone_recon_2010_medium` | `gfx/interface/technologies/mo_countries/RUS/mo_drone_recon_2010.dds` | `SOV\AIR\Orlan.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_mo_fpv_drones_2023_medium` | `gfx/interface/technologies/mo_countries/RUS/mo_drone_fpv_2024.dds` | `0_generic\loitering_drones\Lancet.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_mo_heli_atk_eq_1967_medium` | `gfx/interface/technologies/mo_countries/RUS/mo_heli_atk_eq_1967.dds` | `SOV\HELI\Mi-24A.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_mo_heli_atk_eq_1980_medium` | `gfx/interface/technologies/mo_countries/RUS/mo_heli_atk_eq_1980.dds` | `SOV\HELI\Mi-24P.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_mo_heli_atk_eq_1995_medium` | `gfx/interface/technologies/mo_countries/RUS/mo_heli_atk_eq_1995.dds` | `SOV\HELI\Mi-28N.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_mo_heli_atk_eq_2010_medium` | `gfx/interface/technologies/mo_countries/RUS/mo_heli_atk_eq_2010.dds` | `SOV\AIR\AH4.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_mo_heli_atk_eq_2024_medium` | `gfx/interface/technologies/mo_countries/RUS/mo_heli_atk_eq_2024.dds` | `SOV\HELI\Ka-52M.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_mo_heli_atk_eq_2032_medium` | `gfx/interface/technologies/mo_countries/RUS/mo_heli_atk_eq_2032.dds` | `SOV\HELI\Mi-28A.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_mo_heli_util_eq_1960_medium` | `gfx/interface/technologies/mo_countries/RUS/mo_heli_util_eq_1960.dds` | `SOV\HELI\Mi-4.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_mo_heli_util_eq_1978_medium` | `gfx/interface/technologies/mo_countries/RUS/mo_heli_util_eq_1978.dds` | `SOV\HELI\Mi-8MT.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_mo_heli_util_eq_1995_medium` | `gfx/interface/technologies/mo_countries/RUS/mo_heli_util_eq_1995.dds` | `SOV\HELI\Mi-8AMTSH.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_mo_heli_util_eq_2015_medium` | `gfx/interface/technologies/mo_countries/RUS/mo_heli_util_eq_2015.dds` | `SOV\HELI\Mi-171SH.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_mo_heli_util_eq_2027_medium` | `gfx/interface/technologies/mo_countries/RUS/mo_heli_util_eq_2027.dds` | `SOV\HELI\Mi-26.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_mo_heli_util_eq_2035_medium` | `gfx/interface/technologies/mo_countries/RUS/mo_heli_util_eq_2035.dds` | `SOV\HELI\Mi-8AMTSH-VN.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_mo_integrated_bmd_2028_medium` | `gfx/interface/technologies/mo_countries/RUS/mo_sam_2027.dds` | `SOV\LAND\Pantsir-SM-SV.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_mo_mbt_2000_medium` | `gfx/interface/technologies/mo_countries/RUS/mo_mbt_2000.dds` | `SOV\LAND\T-90A.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_mo_mbt_2024_medium` | `gfx/interface/technologies/mo_countries/RUS/mo_mbt_2024.dds` | `SOV\LAND\T-90M_2020.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_mo_mbt_gen3_2000_medium` | `gfx/interface/technologies/mo_countries/RUS/mo_mbt_2000.dds` | `SOV\LAND\T-90A.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_mo_mbt_gen3p_2024_medium` | `gfx/interface/technologies/mo_countries/RUS/mo_mbt_2024.dds` | `SOV\LAND\T-90M_2020.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_mo_mlrs_1970_medium` | `gfx/interface/technologies/mo_countries/RUS/mo_mlrs_1970.dds` | `SOV\LAND\BM-21M2.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_mo_mlrs_1990_medium` | `gfx/interface/technologies/mo_countries/RUS/mo_mlrs_1990.dds` | `SOV\LAND\9A52.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_mo_mlrs_2020_medium` | `gfx/interface/technologies/mo_countries/RUS/mo_mlrs_2020.dds` | `SOV\LAND\9A52-2.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_mo_mlrs_2027_medium` | `gfx/interface/technologies/mo_countries/RUS/mo_mlrs_2027.dds` | `SOV\LAND\9A52-4.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_mo_mlrs_2035_medium` | `gfx/interface/technologies/mo_countries/RUS/mo_mlrs_2035.dds` | `SOV\LAND\Tornado_9A53G.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_mo_mot_truck_2015_medium` | `gfx/interface/technologies/mo_countries/RUS/mo_mot_truck_2015.dds` | `SOV\LAND\Ural-375D.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_mo_mrap_eq_1990_medium` | `gfx/interface/technologies/mo_countries/RUS/mo_mrap_eq_1990.dds` | `SOV\LAND\Tigr_APC.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_mo_mrap_eq_2015_medium` | `gfx/interface/technologies/mo_countries/RUS/mo_mrap_eq_2015.dds` | `SOV\LAND\Kamaz_63966.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_mo_mrap_eq_2027_medium` | `gfx/interface/technologies/mo_countries/RUS/mo_mrap_eq_2027.dds` | `SOV\LAND\Kamaz_63966_RCWS.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_mo_precision_mlrs_2021_medium` | `gfx/interface/technologies/mo_countries/RUS/mo_arty_2024_gmlrs.dds` | `SOV\LAND\9A52-4.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_mo_sam_1970_medium` | `gfx/interface/technologies/mo_countries/RUS/mo_sam_1970.dds` | `SOV\LAND\Buk-M1.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_mo_sam_2000_medium` | `gfx/interface/technologies/mo_countries/RUS/mo_sam_2000.dds` | `SOV\LAND\S-300V.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_mo_sam_2027_medium` | `gfx/interface/technologies/mo_countries/RUS/mo_sam_2027.dds` | `SOV\LAND\Pantsir-SM-SV.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_mo_sam_2035_mob_medium` | `gfx/interface/technologies/mo_countries/RUS/mo_sam_2035_mob.dds` | `SOV\LAND\Pantsir-SM-SV.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_mo_sam_long_range_2024_medium` | `gfx/interface/technologies/mo_countries/RUS/mo_sam_2000.dds` | `SOV\LAND\S-300V.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_mo_uav_recon_2020_medium` | `gfx/interface/technologies/mo_countries/RUS/mo_drone_recon_2010.dds` | `SOV\AIR\Orlan.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_modern_small_airframe_medium` | `gfx/interface/technologies/mo_countries/RUS/small_plane_airframe_4.dds` | `SOV\AIR\Su-57.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_motorized_equipment_1_medium` | `gfx/interface/technologies/mo_countries/RUS/motorized_equipment_1.dds` | `SOV\LAND\Ural-375D.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_rocket_artillery_equipment_2_medium` | `gfx/interface/technologies/mo_countries/RUS/rocket_artillery_equipment_2.dds` | `SOV\LAND\9A52-4.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_ship_hull_light_3_medium` | `gfx/interface/technologies/mo_countries/RUS/ship_hull_light_3.dds` | `SOV\NAV\Gorshkov.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_ship_hull_submarine_2_medium` | `gfx/interface/technologies/mo_countries/RUS/ship_hull_submarine_2.dds` | `SOV\NAV\SSN4.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_small_plane_airframe_0_medium` | `gfx/interface/technologies/mo_countries/RUS/small_plane_airframe_0.dds` | `SOV\AIR\MiG-21Bis.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_small_plane_airframe_1_medium` | `gfx/interface/technologies/mo_countries/RUS/small_plane_airframe_1.dds` | `SOV\AIR\Su-27.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_small_plane_airframe_2_medium` | `gfx/interface/technologies/mo_countries/RUS/small_plane_airframe_2.dds` | `SOV\AIR\Su-30M2.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_small_plane_airframe_3_medium` | `gfx/interface/technologies/mo_countries/RUS/small_plane_airframe_3.dds` | `SOV\AIR\Su-57.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_small_plane_airframe_4_medium` | `gfx/interface/technologies/mo_countries/RUS/small_plane_airframe_4.dds` | `SOV\AIR\Su-57.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_train_equipment_1_medium` | `gfx/interface/technologies/mo_countries/RUS/train_equipment_1.dds` | `SOV\TRAIN\2ES10.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_train_equipment_2_medium` | `gfx/interface/technologies/mo_countries/RUS/train_equipment_2.dds` | `SOV\TRAIN\3ES8.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_wartime_train_medium` | `gfx/interface/technologies/mo_countries/RUS/train_equipment_2.dds` | `SOV\TRAIN\3ES8.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_SWE_artillery_equipment_2_medium` | `gfx/interface/technologies/mo_countries/SWE/artillery_equipment_2.dds` | `SWE\LAND\Archer.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_SWE_improved_medium_tank_chassis_medium` | `gfx/interface/technologies/mo_countries/SWE/medium_tank_chassis_2.dds` | `SWE\LAND\S81.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_SWE_improved_small_airframe_medium` | `gfx/interface/technologies/mo_countries/SWE/small_plane_airframe_2.dds` | `SWE\AIR\JAS-39A.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_SWE_infantry_equipment_1_medium` | `gfx/interface/technologies/mo_countries/SWE/infantry_equipment_1.dds` | `SWE\INF\AK24A.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_SWE_infantry_weapons1_medium` | `gfx/interface/technologies/mo_countries/SWE/infantry_equipment_1.dds` | `SWE\INF\AK24A.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_SWE_mechanized_equipment_2_medium` | `gfx/interface/technologies/mo_countries/SWE/mechanized_equipment_2.dds` | `SWE\LAND\CV-9030.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_SWE_medium_tank_chassis_2_medium` | `gfx/interface/technologies/mo_countries/SWE/medium_tank_chassis_2.dds` | `SWE\LAND\S81.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_SWE_small_plane_airframe_2_medium` | `gfx/interface/technologies/mo_countries/SWE/small_plane_airframe_2.dds` | `SWE\AIR\JAS-39A.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_TAI_advanced_ship_hull_light_medium` | `gfx/interface/technologies/mo_countries/TAI/ship_hull_light_3.dds` | `USA\NAV\DDG.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_TAI_anti_air_equipment_3_medium` | `gfx/interface/technologies/mo_countries/TAI/anti_air_equipment_3.dds` | `USA\LAND\patriot.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_TAI_basic_medium_tank_chassis_medium` | `gfx/interface/technologies/mo_countries/TAI/medium_tank_chassis_1.dds` | `TAI\LAND\MBT1.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_TAI_improved_medium_tank_chassis_medium` | `gfx/interface/technologies/mo_countries/TAI/medium_tank_chassis_2.dds` | `USA\LAND\M1A2.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_TAI_improved_small_airframe_medium` | `gfx/interface/technologies/mo_countries/TAI/small_plane_airframe_2.dds` | `USA\AIR\F-16V.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_TAI_infantry_equipment_1_medium` | `gfx/interface/technologies/mo_countries/TAI/infantry_equipment_1.dds` | `TAI\INF\INF2.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_TAI_infantry_equipment_2_medium` | `gfx/interface/technologies/mo_countries/TAI/infantry_equipment_2.dds` | `CAN\INF\INF3.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_TAI_infantry_weapons1_medium` | `gfx/interface/technologies/mo_countries/TAI/infantry_equipment_1.dds` | `TAI\INF\INF2.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_TAI_infantry_weapons2_medium` | `gfx/interface/technologies/mo_countries/TAI/infantry_equipment_2.dds` | `CAN\INF\INF3.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_TAI_mechanized_equipment_1_medium` | `gfx/interface/technologies/mo_countries/TAI/mechanized_equipment_1.dds` | `TAI\LAND\APC1.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_TAI_medium_tank_chassis_1_medium` | `gfx/interface/technologies/mo_countries/TAI/medium_tank_chassis_1.dds` | `TAI\LAND\MBT1.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_TAI_medium_tank_chassis_2_medium` | `gfx/interface/technologies/mo_countries/TAI/medium_tank_chassis_2.dds` | `USA\LAND\M1A2.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_TAI_mo_integrated_bmd_2028_medium` | `gfx/interface/technologies/mo_countries/TAI/mo_sam_2027.dds` | `USA\LAND\patriot.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_TAI_mo_sam_2027_medium` | `gfx/interface/technologies/mo_countries/TAI/mo_sam_2027.dds` | `USA\LAND\patriot.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_TAI_ship_hull_light_3_medium` | `gfx/interface/technologies/mo_countries/TAI/ship_hull_light_3.dds` | `USA\NAV\DDG.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_TAI_small_plane_airframe_2_medium` | `gfx/interface/technologies/mo_countries/TAI/small_plane_airframe_2.dds` | `USA\AIR\F-16V.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_TUR_advanced_ship_hull_light_medium` | `gfx/interface/technologies/mo_countries/TUR/ship_hull_light_3.dds` | `TUR\NAV\TF-2000.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_TUR_anti_air_equipment_2_medium` | `gfx/interface/technologies/mo_countries/TUR/anti_air_equipment_2.dds` | `TUR\LAND\HisarA.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_TUR_anti_air_equipment_3_medium` | `gfx/interface/technologies/mo_countries/TUR/anti_air_equipment_3.dds` | `TUR\LAND\HisarO.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_TUR_artillery_equipment_2_medium` | `gfx/interface/technologies/mo_countries/TUR/artillery_equipment_2.dds` | `TUR\LAND\T-155_A1.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_TUR_improved_medium_tank_chassis_medium` | `gfx/interface/technologies/mo_countries/TUR/medium_tank_chassis_2.dds` | `TUR\LAND\Altay1A1.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_TUR_improved_small_airframe_medium` | `gfx/interface/technologies/mo_countries/TUR/small_plane_airframe_2.dds` | `TUR\AIR\F-16C_Block30+.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_TUR_infantry_equipment_2_medium` | `gfx/interface/technologies/mo_countries/TUR/infantry_equipment_2.dds` | `TUR\INF\MPT76.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_TUR_infantry_weapons2_medium` | `gfx/interface/technologies/mo_countries/TUR/infantry_equipment_2.dds` | `TUR\INF\MPT76.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_TUR_medium_tank_chassis_2_medium` | `gfx/interface/technologies/mo_countries/TUR/medium_tank_chassis_2.dds` | `TUR\LAND\Altay1A1.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_TUR_mo_drone_fpv_2024_medium` | `gfx/interface/technologies/mo_countries/TUR/mo_drone_fpv_2024.dds` | `TUR\AIR\Akinci_A1.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_TUR_mo_drone_recon_2010_medium` | `gfx/interface/technologies/mo_countries/TUR/mo_drone_recon_2010.dds` | `TUR\AIR\Bayraktar-TB2_A1.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_TUR_mo_fpv_drones_2023_medium` | `gfx/interface/technologies/mo_countries/TUR/mo_drone_fpv_2024.dds` | `TUR\AIR\Akinci_A1.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_TUR_mo_heli_atk_eq_1980_medium` | `gfx/interface/technologies/mo_countries/TUR/mo_heli_atk_eq_1980.dds` | `TUR\HELI\AH-1WT.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_TUR_mo_heli_atk_eq_2010_medium` | `gfx/interface/technologies/mo_countries/TUR/mo_heli_atk_eq_2010.dds` | `TUR\HELI\T-129A.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_TUR_mo_heli_atk_eq_2024_medium` | `gfx/interface/technologies/mo_countries/TUR/mo_heli_atk_eq_2024.dds` | `TUR\HELI\T-129B.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_TUR_mo_heli_util_eq_1995_medium` | `gfx/interface/technologies/mo_countries/TUR/mo_heli_util_eq_1995.dds` | `TUR\HELI\AS-532.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_TUR_mo_heli_util_eq_2027_medium` | `gfx/interface/technologies/mo_countries/TUR/mo_heli_util_eq_2027.dds` | `TUR\HELI\T-625.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_TUR_mo_mbt_2024_medium` | `gfx/interface/technologies/mo_countries/TUR/mo_mbt_2024.dds` | `TUR\LAND\Altay1A1.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_TUR_mo_mbt_gen3p_2024_medium` | `gfx/interface/technologies/mo_countries/TUR/mo_mbt_2024.dds` | `TUR\LAND\Altay1A1.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_TUR_mo_uav_recon_2020_medium` | `gfx/interface/technologies/mo_countries/TUR/mo_drone_recon_2010.dds` | `TUR\AIR\Bayraktar-TB2_A1.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_TUR_modern_small_airframe_medium` | `gfx/interface/technologies/mo_countries/TUR/small_plane_airframe_4.dds` | `TUR\AIR\TF-35.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_TUR_ship_hull_light_3_medium` | `gfx/interface/technologies/mo_countries/TUR/ship_hull_light_3.dds` | `TUR\NAV\TF-2000.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_TUR_small_plane_airframe_2_medium` | `gfx/interface/technologies/mo_countries/TUR/small_plane_airframe_2.dds` | `TUR\AIR\F-16C_Block30+.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_TUR_small_plane_airframe_4_medium` | `gfx/interface/technologies/mo_countries/TUR/small_plane_airframe_4.dds` | `TUR\AIR\TF-35.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_UKR_advanced_infantry_weapons_medium` | `gfx/interface/technologies/mo_countries/UKR/infantry_equipment_3.dds` | `UKR\INF\INF4.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_UKR_advanced_medium_tank_chassis_medium` | `gfx/interface/technologies/mo_countries/UKR/medium_tank_chassis_3.dds` | `UKR\LAND\MBT\Oplot\Oplot-M.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_UKR_advanced_ship_hull_light_medium` | `gfx/interface/technologies/mo_countries/UKR/ship_hull_light_3.dds` | `UKR\NAV\Corvette-04-Project-58250.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_UKR_anti_air_equipment_1_medium` | `gfx/interface/technologies/mo_countries/UKR/anti_air_equipment_1.dds` | `UKR\LAND\SPAA\SHORAD\PantsirUKR.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_UKR_anti_air_equipment_2_medium` | `gfx/interface/technologies/mo_countries/UKR/anti_air_equipment_2.dds` | `UKR\LAND\SPAA\SPAAG\SkynetUKR.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_UKR_anti_air_equipment_3_medium` | `gfx/interface/technologies/mo_countries/UKR/anti_air_equipment_3.dds` | `UKR\LAND\SPAA\SPAAG\SkynetUKR.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_UKR_anti_tank_equipment_1_medium` | `gfx/interface/technologies/mo_countries/UKR/anti_tank_equipment_1.dds` | `UKR\INF\Stugna-NLOS.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_UKR_artillery_equipment_1_medium` | `gfx/interface/technologies/mo_countries/UKR/artillery_equipment_1.dds` | `SOV\INF\2A65.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_UKR_artillery_equipment_2_medium` | `gfx/interface/technologies/mo_countries/UKR/artillery_equipment_2.dds` | `UKR\LAND\SPArt\Wheeled\Bohdana\Bohdana-4.0.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_UKR_basic_medium_tank_chassis_medium` | `gfx/interface/technologies/mo_countries/UKR/medium_tank_chassis_1.dds` | `UKR\LAND\MBT\T-64\T-64BV-Mod2017.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_UKR_basic_small_airframe_medium` | `gfx/interface/technologies/mo_countries/UKR/small_plane_airframe_1.dds` | `UKR\AIR\MiG-29-Aviampex.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_UKR_improved_medium_airframe_medium` | `gfx/interface/technologies/mo_countries/UKR/medium_plane_airframe_1.dds` | `UKR\AIR\Su-24.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_UKR_improved_medium_tank_chassis_medium` | `gfx/interface/technologies/mo_countries/UKR/medium_tank_chassis_2.dds` | `UKR\LAND\MBT\Oplot\T-84-120.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_UKR_improved_small_airframe_medium` | `gfx/interface/technologies/mo_countries/UKR/small_plane_airframe_2.dds` | `UKR\AIR\MiG-29-Aviampex.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_UKR_infantry_equipment_0_medium` | `gfx/interface/technologies/mo_countries/UKR/infantry_equipment_0.dds` | `POL\INF\AKM.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_UKR_infantry_equipment_1_medium` | `gfx/interface/technologies/mo_countries/UKR/infantry_equipment_1.dds` | `SOV\INF\INF2.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_UKR_infantry_equipment_2_medium` | `gfx/interface/technologies/mo_countries/UKR/infantry_equipment_2.dds` | `UKR\INF\UAR-15.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_UKR_infantry_equipment_3_medium` | `gfx/interface/technologies/mo_countries/UKR/infantry_equipment_3.dds` | `UKR\INF\INF4.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_UKR_infantry_weapons_medium` | `gfx/interface/technologies/mo_countries/UKR/infantry_equipment_0.dds` | `POL\INF\AKM.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_UKR_infantry_weapons1_medium` | `gfx/interface/technologies/mo_countries/UKR/infantry_equipment_1.dds` | `SOV\INF\INF2.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_UKR_infantry_weapons2_medium` | `gfx/interface/technologies/mo_countries/UKR/infantry_equipment_2.dds` | `UKR\INF\UAR-15.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_UKR_mechanized_equipment_1_medium` | `gfx/interface/technologies/mo_countries/UKR/mechanized_equipment_1.dds` | `UKR\LAND\AFV\Wheeled\BTR-3\BTR-3E1.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_UKR_mechanized_equipment_2_medium` | `gfx/interface/technologies/mo_countries/UKR/mechanized_equipment_2.dds` | `UKR\LAND\AFV\Wheeled\BTR-4\BTR-4E.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_UKR_medium_plane_airframe_1_medium` | `gfx/interface/technologies/mo_countries/UKR/medium_plane_airframe_1.dds` | `UKR\AIR\Su-24.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_UKR_medium_tank_chassis_1_medium` | `gfx/interface/technologies/mo_countries/UKR/medium_tank_chassis_1.dds` | `UKR\LAND\MBT\T-64\T-64BV-Mod2017.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_UKR_medium_tank_chassis_2_medium` | `gfx/interface/technologies/mo_countries/UKR/medium_tank_chassis_2.dds` | `UKR\LAND\MBT\Oplot\T-84-120.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_UKR_medium_tank_chassis_3_medium` | `gfx/interface/technologies/mo_countries/UKR/medium_tank_chassis_3.dds` | `UKR\LAND\MBT\Oplot\Oplot-M.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_UKR_mo_arty_1990_medium` | `gfx/interface/technologies/mo_countries/UKR/mo_arty_1990.dds` | `UKR\LAND\SPArt\Tracked\2S3.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_UKR_mo_arty_2024_gmlrs_medium` | `gfx/interface/technologies/mo_countries/UKR/mo_arty_2024_gmlrs.dds` | `UKR\LAND\MLRS\BM-30\Vilkha.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_UKR_mo_arty_spg_1990_medium` | `gfx/interface/technologies/mo_countries/UKR/mo_arty_1990.dds` | `UKR\LAND\SPArt\Tracked\2S3.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_UKR_mo_drone_fpv_2024_medium` | `gfx/interface/technologies/mo_countries/UKR/mo_drone_fpv_2024.dds` | `0_generic\loitering_drones\UJ26.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_UKR_mo_drone_recon_2010_medium` | `gfx/interface/technologies/mo_countries/UKR/mo_drone_recon_2010.dds` | `0_generic\infantry\UAV_2015_small.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_UKR_mo_fpv_drones_2023_medium` | `gfx/interface/technologies/mo_countries/UKR/mo_drone_fpv_2024.dds` | `0_generic\loitering_drones\UJ26.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_UKR_mo_heli_atk_eq_1980_medium` | `gfx/interface/technologies/mo_countries/UKR/mo_heli_atk_eq_1980.dds` | `SOV\HELI\Mi-24P.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_UKR_mo_heli_atk_eq_2010_medium` | `gfx/interface/technologies/mo_countries/UKR/mo_heli_atk_eq_2010.dds` | `SOV\HELI\Mi-24PM.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_UKR_mo_heli_util_eq_1978_medium` | `gfx/interface/technologies/mo_countries/UKR/mo_heli_util_eq_1978.dds` | `SOV\HELI\Mi-8MT.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_UKR_mo_heli_util_eq_2015_medium` | `gfx/interface/technologies/mo_countries/UKR/mo_heli_util_eq_2015.dds` | `SOV\HELI\Mi-8AMTSH.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_UKR_mo_integrated_bmd_2028_medium` | `gfx/interface/technologies/mo_countries/UKR/mo_sam_2027.dds` | `UKR\LAND\SPAA\SPAAG\SkynetUKR.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_UKR_mo_mbt_2000_medium` | `gfx/interface/technologies/mo_countries/UKR/mo_mbt_2000.dds` | `UKR\LAND\MBT\T-64\T-64BV-Mod2017.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_UKR_mo_mbt_2024_medium` | `gfx/interface/technologies/mo_countries/UKR/mo_mbt_2024.dds` | `UKR\LAND\MBT\Oplot\Oplot-M.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_UKR_mo_mbt_gen3_2000_medium` | `gfx/interface/technologies/mo_countries/UKR/mo_mbt_2000.dds` | `UKR\LAND\MBT\T-64\T-64BV-Mod2017.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_UKR_mo_mbt_gen3p_2024_medium` | `gfx/interface/technologies/mo_countries/UKR/mo_mbt_2024.dds` | `UKR\LAND\MBT\Oplot\Oplot-M.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_UKR_mo_precision_mlrs_2021_medium` | `gfx/interface/technologies/mo_countries/UKR/mo_arty_2024_gmlrs.dds` | `UKR\LAND\MLRS\BM-30\Vilkha.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_UKR_mo_sam_2000_medium` | `gfx/interface/technologies/mo_countries/UKR/mo_sam_2000.dds` | `UKR\LAND\SPAA\SAM\S-300V1.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_UKR_mo_sam_2027_medium` | `gfx/interface/technologies/mo_countries/UKR/mo_sam_2027.dds` | `UKR\LAND\SPAA\SPAAG\SkynetUKR.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_UKR_mo_sam_long_range_2024_medium` | `gfx/interface/technologies/mo_countries/UKR/mo_sam_2000.dds` | `UKR\LAND\SPAA\SAM\S-300V1.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_UKR_mo_uav_recon_2020_medium` | `gfx/interface/technologies/mo_countries/UKR/mo_drone_recon_2010.dds` | `0_generic\infantry\UAV_2015_small.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_UKR_motorized_equipment_1_medium` | `gfx/interface/technologies/mo_countries/UKR/motorized_equipment_1.dds` | `UKR\LAND\Utility\Armoured\HU6.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_UKR_rocket_artillery_equipment_2_medium` | `gfx/interface/technologies/mo_countries/UKR/rocket_artillery_equipment_2.dds` | `UKR\LAND\MLRS\BM-30\Vilkha.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_UKR_ship_hull_light_3_medium` | `gfx/interface/technologies/mo_countries/UKR/ship_hull_light_3.dds` | `UKR\NAV\Corvette-04-Project-58250.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_UKR_small_plane_airframe_1_medium` | `gfx/interface/technologies/mo_countries/UKR/small_plane_airframe_1.dds` | `UKR\AIR\MiG-29-Aviampex.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_UKR_small_plane_airframe_2_medium` | `gfx/interface/technologies/mo_countries/UKR/small_plane_airframe_2.dds` | `UKR\AIR\MiG-29-Aviampex.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_USA_mo_arty_1990_medium` | `gfx/interface/technologies/mo_countries/USA/mo_arty_1990.dds` | `USA\LAND\M109A6.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_USA_mo_arty_2024_gmlrs_medium` | `gfx/interface/technologies/mo_countries/USA/mo_arty_2024_gmlrs.dds` | `USA\LAND\M142.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_USA_mo_arty_spg_1990_medium` | `gfx/interface/technologies/mo_countries/USA/mo_arty_1990.dds` | `USA\LAND\M109A6.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_USA_mo_drone_fpv_2024_medium` | `gfx/interface/technologies/mo_countries/USA/mo_drone_fpv_2024.dds` | `0_generic\loitering_drones\Switchblade.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_USA_mo_drone_recon_2010_medium` | `gfx/interface/technologies/mo_countries/USA/mo_drone_recon_2010.dds` | `USA\AIR\MQ-9.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_USA_mo_fpv_drones_2023_medium` | `gfx/interface/technologies/mo_countries/USA/mo_drone_fpv_2024.dds` | `0_generic\loitering_drones\Switchblade.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_USA_mo_heli_atk_eq_1967_medium` | `gfx/interface/technologies/mo_countries/USA/mo_heli_atk_eq_1967.dds` | `USA\AIR\AH0.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_USA_mo_heli_atk_eq_1980_medium` | `gfx/interface/technologies/mo_countries/USA/mo_heli_atk_eq_1980.dds` | `USA\HELI\AH-1F.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_USA_mo_heli_atk_eq_1995_medium` | `gfx/interface/technologies/mo_countries/USA/mo_heli_atk_eq_1995.dds` | `USA\HELI\AH-64A.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_USA_mo_heli_atk_eq_2010_medium` | `gfx/interface/technologies/mo_countries/USA/mo_heli_atk_eq_2010.dds` | `USA\AIR\AH2.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_USA_mo_heli_atk_eq_2024_medium` | `gfx/interface/technologies/mo_countries/USA/mo_heli_atk_eq_2024.dds` | `USA\AIR\AH3.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_USA_mo_heli_atk_eq_2032_medium` | `gfx/interface/technologies/mo_countries/USA/mo_heli_atk_eq_2032.dds` | `USA\HELI\AH-64EV.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_USA_mo_heli_util_eq_1960_medium` | `gfx/interface/technologies/mo_countries/USA/mo_heli_util_eq_1960.dds` | `USA\HELI\UH-1H.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_USA_mo_heli_util_eq_1978_medium` | `gfx/interface/technologies/mo_countries/USA/mo_heli_util_eq_1978.dds` | `USA\AIR\UH2.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_USA_mo_heli_util_eq_1995_medium` | `gfx/interface/technologies/mo_countries/USA/mo_heli_util_eq_1995.dds` | `USA\HELI\UH-60M.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_USA_mo_heli_util_eq_2015_medium` | `gfx/interface/technologies/mo_countries/USA/mo_heli_util_eq_2015.dds` | `USA\HELI\CH-47F.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_USA_mo_heli_util_eq_2027_medium` | `gfx/interface/technologies/mo_countries/USA/mo_heli_util_eq_2027.dds` | `USA\HELI\CH-53K.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_USA_mo_heli_util_eq_2035_medium` | `gfx/interface/technologies/mo_countries/USA/mo_heli_util_eq_2035.dds` | `USA\HELI\UH-60V.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_USA_mo_inf_kit_2027_medium` | `gfx/interface/technologies/mo_countries/USA/mo_infantry_eq_2027.dds` | `USA\INF\INF4.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_USA_mo_inf_mass_2035_medium` | `gfx/interface/technologies/mo_countries/USA/mo_infantry_eq_2035_mass.dds` | `USA\INF\INF5.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_USA_mo_infantry_eq_1960_medium` | `gfx/interface/technologies/mo_countries/USA/mo_infantry_eq_1960.dds` | `USA\INF\INF1.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_USA_mo_infantry_eq_1980_medium` | `gfx/interface/technologies/mo_countries/USA/mo_infantry_eq_1980.dds` | `TAI\INF\INF2.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_USA_mo_infantry_eq_2000_medium` | `gfx/interface/technologies/mo_countries/USA/mo_infantry_eq_2000.dds` | `CAN\INF\INF3.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_USA_mo_infantry_eq_2018_medium` | `gfx/interface/technologies/mo_countries/USA/mo_infantry_eq_2018.dds` | `USA\INF\M4SOPMOD.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_USA_mo_infantry_eq_2027_medium` | `gfx/interface/technologies/mo_countries/USA/mo_infantry_eq_2027.dds` | `USA\INF\INF4.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_USA_mo_infantry_eq_2035_mass_medium` | `gfx/interface/technologies/mo_countries/USA/mo_infantry_eq_2035_mass.dds` | `USA\INF\INF5.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_USA_mo_integrated_bmd_2028_medium` | `gfx/interface/technologies/mo_countries/USA/mo_sam_2027.dds` | `USA\LAND\patriot.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_USA_mo_mbt_1960_medium` | `gfx/interface/technologies/mo_countries/USA/mo_mbt_1960.dds` | `USA\LAND\M60A1TTS.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_USA_mo_mbt_1980_medium` | `gfx/interface/technologies/mo_countries/USA/mo_mbt_1980.dds` | `USA\LAND\IPM1.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_USA_mo_mbt_2000_medium` | `gfx/interface/technologies/mo_countries/USA/mo_mbt_2000.dds` | `USA\LAND\M1A1HA.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_USA_mo_mbt_2024_medium` | `gfx/interface/technologies/mo_countries/USA/mo_mbt_2024.dds` | `USA\LAND\M1A2_SepV3.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_USA_mo_mbt_2030_aps_medium` | `gfx/interface/technologies/mo_countries/USA/mo_mbt_2030_aps.dds` | `USA\LAND\M1A2_SEPTuskIII.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_USA_mo_mbt_2035_mob_medium` | `gfx/interface/technologies/mo_countries/USA/mo_mbt_2035_mob.dds` | `USA\LAND\AbramsX.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_USA_mo_mbt_aps_2030_medium` | `gfx/interface/technologies/mo_countries/USA/mo_mbt_2030_aps.dds` | `USA\LAND\M1A2_SEPTuskIII.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_USA_mo_mbt_gen3_2000_medium` | `gfx/interface/technologies/mo_countries/USA/mo_mbt_2000.dds` | `USA\LAND\M1A1HA.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_USA_mo_mbt_gen3p_2024_medium` | `gfx/interface/technologies/mo_countries/USA/mo_mbt_2024.dds` | `USA\LAND\M1A2_SepV3.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_USA_mo_mbt_mob_2035_medium` | `gfx/interface/technologies/mo_countries/USA/mo_mbt_2035_mob.dds` | `USA\LAND\AbramsX.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_USA_mo_precision_mlrs_2021_medium` | `gfx/interface/technologies/mo_countries/USA/mo_arty_2024_gmlrs.dds` | `USA\LAND\M142.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_USA_mo_sam_2000_medium` | `gfx/interface/technologies/mo_countries/USA/mo_sam_2000.dds` | `USA\LAND\patriot.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_USA_mo_sam_2027_medium` | `gfx/interface/technologies/mo_countries/USA/mo_sam_2027.dds` | `USA\LAND\patriot.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_USA_mo_sam_long_range_2024_medium` | `gfx/interface/technologies/mo_countries/USA/mo_sam_2000.dds` | `USA\LAND\patriot.dds` | MATCH |
-| `interface/zz_mo_country_icons.gfx` | `GFX_USA_mo_uav_recon_2020_medium` | `gfx/interface/technologies/mo_countries/USA/mo_drone_recon_2010.dds` | `USA\AIR\MQ-9.dds` | MATCH |
-| `interface/zz_mo_plane_modules.gfx` | `GFX_aa_cannon_1_medium` | `gfx/interface/technologies/mo_modules/aam_3.dds` | `0_modules\plane_builder\weapons\tech_plane_aam_3.dds` | MATCH |
-| `interface/zz_mo_plane_modules.gfx` | `GFX_aa_cannon_2_medium` | `gfx/interface/technologies/mo_modules/aam_4.dds` | `0_modules\plane_builder\weapons\tech_plane_aam_4.dds` | MATCH |
-| `interface/zz_mo_plane_modules.gfx` | `GFX_aa_cannon_3_medium` | `gfx/interface/technologies/mo_modules/aam_6.dds` | `0_modules\plane_builder\weapons\tech_plane_aam_6.dds` | MATCH |
-| `interface/zz_mo_plane_modules.gfx` | `GFX_aa_hmg_medium` | `gfx/interface/technologies/mo_modules/aam_2.dds` | `0_modules\plane_builder\weapons\tech_plane_aam_2.dds` | MATCH |
-| `interface/zz_mo_plane_modules.gfx` | `GFX_aa_lmg_medium` | `gfx/interface/technologies/mo_modules/aam_1.dds` | `0_modules\plane_builder\weapons\tech_plane_aam_1.dds` | MATCH |
-| `interface/zz_mo_plane_modules.gfx` | `GFX_air_torpedoe_1_medium` | `gfx/interface/technologies/mo_modules/asm_1.dds` | `0_modules\plane_builder\weapons\tech_plane_asm_1.dds` | MATCH |
-| `interface/zz_mo_plane_modules.gfx` | `GFX_air_torpedoe_2_medium` | `gfx/interface/technologies/mo_modules/asm_3.dds` | `0_modules\plane_builder\weapons\tech_plane_asm_3.dds` | MATCH |
-| `interface/zz_mo_plane_modules.gfx` | `GFX_air_torpedoe_3_medium` | `gfx/interface/technologies/mo_modules/asm_5.dds` | `0_modules\plane_builder\weapons\tech_plane_asm_5.dds` | MATCH |
-| `interface/zz_mo_plane_modules.gfx` | `GFX_armor_piercing_bombs_medium` | `gfx/interface/technologies/mo_modules/ag_2.dds` | `0_modules\plane_builder\weapons\tech_plane_ag_2.dds` | MATCH |
-| `interface/zz_mo_plane_modules.gfx` | `GFX_early_bombs_medium` | `gfx/interface/technologies/mo_modules/ag_1.dds` | `0_modules\plane_builder\weapons\tech_plane_ag_1.dds` | MATCH |
-| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_aircraft_cannon_1_1x` | `gfx/interface/technologies/mo_modules/aam_3.dds` | `0_modules\plane_builder\weapons\tech_plane_aam_3.dds` | MATCH |
-| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_aircraft_cannon_1_2x` | `gfx/interface/technologies/mo_modules/aam_4.dds` | `0_modules\plane_builder\weapons\tech_plane_aam_4.dds` | MATCH |
-| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_aircraft_cannon_2_1x` | `gfx/interface/technologies/mo_modules/aam_5.dds` | `0_modules\plane_builder\weapons\tech_plane_aam_5.dds` | MATCH |
-| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_aircraft_cannon_2_2x` | `gfx/interface/technologies/mo_modules/aam_6.dds` | `0_modules\plane_builder\weapons\tech_plane_aam_6.dds` | MATCH |
-| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_bomb_locks` | `gfx/interface/technologies/mo_modules/ag_2.dds` | `0_modules\plane_builder\weapons\tech_plane_ag_2.dds` | MATCH |
-| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_engine_1_1x` | `gfx/interface/technologies/mo_modules/jet_mod_1_1x.dds` | `0_modules\plane_builder\engines\engines_single_1.dds` | MATCH |
-| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_engine_1_2x` | `gfx/interface/technologies/mo_modules/jet_mod_1_2x.dds` | `0_modules\plane_builder\engines\engines_double_1.dds` | MATCH |
-| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_engine_1_3x` | `gfx/interface/technologies/mo_modules/jet_mod_1_3x.dds` | `0_modules\plane_builder\engines\engines_double_1.dds` | MATCH |
-| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_engine_1_4x` | `gfx/interface/technologies/mo_modules/jet_mod_1_4x.dds` | `0_modules\plane_builder\engines\engines_quad_1.dds` | MATCH |
-| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_engine_1_6x` | `gfx/interface/technologies/mo_modules/jet_mod_1_6x.dds` | `0_modules\plane_builder\engines\engines_six_1.dds` | MATCH |
-| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_engine_2_1x` | `gfx/interface/technologies/mo_modules/jet_mod_2_1x.dds` | `0_modules\plane_builder\engines\engines_single_2.dds` | MATCH |
-| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_engine_2_2x` | `gfx/interface/technologies/mo_modules/jet_mod_2_2x.dds` | `0_modules\plane_builder\engines\engines_double_2.dds` | MATCH |
-| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_engine_2_3x` | `gfx/interface/technologies/mo_modules/jet_mod_2_3x.dds` | `0_modules\plane_builder\engines\engines_double_2.dds` | MATCH |
-| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_engine_2_4x` | `gfx/interface/technologies/mo_modules/jet_mod_2_4x.dds` | `0_modules\plane_builder\engines\engines_quad_2.dds` | MATCH |
-| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_engine_2_6x` | `gfx/interface/technologies/mo_modules/jet_mod_2_6x.dds` | `0_modules\plane_builder\engines\engines_six_2.dds` | MATCH |
-| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_engine_3_1x` | `gfx/interface/technologies/mo_modules/jet_mod_3_1x.dds` | `0_modules\plane_builder\engines\engines_single_3.dds` | MATCH |
-| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_engine_3_2x` | `gfx/interface/technologies/mo_modules/jet_mod_3_2x.dds` | `0_modules\plane_builder\engines\engines_double_3.dds` | MATCH |
-| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_engine_3_3x` | `gfx/interface/technologies/mo_modules/jet_mod_3_3x.dds` | `0_modules\plane_builder\engines\engines_double_3.dds` | MATCH |
-| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_engine_3_4x` | `gfx/interface/technologies/mo_modules/jet_mod_3_4x.dds` | `0_modules\plane_builder\engines\engines_quad_3.dds` | MATCH |
-| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_engine_3_6x` | `gfx/interface/technologies/mo_modules/jet_mod_3_6x.dds` | `0_modules\plane_builder\engines\engines_six_3.dds` | MATCH |
-| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_engine_4_1x` | `gfx/interface/technologies/mo_modules/jet_mod_4_1x.dds` | `0_modules\plane_builder\engines\engines_single_4.dds` | MATCH |
-| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_engine_4_2x` | `gfx/interface/technologies/mo_modules/jet_mod_4_2x.dds` | `0_modules\plane_builder\engines\engines_double_4.dds` | MATCH |
-| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_engine_4_3x` | `gfx/interface/technologies/mo_modules/jet_mod_4_3x.dds` | `0_modules\plane_builder\engines\engines_double_4.dds` | MATCH |
-| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_engine_4_4x` | `gfx/interface/technologies/mo_modules/jet_mod_4_4x.dds` | `0_modules\plane_builder\engines\engines_quad_4.dds` | MATCH |
-| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_engine_4_6x` | `gfx/interface/technologies/mo_modules/jet_mod_4_6x.dds` | `0_modules\plane_builder\engines\engines_six_4.dds` | MATCH |
-| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_heavy_mg_2x` | `gfx/interface/technologies/mo_modules/aam_2.dds` | `0_modules\plane_builder\weapons\tech_plane_aam_2.dds` | MATCH |
-| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_heavy_mg_4x` | `gfx/interface/technologies/mo_modules/aam_3.dds` | `0_modules\plane_builder\weapons\tech_plane_aam_3.dds` | MATCH |
-| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_jet_engine_1x` | `gfx/interface/technologies/mo_modules/jet_mod_5_1x.dds` | `0_modules\plane_builder\engines\engines_single_5.dds` | MATCH |
-| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_jet_engine_2x` | `gfx/interface/technologies/mo_modules/jet_mod_5_2x.dds` | `0_modules\plane_builder\engines\engines_double_5.dds` | MATCH |
-| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_jet_engine_3x` | `gfx/interface/technologies/mo_modules/jet_mod_5_3x.dds` | `0_modules\plane_builder\engines\engines_double_5.dds` | MATCH |
-| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_jet_engine_4x` | `gfx/interface/technologies/mo_modules/jet_mod_5_4x.dds` | `0_modules\plane_builder\engines\engines_quad_5.dds` | MATCH |
-| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_jet_engine_6x` | `gfx/interface/technologies/mo_modules/jet_mod_5_6x.dds` | `0_modules\plane_builder\engines\engines_six_5.dds` | MATCH |
-| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_jet_engine_axial_1x` | `gfx/interface/technologies/mo_modules/jet_mod_6_1x.dds` | `0_modules\plane_builder\engines\engines_single_6.dds` | MATCH |
-| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_jet_engine_axial_2x` | `gfx/interface/technologies/mo_modules/jet_mod_6_2x.dds` | `0_modules\plane_builder\engines\engines_double_6.dds` | MATCH |
-| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_jet_engine_axial_3x` | `gfx/interface/technologies/mo_modules/jet_mod_6_3x.dds` | `0_modules\plane_builder\engines\engines_double_6.dds` | MATCH |
-| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_jet_engine_axial_4x` | `gfx/interface/technologies/mo_modules/jet_mod_6_4x.dds` | `0_modules\plane_builder\engines\engines_quad_6.dds` | MATCH |
-| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_jet_engine_axial_6x` | `gfx/interface/technologies/mo_modules/jet_mod_6_6x.dds` | `0_modules\plane_builder\engines\engines_six_6.dds` | MATCH |
-| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_light_mg_2x` | `gfx/interface/technologies/mo_modules/autocannon_modern.dds` | `0_modules\plane_builder\weapons\weapon_aa_int_1.dds` | MATCH |
-| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_light_mg_4x` | `gfx/interface/technologies/mo_modules/aam_1.dds` | `0_modules\plane_builder\weapons\tech_plane_aam_1.dds` | MATCH |
-| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_mo_aam_bvr_1` | `gfx/interface/technologies/mo_modules/aam_2.dds` | `0_modules\plane_builder\weapons\tech_plane_aam_2.dds` | MATCH |
-| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_mo_aam_bvr_2` | `gfx/interface/technologies/mo_modules/aam_3.dds` | `0_modules\plane_builder\weapons\tech_plane_aam_3.dds` | MATCH |
-| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_mo_aam_bvr_3` | `gfx/interface/technologies/mo_modules/aam_5.dds` | `0_modules\plane_builder\weapons\tech_plane_aam_5.dds` | MATCH |
-| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_mo_aam_bvr_4` | `gfx/interface/technologies/mo_modules/aam_6.dds` | `0_modules\plane_builder\weapons\tech_plane_aam_6.dds` | MATCH |
-| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_mo_aam_ir_1` | `gfx/interface/technologies/mo_modules/aam_1.dds` | `0_modules\plane_builder\weapons\tech_plane_aam_1.dds` | MATCH |
-| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_mo_aam_ir_2` | `gfx/interface/technologies/mo_modules/aam_2.dds` | `0_modules\plane_builder\weapons\tech_plane_aam_2.dds` | MATCH |
-| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_mo_aam_ir_3` | `gfx/interface/technologies/mo_modules/aam_3.dds` | `0_modules\plane_builder\weapons\tech_plane_aam_3.dds` | MATCH |
-| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_mo_aam_ir_4` | `gfx/interface/technologies/mo_modules/aam_4.dds` | `0_modules\plane_builder\weapons\tech_plane_aam_4.dds` | MATCH |
-| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_mo_agm_1` | `gfx/interface/technologies/mo_modules/ag_1.dds` | `0_modules\plane_builder\weapons\tech_plane_ag_1.dds` | MATCH |
-| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_mo_agm_2` | `gfx/interface/technologies/mo_modules/ag_2.dds` | `0_modules\plane_builder\weapons\tech_plane_ag_2.dds` | MATCH |
-| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_mo_agm_3` | `gfx/interface/technologies/mo_modules/ag_3.dds` | `0_modules\plane_builder\weapons\tech_plane_ag_3.dds` | MATCH |
-| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_mo_ashm_1` | `gfx/interface/technologies/mo_modules/asm_1.dds` | `0_modules\plane_builder\weapons\tech_plane_asm_1.dds` | MATCH |
-| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_mo_ashm_2` | `gfx/interface/technologies/mo_modules/asm_3.dds` | `0_modules\plane_builder\weapons\tech_plane_asm_3.dds` | MATCH |
-| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_mo_ashm_3` | `gfx/interface/technologies/mo_modules/asm_5.dds` | `0_modules\plane_builder\weapons\tech_plane_asm_5.dds` | MATCH |
-| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_mo_autocannon_modern` | `gfx/interface/technologies/mo_modules/autocannon_modern.dds` | `0_modules\plane_builder\weapons\weapon_aa_int_1.dds` | MATCH |
-| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_mo_jet_engine_1_1x` | `gfx/interface/technologies/mo_modules/jet_mod_1_1x.dds` | `0_modules\plane_builder\engines\engines_single_1.dds` | MATCH |
-| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_mo_jet_engine_1_2x` | `gfx/interface/technologies/mo_modules/jet_mod_1_2x.dds` | `0_modules\plane_builder\engines\engines_double_1.dds` | MATCH |
-| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_mo_jet_engine_1_3x` | `gfx/interface/technologies/mo_modules/jet_mod_1_3x.dds` | `0_modules\plane_builder\engines\engines_double_1.dds` | MATCH |
-| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_mo_jet_engine_1_4x` | `gfx/interface/technologies/mo_modules/jet_mod_1_4x.dds` | `0_modules\plane_builder\engines\engines_quad_1.dds` | MATCH |
-| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_mo_jet_engine_1_6x` | `gfx/interface/technologies/mo_modules/jet_mod_1_6x.dds` | `0_modules\plane_builder\engines\engines_six_1.dds` | MATCH |
-| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_mo_jet_engine_2_1x` | `gfx/interface/technologies/mo_modules/jet_mod_2_1x.dds` | `0_modules\plane_builder\engines\engines_single_2.dds` | MATCH |
-| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_mo_jet_engine_2_2x` | `gfx/interface/technologies/mo_modules/jet_mod_2_2x.dds` | `0_modules\plane_builder\engines\engines_double_2.dds` | MATCH |
-| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_mo_jet_engine_2_3x` | `gfx/interface/technologies/mo_modules/jet_mod_2_3x.dds` | `0_modules\plane_builder\engines\engines_double_2.dds` | MATCH |
-| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_mo_jet_engine_2_4x` | `gfx/interface/technologies/mo_modules/jet_mod_2_4x.dds` | `0_modules\plane_builder\engines\engines_quad_2.dds` | MATCH |
-| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_mo_jet_engine_2_6x` | `gfx/interface/technologies/mo_modules/jet_mod_2_6x.dds` | `0_modules\plane_builder\engines\engines_six_2.dds` | MATCH |
-| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_mo_jet_engine_3_1x` | `gfx/interface/technologies/mo_modules/jet_mod_3_1x.dds` | `0_modules\plane_builder\engines\engines_single_3.dds` | MATCH |
-| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_mo_jet_engine_3_2x` | `gfx/interface/technologies/mo_modules/jet_mod_3_2x.dds` | `0_modules\plane_builder\engines\engines_double_3.dds` | MATCH |
-| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_mo_jet_engine_3_3x` | `gfx/interface/technologies/mo_modules/jet_mod_3_3x.dds` | `0_modules\plane_builder\engines\engines_double_3.dds` | MATCH |
-| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_mo_jet_engine_3_4x` | `gfx/interface/technologies/mo_modules/jet_mod_3_4x.dds` | `0_modules\plane_builder\engines\engines_quad_3.dds` | MATCH |
-| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_mo_jet_engine_3_6x` | `gfx/interface/technologies/mo_modules/jet_mod_3_6x.dds` | `0_modules\plane_builder\engines\engines_six_3.dds` | MATCH |
-| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_mo_jet_engine_4_1x` | `gfx/interface/technologies/mo_modules/jet_mod_4_1x.dds` | `0_modules\plane_builder\engines\engines_single_4.dds` | MATCH |
-| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_mo_jet_engine_4_2x` | `gfx/interface/technologies/mo_modules/jet_mod_4_2x.dds` | `0_modules\plane_builder\engines\engines_double_4.dds` | MATCH |
-| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_mo_jet_engine_4_3x` | `gfx/interface/technologies/mo_modules/jet_mod_4_3x.dds` | `0_modules\plane_builder\engines\engines_double_4.dds` | MATCH |
-| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_mo_jet_engine_4_4x` | `gfx/interface/technologies/mo_modules/jet_mod_4_4x.dds` | `0_modules\plane_builder\engines\engines_quad_4.dds` | MATCH |
-| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_mo_jet_engine_4_6x` | `gfx/interface/technologies/mo_modules/jet_mod_4_6x.dds` | `0_modules\plane_builder\engines\engines_six_4.dds` | MATCH |
-| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_mo_jet_engine_5_1x` | `gfx/interface/technologies/mo_modules/jet_mod_5_1x.dds` | `0_modules\plane_builder\engines\engines_single_5.dds` | MATCH |
-| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_mo_jet_engine_5_2x` | `gfx/interface/technologies/mo_modules/jet_mod_5_2x.dds` | `0_modules\plane_builder\engines\engines_double_5.dds` | MATCH |
-| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_mo_jet_engine_5_3x` | `gfx/interface/technologies/mo_modules/jet_mod_5_3x.dds` | `0_modules\plane_builder\engines\engines_double_5.dds` | MATCH |
-| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_mo_jet_engine_5_4x` | `gfx/interface/technologies/mo_modules/jet_mod_5_4x.dds` | `0_modules\plane_builder\engines\engines_quad_5.dds` | MATCH |
-| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_mo_jet_engine_5_6x` | `gfx/interface/technologies/mo_modules/jet_mod_5_6x.dds` | `0_modules\plane_builder\engines\engines_six_5.dds` | MATCH |
-| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_mo_jet_engine_6_1x` | `gfx/interface/technologies/mo_modules/jet_mod_6_1x.dds` | `0_modules\plane_builder\engines\engines_single_6.dds` | MATCH |
-| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_mo_jet_engine_6_2x` | `gfx/interface/technologies/mo_modules/jet_mod_6_2x.dds` | `0_modules\plane_builder\engines\engines_double_6.dds` | MATCH |
-| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_mo_jet_engine_6_3x` | `gfx/interface/technologies/mo_modules/jet_mod_6_3x.dds` | `0_modules\plane_builder\engines\engines_double_6.dds` | MATCH |
-| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_mo_jet_engine_6_4x` | `gfx/interface/technologies/mo_modules/jet_mod_6_4x.dds` | `0_modules\plane_builder\engines\engines_quad_6.dds` | MATCH |
-| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_mo_jet_engine_6_6x` | `gfx/interface/technologies/mo_modules/jet_mod_6_6x.dds` | `0_modules\plane_builder\engines\engines_six_6.dds` | MATCH |
-| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_mo_kab_1` | `gfx/interface/technologies/mo_modules/ag_2.dds` | `0_modules\plane_builder\weapons\tech_plane_ag_2.dds` | MATCH |
-| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_mo_kab_2` | `gfx/interface/technologies/mo_modules/ag_3.dds` | `0_modules\plane_builder\weapons\tech_plane_ag_3.dds` | MATCH |
-| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_mo_kab_3` | `gfx/interface/technologies/mo_modules/ag_4.dds` | `0_modules\plane_builder\weapons\tech_plane_ag_4.dds` | MATCH |
-| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_torpedo_mounting` | `gfx/interface/technologies/mo_modules/asm_1.dds` | `0_modules\plane_builder\weapons\tech_plane_asm_1.dds` | MATCH |
-| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_torpedo_mounting_2` | `gfx/interface/technologies/mo_modules/asm_3.dds` | `0_modules\plane_builder\weapons\tech_plane_asm_3.dds` | MATCH |
-| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_torpedo_mounting_3` | `gfx/interface/technologies/mo_modules/asm_5.dds` | `0_modules\plane_builder\weapons\tech_plane_asm_5.dds` | MATCH |
-| `interface/zz_mo_plane_modules.gfx` | `GFX_engines_1_medium` | `gfx/interface/technologies/mo_modules/jet_tech_1.dds` | `0_modules\plane_builder\engines\engine_one_base.dds` | MATCH |
-| `interface/zz_mo_plane_modules.gfx` | `GFX_engines_2_medium` | `gfx/interface/technologies/mo_modules/jet_tech_2.dds` | `0_modules\plane_builder\engines\tech_plane_engine_2.dds` | MATCH |
-| `interface/zz_mo_plane_modules.gfx` | `GFX_engines_3_medium` | `gfx/interface/technologies/mo_modules/jet_tech_3.dds` | `0_modules\plane_builder\engines\tech_plane_engine_3.dds` | MATCH |
-| `interface/zz_mo_plane_modules.gfx` | `GFX_engines_4_medium` | `gfx/interface/technologies/mo_modules/jet_tech_4.dds` | `0_modules\plane_builder\engines\tech_plane_engine_4.dds` | MATCH |
-| `interface/zz_mo_plane_modules.gfx` | `GFX_heavy_bombs_medium` | `gfx/interface/technologies/mo_modules/ag_3.dds` | `0_modules\plane_builder\weapons\tech_plane_ag_3.dds` | MATCH |
-| `interface/zz_mo_plane_modules.gfx` | `GFX_mo_jet_engines_5_medium` | `gfx/interface/technologies/mo_modules/jet_tech_5.dds` | `0_modules\plane_builder\engines\tech_plane_engine_5.dds` | MATCH |
-| `interface/zz_mo_plane_modules.gfx` | `GFX_mo_jet_engines_6_medium` | `gfx/interface/technologies/mo_modules/jet_tech_6.dds` | `0_modules\plane_builder\engines\tech_plane_engine_6.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_advanced_computing_machine_medium` | `gfx/interface/technologies/mo/advanced_computing_machine.dds` | `0_generic\Industry\artificial_intelligence_10.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_advanced_heavy_tank_chassis_medium` | `gfx/interface/technologies/mo/advanced_heavy_tank_chassis.dds` | `0_generic\armor\MBT8.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_advanced_heavy_tank_medium` | `gfx/interface/technologies/mo/advanced_heavy_tank.dds` | `0_generic\armor\MBT8.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_advanced_infantry_weapons_medium` | `gfx/interface/technologies/mo/advanced_infantry_weapons.dds` | `SOV\INF\INF5.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_advanced_infantry_weapons2_medium` | `gfx/interface/technologies/mo/advanced_infantry_weapons2.dds` | `SOV\INF\INF6.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_advanced_large_airframe_medium` | `gfx/interface/technologies/mo/advanced_large_airframe.dds` | `USA\AIR\B-21.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_advanced_light_tank_chassis_medium` | `gfx/interface/technologies/mo/advanced_light_tank_chassis.dds` | `0_generic\armor\MBT8.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_advanced_light_tank_medium` | `gfx/interface/technologies/mo/advanced_light_tank.dds` | `0_generic\armor\MBT8.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_advanced_machine_tools_medium` | `gfx/interface/technologies/mo/advanced_machine_tools.dds` | `0_generic\Industry\microchip_production_5.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_advanced_medium_airframe_medium` | `gfx/interface/technologies/mo/advanced_medium_airframe.dds` | `USA\AIR\CVMR4.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_advanced_medium_tank_chassis_medium` | `gfx/interface/technologies/mo/advanced_medium_tank_chassis.dds` | `0_generic\armor\MBT8.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_advanced_medium_tank_medium` | `gfx/interface/technologies/mo/advanced_medium_tank.dds` | `0_generic\armor\MBT8.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_advanced_ship_hull_carrier_medium` | `gfx/interface/technologies/mo/advanced_ship_hull_carrier.dds` | `USA\NAV\FordEnterprise.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_advanced_ship_hull_cruiser_medium` | `gfx/interface/technologies/mo/advanced_ship_hull_cruiser.dds` | `USA\NAV\DDGX.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_advanced_ship_hull_heavy_medium` | `gfx/interface/technologies/mo/advanced_ship_hull_heavy.dds` | `0_generic\Industry\encryption_2.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_advanced_ship_hull_light_medium` | `gfx/interface/technologies/mo/advanced_ship_hull_light.dds` | `USA\NAV\DDGX.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_advanced_ship_hull_submarine_medium` | `gfx/interface/technologies/mo/advanced_ship_hull_submarine.dds` | `USA\NAV\Columbia.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_advanced_small_airframe_medium` | `gfx/interface/technologies/mo/advanced_small_airframe.dds` | `USA\AIR\F-35A.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_advanced_submarine_medium` | `gfx/interface/technologies/mo/advanced_submarine.dds` | `USA\NAV\Columbia.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_amphibious_tank_chassis_medium` | `gfx/interface/technologies/mo/amphibious_tank_chassis.dds` | `0_generic\MBT_Startup.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_antiair1_medium` | `gfx/interface/technologies/mo/antiair1.dds` | `0_generic\Missiles\SAM1.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_antiair2_medium` | `gfx/interface/technologies/mo/antiair2.dds` | `0_generic\Missiles\SAM2.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_antiair3_medium` | `gfx/interface/technologies/mo/antiair3.dds` | `0_generic\Missiles\SAM3.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_antitank1_medium` | `gfx/interface/technologies/mo/antitank1.dds` | `SOV\INF\9M113.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_antitank2_medium` | `gfx/interface/technologies/mo/antitank2.dds` | `0_generic\infantry\tandem_charge_warhead.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_antitank3_medium` | `gfx/interface/technologies/mo/antitank3.dds` | `0_generic\infantry\EEU_tandem_charge_warhead.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_armor_tech_1_medium` | `gfx/interface/technologies/mo/armor_tech_1.dds` | `0_generic\Industry\composite_production_1.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_armor_tech_2_medium` | `gfx/interface/technologies/mo/armor_tech_2.dds` | `0_generic\Industry\composite_production_3.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_armor_tech_3_medium` | `gfx/interface/technologies/mo/armor_tech_3.dds` | `0_generic\Industry\composite_production_5.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_armor_tech_4_medium` | `gfx/interface/technologies/mo/armor_tech_4.dds` | `0_generic\Industry\composite_production_7.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_artillery1_medium` | `gfx/interface/technologies/mo/artillery1.dds` | `POL\INF\M777.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_artillery2_medium` | `gfx/interface/technologies/mo/artillery2.dds` | `POL\INF\M198.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_artillery3_medium` | `gfx/interface/technologies/mo/artillery3.dds` | `POL\INF\M777.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_assembly_line_production_medium` | `gfx/interface/technologies/mo/assembly_line_production.dds` | `0_generic\Industry\microchip_improved_production_lines_2.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_atomic_research_medium` | `gfx/interface/technologies/mo/atomic_research.dds` | `0_generic\Industry\nuclear_energy.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_basic_carrier_medium` | `gfx/interface/technologies/mo/basic_carrier.dds` | `USA\NAV\NimitzMLU.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_basic_destroyer_medium` | `gfx/interface/technologies/mo/basic_destroyer.dds` | `USA\NAV\DDG.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_basic_heavy_tank_chassis_medium` | `gfx/interface/technologies/mo/basic_heavy_tank_chassis.dds` | `0_generic\MBT_Startup.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_basic_heavy_tank_medium` | `gfx/interface/technologies/mo/basic_heavy_tank.dds` | `0_generic\MBT_Startup.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_basic_large_airframe_medium` | `gfx/interface/technologies/mo/basic_large_airframe.dds` | `USA\AIR\B-1B.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_basic_light_tank_chassis_medium` | `gfx/interface/technologies/mo/basic_light_tank_chassis.dds` | `0_generic\armor\MBT7.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_basic_light_tank_medium` | `gfx/interface/technologies/mo/basic_light_tank.dds` | `0_generic\armor\MBT7.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_basic_machine_tools_medium` | `gfx/interface/technologies/mo/basic_machine_tools.dds` | `0_generic\Industry\microchip_production_1.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_basic_medium_airframe_medium` | `gfx/interface/technologies/mo/basic_medium_airframe.dds` | `USA\AIR\F-15E.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_basic_medium_tank_chassis_medium` | `gfx/interface/technologies/mo/basic_medium_tank_chassis.dds` | `0_generic\MBT_Startup.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_basic_medium_tank_medium` | `gfx/interface/technologies/mo/basic_medium_tank.dds` | `0_generic\MBT_Startup.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_basic_ship_hull_carrier_medium` | `gfx/interface/technologies/mo/basic_ship_hull_carrier.dds` | `USA\NAV\NIMITZ.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_basic_ship_hull_cruiser_medium` | `gfx/interface/technologies/mo/basic_ship_hull_cruiser.dds` | `USA\NAV\DDG.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_basic_ship_hull_heavy_medium` | `gfx/interface/technologies/mo/basic_ship_hull_heavy.dds` | `0_generic\Industry\encryption_2.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_basic_ship_hull_light_medium` | `gfx/interface/technologies/mo/basic_ship_hull_light.dds` | `USA\NAV\DDG.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_basic_ship_hull_submarine_medium` | `gfx/interface/technologies/mo/basic_ship_hull_submarine.dds` | `USA\NAV\VirginiaB3.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_basic_small_airframe_medium` | `gfx/interface/technologies/mo/basic_small_airframe.dds` | `USA\AIR\F-16C.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_basic_submarine_medium` | `gfx/interface/technologies/mo/basic_submarine.dds` | `USA\NAV\VirginiaB3.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_basic_train_medium` | `gfx/interface/technologies/mo/modern_train_1.dds` | `GER\TRAIN\BR-193.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_bba_early_transport_plane_medium` | `gfx/interface/technologies/mo/bba_early_transport_plane.dds` | `USA\AIR\C-130E.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_bba_improved_transport_plane_medium` | `gfx/interface/technologies/mo/bba_improved_transport_plane.dds` | `USA\AIR\C-17A.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_bba_strategic_airlifter_medium` | `gfx/interface/technologies/mo/bba_strategic_airlifter.dds` | `USA\AIR\C-5M.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_CAS1_medium` | `gfx/interface/technologies/mo/CAS1.dds` | `USA\AIR\A-10A.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_CAS2_medium` | `gfx/interface/technologies/mo/CAS2.dds` | `USA\AIR\A-10C.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_CAS3_medium` | `gfx/interface/technologies/mo/CAS3.dds` | `USA\AIR\A-10C.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_cavity_magnatron_medium` | `gfx/interface/technologies/mo/cavity_magnatron.dds` | `0_generic\Industry\radar.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_centimetric_radar_medium` | `gfx/interface/technologies/mo/centimetric_radar.dds` | `0_generic\Industry\radar.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_computing_machine_medium` | `gfx/interface/technologies/mo/computing_machine.dds` | `0_generic\Industry\artificial_intelligence_2.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_concentrated_industry_medium` | `gfx/interface/technologies/mo/concentrated_industry.dds` | `0_generic\Industry\microchip_production_2.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_concentrated_industry2_medium` | `gfx/interface/technologies/mo/concentrated_industry2.dds` | `0_generic\Industry\microchip_production_4.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_concentrated_industry3_medium` | `gfx/interface/technologies/mo/concentrated_industry3.dds` | `0_generic\Industry\microchip_production_6.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_concentrated_industry4_medium` | `gfx/interface/technologies/mo/concentrated_industry4.dds` | `0_generic\Industry\microchip_production_8.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_concentrated_industry5_medium` | `gfx/interface/technologies/mo/concentrated_industry5.dds` | `0_generic\Industry\microchip_production_10.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_construction1_medium` | `gfx/interface/technologies/mo/construction1.dds` | `0_generic\Industry\microchip_plant_construction_1.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_construction2_medium` | `gfx/interface/technologies/mo/construction2.dds` | `0_generic\Industry\microchip_plant_construction_3.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_construction3_medium` | `gfx/interface/technologies/mo/construction3.dds` | `0_generic\Industry\microchip_plant_construction_5.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_construction4_medium` | `gfx/interface/technologies/mo/construction4.dds` | `0_generic\Industry\microchip_plant_construction_7.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_construction5_medium` | `gfx/interface/technologies/mo/construction5.dds` | `0_generic\Industry\microchip_plant_construction_9.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_cruiser_submarines_medium` | `gfx/interface/technologies/mo/cruiser_submarines.dds` | `USA\NAV\ColumbiaDC.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_dispersed_industry_medium` | `gfx/interface/technologies/mo/dispersed_industry.dds` | `0_generic\Industry\microchip_improved_production_lines_1.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_dispersed_industry2_medium` | `gfx/interface/technologies/mo/dispersed_industry2.dds` | `0_generic\Industry\microchip_improved_production_lines_4.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_dispersed_industry3_medium` | `gfx/interface/technologies/mo/dispersed_industry3.dds` | `0_generic\Industry\microchip_improved_production_lines_6.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_dispersed_industry4_medium` | `gfx/interface/technologies/mo/dispersed_industry4.dds` | `0_generic\Industry\microchip_improved_production_lines_9.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_dispersed_industry5_medium` | `gfx/interface/technologies/mo/dispersed_industry5.dds` | `0_generic\Industry\microchip_improved_production_lines_10.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_early_carrier_medium` | `gfx/interface/technologies/mo/early_carrier.dds` | `USA\NAV\NIMITZ.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_early_destroyer_medium` | `gfx/interface/technologies/mo/early_destroyer.dds` | `USA\NAV\DDG.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_early_fighter_medium` | `gfx/interface/technologies/mo/early_fighter.dds` | `USA\AIR\F-16A.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_early_ship_hull_carrier_medium` | `gfx/interface/technologies/mo/early_ship_hull_carrier.dds` | `USA\NAV\NIMITZ.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_early_ship_hull_cruiser_medium` | `gfx/interface/technologies/mo/early_ship_hull_cruiser.dds` | `USA\NAV\oldDDG1.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_early_ship_hull_heavy_medium` | `gfx/interface/technologies/mo/early_ship_hull_heavy.dds` | `0_generic\Industry\encryption_2.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_early_ship_hull_light_medium` | `gfx/interface/technologies/mo/early_ship_hull_light.dds` | `USA\NAV\oldDDG1.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_early_ship_hull_submarine_medium` | `gfx/interface/technologies/mo/early_ship_hull_submarine.dds` | `USA\NAV\Virginia.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_early_submarine_medium` | `gfx/interface/technologies/mo/early_submarine.dds` | `USA\NAV\Virginia.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_electronic_mechanical_engineering_medium` | `gfx/interface/technologies/mo/electronic_mechanical_engineering.dds` | `0_generic\Industry\computing_1.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_excavation1_medium` | `gfx/interface/technologies/mo/excavation1.dds` | `0_generic\Industry\microchip_plant_construction_1.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_excavation2_medium` | `gfx/interface/technologies/mo/excavation2.dds` | `0_generic\Industry\microchip_plant_construction_3.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_excavation3_medium` | `gfx/interface/technologies/mo/excavation3.dds` | `0_generic\Industry\microchip_plant_construction_5.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_excavation4_medium` | `gfx/interface/technologies/mo/excavation4.dds` | `0_generic\Industry\microchip_plant_construction_7.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_excavation5_medium` | `gfx/interface/technologies/mo/excavation5.dds` | `0_generic\Industry\microchip_plant_construction_9.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_fighter1_medium` | `gfx/interface/technologies/mo/fighter1.dds` | `USA\AIR\F-16C.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_fighter2_medium` | `gfx/interface/technologies/mo/fighter2.dds` | `USA\AIR\F-15C.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_fighter3_medium` | `gfx/interface/technologies/mo/fighter3.dds` | `USA\AIR\F-35A.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_fire_control_methods_1_medium` | `gfx/interface/technologies/mo/fire_control_methods_1.dds` | `0_generic\Industry\computing_1.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_fire_control_methods_2_medium` | `gfx/interface/technologies/mo/fire_control_methods_2.dds` | `0_generic\Industry\artificial_intelligence_4.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_fire_control_methods_3_medium` | `gfx/interface/technologies/mo/fire_control_methods_3.dds` | `0_generic\Industry\artificial_intelligence_8.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_flexible_line_medium` | `gfx/interface/technologies/mo/flexible_line.dds` | `0_generic\Industry\microchip_improved_production_lines_5.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_fuel_refining_medium` | `gfx/interface/technologies/mo/fuel_refining.dds` | `0_generic\Industry\battery_park4.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_fuel_refining2_medium` | `gfx/interface/technologies/mo/fuel_refining2.dds` | `0_generic\Industry\battery_park5.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_fuel_refining3_medium` | `gfx/interface/technologies/mo/fuel_refining3.dds` | `0_generic\Industry\battery_park6.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_fuel_refining4_medium` | `gfx/interface/technologies/mo/fuel_refining4.dds` | `0_generic\Industry\battery_park7.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_fuel_refining5_medium` | `gfx/interface/technologies/mo/fuel_refining5.dds` | `0_generic\Industry\battery_park8.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_fuel_silos_medium` | `gfx/interface/technologies/mo/fuel_silos.dds` | `0_generic\Industry\battery_park1.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_gw_artillery_medium` | `gfx/interface/technologies/mo/gw_artillery.dds` | `SOV\INF\D-30.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_gwtank_chassis_medium` | `gfx/interface/technologies/mo/gwtank_chassis.dds` | `0_generic\MBT_Startup.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_gwtank_medium` | `gfx/interface/technologies/mo/gwtank.dds` | `0_generic\MBT_Startup.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_improved_carrier_medium` | `gfx/interface/technologies/mo/improved_carrier.dds` | `USA\NAV\FordEnterprise.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_improved_computing_machine_medium` | `gfx/interface/technologies/mo/improved_computing_machine.dds` | `0_generic\Industry\artificial_intelligence_6.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_improved_destroyer_medium` | `gfx/interface/technologies/mo/improved_destroyer.dds` | `USA\NAV\DDGX.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_improved_heavy_tank_chassis_medium` | `gfx/interface/technologies/mo/improved_heavy_tank_chassis.dds` | `0_generic\armor\MBT7.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_improved_heavy_tank_medium` | `gfx/interface/technologies/mo/improved_heavy_tank.dds` | `0_generic\armor\MBT7.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_improved_infantry_weapons_2_medium` | `gfx/interface/technologies/mo/improved_infantry_weapons_2.dds` | `0_generic\infantry\body_armor_6.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_improved_infantry_weapons_medium` | `gfx/interface/technologies/mo/improved_infantry_weapons.dds` | `0_generic\infantry\body_armor_3.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_improved_large_airframe_medium` | `gfx/interface/technologies/mo/improved_large_airframe.dds` | `ENG\AIR\B2.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_improved_light_tank_chassis_medium` | `gfx/interface/technologies/mo/improved_light_tank_chassis.dds` | `0_generic\armor\MBT7.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_improved_light_tank_medium` | `gfx/interface/technologies/mo/improved_light_tank.dds` | `0_generic\armor\MBT7.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_improved_machine_tools_medium` | `gfx/interface/technologies/mo/improved_machine_tools.dds` | `0_generic\Industry\microchip_production_3.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_improved_medium_airframe_medium` | `gfx/interface/technologies/mo/improved_medium_airframe.dds` | `USA\AIR\F-15D.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_improved_medium_tank_chassis_medium` | `gfx/interface/technologies/mo/improved_medium_tank_chassis.dds` | `0_generic\armor\MBT7.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_improved_medium_tank_medium` | `gfx/interface/technologies/mo/improved_medium_tank.dds` | `0_generic\armor\MBT7.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_improved_ship_hull_carrier_medium` | `gfx/interface/technologies/mo/improved_ship_hull_carrier.dds` | `USA\NAV\NimitzMLU.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_improved_ship_hull_cruiser_medium` | `gfx/interface/technologies/mo/improved_ship_hull_cruiser.dds` | `USA\NAV\DDGX.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_improved_ship_hull_heavy_medium` | `gfx/interface/technologies/mo/improved_ship_hull_heavy.dds` | `0_generic\Industry\encryption_2.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_improved_ship_hull_light_medium` | `gfx/interface/technologies/mo/improved_ship_hull_light.dds` | `USA\NAV\DDG.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_improved_ship_hull_submarine_medium` | `gfx/interface/technologies/mo/improved_ship_hull_submarine.dds` | `USA\NAV\VirginiaB4.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_improved_small_airframe_medium` | `gfx/interface/technologies/mo/improved_small_airframe.dds` | `USA\AIR\F-15C.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_improved_submarine_medium` | `gfx/interface/technologies/mo/improved_submarine.dds` | `USA\NAV\VirginiaB4.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_infantry_at_medium` | `gfx/interface/technologies/mo/infantry_at.dds` | `USA\INF\FGM148.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_infantry_at2_medium` | `gfx/interface/technologies/mo/infantry_at2.dds` | `USA\INF\FGM148.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_infantry_weapons_medium` | `gfx/interface/technologies/mo/infantry_weapons.dds` | `0_generic\infantry\Gen1.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_infantry_weapons1_medium` | `gfx/interface/technologies/mo/infantry_weapons1.dds` | `0_generic\infantry\Gen2.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_infantry_weapons2_medium` | `gfx/interface/technologies/mo/infantry_weapons2.dds` | `0_generic\infantry\Gen3.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_interwar_antiair_medium` | `gfx/interface/technologies/mo/interwar_antiair.dds` | `0_generic\artillery\FIM43.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_interwar_antitank_medium` | `gfx/interface/technologies/mo/interwar_antitank.dds` | `POL\INF\9K111.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_interwar_artillery_medium` | `gfx/interface/technologies/mo/interwar_artillery.dds` | `SOV\INF\2A65.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_iw_large_airframe_medium` | `gfx/interface/technologies/mo/iw_large_airframe.dds` | `USA\AIR\B-52H.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_iw_medium_airframe_medium` | `gfx/interface/technologies/mo/iw_medium_airframe.dds` | `USA\AIR\A-10A.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_iw_small_airframe_medium` | `gfx/interface/technologies/mo/iw_small_airframe.dds` | `USA\AIR\F-16A.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_jet_fighter1_medium` | `gfx/interface/technologies/mo/jet_fighter1.dds` | `USA\AIR\F-22A.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_jet_fighter2_medium` | `gfx/interface/technologies/mo/jet_fighter2.dds` | `USA\AIR\CVMR4.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_main_battle_tank_chassis_medium` | `gfx/interface/technologies/mo/main_battle_tank_chassis.dds` | `0_generic\armor\MBT8.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_main_battle_tank_medium` | `gfx/interface/technologies/mo/main_battle_tank.dds` | `0_generic\armor\MBT8.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_marines_medium` | `gfx/interface/technologies/mo/marines.dds` | `0_generic\infantry\body_armor_3.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_marines2_medium` | `gfx/interface/technologies/mo/marines2.dds` | `0_generic\infantry\body_armor_6.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_marines3_medium` | `gfx/interface/technologies/mo/marines3.dds` | `0_generic\infantry\body_armor_8.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_mechanical_computing_medium` | `gfx/interface/technologies/mo/mechanical_computing.dds` | `0_generic\Industry\computing_1.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_mechanised_infantry_medium` | `gfx/interface/technologies/mo/mechanised_infantry.dds` | `0_generic\imv_subtechnology.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_mechanised_infantry2_medium` | `gfx/interface/technologies/mo/mechanised_infantry2.dds` | `SOV\LAND\BMP-2.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_mechanised_infantry3_medium` | `gfx/interface/technologies/mo/mechanised_infantry3.dds` | `SOV\LAND\BMP-3.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_mo_ai_uav_2030_medium` | `gfx/interface/technologies/mo/mo_ai_uav_2030.dds` | `0_generic\infantry\UAV_2035_small.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_mo_air_avionics_2035_medium` | `gfx/interface/technologies/mo/mo_air_avionics_2035.dds` | `0_generic\Missiles\RAM_Radar_Absorbing_Material.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_mo_antidrone_eq_2027_medium` | `gfx/interface/technologies/mo/mo_antidrone_eq_2027.dds` | `0_generic\infantry\afs_drone_3.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_mo_apc_1970_medium` | `gfx/interface/technologies/mo/mo_apc_1970.dds` | `SOV\LAND\APC2.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_mo_apc_1990_medium` | `gfx/interface/technologies/mo/mo_apc_1990.dds` | `SOV\LAND\APC4.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_mo_apc_2015_medium` | `gfx/interface/technologies/mo/mo_apc_2015.dds` | `SOV\LAND\BTR-82A_1.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_mo_apc_2027_medium` | `gfx/interface/technologies/mo/mo_apc_2027.dds` | `SOV\LAND\APC7.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_mo_apc_eq_1978_medium` | `gfx/interface/technologies/mo/mo_apc_eq_1978.dds` | `SOV\LAND\APC2.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_mo_apc_eq_1990_medium` | `gfx/interface/technologies/mo/mo_apc_eq_1990.dds` | `SOV\LAND\APC4.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_mo_apc_eq_2015_medium` | `gfx/interface/technologies/mo/mo_apc_eq_2015.dds` | `SOV\LAND\BTR-82A_1.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_mo_apc_eq_2027_medium` | `gfx/interface/technologies/mo/mo_apc_eq_2027.dds` | `SOV\LAND\BTR-82AT.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_mo_apc_eq_medium` | `gfx/interface/technologies/mo/mo_apc_eq.dds` | `SOV\LAND\APC2.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_mo_armor_cages_2027_medium` | `gfx/interface/technologies/mo/mo_armor_cages_2027.dds` | `SOV\LAND\T-80BVMCG.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_mo_armor_fcs_2040_medium` | `gfx/interface/technologies/mo/mo_armor_fcs_2040.dds` | `0_generic\mbt_tech_ops.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_mo_arty_1960_medium` | `gfx/interface/technologies/mo/mo_arty_1960.dds` | `SOV\LAND\2S1.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_mo_arty_1990_medium` | `gfx/interface/technologies/mo/mo_arty_1990.dds` | `0_generic\SPA_Small.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_mo_arty_2024_gmlrs_medium` | `gfx/interface/technologies/mo/mo_arty_2024_gmlrs.dds` | `0_generic\MLRS_Small.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_mo_arty_2035_cheap_medium` | `gfx/interface/technologies/mo/mo_arty_2035_cheap.dds` | `SOV\LAND\Tornado_9A53G.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_mo_arty_cheap_2035_medium` | `gfx/interface/technologies/mo/mo_arty_cheap_2035.dds` | `SOV\LAND\Tornado_9A53G.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_mo_arty_counterbattery_2018_medium` | `gfx/interface/technologies/mo/mo_arty_counterbattery_2018.dds` | `0_generic\Industry\radar.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_mo_arty_eq_medium` | `gfx/interface/technologies/mo/mo_arty_eq.dds` | `0_generic\SPA_Small.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_mo_arty_spg_1990_medium` | `gfx/interface/technologies/mo/mo_arty_spg_1990.dds` | `0_generic\SPA_Small.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_mo_arty_towed_1960_medium` | `gfx/interface/technologies/mo/mo_arty_towed_1960.dds` | `SOV\LAND\2S1.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_mo_atgm_2027_medium` | `gfx/interface/technologies/mo/mo_atgm_2027.dds` | `SOV\INF\9M133.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_mo_atgm_eq_1990_medium` | `gfx/interface/technologies/mo/mo_atgm_eq_1990.dds` | `SOV\INF\9M133.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_mo_automated_lines_2022_medium` | `gfx/interface/technologies/mo/mo_automated_lines_2022.dds` | `0_generic\Industry\microchip_improved_production_lines_3.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_mo_civil_defense_2040_medium` | `gfx/interface/technologies/mo/mo_civil_defense_2040.dds` | `0_generic\Industry\construction_11.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_mo_coastal_ashm_1990_medium` | `gfx/interface/technologies/mo/mo_coastal_ashm_1990.dds` | `0_generic\Missiles\TEL_3.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_mo_cruise_missiles_2025_medium` | `gfx/interface/technologies/mo/mo_cruise_missiles_2025.dds` | `0_generic\Missiles\TEL_5.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_mo_dome_ew_2025_medium` | `gfx/interface/technologies/mo/mo_dome_ew_2025.dds` | `0_generic\Industry\artificial_intelligence_4.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_mo_drone_eq_medium` | `gfx/interface/technologies/mo/mo_drone_eq.dds` | `0_generic\infantry\UAV_2005_small.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_mo_drone_fiber_2027_medium` | `gfx/interface/technologies/mo/mo_drone_fiber_2027.dds` | `0_generic\loitering_drones\Switchblade.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_mo_drone_fpv_2024_medium` | `gfx/interface/technologies/mo/mo_drone_fpv_2024.dds` | `0_generic\infantry\afs_drone_2.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_mo_drone_mass_2035_medium` | `gfx/interface/technologies/mo/mo_drone_mass_2035.dds` | `0_generic\loitering_drones\SwitchbladeNG.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_mo_drone_recon_2010_medium` | `gfx/interface/technologies/mo/mo_drone_recon_2010.dds` | `0_generic\infantry\UAV_2005_small.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_mo_ew_pack_eq_2030_medium` | `gfx/interface/technologies/mo/mo_ew_pack_eq_2030.dds` | `0_generic\Command_Control\CC2025.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_mo_fiber_swarm_2026_medium` | `gfx/interface/technologies/mo/mo_fiber_swarm_2026.dds` | `0_generic\loitering_drones\Switchblade.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_mo_fpv_drones_2023_medium` | `gfx/interface/technologies/mo/mo_fpv_drones_2023.dds` | `0_generic\infantry\afs_drone_2.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_mo_glide_bombs_2024_medium` | `gfx/interface/technologies/mo/mo_glide_bombs_2024.dds` | `0_modules\plane_builder\weapons\tech_plane_ag_4.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_mo_grid_resilience_2026_medium` | `gfx/interface/technologies/mo/mo_grid_resilience_2026.dds` | `0_generic\Industry\battery_park3.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_mo_heli_atk_1967_medium` | `gfx/interface/technologies/mo/mo_heli_atk_eq_1967.dds` | `SOV\HELI\Mi-24A.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_mo_heli_atk_1980_medium` | `gfx/interface/technologies/mo/mo_heli_atk_eq_1980.dds` | `SOV\HELI\Mi-24P.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_mo_heli_atk_1995_medium` | `gfx/interface/technologies/mo/mo_heli_atk_eq_1995.dds` | `SOV\HELI\Mi-28N.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_mo_heli_atk_2010_medium` | `gfx/interface/technologies/mo/mo_heli_atk_eq_2010.dds` | `SOV\AIR\AH4.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_mo_heli_atk_2024_medium` | `gfx/interface/technologies/mo/mo_heli_atk_eq_2024.dds` | `SOV\HELI\Ka-52M.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_mo_heli_atk_2032_medium` | `gfx/interface/technologies/mo/mo_heli_atk_eq_2032.dds` | `SOV\HELI\Mi-28A.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_mo_heli_atk_eq_1967_medium` | `gfx/interface/technologies/mo/mo_heli_atk_eq_1967.dds` | `SOV\HELI\Mi-24A.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_mo_heli_atk_eq_1980_medium` | `gfx/interface/technologies/mo/mo_heli_atk_eq_1980.dds` | `SOV\HELI\Mi-24P.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_mo_heli_atk_eq_1995_medium` | `gfx/interface/technologies/mo/mo_heli_atk_eq_1995.dds` | `SOV\HELI\Mi-28N.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_mo_heli_atk_eq_2010_medium` | `gfx/interface/technologies/mo/mo_heli_atk_eq_2010.dds` | `SOV\AIR\AH4.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_mo_heli_atk_eq_2024_medium` | `gfx/interface/technologies/mo/mo_heli_atk_eq_2024.dds` | `SOV\HELI\Ka-52M.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_mo_heli_atk_eq_2032_medium` | `gfx/interface/technologies/mo/mo_heli_atk_eq_2032.dds` | `SOV\HELI\Mi-28A.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_mo_heli_atk_eq_medium` | `gfx/interface/technologies/mo/mo_heli_atk_eq.dds` | `SOV\HELI\Mi-24P.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_mo_heli_util_1960_medium` | `gfx/interface/technologies/mo/mo_heli_util_eq_1960.dds` | `SOV\HELI\Mi-4.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_mo_heli_util_1978_medium` | `gfx/interface/technologies/mo/mo_heli_util_eq_1978.dds` | `SOV\HELI\Mi-8MT.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_mo_heli_util_1995_medium` | `gfx/interface/technologies/mo/mo_heli_util_eq_1995.dds` | `SOV\HELI\Mi-8AMTSH.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_mo_heli_util_2015_medium` | `gfx/interface/technologies/mo/mo_heli_util_eq_2015.dds` | `SOV\HELI\Mi-171SH.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_mo_heli_util_2027_medium` | `gfx/interface/technologies/mo/mo_heli_util_eq_2027.dds` | `SOV\HELI\Mi-26.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_mo_heli_util_2035_medium` | `gfx/interface/technologies/mo/mo_heli_util_eq_2035.dds` | `SOV\HELI\Mi-8AMTSH-VN.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_mo_heli_util_eq_1960_medium` | `gfx/interface/technologies/mo/mo_heli_util_eq_1960.dds` | `SOV\HELI\Mi-4.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_mo_heli_util_eq_1978_medium` | `gfx/interface/technologies/mo/mo_heli_util_eq_1978.dds` | `SOV\HELI\Mi-8MT.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_mo_heli_util_eq_1995_medium` | `gfx/interface/technologies/mo/mo_heli_util_eq_1995.dds` | `SOV\HELI\Mi-8AMTSH.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_mo_heli_util_eq_2015_medium` | `gfx/interface/technologies/mo/mo_heli_util_eq_2015.dds` | `SOV\HELI\Mi-171SH.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_mo_heli_util_eq_2027_medium` | `gfx/interface/technologies/mo/mo_heli_util_eq_2027.dds` | `SOV\HELI\Mi-26.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_mo_heli_util_eq_2035_medium` | `gfx/interface/technologies/mo/mo_heli_util_eq_2035.dds` | `SOV\HELI\Mi-8AMTSH-VN.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_mo_heli_util_eq_medium` | `gfx/interface/technologies/mo/mo_heli_util_eq.dds` | `SOV\HELI\Mi-8MT.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_mo_hypersonic_intercept_2032_medium` | `gfx/interface/technologies/mo/mo_hypersonic_intercept_2032.dds` | `0_generic\Missiles\TEL_7.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_mo_hypersonic_strike_2030_medium` | `gfx/interface/technologies/mo/mo_hypersonic_strike_2030.dds` | `0_generic\Missiles\TEL_8.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_mo_inf_antidrone_eq_medium` | `gfx/interface/technologies/mo/mo_inf_antidrone_eq.dds` | `0_generic\infantry\afs_drone_3.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_mo_inf_antidrone_shotguns_2027_medium` | `gfx/interface/technologies/mo/mo_inf_antidrone_shotguns_2027.dds` | `0_generic\infantry\afs_drone_3.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_mo_inf_atgm_1990_medium` | `gfx/interface/technologies/mo/mo_inf_atgm_1990.dds` | `0_generic\infantry\tandem_charge_warhead.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_mo_inf_ew_backpacks_2030_medium` | `gfx/interface/technologies/mo/mo_inf_ew_backpacks_2030.dds` | `0_generic\Command_Control\CC2025.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_mo_inf_kit_2027_medium` | `gfx/interface/technologies/mo/mo_inf_kit_2027.dds` | `0_generic\infantry\body_armor_5.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_mo_inf_manpads_2010_medium` | `gfx/interface/technologies/mo/mo_inf_manpads_2010.dds` | `0_generic\artillery\FIM92.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_mo_inf_mass_2035_medium` | `gfx/interface/technologies/mo/mo_inf_mass_2035.dds` | `0_generic\infantry\body_armor_7.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_mo_inf_optics_2018_medium` | `gfx/interface/technologies/mo/mo_inf_optics_2018.dds` | `0_generic\infantry\augmented_vision_2.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_mo_inf_small_arms_1960_medium` | `gfx/interface/technologies/mo/mo_infantry_eq_1960.dds` | `0_generic\infantry\Gen1.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_mo_inf_small_arms_1980_medium` | `gfx/interface/technologies/mo/mo_infantry_eq_1980.dds` | `0_generic\infantry\Gen2.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_mo_inf_small_arms_2000_medium` | `gfx/interface/technologies/mo/mo_infantry_eq_2000.dds` | `0_generic\infantry\Gen3.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_mo_infantry_eq_1960_medium` | `gfx/interface/technologies/mo/mo_infantry_eq_1960.dds` | `0_generic\infantry\Gen1.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_mo_infantry_eq_1980_medium` | `gfx/interface/technologies/mo/mo_infantry_eq_1980.dds` | `0_generic\infantry\Gen2.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_mo_infantry_eq_2000_medium` | `gfx/interface/technologies/mo/mo_infantry_eq_2000.dds` | `0_generic\infantry\Gen3.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_mo_infantry_eq_2018_medium` | `gfx/interface/technologies/mo/mo_infantry_eq_2018.dds` | `0_generic\infantry\Gen4.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_mo_infantry_eq_2027_medium` | `gfx/interface/technologies/mo/mo_infantry_eq_2027.dds` | `0_generic\infantry\body_armor_5.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_mo_infantry_eq_2035_mass_medium` | `gfx/interface/technologies/mo/mo_infantry_eq_2035_mass.dds` | `0_generic\infantry\body_armor_7.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_mo_infantry_eq_medium` | `gfx/interface/technologies/mo/mo_infantry_eq.dds` | `0_generic\infantry\Gen1.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_mo_integrated_bmd_2028_medium` | `gfx/interface/technologies/mo/mo_integrated_bmd_2028.dds` | `0_generic\Missiles\SAM5.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_mo_manpads_eq_2010_medium` | `gfx/interface/technologies/mo/mo_manpads_eq_2010.dds` | `0_generic\artillery\FIM92.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_mo_manpads_shorad_2020_medium` | `gfx/interface/technologies/mo/mo_manpads_shorad_2020.dds` | `0_generic\artillery\FIM92E.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_mo_mbt_1960_medium` | `gfx/interface/technologies/mo/mo_mbt_1960.dds` | `0_generic\MBT_Startup.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_mo_mbt_1980_medium` | `gfx/interface/technologies/mo/mo_mbt_1980.dds` | `POL\LAND\PT-91A.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_mo_mbt_2000_medium` | `gfx/interface/technologies/mo/mo_mbt_2000.dds` | `0_generic\armor\MBT7.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_mo_mbt_2024_medium` | `gfx/interface/technologies/mo/mo_mbt_2024.dds` | `0_generic\armor\MBT8.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_mo_mbt_2027_cages_medium` | `gfx/interface/technologies/mo/mo_mbt_2027_cages.dds` | `SOV\LAND\T-80BVMCG.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_mo_mbt_2030_aps_medium` | `gfx/interface/technologies/mo/mo_mbt_2030_aps.dds` | `0_generic\armor\MBT8.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_mo_mbt_2035_mob_medium` | `gfx/interface/technologies/mo/mo_mbt_2035_mob.dds` | `0_generic\mbt_tech_ops.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_mo_mbt_aps_2030_medium` | `gfx/interface/technologies/mo/mo_mbt_aps_2030.dds` | `0_generic\armor\MBT8.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_mo_mbt_eq_medium` | `gfx/interface/technologies/mo/mo_mbt_eq.dds` | `0_generic\MBT_Startup.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_mo_mbt_gen1_1960_medium` | `gfx/interface/technologies/mo/mo_mbt_gen1_1960.dds` | `0_generic\MBT_Startup.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_mo_mbt_gen2_1980_medium` | `gfx/interface/technologies/mo/mo_mbt_gen2_1980.dds` | `POL\LAND\PT-91A.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_mo_mbt_gen3_2000_medium` | `gfx/interface/technologies/mo/mo_mbt_gen3_2000.dds` | `0_generic\armor\MBT7.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_mo_mbt_gen3p_2024_medium` | `gfx/interface/technologies/mo/mo_mbt_gen3p_2024.dds` | `0_generic\armor\MBT8.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_mo_mbt_mob_2035_medium` | `gfx/interface/technologies/mo/mo_mbt_mob_2035.dds` | `0_generic\mbt_tech_ops.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_mo_mlrs_1970_medium` | `gfx/interface/technologies/mo/mo_mlrs_1970.dds` | `SOV\LAND\BM-21M2.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_mo_mlrs_1990_medium` | `gfx/interface/technologies/mo/mo_mlrs_1990.dds` | `SOV\LAND\9A52.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_mo_mlrs_2020_medium` | `gfx/interface/technologies/mo/mo_mlrs_2020.dds` | `SOV\LAND\9A52-2.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_mo_mlrs_2027_medium` | `gfx/interface/technologies/mo/mo_mlrs_2027.dds` | `SOV\LAND\9A52-4.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_mo_mlrs_2035_medium` | `gfx/interface/technologies/mo/mo_mlrs_2035.dds` | `SOV\LAND\Tornado_9A53G.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_mo_mlrs_eq_medium` | `gfx/interface/technologies/mo/mo_mlrs_eq.dds` | `0_generic\MLRS_Small.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_mo_mot_log_2015_medium` | `gfx/interface/technologies/mo/mo_mot_log_2015.dds` | `SOV\LAND\Ural-375D.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_mo_mot_truck_2015_medium` | `gfx/interface/technologies/mo/mo_mot_truck_2015.dds` | `SOV\LAND\Ural-375D.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_mo_mrap_1990_medium` | `gfx/interface/technologies/mo/mo_mrap_1990.dds` | `SOV\LAND\Tigr_APC.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_mo_mrap_2015_medium` | `gfx/interface/technologies/mo/mo_mrap_2015.dds` | `SOV\LAND\Kamaz_63966.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_mo_mrap_2027_medium` | `gfx/interface/technologies/mo/mo_mrap_2027.dds` | `SOV\LAND\Kamaz_63966_RCWS.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_mo_mrap_eq_1990_medium` | `gfx/interface/technologies/mo/mo_mrap_eq_1990.dds` | `SOV\LAND\Tigr_APC.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_mo_mrap_eq_2015_medium` | `gfx/interface/technologies/mo/mo_mrap_eq_2015.dds` | `SOV\LAND\Kamaz_63966.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_mo_mrap_eq_2027_medium` | `gfx/interface/technologies/mo/mo_mrap_eq_2027.dds` | `SOV\LAND\Kamaz_63966_RCWS.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_mo_mrap_eq_medium` | `gfx/interface/technologies/mo/mo_mrap_eq.dds` | `SOV\LAND\Tigr_APC.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_mo_naval_mines_mcm_2018_medium` | `gfx/interface/technologies/mo/mo_naval_mines_mcm_2018.dds` | `0_generic\naval\naval_mineclearing_drone.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_mo_network_ew_2029_medium` | `gfx/interface/technologies/mo/mo_network_ew_2029.dds` | `0_generic\Industry\artificial_intelligence_8.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_mo_precision_mlrs_2021_medium` | `gfx/interface/technologies/mo/mo_precision_mlrs_2021.dds` | `0_generic\MLRS_Small.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_mo_sam_1970_medium` | `gfx/interface/technologies/mo/mo_sam_1970.dds` | `0_generic\Missiles\SAM1.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_mo_sam_2000_medium` | `gfx/interface/technologies/mo/mo_sam_2000.dds` | `0_generic\Missiles\SAM2.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_mo_sam_2027_medium` | `gfx/interface/technologies/mo/mo_sam_2027.dds` | `0_generic\Missiles\SAM4.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_mo_sam_2035_mob_medium` | `gfx/interface/technologies/mo/mo_sam_2035_mob.dds` | `SOV\LAND\Pantsir-SM-SV.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_mo_sam_eq_medium` | `gfx/interface/technologies/mo/mo_sam_eq.dds` | `0_generic\Missiles\SAM1.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_mo_sam_long_range_2024_medium` | `gfx/interface/technologies/mo/mo_sam_long_range_2024.dds` | `0_generic\Missiles\SAM3.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_mo_satcom_grid_2023_medium` | `gfx/interface/technologies/mo/mo_satcom_grid_2023.dds` | `0_generic\Industry\computing_1.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_mo_semicon_local_2027_medium` | `gfx/interface/technologies/mo/shared_0_generic_Industry_microchip_production_4.dds` | `0_generic\Industry\microchip_production_4.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_mo_semicon_stockpile_2027_medium` | `gfx/interface/technologies/mo/shared_0_generic_Industry_microchip_production_4.dds` | `0_generic\Industry\microchip_production_4.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_mo_tactical_ew_2021_medium` | `gfx/interface/technologies/mo/mo_tactical_ew_2021.dds` | `0_generic\Industry\radar.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_mo_uav_recon_2020_medium` | `gfx/interface/technologies/mo/mo_uav_recon_2020.dds` | `0_generic\infantry\UAV_2015_small.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_mo_ugv_2030_medium` | `gfx/interface/technologies/mo/mo_ugv_2030.dds` | `0_generic\infantry\rc_fire_support_drone.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_mo_ugv_eq_medium` | `gfx/interface/technologies/mo/mo_ugv_eq.dds` | `0_generic\infantry\rc_fire_support_drone.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_mo_ugv_logistics_2030_medium` | `gfx/interface/technologies/mo/mo_ugv_logistics_2030.dds` | `0_generic\infantry\rc_fire_support_drone.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_mo_underground_industry_2030_medium` | `gfx/interface/technologies/mo/mo_underground_industry_2030.dds` | `0_generic\Industry\construction_9.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_mo_usv_1990_medium` | `gfx/interface/technologies/mo/mo_usv_1990.dds` | `GEN\NAV\CRV1.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_mo_usv_2018_medium` | `gfx/interface/technologies/mo/mo_usv_2018.dds` | `GEN\NAV\CRV3.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_mo_usv_2027_medium` | `gfx/interface/technologies/mo/mo_usv_2027.dds` | `0_generic\naval\anti_ship_drone_torpedoes_3.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_mo_usv_2035_medium` | `gfx/interface/technologies/mo/mo_usv_2035.dds` | `0_generic\naval\anti_ship_drone_torpedoes_5.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_mo_usv_eq_medium` | `gfx/interface/technologies/mo/mo_usv_eq.dds` | `GEN\NAV\CRV2.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_mo_usv_strike_2027_medium` | `gfx/interface/technologies/mo/mo_usv_strike_2027.dds` | `0_generic\naval\anti_ship_drone_torpedoes_3.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_mo_usv_swarm_2035_medium` | `gfx/interface/technologies/mo/mo_usv_swarm_2035.dds` | `0_generic\naval\anti_ship_drone_torpedoes_5.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_modern_large_airframe_medium` | `gfx/interface/technologies/mo/modern_large_airframe.dds` | `USA\AIR\B-21.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_modern_medium_airframe_medium` | `gfx/interface/technologies/mo/modern_medium_airframe.dds` | `USA\AIR\F-22AM.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_modern_small_airframe_medium` | `gfx/interface/technologies/mo/modern_small_airframe.dds` | `USA\AIR\F-22A.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_monopole_radar_medium` | `gfx/interface/technologies/mo/monopole_radar.dds` | `0_generic\Industry\radar.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_motorised_infantry_medium` | `gfx/interface/technologies/mo/motorised_infantry.dds` | `USA\LAND\M35.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_night_vision_medium` | `gfx/interface/technologies/mo/night_vision.dds` | `0_generic\infantry\augmented_vision_2.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_night_vision2_medium` | `gfx/interface/technologies/mo/night_vision2.dds` | `0_generic\infantry\augmented_vision_4.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_nuclear_reactor_medium` | `gfx/interface/technologies/mo/nuclear_reactor.dds` | `0_generic\Industry\nuclear_energy.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_nukes_medium` | `gfx/interface/technologies/mo/nukes.dds` | `0_generic\Industry\nuclear_energy.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_paratroopers_medium` | `gfx/interface/technologies/mo/paratroopers.dds` | `0_generic\infantry\body_armor_2.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_paratroopers2_medium` | `gfx/interface/technologies/mo/paratroopers2.dds` | `0_generic\infantry\body_armor_5.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_paratroopers3_medium` | `gfx/interface/technologies/mo/paratroopers3.dds` | `0_generic\infantry\body_armor_8.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_phased_array_medium` | `gfx/interface/technologies/mo/phased_array.dds` | `0_generic\Industry\artificial_intelligence_5.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_radio_detection_medium` | `gfx/interface/technologies/mo/radio_detection.dds` | `0_generic\Industry\radar.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_radio_medium` | `gfx/interface/technologies/mo/radio.dds` | `0_generic\Industry\computing_1.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_rocket_artillery_medium` | `gfx/interface/technologies/mo/rocket_artillery.dds` | `SOV\LAND\BM-21.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_rocket_artillery2_medium` | `gfx/interface/technologies/mo/rocket_artillery2.dds` | `0_generic\MLRS_Small.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_rocket_artillery3_medium` | `gfx/interface/technologies/mo/rocket_artillery3.dds` | `SOV\LAND\9A52-4.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_rubber_processing_medium` | `gfx/interface/technologies/mo/rubber_processing.dds` | `0_generic\Industry\composite_production_4.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_strategic_bomber1_medium` | `gfx/interface/technologies/mo/strategic_bomber1.dds` | `USA\AIR\B-52H.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_strategic_bomber2_medium` | `gfx/interface/technologies/mo/strategic_bomber2.dds` | `ENG\AIR\B2.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_strategic_bomber3_medium` | `gfx/interface/technologies/mo/strategic_bomber3.dds` | `USA\AIR\B-21.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_streamlined_line_medium` | `gfx/interface/technologies/mo/streamlined_line.dds` | `0_generic\Industry\microchip_improved_production_lines_8.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_super_heavy_tank_chassis_medium` | `gfx/interface/technologies/mo/super_heavy_tank_chassis.dds` | `0_generic\armor\MBT8.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_super_heavy_tank_medium` | `gfx/interface/technologies/mo/super_heavy_tank.dds` | `0_generic\armor\MBT8.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_support_weapons_medium` | `gfx/interface/technologies/mo/support_weapons.dds` | `0_generic\infantry\EEU_support_weapons.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_support_weapons2_medium` | `gfx/interface/technologies/mo/support_weapons2.dds` | `0_generic\infantry\EEU_support_weapons2.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_support_weapons3_medium` | `gfx/interface/technologies/mo/support_weapons3.dds` | `0_generic\infantry\EEU_support_weapons3.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_support_weapons4_medium` | `gfx/interface/technologies/mo/support_weapons4.dds` | `0_generic\infantry\EEU_support_weapons4.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_synth_oil_experiments_medium` | `gfx/interface/technologies/mo/synth_oil_experiments.dds` | `0_generic\Industry\composite_production_2.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_tactical_bomber1_medium` | `gfx/interface/technologies/mo/tactical_bomber1.dds` | `USA\AIR\F-15E.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_tactical_bomber2_medium` | `gfx/interface/technologies/mo/tactical_bomber2.dds` | `USA\AIR\F-15EX.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_tactical_bomber3_medium` | `gfx/interface/technologies/mo/tactical_bomber3.dds` | `ENG\AIR\B2.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_tech_mountaineers_medium` | `gfx/interface/technologies/mo/tech_mountaineers.dds` | `0_generic\infantry\body_armor_4.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_tech_mountaineers2_medium` | `gfx/interface/technologies/mo/tech_mountaineers2.dds` | `0_generic\infantry\body_armor_7.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_tech_mountaineers3_medium` | `gfx/interface/technologies/mo/tech_mountaineers3.dds` | `0_generic\infantry\body_armor_9.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_tech_trucks_medium` | `gfx/interface/technologies/mo/tech_trucks.dds` | `USA\LAND\M35.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_train_equipment_1_medium` | `gfx/interface/technologies/mo/modern_train_1.dds` | `GER\TRAIN\BR-193.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_train_equipment_2_medium` | `gfx/interface/technologies/mo/modern_train_2.dds` | `ENG\TRAIN\Class66.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_advanced_battleship_medium` | `gfx/interface/technologies/mo/USA_advanced_battleship.dds` | `USA\NAV\CGX.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_advanced_heavy_cruiser_medium` | `gfx/interface/technologies/mo/shared_USA_NAV_DDGX.dds` | `USA\NAV\DDGX.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_advanced_heavy_tank_chassis_medium` | `gfx/interface/technologies/mo/USA_advanced_heavy_tank_chassis.dds` | `USA\LAND\AbramsX.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_advanced_heavy_tank_medium` | `gfx/interface/technologies/mo_countries/USA/mo_mbt_2024.dds` | `USA\LAND\M1A2_SepV3.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_advanced_infantry_weapons_medium` | `gfx/interface/technologies/mo/USA_advanced_infantry_weapons.dds` | `USA\INF\INF4.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_advanced_infantry_weapons2_medium` | `gfx/interface/technologies/mo/USA_advanced_infantry_weapons2.dds` | `USA\INF\INF5.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_advanced_large_airframe_medium` | `gfx/interface/technologies/mo/USA_advanced_large_airframe.dds` | `USA\AIR\B-21.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_advanced_light_spaa_medium` | `gfx/interface/technologies/mo/USA_advanced_light_spaa.dds` | `USA\LAND\M-Shorad2.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_advanced_light_tank_chassis_medium` | `gfx/interface/technologies/mo/USA_advanced_light_tank_chassis.dds` | `USA\LAND\BradleyLT.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_advanced_light_tank_medium` | `gfx/interface/technologies/mo/shared_USA_LAND_BradleyLT.dds` | `USA\LAND\BradleyLT.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_advanced_light_td_medium` | `gfx/interface/technologies/mo/USA_advanced_light_td.dds` | `USA\LAND\BradleyLT.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_advanced_medium_airframe_medium` | `gfx/interface/technologies/mo/USA_advanced_medium_airframe.dds` | `USA\AIR\CVMR4.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_advanced_medium_art_medium` | `gfx/interface/technologies/mo/USA_advanced_medium_art.dds` | `USA\LAND\M109A7.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_advanced_medium_tank_chassis_medium` | `gfx/interface/technologies/mo/USA_advanced_medium_tank_chassis.dds` | `USA\LAND\M1A2_SEPTuskIII.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_advanced_medium_tank_medium` | `gfx/interface/technologies/mo_countries/USA/mo_mbt_2030_aps.dds` | `USA\LAND\M1A2_SEPTuskIII.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_advanced_medium_td_medium` | `gfx/interface/technologies/mo/USA_advanced_medium_td.dds` | `USA\LAND\XM1202.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_advanced_ship_hull_cruiser_medium` | `gfx/interface/technologies/mo/shared_USA_NAV_DDGX.dds` | `USA\NAV\DDGX.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_advanced_ship_hull_heavy_medium` | `gfx/interface/technologies/mo/USA_advanced_ship_hull_heavy.dds` | `USA\NAV\CGX.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_advanced_small_airframe_medium` | `gfx/interface/technologies/mo/USA_advanced_small_airframe.dds` | `USA\AIR\F-35A.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_amphibious_mechanized_infantry_2_medium` | `gfx/interface/technologies/mo/USA_amphibious_mechanized_infantry_2.dds` | `USA\LAND\LAV-25A3.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_amphibious_mechanized_infantry_medium` | `gfx/interface/technologies/mo/USA_amphibious_mechanized_infantry.dds` | `USA\LAND\LAV-25_A1.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_amphibious_tank_2_medium` | `gfx/interface/technologies/mo/USA_amphibious_tank_2.dds` | `USA\LAND\LAV-25A3.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_amphibious_tank_chassis_medium` | `gfx/interface/technologies/mo/USA_amphibious_tank_chassis.dds` | `USA\LAND\LAV-25_A1.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_amphibious_tank_medium` | `gfx/interface/technologies/mo/USA_amphibious_tank.dds` | `USA\LAND\LAV-25_A1.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_anti_air_equipment_0_medium` | `gfx/interface/technologies/mo/USA_anti_air_equipment_0.dds` | `USA\LAND\NASAM.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_anti_air_equipment_2_medium` | `gfx/interface/technologies/mo/USA_anti_air_equipment_2.dds` | `USA\LAND\NASAM.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_anti_air_equipment_3_medium` | `gfx/interface/technologies/mo/USA_anti_air_equipment_3.dds` | `USA\LAND\patriot.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_anti_tank_equipment_0_medium` | `gfx/interface/technologies/mo/USA_anti_tank_equipment_0.dds` | `USA\INF\FGM148.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_anti_tank_equipment_1_medium` | `gfx/interface/technologies/mo/USA_anti_tank_equipment_1.dds` | `USA\INF\FGM148.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_antiair2_medium` | `gfx/interface/technologies/mo/shared_USA_LAND_NASAMS.dds` | `USA\LAND\NASAM.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_antiair5_medium` | `gfx/interface/technologies/mo/shared_USA_LAND_patriot.dds` | `USA\LAND\patriot.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_antitank2_medium` | `gfx/interface/technologies/mo/shared_USA_INF_Javelin.dds` | `USA\INF\FGM148.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_antitank5_medium` | `gfx/interface/technologies/mo/shared_USA_INF_Javelin.dds` | `USA\INF\FGM148.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_armored_car1_medium` | `gfx/interface/technologies/mo/USA_armored_car1.dds` | `USA\LAND\M113A2_A1.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_armored_car2_medium` | `gfx/interface/technologies/mo/USA_armored_car2.dds` | `USA\LAND\LAV-25_A1.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_armored_car3_medium` | `gfx/interface/technologies/mo/USA_armored_car3.dds` | `USA\LAND\LAV-25A3.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_armored_support_vehicle_command_medium` | `gfx/interface/technologies/mo/USA_armored_support_vehicle_command.dds` | `USA\LAND\AMPV_A2.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_armored_support_vehicle_medium` | `gfx/interface/technologies/mo/USA_armored_support_vehicle.dds` | `USA\LAND\AMPV_A1.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_armored_support_vehicle_recovery_medium` | `gfx/interface/technologies/mo/USA_armored_support_vehicle_recovery.dds` | `USA\LAND\AMPV_A3.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_artillery_equipment_0_medium` | `gfx/interface/technologies/mo/USA_artillery_equipment_0.dds` | `POL\INF\M777.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_artillery_equipment_1_medium` | `gfx/interface/technologies/mo/USA_artillery_equipment_1.dds` | `POL\INF\M777.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_artillery_equipment_2_medium` | `gfx/interface/technologies/mo/USA_artillery_equipment_2.dds` | `POL\INF\M198.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_artillery_equipment_3_medium` | `gfx/interface/technologies/mo/USA_artillery_equipment_3.dds` | `POL\INF\M777.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_artillery1_medium` | `gfx/interface/technologies/mo/USA_improved_light_art.dds` | `POL\INF\M198.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_artillery4_medium` | `gfx/interface/technologies/mo/USA_improved_medium_art.dds` | `USA\LAND\M109A6.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_basic_heavy_cruiser_medium` | `gfx/interface/technologies/mo/shared_USA_NAV_DDG.dds` | `USA\NAV\DDG.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_basic_heavy_tank_chassis_medium` | `gfx/interface/technologies/mo/USA_basic_heavy_tank_chassis.dds` | `USA\LAND\M60A1TTS.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_basic_heavy_tank_medium` | `gfx/interface/technologies/mo/USA_gw_tank_chassis.dds` | `USA\LAND\M60A1TTS.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_basic_heavy_td_medium` | `gfx/interface/technologies/mo/USA_basic_heavy_td.dds` | `USA\LAND\M1A1.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_basic_large_airframe_medium` | `gfx/interface/technologies/mo/USA_basic_large_airframe.dds` | `USA\AIR\B-1B.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_basic_light_art_medium` | `gfx/interface/technologies/mo/USA_basic_light_art.dds` | `POL\INF\M102.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_basic_light_tank_chassis_medium` | `gfx/interface/technologies/mo/USA_basic_light_tank_chassis.dds` | `USA\LAND\LAV-25_A1.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_basic_light_tank_medium` | `gfx/interface/technologies/mo/USA_light_tank_chassis_1.dds` | `USA\LAND\LAV-25_A1.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_basic_light_td_medium` | `gfx/interface/technologies/mo/USA_basic_light_td.dds` | `USA\LAND\M1131_A1.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_basic_medium_airframe_medium` | `gfx/interface/technologies/mo/USA_basic_medium_airframe.dds` | `USA\AIR\F-15E.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_basic_medium_art_medium` | `gfx/interface/technologies/mo/USA_basic_medium_art.dds` | `POL\INF\M777.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_basic_medium_spaa_medium` | `gfx/interface/technologies/mo/shared_USA_LAND_NASAMS.dds` | `USA\LAND\NASAM.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_basic_medium_tank_chassis_medium` | `gfx/interface/technologies/mo/USA_basic_medium_tank_chassis.dds` | `USA\LAND\M1A1HA.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_basic_medium_tank_medium` | `gfx/interface/technologies/mo_countries/USA/mo_mbt_2000.dds` | `USA\LAND\M1A1HA.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_basic_medium_td_medium` | `gfx/interface/technologies/mo/USA_basic_medium_td.dds` | `USA\LAND\M1131_A2.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_basic_ship_hull_cruiser_medium` | `gfx/interface/technologies/mo/shared_USA_NAV_DDG.dds` | `USA\NAV\DDG.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_basic_small_airframe_medium` | `gfx/interface/technologies/mo/USA_basic_small_airframe.dds` | `USA\AIR\F-16C.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_basic_train_medium` | `gfx/interface/technologies/mo/USA_basic_train.dds` | `USA\TRAIN\EMD_SD40-2.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_bba_early_transport_plane_medium` | `gfx/interface/technologies/mo/USA_bba_early_transport_plane.dds` | `USA\AIR\C-130E.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_bba_improved_transport_plane_medium` | `gfx/interface/technologies/mo/USA_bba_improved_transport_plane.dds` | `USA\AIR\C-17A.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_bba_strategic_airlifter_medium` | `gfx/interface/technologies/mo/USA_bba_strategic_airlifter.dds` | `USA\AIR\C-5M.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_CAS1_medium` | `gfx/interface/technologies/mo/USA_CAS1.dds` | `USA\AIR\A-10A.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_CAS2_medium` | `gfx/interface/technologies/mo/USA_CAS2.dds` | `USA\AIR\A-10C.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_CAS3_medium` | `gfx/interface/technologies/mo/USA_CAS3.dds` | `USA\AIR\A-10C.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_cruiser_submarine_medium` | `gfx/interface/technologies/mo/shared_USA_NAV_Columbia.dds` | `USA\NAV\Columbia.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_cv_CAS2_medium` | `gfx/interface/technologies/mo/shared_USA_AIR_A-10C.dds` | `USA\AIR\A-10C.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_cv_CAS3_medium` | `gfx/interface/technologies/mo/shared_USA_AIR_F-35B.dds` | `USA\AIR\CVMR4.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_cv_fighter1_medium` | `gfx/interface/technologies/mo/shared_USA_AIR_F-16C.dds` | `USA\AIR\F-16C.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_cv_fighter2_medium` | `gfx/interface/technologies/mo/shared_USA_AIR_F-15C.dds` | `USA\AIR\F-15C.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_cv_fighter3_medium` | `gfx/interface/technologies/mo/shared_USA_AIR_F-35A.dds` | `USA\AIR\F-35A.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_cv_naval_bomber1_medium` | `gfx/interface/technologies/mo/shared_USA_AIR_MQ-9B_SG.dds` | `USA\AIR\MQ-9B_SG.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_cv_naval_bomber2_medium` | `gfx/interface/technologies/mo/shared_USA_AIR_MQ-9B_SG.dds` | `USA\AIR\MQ-9B_SG.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_cv_naval_bomber3_medium` | `gfx/interface/technologies/mo/shared_USA_AIR_MQ-9B_SG.dds` | `USA\AIR\MQ-9B_SG.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_destroyer_0_medium` | `gfx/interface/technologies/mo/shared_USA_NAV_DDG.dds` | `USA\NAV\DDG.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_early_bomber_medium` | `gfx/interface/technologies/mo/USA_early_bomber.dds` | `USA\AIR\B-52H.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_early_fighter_medium` | `gfx/interface/technologies/mo/USA_early_fighter.dds` | `USA\AIR\F-16A.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_early_transport_plane_medium` | `gfx/interface/technologies/mo/USA_early_transport_plane.dds` | `USA\AIR\C-130E.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_fighter1_medium` | `gfx/interface/technologies/mo/USA_fighter1.dds` | `USA\AIR\F-16C.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_fighter2_medium` | `gfx/interface/technologies/mo/USA_fighter2.dds` | `USA\AIR\F-15C.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_fighter3_medium` | `gfx/interface/technologies/mo/USA_fighter3.dds` | `USA\AIR\F-35A.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_generic_modern_tank_chassis_antiair_medium` | `gfx/interface/technologies/mo/USA_generic_modern_tank_chassis_antiair.dds` | `USA\LAND\M-Shorad.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_gw_artillery_equipment_medium` | `gfx/interface/technologies/mo/USA_gw_artillery_equipment.dds` | `POL\INF\M777.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_gw_artillery_medium` | `gfx/interface/technologies/mo/USA_basic_light_art.dds` | `POL\INF\M102.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_gw_tank_chassis_medium` | `gfx/interface/technologies/mo/USA_gw_tank_chassis.dds` | `USA\LAND\M60A1TTS.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_gw_tank_equipment_medium` | `gfx/interface/technologies/mo/USA_gw_tank_equipment.dds` | `USA\LAND\M60A1TTS.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_heavy_fighter1_medium` | `gfx/interface/technologies/mo/USA_heavy_fighter1.dds` | `USA\AIR\F-15C.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_heavy_fighter2_medium` | `gfx/interface/technologies/mo/USA_heavy_fighter2.dds` | `USA\AIR\F-15D.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_heavy_fighter3_medium` | `gfx/interface/technologies/mo/USA_heavy_fighter3.dds` | `USA\AIR\CVMR4.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_heavy_plane_1_medium` | `gfx/interface/technologies/mo/shared_USA_AIR_B-2A.dds` | `ENG\AIR\B2.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_heavy_plane_2_medium` | `gfx/interface/technologies/mo/shared_USA_AIR_B-2A.dds` | `ENG\AIR\B2.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_heavy_plane_3_medium` | `gfx/interface/technologies/mo/shared_USA_AIR_B-21.dds` | `USA\AIR\B-21.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_heavy_tank_chassis_0_medium` | `gfx/interface/technologies/mo/USA_heavy_tank_chassis_0.dds` | `USA\LAND\M60A1TTS.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_heavy_tank_chassis_1_medium` | `gfx/interface/technologies/mo/USA_heavy_tank_chassis_1.dds` | `USA\LAND\M1A2.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_heavy_tank_chassis_2_medium` | `gfx/interface/technologies/mo/USA_heavy_tank_chassis_2.dds` | `USA\LAND\M1A2sep.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_heavy_tank_chassis_3_medium` | `gfx/interface/technologies/mo/USA_heavy_tank_chassis_3.dds` | `USA\LAND\AbramsX.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_helicopter_1_equipment_medium` | `gfx/interface/technologies/mo/USA_helicopter_1_equipment.dds` | `USA\HELI\AH-64EV.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_helicopter_equipment_medium` | `gfx/interface/technologies/mo/USA_helicopter_equipment.dds` | `USA\HELI\UH-60M.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_improved_battleship_medium` | `gfx/interface/technologies/mo/USA_improved_battleship.dds` | `USA\NAV\CGS.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_improved_heavy_art_medium` | `gfx/interface/technologies/mo/USA_improved_heavy_art.dds` | `USA\LAND\M270.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_improved_heavy_cruiser_medium` | `gfx/interface/technologies/mo/shared_USA_NAV_DDGX.dds` | `USA\NAV\DDGX.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_improved_heavy_tank_chassis_medium` | `gfx/interface/technologies/mo/USA_improved_heavy_tank_chassis.dds` | `USA\LAND\M1A2sep.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_improved_heavy_tank_medium` | `gfx/interface/technologies/mo_countries/USA/mo_mbt_2000.dds` | `USA\LAND\M1A1HA.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_improved_infantry_weapons_2_medium` | `gfx/interface/technologies/mo/USA_improved_infantry_weapons_2.dds` | `0_generic\infantry\body_armor_6.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_improved_infantry_weapons_medium` | `gfx/interface/technologies/mo/USA_improved_infantry_weapons.dds` | `0_generic\infantry\body_armor_3.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_improved_large_airframe_medium` | `gfx/interface/technologies/mo/USA_improved_large_airframe.dds` | `ENG\AIR\B2.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_improved_light_art_medium` | `gfx/interface/technologies/mo/USA_improved_light_art.dds` | `POL\INF\M198.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_improved_light_spaa_medium` | `gfx/interface/technologies/mo/shared_USA_LAND_NASAMS.dds` | `USA\LAND\NASAM.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_improved_light_tank_chassis_medium` | `gfx/interface/technologies/mo/USA_improved_light_tank_chassis.dds` | `USA\LAND\LAV-25A2_A1.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_improved_light_tank_medium` | `gfx/interface/technologies/mo/USA_light_tank_chassis_2.dds` | `USA\LAND\LAV-25A2_A1.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_improved_light_td_medium` | `gfx/interface/technologies/mo/USA_improved_light_td.dds` | `USA\LAND\LAV-25A2_A1.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_improved_medium_airframe_medium` | `gfx/interface/technologies/mo/USA_improved_medium_airframe.dds` | `USA\AIR\F-15D.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_improved_medium_art_medium` | `gfx/interface/technologies/mo/USA_improved_medium_art.dds` | `USA\LAND\M109A6.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_improved_medium_spaa_medium` | `gfx/interface/technologies/mo/shared_USA_LAND_NASAMS.dds` | `USA\LAND\NASAM.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_improved_medium_tank_chassis_medium` | `gfx/interface/technologies/mo/USA_improved_medium_tank_chassis.dds` | `USA\LAND\M1A2_SepV3.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_improved_medium_tank_medium` | `gfx/interface/technologies/mo_countries/USA/mo_mbt_2024.dds` | `USA\LAND\M1A2_SepV3.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_improved_medium_td_medium` | `gfx/interface/technologies/mo/USA_improved_medium_td.dds` | `USA\LAND\M1131_A3.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_improved_ship_hull_cruiser_medium` | `gfx/interface/technologies/mo/shared_USA_NAV_DDGX.dds` | `USA\NAV\DDGX.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_improved_ship_hull_heavy_medium` | `gfx/interface/technologies/mo/USA_improved_ship_hull_heavy.dds` | `USA\NAV\CGS.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_improved_small_airframe_medium` | `gfx/interface/technologies/mo/USA_improved_small_airframe.dds` | `USA\AIR\F-15C.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_improved_transport_plane_medium` | `gfx/interface/technologies/mo/USA_improved_transport_plane.dds` | `USA\AIR\C-17A.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_infantry_equipment_0_medium` | `gfx/interface/technologies/mo/USA_infantry_equipment_0.dds` | `USA\INF\INF1.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_infantry_equipment_1_medium` | `gfx/interface/technologies/mo/USA_infantry_equipment_1.dds` | `TAI\INF\INF2.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_infantry_equipment_2_medium` | `gfx/interface/technologies/mo/USA_infantry_equipment_2.dds` | `CAN\INF\INF3.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_infantry_equipment_3_medium` | `gfx/interface/technologies/mo/USA_infantry_equipment_3.dds` | `USA\INF\INF4.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_infantry_weapons_medium` | `gfx/interface/technologies/mo/USA_infantry_weapons.dds` | `USA\INF\M4SOPMOD.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_infantry_weapons1_medium` | `gfx/interface/technologies/mo/USA_infantry_weapons1.dds` | `USA\INF\M4SOPMOD.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_infantry_weapons2_medium` | `gfx/interface/technologies/mo/USA_infantry_weapons2.dds` | `CAN\INF\INF3.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_interwar_antitank_medium` | `gfx/interface/technologies/mo/USA_interwar_antitank.dds` | `USA\INF\M47.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_iw_large_airframe_medium` | `gfx/interface/technologies/mo/USA_iw_large_airframe.dds` | `USA\AIR\B-52H.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_iw_medium_airframe_medium` | `gfx/interface/technologies/mo/USA_iw_medium_airframe.dds` | `USA\AIR\A-10A.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_iw_small_airframe_medium` | `gfx/interface/technologies/mo/USA_iw_small_airframe.dds` | `USA\AIR\F-16A.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_jet_medium_plane_1_medium` | `gfx/interface/technologies/mo/shared_USA_AIR_F-16C.dds` | `USA\AIR\F-16C.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_jet_plane_1_medium` | `gfx/interface/technologies/mo/shared_USA_AIR_F-22A.dds` | `USA\AIR\F-22A.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_jet_plane_2_medium` | `gfx/interface/technologies/mo/shared_USA_AIR_F-22A.dds` | `USA\AIR\F-22A.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_land_cruiser_armor_medium` | `gfx/interface/technologies/mo/USA_land_cruiser_armor.dds` | `USA\LAND\AbramsX.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_land_cruiser_chassis_medium` | `gfx/interface/technologies/mo/USA_land_cruiser_chassis.dds` | `USA\LAND\AbramsX.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_large_plane_airframe_0_medium` | `gfx/interface/technologies/mo/USA_large_plane_airframe_0.dds` | `USA\AIR\B-52H.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_large_plane_airframe_1_medium` | `gfx/interface/technologies/mo/USA_large_plane_airframe_1.dds` | `USA\AIR\B-1B.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_large_plane_airframe_2_medium` | `gfx/interface/technologies/mo/USA_large_plane_airframe_2.dds` | `ENG\AIR\B2.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_large_plane_airframe_3_medium` | `gfx/interface/technologies/mo/USA_large_plane_airframe_3.dds` | `USA\AIR\B-21.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_large_plane_airframe_4_medium` | `gfx/interface/technologies/mo/USA_large_plane_airframe_4.dds` | `USA\AIR\B-21.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_light_flame_tank_medium` | `gfx/interface/technologies/mo/USA_light_flame_tank.dds` | `USA\LAND\M113A3_A1.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_light_plane_1_medium` | `gfx/interface/technologies/mo/shared_USA_AIR_F-16C.dds` | `USA\AIR\F-16C.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_light_plane_2_medium` | `gfx/interface/technologies/mo/shared_USA_AIR_F-15C.dds` | `USA\AIR\F-15C.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_light_plane_3_medium` | `gfx/interface/technologies/mo/shared_USA_AIR_F-35A.dds` | `USA\AIR\F-35A.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_light_plane_4_medium` | `gfx/interface/technologies/mo/shared_USA_AIR_F-22A.dds` | `USA\AIR\F-22A.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_light_tank_chassis_0_medium` | `gfx/interface/technologies/mo/USA_light_tank_chassis_0.dds` | `USA\LAND\M113A2_A1.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_light_tank_chassis_1_medium` | `gfx/interface/technologies/mo/USA_light_tank_chassis_1.dds` | `USA\LAND\LAV-25_A1.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_light_tank_chassis_2_medium` | `gfx/interface/technologies/mo/USA_light_tank_chassis_2.dds` | `USA\LAND\LAV-25A2_A1.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_light_tank_chassis_3_medium` | `gfx/interface/technologies/mo/USA_light_tank_chassis_3.dds` | `USA\LAND\BradleyLT.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_main_battle_tank_chassis_medium` | `gfx/interface/technologies/mo/USA_main_battle_tank_chassis.dds` | `USA\LAND\AbramsX.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_main_battle_tank_medium` | `gfx/interface/technologies/mo_countries/USA/mo_mbt_2030_aps.dds` | `USA\LAND\M1A2_SEPTuskIII.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_mechanized_equipment_1_medium` | `gfx/interface/technologies/mo/USA_mechanized_equipment_1.dds` | `USA\LAND\M2A1_WL_A1.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_mechanized_equipment_2_medium` | `gfx/interface/technologies/mo/USA_mechanized_equipment_2.dds` | `USA\LAND\BradleyLT.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_mechanized_equipment_3_medium` | `gfx/interface/technologies/mo/USA_mechanized_equipment_3.dds` | `USA\LAND\AMPV_IFV_A1.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_medium_flame_tank_medium` | `gfx/interface/technologies/mo_countries/USA/mo_mbt_2000.dds` | `USA\LAND\M1A1HA.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_medium_plane_1_medium` | `gfx/interface/technologies/mo/USA_medium_plane_1.dds` | `USA\AIR\A-10A.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_medium_plane_2_medium` | `gfx/interface/technologies/mo/USA_medium_plane_2.dds` | `USA\AIR\A-10C.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_medium_plane_3_medium` | `gfx/interface/technologies/mo/USA_medium_plane_3.dds` | `USA\AIR\F-15D.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_medium_plane_airframe_0_medium` | `gfx/interface/technologies/mo/USA_medium_plane_airframe_0.dds` | `USA\AIR\A-10A.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_medium_plane_airframe_1_medium` | `gfx/interface/technologies/mo/USA_medium_plane_airframe_1.dds` | `USA\AIR\A-10C.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_medium_plane_airframe_2_medium` | `gfx/interface/technologies/mo/USA_medium_plane_airframe_2.dds` | `USA\AIR\F-15D.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_medium_plane_airframe_3_medium` | `gfx/interface/technologies/mo/USA_medium_plane_airframe_3.dds` | `USA\AIR\CVMR4.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_medium_plane_airframe_4_medium` | `gfx/interface/technologies/mo/USA_medium_plane_airframe_4.dds` | `USA\AIR\F-22AM.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_medium_tank_chassis_0_medium` | `gfx/interface/technologies/mo/USA_medium_tank_chassis_0.dds` | `USA\LAND\M60A1TTS.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_medium_tank_chassis_1_medium` | `gfx/interface/technologies/mo/USA_medium_tank_chassis_1.dds` | `USA\LAND\M1A1HA.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_medium_tank_chassis_2_medium` | `gfx/interface/technologies/mo/USA_medium_tank_chassis_2.dds` | `USA\LAND\M1A2_SepV3.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_medium_tank_chassis_3_medium` | `gfx/interface/technologies/mo/USA_medium_tank_chassis_3.dds` | `USA\LAND\M1A2_SEPTuskIII.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_modern_large_airframe_medium` | `gfx/interface/technologies/mo/USA_modern_large_airframe.dds` | `USA\AIR\B-21.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_modern_medium_airframe_medium` | `gfx/interface/technologies/mo/USA_modern_medium_airframe.dds` | `USA\AIR\F-22AM.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_modern_small_airframe_medium` | `gfx/interface/technologies/mo/USA_modern_small_airframe.dds` | `USA\AIR\F-22A.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_modern_tank_chassis_1_medium` | `gfx/interface/technologies/mo/USA_modern_tank_chassis_1.dds` | `USA\LAND\AbramsX.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_mothership_equipment_medium` | `gfx/interface/technologies/mo/shared_USA_AIR_MQ-9.dds` | `USA\AIR\MQ-9.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_motorised_infantry_medium` | `gfx/interface/technologies/mo/USA_motorised_infantry.dds` | `USA\LAND\M35.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_motorized_equipment_0_medium` | `gfx/interface/technologies/mo/USA_motorized_equipment_0.dds` | `USA\LAND\M35.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_motorized_equipment_1_medium` | `gfx/interface/technologies/mo/USA_motorized_equipment_1.dds` | `USA\LAND\M35.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_motorized_rocket_equipment_1_medium` | `gfx/interface/technologies/mo/USA_motorized_rocket_equipment_1.dds` | `USA\LAND\M142.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_motorized_rocket_unit_medium` | `gfx/interface/technologies/mo/shared_USA_LAND_M142.dds` | `USA\LAND\M142.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_naval_bomber1_medium` | `gfx/interface/technologies/mo/shared_USA_AIR_MQ-9B_SG.dds` | `USA\AIR\MQ-9B_SG.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_naval_bomber2_medium` | `gfx/interface/technologies/mo/shared_USA_AIR_MQ-9B_SG.dds` | `USA\AIR\MQ-9B_SG.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_naval_bomber3_medium` | `gfx/interface/technologies/mo/shared_USA_AIR_MQ-9B_SG.dds` | `USA\AIR\MQ-9B_SG.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_nuclear_missile_equipment_1_medium` | `gfx/interface/technologies/mo/USA_nuclear_missile_equipment_1.dds` | `0_generic\Missiles\TEL_6.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_nuclear_missile_equipment_2_medium` | `gfx/interface/technologies/mo/USA_nuclear_missile_equipment_2.dds` | `0_generic\Missiles\TEL_8.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_nuclear_missile_submarine_medium` | `gfx/interface/technologies/mo/shared_USA_NAV_Columbia.dds` | `USA\NAV\Columbia.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_nuclear_submarine_medium` | `gfx/interface/technologies/mo/shared_USA_NAV_Columbia.dds` | `USA\NAV\Columbia.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_prototype_armor_0_medium` | `gfx/interface/technologies/mo/USA_gw_tank_chassis.dds` | `USA\LAND\M60A1TTS.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_prototype_armor_1_medium` | `gfx/interface/technologies/mo/USA_gw_tank_chassis.dds` | `USA\LAND\M60A1TTS.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_prototype_armor_2_medium` | `gfx/interface/technologies/mo_countries/USA/mo_mbt_2000.dds` | `USA\LAND\M1A1HA.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_prototype_armor_3_medium` | `gfx/interface/technologies/mo_countries/USA/mo_mbt_2024.dds` | `USA\LAND\M1A2_SepV3.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_prototype_armor_4_medium` | `gfx/interface/technologies/mo_countries/USA/mo_mbt_2030_aps.dds` | `USA\LAND\M1A2_SEPTuskIII.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_prototype_armor_5_medium` | `gfx/interface/technologies/mo_countries/USA/mo_mbt_2035_mob.dds` | `USA\LAND\AbramsX.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_prototype_plane_0_medium` | `gfx/interface/technologies/mo/shared_USA_AIR_F-16C.dds` | `USA\AIR\F-16C.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_railway_gun_medium` | `gfx/interface/technologies/mo/USA_improved_medium_art.dds` | `USA\LAND\M109A6.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_rocket_artillery_equipment_1_medium` | `gfx/interface/technologies/mo/USA_rocket_artillery_equipment_1.dds` | `USA\LAND\M142.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_rocket_artillery_equipment_2_medium` | `gfx/interface/technologies/mo/USA_rocket_artillery_equipment_2.dds` | `USA\LAND\M142WL.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_rocket_artillery_medium` | `gfx/interface/technologies/mo/shared_USA_LAND_M142.dds` | `USA\LAND\M142.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_rocket_artillery4_medium` | `gfx/interface/technologies/mo/shared_USA_LAND_M142.dds` | `USA\LAND\M142.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_scout_plane1_medium` | `gfx/interface/technologies/mo/shared_USA_AIR_MQ-9.dds` | `USA\AIR\MQ-9.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_scout_plane2_medium` | `gfx/interface/technologies/mo/shared_USA_AIR_MQ-9.dds` | `USA\AIR\MQ-9.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_ship_hull_carrier_2_medium` | `gfx/interface/technologies/mo/USA_ship_hull_carrier_2.dds` | `USA\NAV\NIMITZ.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_ship_hull_carrier_3_medium` | `gfx/interface/technologies/mo/USA_ship_hull_carrier_3.dds` | `USA\NAV\NimitzMLU.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_ship_hull_carrier_4_medium` | `gfx/interface/technologies/mo/USA_ship_hull_carrier_4.dds` | `USA\NAV\FordEnterprise.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_ship_hull_cruiser_4_medium` | `gfx/interface/technologies/mo/USA_ship_hull_cruiser_4.dds` | `USA\NAV\DDGX.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_ship_hull_cruiser_submarine_medium` | `gfx/interface/technologies/mo/shared_USA_NAV_Columbia.dds` | `USA\NAV\Columbia.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_ship_hull_light_3_medium` | `gfx/interface/technologies/mo/USA_ship_hull_light_3.dds` | `USA\NAV\DDG.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_ship_hull_light_4_medium` | `gfx/interface/technologies/mo/USA_ship_hull_light_4.dds` | `USA\NAV\DDGX.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_ship_hull_nuclear_submarine_medium` | `gfx/interface/technologies/mo/shared_USA_NAV_Columbia.dds` | `USA\NAV\Columbia.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_ship_hull_submarine_2_medium` | `gfx/interface/technologies/mo/USA_ship_hull_submarine_2.dds` | `USA\NAV\Virginia.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_ship_hull_submarine_3_medium` | `gfx/interface/technologies/mo/USA_ship_hull_submarine_3.dds` | `USA\NAV\VirginiaB4.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_ship_hull_submarine_4_medium` | `gfx/interface/technologies/mo/USA_ship_hull_submarine_4.dds` | `USA\NAV\Columbia.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_small_plane_airframe_0_medium` | `gfx/interface/technologies/mo/USA_small_plane_airframe_0.dds` | `USA\AIR\F-16A.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_small_plane_airframe_1_medium` | `gfx/interface/technologies/mo/USA_small_plane_airframe_1.dds` | `USA\AIR\F-16C.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_small_plane_airframe_2_medium` | `gfx/interface/technologies/mo/USA_small_plane_airframe_2.dds` | `USA\AIR\F-15C.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_small_plane_airframe_3_medium` | `gfx/interface/technologies/mo/USA_small_plane_airframe_3.dds` | `USA\AIR\F-35A.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_small_plane_airframe_4_medium` | `gfx/interface/technologies/mo/USA_small_plane_airframe_4.dds` | `USA\AIR\F-22A.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_small_plane_airframe_5_medium` | `gfx/interface/technologies/mo/shared_USA_AIR_F-22A.dds` | `USA\AIR\F-22A.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_strat_bomber_intercontinental_equipment_medium` | `gfx/interface/technologies/mo/shared_USA_AIR_B-21.dds` | `USA\AIR\B-21.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_strategic_airlifter_medium` | `gfx/interface/technologies/mo/USA_strategic_airlifter.dds` | `USA\AIR\C-5M.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_strategic_bomber1_medium` | `gfx/interface/technologies/mo/shared_USA_AIR_B-2A.dds` | `ENG\AIR\B2.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_strategic_bomber2_medium` | `gfx/interface/technologies/mo/shared_USA_AIR_B-2A.dds` | `ENG\AIR\B2.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_strategic_bomber3_medium` | `gfx/interface/technologies/mo/shared_USA_AIR_B-21.dds` | `USA\AIR\B-21.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_super_heavy_artillery_equipment_medium` | `gfx/interface/technologies/mo/USA_advanced_medium_art.dds` | `USA\LAND\M109A7.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_super_heavy_railway_gun_equipment_medium` | `gfx/interface/technologies/mo/USA_advanced_medium_art.dds` | `USA\LAND\M109A7.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_super_heavy_tank_chassis_medium` | `gfx/interface/technologies/mo/USA_super_heavy_tank_chassis.dds` | `USA\LAND\AbramsXD.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_super_heavy_tank_equipment_1_medium` | `gfx/interface/technologies/mo_countries/USA/mo_mbt_2035_mob.dds` | `USA\LAND\AbramsX.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_super_heavy_tank_medium` | `gfx/interface/technologies/mo_countries/USA/mo_mbt_2035_mob.dds` | `USA\LAND\AbramsX.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_supersonic_fighter1_medium` | `gfx/interface/technologies/mo/shared_USA_AIR_F-22A.dds` | `USA\AIR\F-22A.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_tactical_bomber1_medium` | `gfx/interface/technologies/mo/USA_tactical_bomber1.dds` | `USA\AIR\F-15E.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_tactical_bomber2_medium` | `gfx/interface/technologies/mo/USA_tactical_bomber2.dds` | `USA\AIR\F-15EX.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_tactical_bomber3_medium` | `gfx/interface/technologies/mo/shared_USA_AIR_F-35B.dds` | `USA\AIR\CVMR4.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_tech_trucks_medium` | `gfx/interface/technologies/mo/USA_tech_trucks.dds` | `USA\LAND\M35.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_train_equipment_1_medium` | `gfx/interface/technologies/mo/USA_train_equipment_1.dds` | `USA\TRAIN\EMD_SD40-2.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_train_equipment_2_medium` | `gfx/interface/technologies/mo/USA_train_equipment_2.dds` | `USA\TRAIN\GE_ES44AC_Evo.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_transport_plane_equipment_1_medium` | `gfx/interface/technologies/mo/USA_transport_plane_equipment_1.dds` | `USA\AIR\C-130E.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_transport_plane_equipment_2_medium` | `gfx/interface/technologies/mo/USA_transport_plane_equipment_2.dds` | `USA\AIR\C-17A.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_transport_plane_equipment_3_medium` | `gfx/interface/technologies/mo/USA_transport_plane_equipment_3.dds` | `USA\AIR\C-5M.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_UNUSED_motorised_infantry_medium` | `gfx/interface/technologies/mo/USA_UNUSED_motorised_infantry.dds` | `USA\LAND\M35.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_UNUSED_motorized_equipment_1_medium` | `gfx/interface/technologies/mo/USA_UNUSED_motorized_equipment_1.dds` | `USA\LAND\M35.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_USA_wartime_train_medium` | `gfx/interface/technologies/mo/USA_wartime_train.dds` | `USA\TRAIN\GE_ES44AC_Evo.dds` | MATCH |
-| `interface/zz_mo_technologies.gfx` | `GFX_wartime_train_medium` | `gfx/interface/technologies/mo/modern_train_2.dds` | `ENG\TRAIN\Class66.dds` | MATCH |
+- **Антидрон-ружья (mo_inf_antidrone_shotguns_2027 и др.):** сейчас используется силуэт пулемёта/ручного комплекса поддержки; в будущем желательно нарисовать отдельное РЭБ-ружьё.
+- **Уникальные ЗРК без отдельных моделей в библиотеке:** ISR David's Sling / Arrow 3 используют силуэт Patriot; FRA/UKR SAMP/T используют европейскую ПУ IRIS-T; RAJ/BLR/PER С-400 / Bavar-373 используют С-300В.
+- **Трёхдвигательные модули (*_3x):** используют иконку сдвоенного ТРД (2x), так как отдельной 3-двигательной иконки в базовом наборе модулей нет.
+
+## Полная таблица проверенных спрайтов
+
+| Файл GFX | Sprite ID | Класс | Путь в моде | MD5 (8) | Статус |
+|---|---|---|---|---|---|
+| `interface/zz_mo_country_icons.gfx` | `GFX_AST_advanced_ship_hull_light_medium` | NAVY | `gfx/interface/technologies/mo_countries/AST/ship_hull_light_3.dds` | `85f7e49d` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_AST_improved_medium_tank_chassis_medium` | MBT | `gfx/interface/technologies/mo_countries/AST/medium_tank_chassis_2.dds` | `7e0d0fa7` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_AST_improved_small_airframe_medium` | AIR | `gfx/interface/technologies/mo_countries/AST/small_plane_airframe_2.dds` | `ba1a72b0` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_AST_infantry_equipment_2_medium` | INF | `gfx/interface/technologies/mo_countries/AST/infantry_equipment_2.dds` | `5d542933` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_AST_infantry_weapons2_medium` | INF | `gfx/interface/technologies/mo_countries/AST/infantry_equipment_2.dds` | `5d542933` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_AST_mechanized_equipment_2_medium` | AFV | `gfx/interface/technologies/mo_countries/AST/mechanized_equipment_2.dds` | `0801ca83` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_AST_medium_tank_chassis_2_medium` | MBT | `gfx/interface/technologies/mo_countries/AST/medium_tank_chassis_2.dds` | `7e0d0fa7` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_AST_modern_small_airframe_medium` | AIR | `gfx/interface/technologies/mo_countries/AST/small_plane_airframe_4.dds` | `45876fd2` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_AST_ship_hull_light_3_medium` | NAVY | `gfx/interface/technologies/mo_countries/AST/ship_hull_light_3.dds` | `85f7e49d` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_AST_small_plane_airframe_2_medium` | AIR | `gfx/interface/technologies/mo_countries/AST/small_plane_airframe_2.dds` | `ba1a72b0` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_AST_small_plane_airframe_4_medium` | AIR | `gfx/interface/technologies/mo_countries/AST/small_plane_airframe_4.dds` | `45876fd2` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_BLR_anti_air_equipment_2_medium` | SAM | `gfx/interface/technologies/mo_countries/BLR/anti_air_equipment_2.dds` | `a73024e1` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_BLR_anti_air_equipment_3_medium` | SAM | `gfx/interface/technologies/mo_countries/BLR/anti_air_equipment_3.dds` | `6e4e0e19` | PROXY_OK |
+| `interface/zz_mo_country_icons.gfx` | `GFX_BLR_basic_medium_tank_chassis_medium` | MBT | `gfx/interface/technologies/mo_countries/BLR/medium_tank_chassis_1.dds` | `8112889e` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_BLR_improved_small_airframe_medium` | AIR | `gfx/interface/technologies/mo_countries/BLR/small_plane_airframe_2.dds` | `11ea1fd4` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_BLR_infantry_equipment_1_medium` | INF | `gfx/interface/technologies/mo_countries/BLR/infantry_equipment_1.dds` | `1ee59cf7` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_BLR_infantry_weapons1_medium` | INF | `gfx/interface/technologies/mo_countries/BLR/infantry_equipment_1.dds` | `1ee59cf7` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_BLR_medium_tank_chassis_1_medium` | MBT | `gfx/interface/technologies/mo_countries/BLR/medium_tank_chassis_1.dds` | `8112889e` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_BLR_mo_arty_2024_gmlrs_medium` | MLRS | `gfx/interface/technologies/mo_countries/BLR/mo_arty_2024_gmlrs.dds` | `ab45f570` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_BLR_mo_precision_mlrs_2021_medium` | MLRS | `gfx/interface/technologies/mo_countries/BLR/mo_arty_2024_gmlrs.dds` | `ab45f570` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_BLR_rocket_artillery_equipment_2_medium` | MLRS | `gfx/interface/technologies/mo_countries/BLR/rocket_artillery_equipment_2.dds` | `ab45f570` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_BLR_small_plane_airframe_2_medium` | AIR | `gfx/interface/technologies/mo_countries/BLR/small_plane_airframe_2.dds` | `11ea1fd4` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_CHI_advanced_infantry_weapons_medium` | INF | `gfx/interface/technologies/mo_countries/CHI/infantry_equipment_3.dds` | `a139a767` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_CHI_advanced_medium_tank_chassis_medium` | MBT | `gfx/interface/technologies/mo_countries/CHI/medium_tank_chassis_3.dds` | `4beb3d6d` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_CHI_advanced_ship_hull_light_medium` | NAVY | `gfx/interface/technologies/mo_countries/CHI/ship_hull_light_3.dds` | `1b8c5051` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_CHI_advanced_small_airframe_medium` | AIR | `gfx/interface/technologies/mo_countries/CHI/small_plane_airframe_3.dds` | `fea4c278` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_CHI_anti_air_equipment_1_medium` | SAM | `gfx/interface/technologies/mo_countries/CHI/anti_air_equipment_1.dds` | `b4c0ae57` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_CHI_anti_air_equipment_2_medium` | SAM | `gfx/interface/technologies/mo_countries/CHI/anti_air_equipment_2.dds` | `0ba04cce` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_CHI_anti_air_equipment_3_medium` | SAM | `gfx/interface/technologies/mo_countries/CHI/anti_air_equipment_3.dds` | `9ba76266` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_CHI_anti_tank_equipment_1_medium` | ATGM | `gfx/interface/technologies/mo_countries/CHI/anti_tank_equipment_1.dds` | `3a1c3af9` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_CHI_artillery_equipment_1_medium` | ARTY | `gfx/interface/technologies/mo_countries/CHI/artillery_equipment_1.dds` | `3bea1906` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_CHI_artillery_equipment_2_medium` | ARTY | `gfx/interface/technologies/mo_countries/CHI/artillery_equipment_2.dds` | `57d1ba1d` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_CHI_basic_medium_tank_chassis_medium` | MBT | `gfx/interface/technologies/mo_countries/CHI/medium_tank_chassis_1.dds` | `9bd746d8` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_CHI_basic_small_airframe_medium` | AIR | `gfx/interface/technologies/mo_countries/CHI/small_plane_airframe_1.dds` | `d16c9ac2` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_CHI_basic_train_medium` | TRAIN | `gfx/interface/technologies/mo_countries/CHI/train_equipment_1.dds` | `7702b9e0` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_CHI_improved_large_airframe_medium` | AIR | `gfx/interface/technologies/mo_countries/CHI/large_plane_airframe_1.dds` | `2ca58386` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_CHI_improved_medium_tank_chassis_medium` | MBT | `gfx/interface/technologies/mo_countries/CHI/medium_tank_chassis_2.dds` | `c0fd0991` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_CHI_improved_ship_hull_submarine_medium` | NAVY | `gfx/interface/technologies/mo_countries/CHI/ship_hull_submarine_2.dds` | `6f12dd6e` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_CHI_improved_small_airframe_medium` | AIR | `gfx/interface/technologies/mo_countries/CHI/small_plane_airframe_2.dds` | `f8886b98` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_CHI_infantry_equipment_0_medium` | INF | `gfx/interface/technologies/mo_countries/CHI/infantry_equipment_0.dds` | `da6aee6c` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_CHI_infantry_equipment_1_medium` | INF | `gfx/interface/technologies/mo_countries/CHI/infantry_equipment_1.dds` | `bbaf5f00` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_CHI_infantry_equipment_2_medium` | INF | `gfx/interface/technologies/mo_countries/CHI/infantry_equipment_2.dds` | `f5e338c2` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_CHI_infantry_equipment_3_medium` | INF | `gfx/interface/technologies/mo_countries/CHI/infantry_equipment_3.dds` | `a139a767` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_CHI_infantry_weapons_medium` | INF | `gfx/interface/technologies/mo_countries/CHI/infantry_equipment_0.dds` | `da6aee6c` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_CHI_infantry_weapons1_medium` | INF | `gfx/interface/technologies/mo_countries/CHI/infantry_equipment_1.dds` | `bbaf5f00` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_CHI_infantry_weapons2_medium` | INF | `gfx/interface/technologies/mo_countries/CHI/infantry_equipment_2.dds` | `f5e338c2` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_CHI_iw_small_airframe_medium` | AIR | `gfx/interface/technologies/mo_countries/CHI/small_plane_airframe_0.dds` | `97fef5da` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_CHI_large_plane_airframe_1_medium` | AIR | `gfx/interface/technologies/mo_countries/CHI/large_plane_airframe_1.dds` | `2ca58386` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_CHI_mechanized_equipment_1_medium` | AFV | `gfx/interface/technologies/mo_countries/CHI/mechanized_equipment_1.dds` | `b5bd2b6f` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_CHI_mechanized_equipment_2_medium` | AFV | `gfx/interface/technologies/mo_countries/CHI/mechanized_equipment_2.dds` | `f0e94f9e` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_CHI_medium_tank_chassis_1_medium` | MBT | `gfx/interface/technologies/mo_countries/CHI/medium_tank_chassis_1.dds` | `9bd746d8` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_CHI_medium_tank_chassis_2_medium` | MBT | `gfx/interface/technologies/mo_countries/CHI/medium_tank_chassis_2.dds` | `c0fd0991` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_CHI_medium_tank_chassis_3_medium` | MBT | `gfx/interface/technologies/mo_countries/CHI/medium_tank_chassis_3.dds` | `4beb3d6d` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_CHI_mo_arty_1990_medium` | ARTY | `gfx/interface/technologies/mo_countries/CHI/mo_arty_1990.dds` | `91f6c845` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_CHI_mo_arty_2024_gmlrs_medium` | MLRS | `gfx/interface/technologies/mo_countries/CHI/mo_arty_2024_gmlrs.dds` | `f3a64fe4` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_CHI_mo_arty_spg_1990_medium` | ARTY | `gfx/interface/technologies/mo_countries/CHI/mo_arty_1990.dds` | `91f6c845` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_CHI_mo_drone_fpv_2024_medium` | UAV | `gfx/interface/technologies/mo_countries/CHI/mo_drone_fpv_2024.dds` | `163321f7` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_CHI_mo_drone_recon_2010_medium` | UAV | `gfx/interface/technologies/mo_countries/CHI/mo_drone_recon_2010.dds` | `33af25c5` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_CHI_mo_fpv_drones_2023_medium` | UAV | `gfx/interface/technologies/mo_countries/CHI/mo_drone_fpv_2024.dds` | `163321f7` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_CHI_mo_heli_atk_eq_1967_medium` | HELI | `gfx/interface/technologies/mo_countries/CHI/mo_heli_atk_eq_1967.dds` | `b5d1ba66` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_CHI_mo_heli_atk_eq_1980_medium` | HELI | `gfx/interface/technologies/mo_countries/CHI/mo_heli_atk_eq_1980.dds` | `5c6c9b79` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_CHI_mo_heli_atk_eq_1995_medium` | HELI | `gfx/interface/technologies/mo_countries/CHI/mo_heli_atk_eq_1995.dds` | `1fad14c2` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_CHI_mo_heli_atk_eq_2010_medium` | HELI | `gfx/interface/technologies/mo_countries/CHI/mo_heli_atk_eq_2010.dds` | `0e5cd185` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_CHI_mo_heli_atk_eq_2024_medium` | HELI | `gfx/interface/technologies/mo_countries/CHI/mo_heli_atk_eq_2024.dds` | `8d025c75` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_CHI_mo_heli_atk_eq_2032_medium` | HELI | `gfx/interface/technologies/mo_countries/CHI/mo_heli_atk_eq_2032.dds` | `d95ef613` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_CHI_mo_heli_util_eq_1960_medium` | HELI | `gfx/interface/technologies/mo_countries/CHI/mo_heli_util_eq_1960.dds` | `ec4499e0` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_CHI_mo_heli_util_eq_1978_medium` | HELI | `gfx/interface/technologies/mo_countries/CHI/mo_heli_util_eq_1978.dds` | `0bbc4ab3` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_CHI_mo_heli_util_eq_1995_medium` | HELI | `gfx/interface/technologies/mo_countries/CHI/mo_heli_util_eq_1995.dds` | `94b6f0d8` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_CHI_mo_heli_util_eq_2015_medium` | HELI | `gfx/interface/technologies/mo_countries/CHI/mo_heli_util_eq_2015.dds` | `1d4ca76a` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_CHI_mo_integrated_bmd_2028_medium` | SAM | `gfx/interface/technologies/mo_countries/CHI/mo_sam_2027.dds` | `9ba76266` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_CHI_mo_mbt_2000_medium` | MBT | `gfx/interface/technologies/mo_countries/CHI/mo_mbt_2000.dds` | `c0fd0991` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_CHI_mo_mbt_2024_medium` | MBT | `gfx/interface/technologies/mo_countries/CHI/mo_mbt_2024.dds` | `4beb3d6d` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_CHI_mo_mbt_gen3_2000_medium` | MBT | `gfx/interface/technologies/mo_countries/CHI/mo_mbt_2000.dds` | `c0fd0991` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_CHI_mo_mbt_gen3p_2024_medium` | MBT | `gfx/interface/technologies/mo_countries/CHI/mo_mbt_2024.dds` | `4beb3d6d` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_CHI_mo_precision_mlrs_2021_medium` | MLRS | `gfx/interface/technologies/mo_countries/CHI/mo_arty_2024_gmlrs.dds` | `f3a64fe4` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_CHI_mo_sam_2000_medium` | SAM | `gfx/interface/technologies/mo_countries/CHI/mo_sam_2000.dds` | `1bc5993b` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_CHI_mo_sam_2027_medium` | SAM | `gfx/interface/technologies/mo_countries/CHI/mo_sam_2027.dds` | `9ba76266` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_CHI_mo_sam_long_range_2024_medium` | SAM | `gfx/interface/technologies/mo_countries/CHI/mo_sam_2000.dds` | `1bc5993b` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_CHI_mo_uav_recon_2020_medium` | UAV | `gfx/interface/technologies/mo_countries/CHI/mo_drone_recon_2010.dds` | `33af25c5` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_CHI_modern_small_airframe_medium` | AIR | `gfx/interface/technologies/mo_countries/CHI/small_plane_airframe_4.dds` | `1f8b6874` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_CHI_motorized_equipment_1_medium` | INF | `gfx/interface/technologies/mo_countries/CHI/motorized_equipment_1.dds` | `1b15841f` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_CHI_rocket_artillery_equipment_2_medium` | MLRS | `gfx/interface/technologies/mo_countries/CHI/rocket_artillery_equipment_2.dds` | `f3a64fe4` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_CHI_ship_hull_light_3_medium` | NAVY | `gfx/interface/technologies/mo_countries/CHI/ship_hull_light_3.dds` | `1b8c5051` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_CHI_ship_hull_submarine_2_medium` | NAVY | `gfx/interface/technologies/mo_countries/CHI/ship_hull_submarine_2.dds` | `6f12dd6e` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_CHI_small_plane_airframe_0_medium` | AIR | `gfx/interface/technologies/mo_countries/CHI/small_plane_airframe_0.dds` | `97fef5da` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_CHI_small_plane_airframe_1_medium` | AIR | `gfx/interface/technologies/mo_countries/CHI/small_plane_airframe_1.dds` | `d16c9ac2` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_CHI_small_plane_airframe_2_medium` | AIR | `gfx/interface/technologies/mo_countries/CHI/small_plane_airframe_2.dds` | `f8886b98` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_CHI_small_plane_airframe_3_medium` | AIR | `gfx/interface/technologies/mo_countries/CHI/small_plane_airframe_3.dds` | `fea4c278` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_CHI_small_plane_airframe_4_medium` | AIR | `gfx/interface/technologies/mo_countries/CHI/small_plane_airframe_4.dds` | `1f8b6874` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_CHI_train_equipment_1_medium` | TRAIN | `gfx/interface/technologies/mo_countries/CHI/train_equipment_1.dds` | `7702b9e0` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_CHI_train_equipment_2_medium` | TRAIN | `gfx/interface/technologies/mo_countries/CHI/train_equipment_2.dds` | `d0152b05` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_CHI_wartime_train_medium` | TRAIN | `gfx/interface/technologies/mo_countries/CHI/train_equipment_2.dds` | `d0152b05` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_ENG_advanced_medium_tank_chassis_medium` | MBT | `gfx/interface/technologies/mo_countries/ENG/medium_tank_chassis_3.dds` | `8b58ac06` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_ENG_basic_train_medium` | TRAIN | `gfx/interface/technologies/mo_countries/ENG/train_equipment_1.dds` | `0b31f452` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_ENG_improved_medium_tank_chassis_medium` | MBT | `gfx/interface/technologies/mo_countries/ENG/medium_tank_chassis_2.dds` | `0c137d2a` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_ENG_improved_ship_hull_carrier_medium` | NAVY | `gfx/interface/technologies/mo_countries/ENG/ship_hull_carrier_3.dds` | `c7e9426f` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_ENG_improved_small_airframe_medium` | AIR | `gfx/interface/technologies/mo_countries/ENG/small_plane_airframe_2.dds` | `8c52e533` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_ENG_infantry_equipment_1_medium` | INF | `gfx/interface/technologies/mo_countries/ENG/infantry_equipment_1.dds` | `6cbe0ce4` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_ENG_infantry_equipment_2_medium` | INF | `gfx/interface/technologies/mo_countries/ENG/infantry_equipment_2.dds` | `d72c0597` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_ENG_infantry_weapons1_medium` | INF | `gfx/interface/technologies/mo_countries/ENG/infantry_equipment_1.dds` | `6cbe0ce4` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_ENG_infantry_weapons2_medium` | INF | `gfx/interface/technologies/mo_countries/ENG/infantry_equipment_2.dds` | `d72c0597` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_ENG_mechanized_equipment_1_medium` | AFV | `gfx/interface/technologies/mo_countries/ENG/mechanized_equipment_1.dds` | `574e57db` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_ENG_mechanized_equipment_2_medium` | AFV | `gfx/interface/technologies/mo_countries/ENG/mechanized_equipment_2.dds` | `99874fbd` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_ENG_medium_tank_chassis_2_medium` | MBT | `gfx/interface/technologies/mo_countries/ENG/medium_tank_chassis_2.dds` | `0c137d2a` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_ENG_medium_tank_chassis_3_medium` | MBT | `gfx/interface/technologies/mo_countries/ENG/medium_tank_chassis_3.dds` | `8b58ac06` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_ENG_mo_heli_atk_eq_1995_medium` | HELI | `gfx/interface/technologies/mo_countries/ENG/mo_heli_atk_eq_1995.dds` | `69565fd3` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_ENG_mo_heli_atk_eq_2024_medium` | HELI | `gfx/interface/technologies/mo_countries/ENG/mo_heli_atk_eq_2024.dds` | `d439a837` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_ENG_mo_heli_util_eq_1995_medium` | HELI | `gfx/interface/technologies/mo_countries/ENG/mo_heli_util_eq_1995.dds` | `d96ab445` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_ENG_mo_heli_util_eq_2015_medium` | HELI | `gfx/interface/technologies/mo_countries/ENG/mo_heli_util_eq_2015.dds` | `70cb0900` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_ENG_mo_mbt_2024_medium` | MBT | `gfx/interface/technologies/mo_countries/ENG/mo_mbt_2024.dds` | `8b58ac06` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_ENG_mo_mbt_gen3p_2024_medium` | MBT | `gfx/interface/technologies/mo_countries/ENG/mo_mbt_2024.dds` | `8b58ac06` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_ENG_modern_small_airframe_medium` | AIR | `gfx/interface/technologies/mo_countries/ENG/small_plane_airframe_4.dds` | `381d72c9` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_ENG_ship_hull_carrier_3_medium` | NAVY | `gfx/interface/technologies/mo_countries/ENG/ship_hull_carrier_3.dds` | `c7e9426f` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_ENG_small_plane_airframe_2_medium` | AIR | `gfx/interface/technologies/mo_countries/ENG/small_plane_airframe_2.dds` | `8c52e533` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_ENG_small_plane_airframe_4_medium` | AIR | `gfx/interface/technologies/mo_countries/ENG/small_plane_airframe_4.dds` | `381d72c9` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_ENG_train_equipment_1_medium` | TRAIN | `gfx/interface/technologies/mo_countries/ENG/train_equipment_1.dds` | `0b31f452` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_ENG_train_equipment_2_medium` | TRAIN | `gfx/interface/technologies/mo_countries/ENG/train_equipment_2.dds` | `3f42c13b` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_ENG_wartime_train_medium` | TRAIN | `gfx/interface/technologies/mo_countries/ENG/train_equipment_2.dds` | `3f42c13b` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_FIN_artillery_equipment_2_medium` | ARTY | `gfx/interface/technologies/mo_countries/FIN/artillery_equipment_2.dds` | `475cc78c` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_FIN_improved_medium_tank_chassis_medium` | MBT | `gfx/interface/technologies/mo_countries/FIN/medium_tank_chassis_2.dds` | `df4a33db` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_FIN_improved_small_airframe_medium` | AIR | `gfx/interface/technologies/mo_countries/FIN/small_plane_airframe_2.dds` | `6913c879` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_FIN_infantry_equipment_1_medium` | INF | `gfx/interface/technologies/mo_countries/FIN/infantry_equipment_1.dds` | `53320b5b` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_FIN_infantry_equipment_2_medium` | INF | `gfx/interface/technologies/mo_countries/FIN/infantry_equipment_2.dds` | `19b10831` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_FIN_infantry_weapons1_medium` | INF | `gfx/interface/technologies/mo_countries/FIN/infantry_equipment_1.dds` | `53320b5b` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_FIN_infantry_weapons2_medium` | INF | `gfx/interface/technologies/mo_countries/FIN/infantry_equipment_2.dds` | `19b10831` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_FIN_mechanized_equipment_1_medium` | AFV | `gfx/interface/technologies/mo_countries/FIN/mechanized_equipment_1.dds` | `4edc764b` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_FIN_medium_tank_chassis_2_medium` | MBT | `gfx/interface/technologies/mo_countries/FIN/medium_tank_chassis_2.dds` | `df4a33db` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_FIN_mo_mbt_2024_medium` | MBT | `gfx/interface/technologies/mo_countries/FIN/mo_mbt_2024.dds` | `edef2d7e` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_FIN_mo_mbt_gen3p_2024_medium` | MBT | `gfx/interface/technologies/mo_countries/FIN/mo_mbt_2024.dds` | `edef2d7e` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_FIN_modern_small_airframe_medium` | AIR | `gfx/interface/technologies/mo_countries/FIN/small_plane_airframe_4.dds` | `4b66ae90` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_FIN_small_plane_airframe_2_medium` | AIR | `gfx/interface/technologies/mo_countries/FIN/small_plane_airframe_2.dds` | `6913c879` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_FIN_small_plane_airframe_4_medium` | AIR | `gfx/interface/technologies/mo_countries/FIN/small_plane_airframe_4.dds` | `4b66ae90` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_FRA_advanced_medium_tank_chassis_medium` | MBT | `gfx/interface/technologies/mo_countries/FRA/medium_tank_chassis_3.dds` | `7e504bbf` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_FRA_advanced_ship_hull_light_medium` | NAVY | `gfx/interface/technologies/mo_countries/FRA/ship_hull_light_3.dds` | `40ad95cd` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_FRA_anti_air_equipment_3_medium` | SAM | `gfx/interface/technologies/mo_countries/FRA/anti_air_equipment_3.dds` | `3175a45c` | PROXY_OK |
+| `interface/zz_mo_country_icons.gfx` | `GFX_FRA_artillery_equipment_2_medium` | ARTY | `gfx/interface/technologies/mo_countries/FRA/artillery_equipment_2.dds` | `9ebee5e8` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_FRA_basic_train_medium` | TRAIN | `gfx/interface/technologies/mo_countries/FRA/train_equipment_1.dds` | `43db0b94` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_FRA_improved_medium_tank_chassis_medium` | MBT | `gfx/interface/technologies/mo_countries/FRA/medium_tank_chassis_2.dds` | `fb39becc` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_FRA_improved_small_airframe_medium` | AIR | `gfx/interface/technologies/mo_countries/FRA/small_plane_airframe_2.dds` | `4a395a67` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_FRA_infantry_equipment_1_medium` | INF | `gfx/interface/technologies/mo_countries/FRA/infantry_equipment_1.dds` | `7f0ad8b3` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_FRA_infantry_equipment_2_medium` | INF | `gfx/interface/technologies/mo_countries/FRA/infantry_equipment_2.dds` | `6627dbad` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_FRA_infantry_weapons1_medium` | INF | `gfx/interface/technologies/mo_countries/FRA/infantry_equipment_1.dds` | `7f0ad8b3` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_FRA_infantry_weapons2_medium` | INF | `gfx/interface/technologies/mo_countries/FRA/infantry_equipment_2.dds` | `6627dbad` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_FRA_mechanized_equipment_1_medium` | AFV | `gfx/interface/technologies/mo_countries/FRA/mechanized_equipment_1.dds` | `272d5761` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_FRA_mechanized_equipment_2_medium` | AFV | `gfx/interface/technologies/mo_countries/FRA/mechanized_equipment_2.dds` | `8e9bfd74` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_FRA_medium_tank_chassis_2_medium` | MBT | `gfx/interface/technologies/mo_countries/FRA/medium_tank_chassis_2.dds` | `fb39becc` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_FRA_medium_tank_chassis_3_medium` | MBT | `gfx/interface/technologies/mo_countries/FRA/medium_tank_chassis_3.dds` | `7e504bbf` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_FRA_mo_heli_atk_eq_2010_medium` | HELI | `gfx/interface/technologies/mo_countries/FRA/mo_heli_atk_eq_2010.dds` | `46611659` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_FRA_mo_heli_util_eq_2015_medium` | HELI | `gfx/interface/technologies/mo_countries/FRA/mo_heli_util_eq_2015.dds` | `045d3e5f` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_FRA_mo_integrated_bmd_2028_medium` | SAM | `gfx/interface/technologies/mo_countries/FRA/mo_sam_2027.dds` | `3175a45c` | PROXY_OK |
+| `interface/zz_mo_country_icons.gfx` | `GFX_FRA_mo_mbt_2024_medium` | MBT | `gfx/interface/technologies/mo_countries/FRA/mo_mbt_2024.dds` | `7e504bbf` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_FRA_mo_mbt_gen3p_2024_medium` | MBT | `gfx/interface/technologies/mo_countries/FRA/mo_mbt_2024.dds` | `7e504bbf` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_FRA_mo_sam_2027_medium` | SAM | `gfx/interface/technologies/mo_countries/FRA/mo_sam_2027.dds` | `3175a45c` | PROXY_OK |
+| `interface/zz_mo_country_icons.gfx` | `GFX_FRA_ship_hull_light_3_medium` | NAVY | `gfx/interface/technologies/mo_countries/FRA/ship_hull_light_3.dds` | `40ad95cd` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_FRA_small_plane_airframe_2_medium` | AIR | `gfx/interface/technologies/mo_countries/FRA/small_plane_airframe_2.dds` | `4a395a67` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_FRA_train_equipment_1_medium` | TRAIN | `gfx/interface/technologies/mo_countries/FRA/train_equipment_1.dds` | `43db0b94` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_FRA_train_equipment_2_medium` | TRAIN | `gfx/interface/technologies/mo_countries/FRA/train_equipment_2.dds` | `15208009` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_FRA_wartime_train_medium` | TRAIN | `gfx/interface/technologies/mo_countries/FRA/train_equipment_2.dds` | `15208009` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_GER_advanced_medium_tank_chassis_medium` | MBT | `gfx/interface/technologies/mo_countries/GER/medium_tank_chassis_3.dds` | `80438124` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_GER_anti_air_equipment_2_medium` | SAM | `gfx/interface/technologies/mo_countries/GER/anti_air_equipment_2.dds` | `3175a45c` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_GER_artillery_equipment_2_medium` | ARTY | `gfx/interface/technologies/mo_countries/GER/artillery_equipment_2.dds` | `f0ba4b96` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_GER_basic_medium_tank_chassis_medium` | MBT | `gfx/interface/technologies/mo_countries/GER/medium_tank_chassis_1.dds` | `2df10fb3` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_GER_basic_train_medium` | TRAIN | `gfx/interface/technologies/mo_countries/GER/train_equipment_1.dds` | `55722506` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_GER_improved_medium_tank_chassis_medium` | MBT | `gfx/interface/technologies/mo_countries/GER/medium_tank_chassis_2.dds` | `af37627f` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_GER_improved_small_airframe_medium` | AIR | `gfx/interface/technologies/mo_countries/GER/small_plane_airframe_2.dds` | `29d55a72` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_GER_infantry_equipment_1_medium` | INF | `gfx/interface/technologies/mo_countries/GER/infantry_equipment_1.dds` | `3e1e6570` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_GER_infantry_equipment_2_medium` | INF | `gfx/interface/technologies/mo_countries/GER/infantry_equipment_2.dds` | `9acb012c` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_GER_infantry_weapons1_medium` | INF | `gfx/interface/technologies/mo_countries/GER/infantry_equipment_1.dds` | `3e1e6570` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_GER_infantry_weapons2_medium` | INF | `gfx/interface/technologies/mo_countries/GER/infantry_equipment_2.dds` | `9acb012c` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_GER_mechanized_equipment_1_medium` | AFV | `gfx/interface/technologies/mo_countries/GER/mechanized_equipment_1.dds` | `e8460bbd` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_GER_mechanized_equipment_2_medium` | AFV | `gfx/interface/technologies/mo_countries/GER/mechanized_equipment_2.dds` | `69a42f3c` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_GER_medium_tank_chassis_1_medium` | MBT | `gfx/interface/technologies/mo_countries/GER/medium_tank_chassis_1.dds` | `2df10fb3` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_GER_medium_tank_chassis_2_medium` | MBT | `gfx/interface/technologies/mo_countries/GER/medium_tank_chassis_2.dds` | `af37627f` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_GER_medium_tank_chassis_3_medium` | MBT | `gfx/interface/technologies/mo_countries/GER/medium_tank_chassis_3.dds` | `80438124` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_GER_mo_heli_atk_eq_1980_medium` | HELI | `gfx/interface/technologies/mo_countries/GER/mo_heli_atk_eq_1980.dds` | `0f39ddb6` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_GER_mo_heli_atk_eq_2010_medium` | HELI | `gfx/interface/technologies/mo_countries/GER/mo_heli_atk_eq_2010.dds` | `787d7826` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_GER_mo_heli_util_eq_1995_medium` | HELI | `gfx/interface/technologies/mo_countries/GER/mo_heli_util_eq_1995.dds` | `d46b0b62` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_GER_mo_heli_util_eq_2015_medium` | HELI | `gfx/interface/technologies/mo_countries/GER/mo_heli_util_eq_2015.dds` | `045d3e5f` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_GER_mo_integrated_bmd_2028_medium` | SAM | `gfx/interface/technologies/mo_countries/GER/mo_sam_2027.dds` | `3175a45c` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_GER_mo_mbt_2024_medium` | MBT | `gfx/interface/technologies/mo_countries/GER/mo_mbt_2024.dds` | `1df9cdf1` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_GER_mo_mbt_gen3p_2024_medium` | MBT | `gfx/interface/technologies/mo_countries/GER/mo_mbt_2024.dds` | `1df9cdf1` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_GER_mo_sam_2027_medium` | SAM | `gfx/interface/technologies/mo_countries/GER/mo_sam_2027.dds` | `3175a45c` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_GER_modern_small_airframe_medium` | AIR | `gfx/interface/technologies/mo_countries/GER/small_plane_airframe_4.dds` | `e46c0b38` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_GER_small_plane_airframe_2_medium` | AIR | `gfx/interface/technologies/mo_countries/GER/small_plane_airframe_2.dds` | `29d55a72` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_GER_small_plane_airframe_4_medium` | AIR | `gfx/interface/technologies/mo_countries/GER/small_plane_airframe_4.dds` | `e46c0b38` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_GER_train_equipment_1_medium` | TRAIN | `gfx/interface/technologies/mo_countries/GER/train_equipment_1.dds` | `55722506` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_GER_train_equipment_2_medium` | TRAIN | `gfx/interface/technologies/mo_countries/GER/train_equipment_2.dds` | `a392eb48` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_GER_wartime_train_medium` | TRAIN | `gfx/interface/technologies/mo_countries/GER/train_equipment_2.dds` | `a392eb48` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_ISR_advanced_medium_tank_chassis_medium` | MBT | `gfx/interface/technologies/mo_countries/ISR/medium_tank_chassis_3.dds` | `a57a8a93` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_ISR_anti_air_equipment_1_medium` | SAM | `gfx/interface/technologies/mo_countries/ISR/anti_air_equipment_1.dds` | `0e3e799c` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_ISR_anti_air_equipment_2_medium` | SAM | `gfx/interface/technologies/mo_countries/ISR/anti_air_equipment_2.dds` | `e4249118` | PROXY_OK |
+| `interface/zz_mo_country_icons.gfx` | `GFX_ISR_anti_air_equipment_3_medium` | SAM | `gfx/interface/technologies/mo_countries/ISR/anti_air_equipment_3.dds` | `e4249118` | PROXY_OK |
+| `interface/zz_mo_country_icons.gfx` | `GFX_ISR_anti_tank_equipment_1_medium` | ATGM | `gfx/interface/technologies/mo_countries/ISR/anti_tank_equipment_1.dds` | `10d2b1ab` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_ISR_improved_medium_tank_chassis_medium` | MBT | `gfx/interface/technologies/mo_countries/ISR/medium_tank_chassis_2.dds` | `fc705be9` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_ISR_improved_small_airframe_medium` | AIR | `gfx/interface/technologies/mo_countries/ISR/small_plane_airframe_2.dds` | `101ce886` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_ISR_infantry_equipment_1_medium` | INF | `gfx/interface/technologies/mo_countries/ISR/infantry_equipment_1.dds` | `1aac8ce4` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_ISR_infantry_weapons1_medium` | INF | `gfx/interface/technologies/mo_countries/ISR/infantry_equipment_1.dds` | `1aac8ce4` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_ISR_mechanized_equipment_2_medium` | AFV | `gfx/interface/technologies/mo_countries/ISR/mechanized_equipment_2.dds` | `658ebcfb` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_ISR_medium_tank_chassis_2_medium` | MBT | `gfx/interface/technologies/mo_countries/ISR/medium_tank_chassis_2.dds` | `fc705be9` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_ISR_medium_tank_chassis_3_medium` | MBT | `gfx/interface/technologies/mo_countries/ISR/medium_tank_chassis_3.dds` | `a57a8a93` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_ISR_mo_heli_atk_eq_1995_medium` | HELI | `gfx/interface/technologies/mo_countries/ISR/mo_heli_atk_eq_1995.dds` | `afcfd05a` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_ISR_mo_heli_atk_eq_2010_medium` | HELI | `gfx/interface/technologies/mo_countries/ISR/mo_heli_atk_eq_2010.dds` | `e4f0e410` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_ISR_mo_heli_util_eq_1995_medium` | HELI | `gfx/interface/technologies/mo_countries/ISR/mo_heli_util_eq_1995.dds` | `a3592236` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_ISR_mo_heli_util_eq_2027_medium` | HELI | `gfx/interface/technologies/mo_countries/ISR/mo_heli_util_eq_2027.dds` | `44246770` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_ISR_mo_integrated_bmd_2028_medium` | SAM | `gfx/interface/technologies/mo_countries/ISR/mo_sam_2027.dds` | `0e3e799c` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_ISR_mo_mbt_2024_medium` | MBT | `gfx/interface/technologies/mo_countries/ISR/mo_mbt_2024.dds` | `f2ab745b` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_ISR_mo_mbt_gen3p_2024_medium` | MBT | `gfx/interface/technologies/mo_countries/ISR/mo_mbt_2024.dds` | `f2ab745b` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_ISR_mo_sam_2027_medium` | SAM | `gfx/interface/technologies/mo_countries/ISR/mo_sam_2027.dds` | `0e3e799c` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_ISR_modern_small_airframe_medium` | AIR | `gfx/interface/technologies/mo_countries/ISR/small_plane_airframe_4.dds` | `4b66ae90` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_ISR_small_plane_airframe_2_medium` | AIR | `gfx/interface/technologies/mo_countries/ISR/small_plane_airframe_2.dds` | `101ce886` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_ISR_small_plane_airframe_4_medium` | AIR | `gfx/interface/technologies/mo_countries/ISR/small_plane_airframe_4.dds` | `4b66ae90` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_ITA_improved_medium_tank_chassis_medium` | MBT | `gfx/interface/technologies/mo_countries/ITA/medium_tank_chassis_2.dds` | `5185e332` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_ITA_improved_small_airframe_medium` | AIR | `gfx/interface/technologies/mo_countries/ITA/small_plane_airframe_2.dds` | `3766e109` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_ITA_infantry_equipment_2_medium` | INF | `gfx/interface/technologies/mo_countries/ITA/infantry_equipment_2.dds` | `74bb3897` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_ITA_infantry_weapons2_medium` | INF | `gfx/interface/technologies/mo_countries/ITA/infantry_equipment_2.dds` | `74bb3897` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_ITA_mechanized_equipment_1_medium` | AFV | `gfx/interface/technologies/mo_countries/ITA/mechanized_equipment_1.dds` | `11ac68ea` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_ITA_mechanized_equipment_2_medium` | AFV | `gfx/interface/technologies/mo_countries/ITA/mechanized_equipment_2.dds` | `89dee854` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_ITA_medium_tank_chassis_2_medium` | MBT | `gfx/interface/technologies/mo_countries/ITA/medium_tank_chassis_2.dds` | `5185e332` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_ITA_modern_small_airframe_medium` | AIR | `gfx/interface/technologies/mo_countries/ITA/small_plane_airframe_4.dds` | `395082d1` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_ITA_small_plane_airframe_2_medium` | AIR | `gfx/interface/technologies/mo_countries/ITA/small_plane_airframe_2.dds` | `3766e109` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_ITA_small_plane_airframe_4_medium` | AIR | `gfx/interface/technologies/mo_countries/ITA/small_plane_airframe_4.dds` | `395082d1` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_JAP_advanced_ship_hull_light_medium` | NAVY | `gfx/interface/technologies/mo_countries/JAP/ship_hull_light_3.dds` | `e3e0d1ee` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_JAP_basic_medium_tank_chassis_medium` | MBT | `gfx/interface/technologies/mo_countries/JAP/medium_tank_chassis_1.dds` | `6f89a682` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_JAP_basic_small_airframe_medium` | AIR | `gfx/interface/technologies/mo_countries/JAP/small_plane_airframe_1.dds` | `2624c6d9` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_JAP_improved_medium_tank_chassis_medium` | MBT | `gfx/interface/technologies/mo_countries/JAP/medium_tank_chassis_2.dds` | `e12cf12c` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_JAP_improved_ship_hull_submarine_medium` | NAVY | `gfx/interface/technologies/mo_countries/JAP/ship_hull_submarine_2.dds` | `d4a16dea` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_JAP_improved_small_airframe_medium` | AIR | `gfx/interface/technologies/mo_countries/JAP/small_plane_airframe_2.dds` | `8c21f52c` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_JAP_infantry_equipment_1_medium` | INF | `gfx/interface/technologies/mo_countries/JAP/infantry_equipment_1.dds` | `6c8b6639` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_JAP_infantry_equipment_2_medium` | INF | `gfx/interface/technologies/mo_countries/JAP/infantry_equipment_2.dds` | `7eb0277b` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_JAP_infantry_weapons1_medium` | INF | `gfx/interface/technologies/mo_countries/JAP/infantry_equipment_1.dds` | `6c8b6639` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_JAP_infantry_weapons2_medium` | INF | `gfx/interface/technologies/mo_countries/JAP/infantry_equipment_2.dds` | `7eb0277b` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_JAP_mechanized_equipment_1_medium` | AFV | `gfx/interface/technologies/mo_countries/JAP/mechanized_equipment_1.dds` | `37732f8f` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_JAP_medium_tank_chassis_1_medium` | MBT | `gfx/interface/technologies/mo_countries/JAP/medium_tank_chassis_1.dds` | `6f89a682` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_JAP_medium_tank_chassis_2_medium` | MBT | `gfx/interface/technologies/mo_countries/JAP/medium_tank_chassis_2.dds` | `e12cf12c` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_JAP_mo_mbt_2024_medium` | MBT | `gfx/interface/technologies/mo_countries/JAP/mo_mbt_2024.dds` | `8242a054` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_JAP_mo_mbt_gen3p_2024_medium` | MBT | `gfx/interface/technologies/mo_countries/JAP/mo_mbt_2024.dds` | `8242a054` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_JAP_modern_small_airframe_medium` | AIR | `gfx/interface/technologies/mo_countries/JAP/small_plane_airframe_4.dds` | `4b66ae90` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_JAP_ship_hull_light_3_medium` | NAVY | `gfx/interface/technologies/mo_countries/JAP/ship_hull_light_3.dds` | `e3e0d1ee` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_JAP_ship_hull_submarine_2_medium` | NAVY | `gfx/interface/technologies/mo_countries/JAP/ship_hull_submarine_2.dds` | `d4a16dea` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_JAP_small_plane_airframe_1_medium` | AIR | `gfx/interface/technologies/mo_countries/JAP/small_plane_airframe_1.dds` | `2624c6d9` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_JAP_small_plane_airframe_2_medium` | AIR | `gfx/interface/technologies/mo_countries/JAP/small_plane_airframe_2.dds` | `8c21f52c` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_JAP_small_plane_airframe_4_medium` | AIR | `gfx/interface/technologies/mo_countries/JAP/small_plane_airframe_4.dds` | `4b66ae90` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_KOR_advanced_ship_hull_light_medium` | NAVY | `gfx/interface/technologies/mo_countries/KOR/ship_hull_light_3.dds` | `bbe735b0` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_KOR_artillery_equipment_2_medium` | ARTY | `gfx/interface/technologies/mo_countries/KOR/artillery_equipment_2.dds` | `475cc78c` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_KOR_improved_medium_tank_chassis_medium` | MBT | `gfx/interface/technologies/mo_countries/KOR/medium_tank_chassis_2.dds` | `6c73dff5` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_KOR_improved_small_airframe_medium` | AIR | `gfx/interface/technologies/mo_countries/KOR/small_plane_airframe_2.dds` | `c66b3696` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_KOR_infantry_equipment_1_medium` | INF | `gfx/interface/technologies/mo_countries/KOR/infantry_equipment_1.dds` | `223d7313` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_KOR_infantry_weapons1_medium` | INF | `gfx/interface/technologies/mo_countries/KOR/infantry_equipment_1.dds` | `223d7313` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_KOR_mechanized_equipment_2_medium` | AFV | `gfx/interface/technologies/mo_countries/KOR/mechanized_equipment_2.dds` | `1bb1281b` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_KOR_medium_tank_chassis_2_medium` | MBT | `gfx/interface/technologies/mo_countries/KOR/medium_tank_chassis_2.dds` | `6c73dff5` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_KOR_mo_mbt_2024_medium` | MBT | `gfx/interface/technologies/mo_countries/KOR/mo_mbt_2024.dds` | `f970bff2` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_KOR_mo_mbt_gen3p_2024_medium` | MBT | `gfx/interface/technologies/mo_countries/KOR/mo_mbt_2024.dds` | `f970bff2` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_KOR_modern_small_airframe_medium` | AIR | `gfx/interface/technologies/mo_countries/KOR/small_plane_airframe_4.dds` | `fb47a5e2` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_KOR_ship_hull_light_3_medium` | NAVY | `gfx/interface/technologies/mo_countries/KOR/ship_hull_light_3.dds` | `bbe735b0` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_KOR_small_plane_airframe_2_medium` | AIR | `gfx/interface/technologies/mo_countries/KOR/small_plane_airframe_2.dds` | `c66b3696` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_KOR_small_plane_airframe_4_medium` | AIR | `gfx/interface/technologies/mo_countries/KOR/small_plane_airframe_4.dds` | `fb47a5e2` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_NKO_artillery_equipment_1_medium` | ARTY | `gfx/interface/technologies/mo_countries/NKO/artillery_equipment_1.dds` | `892c224e` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_NKO_basic_medium_tank_chassis_medium` | MBT | `gfx/interface/technologies/mo_countries/NKO/medium_tank_chassis_1.dds` | `65ea9961` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_NKO_basic_small_airframe_medium` | AIR | `gfx/interface/technologies/mo_countries/NKO/small_plane_airframe_1.dds` | `b60e8afa` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_NKO_improved_medium_tank_chassis_medium` | MBT | `gfx/interface/technologies/mo_countries/NKO/medium_tank_chassis_2.dds` | `0a963024` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_NKO_infantry_equipment_0_medium` | INF | `gfx/interface/technologies/mo_countries/NKO/infantry_equipment_0.dds` | `d3db11bb` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_NKO_infantry_equipment_1_medium` | INF | `gfx/interface/technologies/mo_countries/NKO/infantry_equipment_1.dds` | `9466e6f9` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_NKO_infantry_weapons_medium` | INF | `gfx/interface/technologies/mo_countries/NKO/infantry_equipment_0.dds` | `d3db11bb` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_NKO_infantry_weapons1_medium` | INF | `gfx/interface/technologies/mo_countries/NKO/infantry_equipment_1.dds` | `9466e6f9` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_NKO_iw_small_airframe_medium` | AIR | `gfx/interface/technologies/mo_countries/NKO/small_plane_airframe_0.dds` | `8b7a6f28` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_NKO_medium_tank_chassis_1_medium` | MBT | `gfx/interface/technologies/mo_countries/NKO/medium_tank_chassis_1.dds` | `65ea9961` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_NKO_medium_tank_chassis_2_medium` | MBT | `gfx/interface/technologies/mo_countries/NKO/medium_tank_chassis_2.dds` | `0a963024` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_NKO_mo_arty_2024_gmlrs_medium` | MLRS | `gfx/interface/technologies/mo_countries/NKO/mo_arty_2024_gmlrs.dds` | `ab45f570` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_NKO_mo_mbt_2000_medium` | MBT | `gfx/interface/technologies/mo_countries/NKO/mo_mbt_2000.dds` | `0a963024` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_NKO_mo_mbt_gen3_2000_medium` | MBT | `gfx/interface/technologies/mo_countries/NKO/mo_mbt_2000.dds` | `0a963024` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_NKO_mo_precision_mlrs_2021_medium` | MLRS | `gfx/interface/technologies/mo_countries/NKO/mo_arty_2024_gmlrs.dds` | `ab45f570` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_NKO_rocket_artillery_equipment_2_medium` | MLRS | `gfx/interface/technologies/mo_countries/NKO/rocket_artillery_equipment_2.dds` | `ab45f570` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_NKO_small_plane_airframe_0_medium` | AIR | `gfx/interface/technologies/mo_countries/NKO/small_plane_airframe_0.dds` | `8b7a6f28` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_NKO_small_plane_airframe_1_medium` | AIR | `gfx/interface/technologies/mo_countries/NKO/small_plane_airframe_1.dds` | `b60e8afa` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_PAK_anti_air_equipment_3_medium` | SAM | `gfx/interface/technologies/mo_countries/PAK/anti_air_equipment_3.dds` | `9ba76266` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_PAK_basic_medium_tank_chassis_medium` | MBT | `gfx/interface/technologies/mo_countries/PAK/medium_tank_chassis_1.dds` | `80f853a5` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_PAK_improved_medium_tank_chassis_medium` | MBT | `gfx/interface/technologies/mo_countries/PAK/medium_tank_chassis_2.dds` | `879d5e8c` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_PAK_improved_small_airframe_medium` | AIR | `gfx/interface/technologies/mo_countries/PAK/small_plane_airframe_2.dds` | `f8886b98` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_PAK_infantry_equipment_1_medium` | INF | `gfx/interface/technologies/mo_countries/PAK/infantry_equipment_1.dds` | `2c00eb03` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_PAK_infantry_weapons1_medium` | INF | `gfx/interface/technologies/mo_countries/PAK/infantry_equipment_1.dds` | `2c00eb03` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_PAK_medium_tank_chassis_1_medium` | MBT | `gfx/interface/technologies/mo_countries/PAK/medium_tank_chassis_1.dds` | `80f853a5` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_PAK_medium_tank_chassis_2_medium` | MBT | `gfx/interface/technologies/mo_countries/PAK/medium_tank_chassis_2.dds` | `879d5e8c` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_PAK_mo_mbt_2024_medium` | MBT | `gfx/interface/technologies/mo_countries/PAK/mo_mbt_2024.dds` | `879d5e8c` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_PAK_mo_mbt_gen3p_2024_medium` | MBT | `gfx/interface/technologies/mo_countries/PAK/mo_mbt_2024.dds` | `879d5e8c` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_PAK_rocket_artillery_equipment_2_medium` | MLRS | `gfx/interface/technologies/mo_countries/PAK/rocket_artillery_equipment_2.dds` | `7a9403f0` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_PAK_small_plane_airframe_2_medium` | AIR | `gfx/interface/technologies/mo_countries/PAK/small_plane_airframe_2.dds` | `f8886b98` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_PER_anti_air_equipment_2_medium` | SAM | `gfx/interface/technologies/mo_countries/PER/anti_air_equipment_2.dds` | `a73024e1` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_PER_anti_air_equipment_3_medium` | SAM | `gfx/interface/technologies/mo_countries/PER/anti_air_equipment_3.dds` | `6e4e0e19` | PROXY_OK |
+| `interface/zz_mo_country_icons.gfx` | `GFX_PER_anti_tank_equipment_1_medium` | ATGM | `gfx/interface/technologies/mo_countries/PER/anti_tank_equipment_1.dds` | `743ecc55` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_PER_basic_medium_tank_chassis_medium` | MBT | `gfx/interface/technologies/mo_countries/PER/medium_tank_chassis_1.dds` | `90a2a138` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_PER_basic_small_airframe_medium` | AIR | `gfx/interface/technologies/mo_countries/PER/small_plane_airframe_1.dds` | `a0f76305` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_PER_improved_medium_tank_chassis_medium` | MBT | `gfx/interface/technologies/mo_countries/PER/medium_tank_chassis_2.dds` | `dbbfba51` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_PER_improved_small_airframe_medium` | AIR | `gfx/interface/technologies/mo_countries/PER/small_plane_airframe_2.dds` | `41136f0c` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_PER_infantry_equipment_1_medium` | INF | `gfx/interface/technologies/mo_countries/PER/infantry_equipment_1.dds` | `91f68904` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_PER_infantry_weapons1_medium` | INF | `gfx/interface/technologies/mo_countries/PER/infantry_equipment_1.dds` | `91f68904` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_PER_medium_tank_chassis_1_medium` | MBT | `gfx/interface/technologies/mo_countries/PER/medium_tank_chassis_1.dds` | `90a2a138` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_PER_medium_tank_chassis_2_medium` | MBT | `gfx/interface/technologies/mo_countries/PER/medium_tank_chassis_2.dds` | `dbbfba51` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_PER_mo_drone_fpv_2024_medium` | UAV | `gfx/interface/technologies/mo_countries/PER/mo_drone_fpv_2024.dds` | `03a31d8d` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_PER_mo_drone_recon_2010_medium` | UAV | `gfx/interface/technologies/mo_countries/PER/mo_drone_recon_2010.dds` | `1767463d` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_PER_mo_fpv_drones_2023_medium` | UAV | `gfx/interface/technologies/mo_countries/PER/mo_drone_fpv_2024.dds` | `03a31d8d` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_PER_mo_integrated_bmd_2028_medium` | SAM | `gfx/interface/technologies/mo_countries/PER/mo_sam_2027.dds` | `6e4e0e19` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_PER_mo_mbt_2024_medium` | MBT | `gfx/interface/technologies/mo_countries/PER/mo_mbt_2024.dds` | `dbbfba51` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_PER_mo_mbt_gen3p_2024_medium` | MBT | `gfx/interface/technologies/mo_countries/PER/mo_mbt_2024.dds` | `dbbfba51` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_PER_mo_sam_2027_medium` | SAM | `gfx/interface/technologies/mo_countries/PER/mo_sam_2027.dds` | `6e4e0e19` | PROXY_OK |
+| `interface/zz_mo_country_icons.gfx` | `GFX_PER_mo_uav_recon_2020_medium` | UAV | `gfx/interface/technologies/mo_countries/PER/mo_drone_recon_2010.dds` | `1767463d` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_PER_rocket_artillery_equipment_2_medium` | MLRS | `gfx/interface/technologies/mo_countries/PER/rocket_artillery_equipment_2.dds` | `ab45f570` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_PER_small_plane_airframe_1_medium` | AIR | `gfx/interface/technologies/mo_countries/PER/small_plane_airframe_1.dds` | `a0f76305` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_PER_small_plane_airframe_2_medium` | AIR | `gfx/interface/technologies/mo_countries/PER/small_plane_airframe_2.dds` | `41136f0c` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_POL_advanced_medium_tank_chassis_medium` | MBT | `gfx/interface/technologies/mo_countries/POL/medium_tank_chassis_3.dds` | `f743d237` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_POL_artillery_equipment_2_medium` | ARTY | `gfx/interface/technologies/mo_countries/POL/artillery_equipment_2.dds` | `c261597e` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_POL_basic_medium_tank_chassis_medium` | MBT | `gfx/interface/technologies/mo_countries/POL/medium_tank_chassis_1.dds` | `51f8eed1` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_POL_improved_medium_tank_chassis_medium` | MBT | `gfx/interface/technologies/mo_countries/POL/medium_tank_chassis_2.dds` | `203ef66f` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_POL_improved_small_airframe_medium` | AIR | `gfx/interface/technologies/mo_countries/POL/small_plane_airframe_2.dds` | `217a286e` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_POL_infantry_equipment_2_medium` | INF | `gfx/interface/technologies/mo_countries/POL/infantry_equipment_2.dds` | `7878d253` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_POL_infantry_weapons2_medium` | INF | `gfx/interface/technologies/mo_countries/POL/infantry_equipment_2.dds` | `7878d253` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_POL_mechanized_equipment_1_medium` | AFV | `gfx/interface/technologies/mo_countries/POL/mechanized_equipment_1.dds` | `b9f9abe4` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_POL_mechanized_equipment_2_medium` | AFV | `gfx/interface/technologies/mo_countries/POL/mechanized_equipment_2.dds` | `2a65b746` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_POL_medium_tank_chassis_1_medium` | MBT | `gfx/interface/technologies/mo_countries/POL/medium_tank_chassis_1.dds` | `51f8eed1` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_POL_medium_tank_chassis_2_medium` | MBT | `gfx/interface/technologies/mo_countries/POL/medium_tank_chassis_2.dds` | `203ef66f` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_POL_medium_tank_chassis_3_medium` | MBT | `gfx/interface/technologies/mo_countries/POL/medium_tank_chassis_3.dds` | `f743d237` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_POL_mo_mbt_2024_medium` | MBT | `gfx/interface/technologies/mo_countries/POL/mo_mbt_2024.dds` | `f743d237` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_POL_mo_mbt_gen3p_2024_medium` | MBT | `gfx/interface/technologies/mo_countries/POL/mo_mbt_2024.dds` | `f743d237` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_POL_modern_small_airframe_medium` | AIR | `gfx/interface/technologies/mo_countries/POL/small_plane_airframe_4.dds` | `41024cc9` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_POL_small_plane_airframe_2_medium` | AIR | `gfx/interface/technologies/mo_countries/POL/small_plane_airframe_2.dds` | `217a286e` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_POL_small_plane_airframe_4_medium` | AIR | `gfx/interface/technologies/mo_countries/POL/small_plane_airframe_4.dds` | `41024cc9` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_RAJ_anti_air_equipment_2_medium` | SAM | `gfx/interface/technologies/mo_countries/RAJ/anti_air_equipment_2.dds` | `a73024e1` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_RAJ_anti_air_equipment_3_medium` | SAM | `gfx/interface/technologies/mo_countries/RAJ/anti_air_equipment_3.dds` | `6e4e0e19` | PROXY_OK |
+| `interface/zz_mo_country_icons.gfx` | `GFX_RAJ_basic_medium_tank_chassis_medium` | MBT | `gfx/interface/technologies/mo_countries/RAJ/medium_tank_chassis_1.dds` | `8f9eacf4` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_RAJ_improved_medium_tank_chassis_medium` | MBT | `gfx/interface/technologies/mo_countries/RAJ/medium_tank_chassis_2.dds` | `610ede4b` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_RAJ_improved_ship_hull_carrier_medium` | NAVY | `gfx/interface/technologies/mo_countries/RAJ/ship_hull_carrier_3.dds` | `3054d676` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_RAJ_improved_small_airframe_medium` | AIR | `gfx/interface/technologies/mo_countries/RAJ/small_plane_airframe_2.dds` | `a2cfea9f` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_RAJ_infantry_equipment_1_medium` | INF | `gfx/interface/technologies/mo_countries/RAJ/infantry_equipment_1.dds` | `0ff45efc` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_RAJ_infantry_equipment_2_medium` | INF | `gfx/interface/technologies/mo_countries/RAJ/infantry_equipment_2.dds` | `2b577495` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_RAJ_infantry_weapons1_medium` | INF | `gfx/interface/technologies/mo_countries/RAJ/infantry_equipment_1.dds` | `0ff45efc` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_RAJ_infantry_weapons2_medium` | INF | `gfx/interface/technologies/mo_countries/RAJ/infantry_equipment_2.dds` | `2b577495` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_RAJ_medium_tank_chassis_1_medium` | MBT | `gfx/interface/technologies/mo_countries/RAJ/medium_tank_chassis_1.dds` | `8f9eacf4` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_RAJ_medium_tank_chassis_2_medium` | MBT | `gfx/interface/technologies/mo_countries/RAJ/medium_tank_chassis_2.dds` | `610ede4b` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_RAJ_mo_mbt_2024_medium` | MBT | `gfx/interface/technologies/mo_countries/RAJ/mo_mbt_2024.dds` | `b23f9bdb` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_RAJ_mo_mbt_gen3p_2024_medium` | MBT | `gfx/interface/technologies/mo_countries/RAJ/mo_mbt_2024.dds` | `b23f9bdb` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_RAJ_rocket_artillery_equipment_2_medium` | MLRS | `gfx/interface/technologies/mo_countries/RAJ/rocket_artillery_equipment_2.dds` | `ab45f570` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_RAJ_ship_hull_carrier_3_medium` | NAVY | `gfx/interface/technologies/mo_countries/RAJ/ship_hull_carrier_3.dds` | `3054d676` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_RAJ_small_plane_airframe_2_medium` | AIR | `gfx/interface/technologies/mo_countries/RAJ/small_plane_airframe_2.dds` | `a2cfea9f` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_advanced_infantry_weapons_medium` | INF | `gfx/interface/technologies/mo_countries/RUS/infantry_equipment_3.dds` | `e3df8180` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_advanced_medium_tank_chassis_medium` | MBT | `gfx/interface/technologies/mo_countries/RUS/medium_tank_chassis_3.dds` | `a146ce75` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_advanced_ship_hull_light_medium` | NAVY | `gfx/interface/technologies/mo_countries/RUS/ship_hull_light_3.dds` | `266ffd84` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_advanced_small_airframe_medium` | AIR | `gfx/interface/technologies/mo_countries/RUS/small_plane_airframe_3.dds` | `bd940552` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_anti_air_equipment_1_medium` | SAM | `gfx/interface/technologies/mo_countries/RUS/anti_air_equipment_1.dds` | `a73024e1` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_anti_air_equipment_2_medium` | SAM | `gfx/interface/technologies/mo_countries/RUS/anti_air_equipment_2.dds` | `819363a7` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_anti_air_equipment_3_medium` | SAM | `gfx/interface/technologies/mo_countries/RUS/anti_air_equipment_3.dds` | `6e4e0e19` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_anti_tank_equipment_1_medium` | ATGM | `gfx/interface/technologies/mo_countries/RUS/anti_tank_equipment_1.dds` | `90bdc9bf` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_anti_tank_equipment_2_medium` | ATGM | `gfx/interface/technologies/mo_countries/RUS/anti_tank_equipment_2.dds` | `92879cd6` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_anti_tank_equipment_3_medium` | ATGM | `gfx/interface/technologies/mo_countries/RUS/anti_tank_equipment_3.dds` | `36e388de` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_artillery_equipment_1_medium` | ARTY | `gfx/interface/technologies/mo_countries/RUS/artillery_equipment_1.dds` | `12b0f754` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_artillery_equipment_2_medium` | ARTY | `gfx/interface/technologies/mo_countries/RUS/artillery_equipment_2.dds` | `8083ab91` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_artillery_equipment_3_medium` | ARTY | `gfx/interface/technologies/mo_countries/RUS/artillery_equipment_3.dds` | `f9e275ef` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_basic_medium_tank_chassis_medium` | MBT | `gfx/interface/technologies/mo_countries/RUS/medium_tank_chassis_1.dds` | `754f7c4d` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_basic_small_airframe_medium` | AIR | `gfx/interface/technologies/mo_countries/RUS/small_plane_airframe_1.dds` | `70eb0947` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_basic_train_medium` | TRAIN | `gfx/interface/technologies/mo_countries/RUS/train_equipment_1.dds` | `5acb2b2b` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_improved_large_airframe_medium` | AIR | `gfx/interface/technologies/mo_countries/RUS/large_plane_airframe_1.dds` | `7b155712` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_improved_medium_airframe_medium` | AIR | `gfx/interface/technologies/mo_countries/RUS/medium_plane_airframe_1.dds` | `afeda31a` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_improved_medium_tank_chassis_medium` | MBT | `gfx/interface/technologies/mo_countries/RUS/medium_tank_chassis_2.dds` | `d8e2928a` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_improved_ship_hull_submarine_medium` | NAVY | `gfx/interface/technologies/mo_countries/RUS/ship_hull_submarine_2.dds` | `7f2d1730` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_improved_small_airframe_medium` | AIR | `gfx/interface/technologies/mo_countries/RUS/small_plane_airframe_2.dds` | `11ea1fd4` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_infantry_equipment_0_medium` | INF | `gfx/interface/technologies/mo_countries/RUS/infantry_equipment_0.dds` | `798650f5` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_infantry_equipment_1_medium` | INF | `gfx/interface/technologies/mo_countries/RUS/infantry_equipment_1.dds` | `1ee59cf7` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_infantry_equipment_2_medium` | INF | `gfx/interface/technologies/mo_countries/RUS/infantry_equipment_2.dds` | `2b577495` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_infantry_equipment_3_medium` | INF | `gfx/interface/technologies/mo_countries/RUS/infantry_equipment_3.dds` | `e3df8180` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_infantry_weapons_medium` | INF | `gfx/interface/technologies/mo_countries/RUS/infantry_equipment_0.dds` | `798650f5` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_infantry_weapons1_medium` | INF | `gfx/interface/technologies/mo_countries/RUS/infantry_equipment_1.dds` | `1ee59cf7` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_infantry_weapons2_medium` | INF | `gfx/interface/technologies/mo_countries/RUS/infantry_equipment_2.dds` | `2b577495` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_iw_small_airframe_medium` | AIR | `gfx/interface/technologies/mo_countries/RUS/small_plane_airframe_0.dds` | `51fe70b2` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_large_plane_airframe_1_medium` | AIR | `gfx/interface/technologies/mo_countries/RUS/large_plane_airframe_1.dds` | `7b155712` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_mechanized_equipment_1_medium` | AFV | `gfx/interface/technologies/mo_countries/RUS/mechanized_equipment_1.dds` | `531a5822` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_mechanized_equipment_2_medium` | AFV | `gfx/interface/technologies/mo_countries/RUS/mechanized_equipment_2.dds` | `b7c68afc` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_mechanized_equipment_3_medium` | AFV | `gfx/interface/technologies/mo_countries/RUS/mechanized_equipment_3.dds` | `bfc84ed0` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_medium_plane_airframe_1_medium` | AIR | `gfx/interface/technologies/mo_countries/RUS/medium_plane_airframe_1.dds` | `afeda31a` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_medium_tank_chassis_1_medium` | MBT | `gfx/interface/technologies/mo_countries/RUS/medium_tank_chassis_1.dds` | `754f7c4d` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_medium_tank_chassis_2_medium` | MBT | `gfx/interface/technologies/mo_countries/RUS/medium_tank_chassis_2.dds` | `d8e2928a` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_medium_tank_chassis_3_medium` | MBT | `gfx/interface/technologies/mo_countries/RUS/medium_tank_chassis_3.dds` | `a146ce75` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_mo_apc_eq_1978_medium` | AFV | `gfx/interface/technologies/mo_countries/RUS/mo_apc_eq_1978.dds` | `0cd2d9ff` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_mo_apc_eq_1990_medium` | AFV | `gfx/interface/technologies/mo_countries/RUS/mo_apc_eq_1990.dds` | `3663273c` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_mo_apc_eq_2015_medium` | AFV | `gfx/interface/technologies/mo_countries/RUS/mo_apc_eq_2015.dds` | `765decf7` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_mo_apc_eq_2027_medium` | AFV | `gfx/interface/technologies/mo_countries/RUS/mo_apc_eq_2027.dds` | `b30537f9` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_mo_arty_1960_medium` | ARTY | `gfx/interface/technologies/mo_countries/RUS/mo_arty_1960.dds` | `d92f0676` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_mo_arty_1990_medium` | ARTY | `gfx/interface/technologies/mo_countries/RUS/mo_arty_1990.dds` | `b26fb14f` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_mo_arty_2024_gmlrs_medium` | MLRS | `gfx/interface/technologies/mo_countries/RUS/mo_arty_2024_gmlrs.dds` | `09d88903` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_mo_arty_2035_cheap_medium` | ARTY | `gfx/interface/technologies/mo_countries/RUS/mo_arty_2035_cheap.dds` | `7487e9ac` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_mo_arty_spg_1990_medium` | ARTY | `gfx/interface/technologies/mo_countries/RUS/mo_arty_1990.dds` | `b26fb14f` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_mo_atgm_2027_medium` | ATGM | `gfx/interface/technologies/mo_countries/RUS/mo_atgm_2027.dds` | `36e388de` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_mo_drone_fpv_2024_medium` | UAV | `gfx/interface/technologies/mo_countries/RUS/mo_drone_fpv_2024.dds` | `c3ad8c1e` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_mo_drone_recon_2010_medium` | UAV | `gfx/interface/technologies/mo_countries/RUS/mo_drone_recon_2010.dds` | `093e516e` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_mo_fpv_drones_2023_medium` | UAV | `gfx/interface/technologies/mo_countries/RUS/mo_drone_fpv_2024.dds` | `c3ad8c1e` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_mo_heli_atk_eq_1967_medium` | HELI | `gfx/interface/technologies/mo_countries/RUS/mo_heli_atk_eq_1967.dds` | `83535c96` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_mo_heli_atk_eq_1980_medium` | HELI | `gfx/interface/technologies/mo_countries/RUS/mo_heli_atk_eq_1980.dds` | `1d56e3d9` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_mo_heli_atk_eq_1995_medium` | HELI | `gfx/interface/technologies/mo_countries/RUS/mo_heli_atk_eq_1995.dds` | `b518ac2b` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_mo_heli_atk_eq_2010_medium` | HELI | `gfx/interface/technologies/mo_countries/RUS/mo_heli_atk_eq_2010.dds` | `99fd061d` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_mo_heli_atk_eq_2024_medium` | HELI | `gfx/interface/technologies/mo_countries/RUS/mo_heli_atk_eq_2024.dds` | `8b7f17a8` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_mo_heli_atk_eq_2032_medium` | HELI | `gfx/interface/technologies/mo_countries/RUS/mo_heli_atk_eq_2032.dds` | `b35b050d` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_mo_heli_util_eq_1960_medium` | HELI | `gfx/interface/technologies/mo_countries/RUS/mo_heli_util_eq_1960.dds` | `02c7959b` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_mo_heli_util_eq_1978_medium` | HELI | `gfx/interface/technologies/mo_countries/RUS/mo_heli_util_eq_1978.dds` | `6452f277` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_mo_heli_util_eq_1995_medium` | HELI | `gfx/interface/technologies/mo_countries/RUS/mo_heli_util_eq_1995.dds` | `c2ed3742` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_mo_heli_util_eq_2015_medium` | HELI | `gfx/interface/technologies/mo_countries/RUS/mo_heli_util_eq_2015.dds` | `07fc4bde` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_mo_heli_util_eq_2027_medium` | HELI | `gfx/interface/technologies/mo_countries/RUS/mo_heli_util_eq_2027.dds` | `535b83bc` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_mo_heli_util_eq_2035_medium` | HELI | `gfx/interface/technologies/mo_countries/RUS/mo_heli_util_eq_2035.dds` | `bc7584b9` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_mo_integrated_bmd_2028_medium` | SAM | `gfx/interface/technologies/mo_countries/RUS/mo_sam_2027.dds` | `41b151c0` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_mo_mbt_2000_medium` | MBT | `gfx/interface/technologies/mo_countries/RUS/mo_mbt_2000.dds` | `a146ce75` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_mo_mbt_2024_medium` | MBT | `gfx/interface/technologies/mo_countries/RUS/mo_mbt_2024.dds` | `48e84dee` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_mo_mbt_gen3_2000_medium` | MBT | `gfx/interface/technologies/mo_countries/RUS/mo_mbt_2000.dds` | `a146ce75` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_mo_mbt_gen3p_2024_medium` | MBT | `gfx/interface/technologies/mo_countries/RUS/mo_mbt_2024.dds` | `48e84dee` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_mo_mlrs_1970_medium` | MLRS | `gfx/interface/technologies/mo_countries/RUS/mo_mlrs_1970.dds` | `3e95a95a` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_mo_mlrs_1990_medium` | MLRS | `gfx/interface/technologies/mo_countries/RUS/mo_mlrs_1990.dds` | `d4ad19cc` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_mo_mlrs_2020_medium` | MLRS | `gfx/interface/technologies/mo_countries/RUS/mo_mlrs_2020.dds` | `593d7a95` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_mo_mlrs_2027_medium` | MLRS | `gfx/interface/technologies/mo_countries/RUS/mo_mlrs_2027.dds` | `09d88903` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_mo_mlrs_2035_medium` | MLRS | `gfx/interface/technologies/mo_countries/RUS/mo_mlrs_2035.dds` | `a4c61b2a` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_mo_mot_truck_2015_medium` | INF | `gfx/interface/technologies/mo_countries/RUS/mo_mot_truck_2015.dds` | `1b15841f` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_mo_mrap_eq_1990_medium` | AFV | `gfx/interface/technologies/mo_countries/RUS/mo_mrap_eq_1990.dds` | `9da71bcb` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_mo_mrap_eq_2015_medium` | AFV | `gfx/interface/technologies/mo_countries/RUS/mo_mrap_eq_2015.dds` | `03bafae3` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_mo_mrap_eq_2027_medium` | AFV | `gfx/interface/technologies/mo_countries/RUS/mo_mrap_eq_2027.dds` | `8e9dc269` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_mo_precision_mlrs_2021_medium` | MLRS | `gfx/interface/technologies/mo_countries/RUS/mo_arty_2024_gmlrs.dds` | `09d88903` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_mo_sam_1970_medium` | SAM | `gfx/interface/technologies/mo_countries/RUS/mo_sam_1970.dds` | `a73024e1` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_mo_sam_2000_medium` | SAM | `gfx/interface/technologies/mo_countries/RUS/mo_sam_2000.dds` | `6e4e0e19` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_mo_sam_2027_medium` | SAM | `gfx/interface/technologies/mo_countries/RUS/mo_sam_2027.dds` | `41b151c0` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_mo_sam_2035_mob_medium` | SAM | `gfx/interface/technologies/mo_countries/RUS/mo_sam_2035_mob.dds` | `41b151c0` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_mo_sam_long_range_2024_medium` | SAM | `gfx/interface/technologies/mo_countries/RUS/mo_sam_2000.dds` | `6e4e0e19` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_mo_uav_recon_2020_medium` | UAV | `gfx/interface/technologies/mo_countries/RUS/mo_drone_recon_2010.dds` | `093e516e` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_modern_small_airframe_medium` | AIR | `gfx/interface/technologies/mo_countries/RUS/small_plane_airframe_4.dds` | `1c940d94` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_motorized_equipment_1_medium` | INF | `gfx/interface/technologies/mo_countries/RUS/motorized_equipment_1.dds` | `1b15841f` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_rocket_artillery_equipment_2_medium` | MLRS | `gfx/interface/technologies/mo_countries/RUS/rocket_artillery_equipment_2.dds` | `09d88903` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_ship_hull_light_3_medium` | NAVY | `gfx/interface/technologies/mo_countries/RUS/ship_hull_light_3.dds` | `266ffd84` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_ship_hull_submarine_2_medium` | NAVY | `gfx/interface/technologies/mo_countries/RUS/ship_hull_submarine_2.dds` | `7f2d1730` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_small_plane_airframe_0_medium` | AIR | `gfx/interface/technologies/mo_countries/RUS/small_plane_airframe_0.dds` | `51fe70b2` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_small_plane_airframe_1_medium` | AIR | `gfx/interface/technologies/mo_countries/RUS/small_plane_airframe_1.dds` | `70eb0947` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_small_plane_airframe_2_medium` | AIR | `gfx/interface/technologies/mo_countries/RUS/small_plane_airframe_2.dds` | `11ea1fd4` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_small_plane_airframe_3_medium` | AIR | `gfx/interface/technologies/mo_countries/RUS/small_plane_airframe_3.dds` | `bd940552` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_small_plane_airframe_4_medium` | AIR | `gfx/interface/technologies/mo_countries/RUS/small_plane_airframe_4.dds` | `1c940d94` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_train_equipment_1_medium` | TRAIN | `gfx/interface/technologies/mo_countries/RUS/train_equipment_1.dds` | `5acb2b2b` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_train_equipment_2_medium` | TRAIN | `gfx/interface/technologies/mo_countries/RUS/train_equipment_2.dds` | `a30947ab` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_RUS_wartime_train_medium` | TRAIN | `gfx/interface/technologies/mo_countries/RUS/train_equipment_2.dds` | `a30947ab` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_SWE_artillery_equipment_2_medium` | ARTY | `gfx/interface/technologies/mo_countries/SWE/artillery_equipment_2.dds` | `9637f747` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_SWE_improved_medium_tank_chassis_medium` | MBT | `gfx/interface/technologies/mo_countries/SWE/medium_tank_chassis_2.dds` | `b6bd7224` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_SWE_improved_small_airframe_medium` | AIR | `gfx/interface/technologies/mo_countries/SWE/small_plane_airframe_2.dds` | `5795a8b0` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_SWE_infantry_equipment_1_medium` | INF | `gfx/interface/technologies/mo_countries/SWE/infantry_equipment_1.dds` | `2aa0952e` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_SWE_infantry_weapons1_medium` | INF | `gfx/interface/technologies/mo_countries/SWE/infantry_equipment_1.dds` | `2aa0952e` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_SWE_mechanized_equipment_2_medium` | AFV | `gfx/interface/technologies/mo_countries/SWE/mechanized_equipment_2.dds` | `ecc4b467` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_SWE_medium_tank_chassis_2_medium` | MBT | `gfx/interface/technologies/mo_countries/SWE/medium_tank_chassis_2.dds` | `b6bd7224` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_SWE_small_plane_airframe_2_medium` | AIR | `gfx/interface/technologies/mo_countries/SWE/small_plane_airframe_2.dds` | `5795a8b0` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_TAI_advanced_ship_hull_light_medium` | NAVY | `gfx/interface/technologies/mo_countries/TAI/ship_hull_light_3.dds` | `a3e99c54` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_TAI_anti_air_equipment_3_medium` | SAM | `gfx/interface/technologies/mo_countries/TAI/anti_air_equipment_3.dds` | `e4249118` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_TAI_basic_medium_tank_chassis_medium` | MBT | `gfx/interface/technologies/mo_countries/TAI/medium_tank_chassis_1.dds` | `9fcd4a3c` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_TAI_improved_medium_tank_chassis_medium` | MBT | `gfx/interface/technologies/mo_countries/TAI/medium_tank_chassis_2.dds` | `9abe9839` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_TAI_improved_small_airframe_medium` | AIR | `gfx/interface/technologies/mo_countries/TAI/small_plane_airframe_2.dds` | `5fadb6a2` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_TAI_infantry_equipment_1_medium` | INF | `gfx/interface/technologies/mo_countries/TAI/infantry_equipment_1.dds` | `64d3e60f` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_TAI_infantry_equipment_2_medium` | INF | `gfx/interface/technologies/mo_countries/TAI/infantry_equipment_2.dds` | `5d542933` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_TAI_infantry_weapons1_medium` | INF | `gfx/interface/technologies/mo_countries/TAI/infantry_equipment_1.dds` | `64d3e60f` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_TAI_infantry_weapons2_medium` | INF | `gfx/interface/technologies/mo_countries/TAI/infantry_equipment_2.dds` | `5d542933` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_TAI_mechanized_equipment_1_medium` | AFV | `gfx/interface/technologies/mo_countries/TAI/mechanized_equipment_1.dds` | `33ae5c65` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_TAI_medium_tank_chassis_1_medium` | MBT | `gfx/interface/technologies/mo_countries/TAI/medium_tank_chassis_1.dds` | `9fcd4a3c` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_TAI_medium_tank_chassis_2_medium` | MBT | `gfx/interface/technologies/mo_countries/TAI/medium_tank_chassis_2.dds` | `9abe9839` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_TAI_mo_integrated_bmd_2028_medium` | SAM | `gfx/interface/technologies/mo_countries/TAI/mo_sam_2027.dds` | `e4249118` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_TAI_mo_sam_2027_medium` | SAM | `gfx/interface/technologies/mo_countries/TAI/mo_sam_2027.dds` | `e4249118` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_TAI_ship_hull_light_3_medium` | NAVY | `gfx/interface/technologies/mo_countries/TAI/ship_hull_light_3.dds` | `a3e99c54` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_TAI_small_plane_airframe_2_medium` | AIR | `gfx/interface/technologies/mo_countries/TAI/small_plane_airframe_2.dds` | `5fadb6a2` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_TUR_advanced_ship_hull_light_medium` | NAVY | `gfx/interface/technologies/mo_countries/TUR/ship_hull_light_3.dds` | `fc402ba1` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_TUR_anti_air_equipment_2_medium` | SAM | `gfx/interface/technologies/mo_countries/TUR/anti_air_equipment_2.dds` | `581bfb73` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_TUR_anti_air_equipment_3_medium` | SAM | `gfx/interface/technologies/mo_countries/TUR/anti_air_equipment_3.dds` | `f219eae6` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_TUR_artillery_equipment_2_medium` | ARTY | `gfx/interface/technologies/mo_countries/TUR/artillery_equipment_2.dds` | `d95e3257` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_TUR_improved_medium_tank_chassis_medium` | MBT | `gfx/interface/technologies/mo_countries/TUR/medium_tank_chassis_2.dds` | `4ec45790` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_TUR_improved_small_airframe_medium` | AIR | `gfx/interface/technologies/mo_countries/TUR/small_plane_airframe_2.dds` | `215c88f1` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_TUR_infantry_equipment_2_medium` | INF | `gfx/interface/technologies/mo_countries/TUR/infantry_equipment_2.dds` | `0f2c7d25` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_TUR_infantry_weapons2_medium` | INF | `gfx/interface/technologies/mo_countries/TUR/infantry_equipment_2.dds` | `0f2c7d25` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_TUR_medium_tank_chassis_2_medium` | MBT | `gfx/interface/technologies/mo_countries/TUR/medium_tank_chassis_2.dds` | `4ec45790` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_TUR_mo_drone_fpv_2024_medium` | UAV | `gfx/interface/technologies/mo_countries/TUR/mo_drone_fpv_2024.dds` | `b470ca2c` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_TUR_mo_drone_recon_2010_medium` | UAV | `gfx/interface/technologies/mo_countries/TUR/mo_drone_recon_2010.dds` | `d1e31a82` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_TUR_mo_fpv_drones_2023_medium` | UAV | `gfx/interface/technologies/mo_countries/TUR/mo_drone_fpv_2024.dds` | `b470ca2c` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_TUR_mo_heli_atk_eq_1980_medium` | HELI | `gfx/interface/technologies/mo_countries/TUR/mo_heli_atk_eq_1980.dds` | `2bfa5416` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_TUR_mo_heli_atk_eq_2010_medium` | HELI | `gfx/interface/technologies/mo_countries/TUR/mo_heli_atk_eq_2010.dds` | `ed7e8b60` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_TUR_mo_heli_atk_eq_2024_medium` | HELI | `gfx/interface/technologies/mo_countries/TUR/mo_heli_atk_eq_2024.dds` | `f44e4632` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_TUR_mo_heli_util_eq_1995_medium` | HELI | `gfx/interface/technologies/mo_countries/TUR/mo_heli_util_eq_1995.dds` | `058f3ac8` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_TUR_mo_heli_util_eq_2027_medium` | HELI | `gfx/interface/technologies/mo_countries/TUR/mo_heli_util_eq_2027.dds` | `aa7ef849` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_TUR_mo_mbt_2024_medium` | MBT | `gfx/interface/technologies/mo_countries/TUR/mo_mbt_2024.dds` | `4ec45790` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_TUR_mo_mbt_gen3p_2024_medium` | MBT | `gfx/interface/technologies/mo_countries/TUR/mo_mbt_2024.dds` | `4ec45790` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_TUR_mo_uav_recon_2020_medium` | UAV | `gfx/interface/technologies/mo_countries/TUR/mo_drone_recon_2010.dds` | `d1e31a82` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_TUR_modern_small_airframe_medium` | AIR | `gfx/interface/technologies/mo_countries/TUR/small_plane_airframe_4.dds` | `db5457c3` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_TUR_ship_hull_light_3_medium` | NAVY | `gfx/interface/technologies/mo_countries/TUR/ship_hull_light_3.dds` | `fc402ba1` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_TUR_small_plane_airframe_2_medium` | AIR | `gfx/interface/technologies/mo_countries/TUR/small_plane_airframe_2.dds` | `215c88f1` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_TUR_small_plane_airframe_4_medium` | AIR | `gfx/interface/technologies/mo_countries/TUR/small_plane_airframe_4.dds` | `db5457c3` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_UKR_advanced_infantry_weapons_medium` | INF | `gfx/interface/technologies/mo_countries/UKR/infantry_equipment_3.dds` | `10484c9f` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_UKR_advanced_medium_tank_chassis_medium` | MBT | `gfx/interface/technologies/mo_countries/UKR/medium_tank_chassis_3.dds` | `76a99c7e` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_UKR_advanced_ship_hull_light_medium` | NAVY | `gfx/interface/technologies/mo_countries/UKR/ship_hull_light_3.dds` | `428f060b` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_UKR_anti_air_equipment_1_medium` | SAM | `gfx/interface/technologies/mo_countries/UKR/anti_air_equipment_1.dds` | `5b91687f` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_UKR_anti_air_equipment_2_medium` | SAM | `gfx/interface/technologies/mo_countries/UKR/anti_air_equipment_2.dds` | `d027a68f` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_UKR_anti_air_equipment_3_medium` | SAM | `gfx/interface/technologies/mo_countries/UKR/anti_air_equipment_3.dds` | `3175a45c` | PROXY_OK |
+| `interface/zz_mo_country_icons.gfx` | `GFX_UKR_anti_tank_equipment_1_medium` | ATGM | `gfx/interface/technologies/mo_countries/UKR/anti_tank_equipment_1.dds` | `718c5eee` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_UKR_artillery_equipment_1_medium` | ARTY | `gfx/interface/technologies/mo_countries/UKR/artillery_equipment_1.dds` | `8083ab91` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_UKR_artillery_equipment_2_medium` | ARTY | `gfx/interface/technologies/mo_countries/UKR/artillery_equipment_2.dds` | `a284e5d1` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_UKR_basic_medium_tank_chassis_medium` | MBT | `gfx/interface/technologies/mo_countries/UKR/medium_tank_chassis_1.dds` | `73fc95f0` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_UKR_basic_small_airframe_medium` | AIR | `gfx/interface/technologies/mo_countries/UKR/small_plane_airframe_1.dds` | `c1b4c112` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_UKR_improved_medium_airframe_medium` | AIR | `gfx/interface/technologies/mo_countries/UKR/medium_plane_airframe_1.dds` | `aa1247a2` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_UKR_improved_medium_tank_chassis_medium` | MBT | `gfx/interface/technologies/mo_countries/UKR/medium_tank_chassis_2.dds` | `c0e96ae0` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_UKR_improved_small_airframe_medium` | AIR | `gfx/interface/technologies/mo_countries/UKR/small_plane_airframe_2.dds` | `7bc27c40` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_UKR_infantry_equipment_0_medium` | INF | `gfx/interface/technologies/mo_countries/UKR/infantry_equipment_0.dds` | `798650f5` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_UKR_infantry_equipment_1_medium` | INF | `gfx/interface/technologies/mo_countries/UKR/infantry_equipment_1.dds` | `1ee59cf7` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_UKR_infantry_equipment_2_medium` | INF | `gfx/interface/technologies/mo_countries/UKR/infantry_equipment_2.dds` | `c6078a2a` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_UKR_infantry_equipment_3_medium` | INF | `gfx/interface/technologies/mo_countries/UKR/infantry_equipment_3.dds` | `10484c9f` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_UKR_infantry_weapons_medium` | INF | `gfx/interface/technologies/mo_countries/UKR/infantry_equipment_0.dds` | `798650f5` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_UKR_infantry_weapons1_medium` | INF | `gfx/interface/technologies/mo_countries/UKR/infantry_equipment_1.dds` | `1ee59cf7` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_UKR_infantry_weapons2_medium` | INF | `gfx/interface/technologies/mo_countries/UKR/infantry_equipment_2.dds` | `c6078a2a` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_UKR_mechanized_equipment_1_medium` | AFV | `gfx/interface/technologies/mo_countries/UKR/mechanized_equipment_1.dds` | `b95a35d4` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_UKR_mechanized_equipment_2_medium` | AFV | `gfx/interface/technologies/mo_countries/UKR/mechanized_equipment_2.dds` | `28df7560` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_UKR_medium_plane_airframe_1_medium` | AIR | `gfx/interface/technologies/mo_countries/UKR/medium_plane_airframe_1.dds` | `aa1247a2` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_UKR_medium_tank_chassis_1_medium` | MBT | `gfx/interface/technologies/mo_countries/UKR/medium_tank_chassis_1.dds` | `73fc95f0` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_UKR_medium_tank_chassis_2_medium` | MBT | `gfx/interface/technologies/mo_countries/UKR/medium_tank_chassis_2.dds` | `c0e96ae0` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_UKR_medium_tank_chassis_3_medium` | MBT | `gfx/interface/technologies/mo_countries/UKR/medium_tank_chassis_3.dds` | `76a99c7e` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_UKR_mo_arty_1990_medium` | ARTY | `gfx/interface/technologies/mo_countries/UKR/mo_arty_1990.dds` | `b5dcd93d` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_UKR_mo_arty_2024_gmlrs_medium` | MLRS | `gfx/interface/technologies/mo_countries/UKR/mo_arty_2024_gmlrs.dds` | `1172a2e5` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_UKR_mo_arty_spg_1990_medium` | ARTY | `gfx/interface/technologies/mo_countries/UKR/mo_arty_1990.dds` | `b5dcd93d` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_UKR_mo_drone_fpv_2024_medium` | UAV | `gfx/interface/technologies/mo_countries/UKR/mo_drone_fpv_2024.dds` | `8f81ab84` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_UKR_mo_drone_recon_2010_medium` | UAV | `gfx/interface/technologies/mo_countries/UKR/mo_drone_recon_2010.dds` | `e9a1fd66` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_UKR_mo_fpv_drones_2023_medium` | UAV | `gfx/interface/technologies/mo_countries/UKR/mo_drone_fpv_2024.dds` | `8f81ab84` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_UKR_mo_heli_atk_eq_1980_medium` | HELI | `gfx/interface/technologies/mo_countries/UKR/mo_heli_atk_eq_1980.dds` | `1d56e3d9` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_UKR_mo_heli_atk_eq_2010_medium` | HELI | `gfx/interface/technologies/mo_countries/UKR/mo_heli_atk_eq_2010.dds` | `7739c89c` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_UKR_mo_heli_util_eq_1978_medium` | HELI | `gfx/interface/technologies/mo_countries/UKR/mo_heli_util_eq_1978.dds` | `6452f277` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_UKR_mo_heli_util_eq_2015_medium` | HELI | `gfx/interface/technologies/mo_countries/UKR/mo_heli_util_eq_2015.dds` | `c2ed3742` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_UKR_mo_integrated_bmd_2028_medium` | SAM | `gfx/interface/technologies/mo_countries/UKR/mo_sam_2027.dds` | `3175a45c` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_UKR_mo_mbt_2000_medium` | MBT | `gfx/interface/technologies/mo_countries/UKR/mo_mbt_2000.dds` | `73fc95f0` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_UKR_mo_mbt_2024_medium` | MBT | `gfx/interface/technologies/mo_countries/UKR/mo_mbt_2024.dds` | `76a99c7e` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_UKR_mo_mbt_gen3_2000_medium` | MBT | `gfx/interface/technologies/mo_countries/UKR/mo_mbt_2000.dds` | `73fc95f0` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_UKR_mo_mbt_gen3p_2024_medium` | MBT | `gfx/interface/technologies/mo_countries/UKR/mo_mbt_2024.dds` | `76a99c7e` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_UKR_mo_precision_mlrs_2021_medium` | MLRS | `gfx/interface/technologies/mo_countries/UKR/mo_arty_2024_gmlrs.dds` | `1172a2e5` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_UKR_mo_sam_2000_medium` | SAM | `gfx/interface/technologies/mo_countries/UKR/mo_sam_2000.dds` | `e50f7e9c` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_UKR_mo_sam_2027_medium` | SAM | `gfx/interface/technologies/mo_countries/UKR/mo_sam_2027.dds` | `3175a45c` | PROXY_OK |
+| `interface/zz_mo_country_icons.gfx` | `GFX_UKR_mo_sam_long_range_2024_medium` | SAM | `gfx/interface/technologies/mo_countries/UKR/mo_sam_2000.dds` | `e50f7e9c` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_UKR_mo_uav_recon_2020_medium` | UAV | `gfx/interface/technologies/mo_countries/UKR/mo_drone_recon_2010.dds` | `e9a1fd66` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_UKR_motorized_equipment_1_medium` | INF | `gfx/interface/technologies/mo_countries/UKR/motorized_equipment_1.dds` | `4c2349b5` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_UKR_rocket_artillery_equipment_2_medium` | MLRS | `gfx/interface/technologies/mo_countries/UKR/rocket_artillery_equipment_2.dds` | `1172a2e5` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_UKR_ship_hull_light_3_medium` | NAVY | `gfx/interface/technologies/mo_countries/UKR/ship_hull_light_3.dds` | `428f060b` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_UKR_small_plane_airframe_1_medium` | AIR | `gfx/interface/technologies/mo_countries/UKR/small_plane_airframe_1.dds` | `c1b4c112` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_UKR_small_plane_airframe_2_medium` | AIR | `gfx/interface/technologies/mo_countries/UKR/small_plane_airframe_2.dds` | `7bc27c40` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_USA_mo_arty_1990_medium` | ARTY | `gfx/interface/technologies/mo_countries/USA/mo_arty_1990.dds` | `d364a6e0` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_USA_mo_arty_2024_gmlrs_medium` | MLRS | `gfx/interface/technologies/mo_countries/USA/mo_arty_2024_gmlrs.dds` | `0c468057` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_USA_mo_arty_spg_1990_medium` | ARTY | `gfx/interface/technologies/mo_countries/USA/mo_arty_1990.dds` | `d364a6e0` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_USA_mo_drone_fpv_2024_medium` | UAV | `gfx/interface/technologies/mo_countries/USA/mo_drone_fpv_2024.dds` | `85c9bed4` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_USA_mo_drone_recon_2010_medium` | UAV | `gfx/interface/technologies/mo_countries/USA/mo_drone_recon_2010.dds` | `93742625` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_USA_mo_fpv_drones_2023_medium` | UAV | `gfx/interface/technologies/mo_countries/USA/mo_drone_fpv_2024.dds` | `85c9bed4` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_USA_mo_heli_atk_eq_1967_medium` | HELI | `gfx/interface/technologies/mo_countries/USA/mo_heli_atk_eq_1967.dds` | `781f1c6b` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_USA_mo_heli_atk_eq_1980_medium` | HELI | `gfx/interface/technologies/mo_countries/USA/mo_heli_atk_eq_1980.dds` | `a064788c` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_USA_mo_heli_atk_eq_1995_medium` | HELI | `gfx/interface/technologies/mo_countries/USA/mo_heli_atk_eq_1995.dds` | `afcfd05a` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_USA_mo_heli_atk_eq_2010_medium` | HELI | `gfx/interface/technologies/mo_countries/USA/mo_heli_atk_eq_2010.dds` | `e4f0e410` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_USA_mo_heli_atk_eq_2024_medium` | HELI | `gfx/interface/technologies/mo_countries/USA/mo_heli_atk_eq_2024.dds` | `de49748c` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_USA_mo_heli_atk_eq_2032_medium` | HELI | `gfx/interface/technologies/mo_countries/USA/mo_heli_atk_eq_2032.dds` | `150bbc09` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_USA_mo_heli_util_eq_1960_medium` | HELI | `gfx/interface/technologies/mo_countries/USA/mo_heli_util_eq_1960.dds` | `5124b02a` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_USA_mo_heli_util_eq_1978_medium` | HELI | `gfx/interface/technologies/mo_countries/USA/mo_heli_util_eq_1978.dds` | `a3592236` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_USA_mo_heli_util_eq_1995_medium` | HELI | `gfx/interface/technologies/mo_countries/USA/mo_heli_util_eq_1995.dds` | `f9d1323c` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_USA_mo_heli_util_eq_2015_medium` | HELI | `gfx/interface/technologies/mo_countries/USA/mo_heli_util_eq_2015.dds` | `0ae5612d` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_USA_mo_heli_util_eq_2027_medium` | HELI | `gfx/interface/technologies/mo_countries/USA/mo_heli_util_eq_2027.dds` | `44246770` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_USA_mo_heli_util_eq_2035_medium` | HELI | `gfx/interface/technologies/mo_countries/USA/mo_heli_util_eq_2035.dds` | `c0df2ae5` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_USA_mo_inf_kit_2027_medium` | IND_ELEC | `gfx/interface/technologies/mo_countries/USA/mo_infantry_eq_2027.dds` | `e96de981` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_USA_mo_inf_mass_2035_medium` | IND_ELEC | `gfx/interface/technologies/mo_countries/USA/mo_infantry_eq_2035_mass.dds` | `749404ad` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_USA_mo_infantry_eq_1960_medium` | INF | `gfx/interface/technologies/mo_countries/USA/mo_infantry_eq_1960.dds` | `b4abac41` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_USA_mo_infantry_eq_1980_medium` | INF | `gfx/interface/technologies/mo_countries/USA/mo_infantry_eq_1980.dds` | `64d3e60f` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_USA_mo_infantry_eq_2000_medium` | INF | `gfx/interface/technologies/mo_countries/USA/mo_infantry_eq_2000.dds` | `5d542933` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_USA_mo_infantry_eq_2018_medium` | INF | `gfx/interface/technologies/mo_countries/USA/mo_infantry_eq_2018.dds` | `ae9ee71e` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_USA_mo_infantry_eq_2027_medium` | INF | `gfx/interface/technologies/mo_countries/USA/mo_infantry_eq_2027.dds` | `e96de981` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_USA_mo_infantry_eq_2035_mass_medium` | INF | `gfx/interface/technologies/mo_countries/USA/mo_infantry_eq_2035_mass.dds` | `749404ad` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_USA_mo_integrated_bmd_2028_medium` | SAM | `gfx/interface/technologies/mo_countries/USA/mo_sam_2027.dds` | `e4249118` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_USA_mo_mbt_1960_medium` | MBT | `gfx/interface/technologies/mo_countries/USA/mo_mbt_1960.dds` | `9048fb3a` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_USA_mo_mbt_1980_medium` | MBT | `gfx/interface/technologies/mo_countries/USA/mo_mbt_1980.dds` | `445330f1` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_USA_mo_mbt_2000_medium` | MBT | `gfx/interface/technologies/mo_countries/USA/mo_mbt_2000.dds` | `5ab4ba4f` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_USA_mo_mbt_2024_medium` | MBT | `gfx/interface/technologies/mo_countries/USA/mo_mbt_2024.dds` | `002d2c2f` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_USA_mo_mbt_2030_aps_medium` | MBT | `gfx/interface/technologies/mo_countries/USA/mo_mbt_2030_aps.dds` | `74ef9039` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_USA_mo_mbt_2035_mob_medium` | MBT | `gfx/interface/technologies/mo_countries/USA/mo_mbt_2035_mob.dds` | `305333f1` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_USA_mo_mbt_aps_2030_medium` | MBT | `gfx/interface/technologies/mo_countries/USA/mo_mbt_2030_aps.dds` | `74ef9039` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_USA_mo_mbt_gen3_2000_medium` | MBT | `gfx/interface/technologies/mo_countries/USA/mo_mbt_2000.dds` | `5ab4ba4f` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_USA_mo_mbt_gen3p_2024_medium` | MBT | `gfx/interface/technologies/mo_countries/USA/mo_mbt_2024.dds` | `002d2c2f` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_USA_mo_mbt_mob_2035_medium` | MBT | `gfx/interface/technologies/mo_countries/USA/mo_mbt_2035_mob.dds` | `305333f1` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_USA_mo_precision_mlrs_2021_medium` | MLRS | `gfx/interface/technologies/mo_countries/USA/mo_arty_2024_gmlrs.dds` | `0c468057` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_USA_mo_sam_2000_medium` | SAM | `gfx/interface/technologies/mo_countries/USA/mo_sam_2000.dds` | `e4249118` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_USA_mo_sam_2027_medium` | SAM | `gfx/interface/technologies/mo_countries/USA/mo_sam_2027.dds` | `e4249118` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_USA_mo_sam_long_range_2024_medium` | SAM | `gfx/interface/technologies/mo_countries/USA/mo_sam_2000.dds` | `e4249118` | VERIFIED_VISUAL |
+| `interface/zz_mo_country_icons.gfx` | `GFX_USA_mo_uav_recon_2020_medium` | UAV | `gfx/interface/technologies/mo_countries/USA/mo_drone_recon_2010.dds` | `93742625` | VERIFIED_VISUAL |
+| `interface/zz_mo_plane_modules.gfx` | `GFX_aa_cannon_1_medium` | AIR | `gfx/interface/technologies/mo_modules/aam_3.dds` | `bd50ed36` | VERIFIED_VISUAL |
+| `interface/zz_mo_plane_modules.gfx` | `GFX_aa_cannon_2_medium` | AIR | `gfx/interface/technologies/mo_modules/aam_4.dds` | `db5d4b20` | VERIFIED_VISUAL |
+| `interface/zz_mo_plane_modules.gfx` | `GFX_aa_cannon_3_medium` | AIR | `gfx/interface/technologies/mo_modules/aam_6.dds` | `55a2a972` | VERIFIED_VISUAL |
+| `interface/zz_mo_plane_modules.gfx` | `GFX_aa_hmg_medium` | AIR | `gfx/interface/technologies/mo_modules/aam_2.dds` | `8daf791b` | VERIFIED_VISUAL |
+| `interface/zz_mo_plane_modules.gfx` | `GFX_aa_lmg_medium` | AIR | `gfx/interface/technologies/mo_modules/aam_1.dds` | `071498e0` | VERIFIED_VISUAL |
+| `interface/zz_mo_plane_modules.gfx` | `GFX_air_torpedoe_1_medium` | AIR | `gfx/interface/technologies/mo_modules/asm_1.dds` | `f3828162` | VERIFIED_VISUAL |
+| `interface/zz_mo_plane_modules.gfx` | `GFX_air_torpedoe_2_medium` | AIR | `gfx/interface/technologies/mo_modules/asm_3.dds` | `40bd2f89` | VERIFIED_VISUAL |
+| `interface/zz_mo_plane_modules.gfx` | `GFX_air_torpedoe_3_medium` | AIR | `gfx/interface/technologies/mo_modules/asm_5.dds` | `167bff55` | VERIFIED_VISUAL |
+| `interface/zz_mo_plane_modules.gfx` | `GFX_armor_piercing_bombs_medium` | AIR | `gfx/interface/technologies/mo_modules/ag_2.dds` | `508b7bd1` | VERIFIED_VISUAL |
+| `interface/zz_mo_plane_modules.gfx` | `GFX_early_bombs_medium` | AIR | `gfx/interface/technologies/mo_modules/ag_1.dds` | `2dfe3fec` | VERIFIED_VISUAL |
+| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_aircraft_cannon_1_1x` | AIR | `gfx/interface/technologies/mo_modules/aam_3.dds` | `bd50ed36` | VERIFIED_VISUAL |
+| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_aircraft_cannon_1_2x` | AIR | `gfx/interface/technologies/mo_modules/aam_4.dds` | `db5d4b20` | VERIFIED_VISUAL |
+| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_aircraft_cannon_2_1x` | AIR | `gfx/interface/technologies/mo_modules/aam_5.dds` | `9fc2cbe6` | VERIFIED_VISUAL |
+| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_aircraft_cannon_2_2x` | AIR | `gfx/interface/technologies/mo_modules/aam_6.dds` | `55a2a972` | VERIFIED_VISUAL |
+| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_bomb_locks` | AIR | `gfx/interface/technologies/mo_modules/ag_2.dds` | `508b7bd1` | VERIFIED_VISUAL |
+| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_engine_1_1x` | AIR | `gfx/interface/technologies/mo_modules/jet_mod_1_1x.dds` | `01b49aa8` | VERIFIED_VISUAL |
+| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_engine_1_2x` | AIR | `gfx/interface/technologies/mo_modules/jet_mod_1_2x.dds` | `ac2ed2b7` | VERIFIED_VISUAL |
+| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_engine_1_3x` | AIR | `gfx/interface/technologies/mo_modules/jet_mod_1_3x.dds` | `ac2ed2b7` | PROXY_OK |
+| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_engine_1_4x` | AIR | `gfx/interface/technologies/mo_modules/jet_mod_1_4x.dds` | `a8b1ae01` | VERIFIED_VISUAL |
+| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_engine_1_6x` | AIR | `gfx/interface/technologies/mo_modules/jet_mod_1_6x.dds` | `6319032a` | VERIFIED_VISUAL |
+| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_engine_2_1x` | AIR | `gfx/interface/technologies/mo_modules/jet_mod_2_1x.dds` | `a094f795` | VERIFIED_VISUAL |
+| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_engine_2_2x` | AIR | `gfx/interface/technologies/mo_modules/jet_mod_2_2x.dds` | `bf3f5211` | VERIFIED_VISUAL |
+| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_engine_2_3x` | AIR | `gfx/interface/technologies/mo_modules/jet_mod_2_3x.dds` | `bf3f5211` | PROXY_OK |
+| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_engine_2_4x` | AIR | `gfx/interface/technologies/mo_modules/jet_mod_2_4x.dds` | `a0e2a703` | VERIFIED_VISUAL |
+| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_engine_2_6x` | AIR | `gfx/interface/technologies/mo_modules/jet_mod_2_6x.dds` | `61fee66e` | VERIFIED_VISUAL |
+| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_engine_3_1x` | AIR | `gfx/interface/technologies/mo_modules/jet_mod_3_1x.dds` | `94b1a730` | VERIFIED_VISUAL |
+| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_engine_3_2x` | AIR | `gfx/interface/technologies/mo_modules/jet_mod_3_2x.dds` | `54dc732c` | VERIFIED_VISUAL |
+| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_engine_3_3x` | AIR | `gfx/interface/technologies/mo_modules/jet_mod_3_3x.dds` | `54dc732c` | PROXY_OK |
+| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_engine_3_4x` | AIR | `gfx/interface/technologies/mo_modules/jet_mod_3_4x.dds` | `7dc1c634` | VERIFIED_VISUAL |
+| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_engine_3_6x` | AIR | `gfx/interface/technologies/mo_modules/jet_mod_3_6x.dds` | `17a1bcc3` | VERIFIED_VISUAL |
+| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_engine_4_1x` | AIR | `gfx/interface/technologies/mo_modules/jet_mod_4_1x.dds` | `e704ae65` | VERIFIED_VISUAL |
+| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_engine_4_2x` | AIR | `gfx/interface/technologies/mo_modules/jet_mod_4_2x.dds` | `b599cc44` | VERIFIED_VISUAL |
+| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_engine_4_3x` | AIR | `gfx/interface/technologies/mo_modules/jet_mod_4_3x.dds` | `b599cc44` | PROXY_OK |
+| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_engine_4_4x` | AIR | `gfx/interface/technologies/mo_modules/jet_mod_4_4x.dds` | `1ae1f554` | VERIFIED_VISUAL |
+| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_engine_4_6x` | AIR | `gfx/interface/technologies/mo_modules/jet_mod_4_6x.dds` | `d5dd9b36` | VERIFIED_VISUAL |
+| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_heavy_mg_2x` | AIR | `gfx/interface/technologies/mo_modules/aam_2.dds` | `8daf791b` | VERIFIED_VISUAL |
+| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_heavy_mg_4x` | AIR | `gfx/interface/technologies/mo_modules/aam_3.dds` | `bd50ed36` | VERIFIED_VISUAL |
+| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_jet_engine_1x` | AIR | `gfx/interface/technologies/mo_modules/jet_mod_5_1x.dds` | `e2081a65` | VERIFIED_VISUAL |
+| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_jet_engine_2x` | AIR | `gfx/interface/technologies/mo_modules/jet_mod_5_2x.dds` | `fce61753` | VERIFIED_VISUAL |
+| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_jet_engine_3x` | AIR | `gfx/interface/technologies/mo_modules/jet_mod_5_3x.dds` | `fce61753` | PROXY_OK |
+| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_jet_engine_4x` | AIR | `gfx/interface/technologies/mo_modules/jet_mod_5_4x.dds` | `44124c8e` | VERIFIED_VISUAL |
+| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_jet_engine_6x` | AIR | `gfx/interface/technologies/mo_modules/jet_mod_5_6x.dds` | `e01d5bc2` | VERIFIED_VISUAL |
+| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_jet_engine_axial_1x` | AIR | `gfx/interface/technologies/mo_modules/jet_mod_6_1x.dds` | `e2408e64` | VERIFIED_VISUAL |
+| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_jet_engine_axial_2x` | AIR | `gfx/interface/technologies/mo_modules/jet_mod_6_2x.dds` | `f7597e64` | VERIFIED_VISUAL |
+| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_jet_engine_axial_3x` | AIR | `gfx/interface/technologies/mo_modules/jet_mod_6_3x.dds` | `f7597e64` | PROXY_OK |
+| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_jet_engine_axial_4x` | AIR | `gfx/interface/technologies/mo_modules/jet_mod_6_4x.dds` | `7632cdd9` | VERIFIED_VISUAL |
+| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_jet_engine_axial_6x` | AIR | `gfx/interface/technologies/mo_modules/jet_mod_6_6x.dds` | `fbc9c243` | VERIFIED_VISUAL |
+| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_light_mg_2x` | AIR | `gfx/interface/technologies/mo_modules/autocannon_modern.dds` | `5bdf86df` | VERIFIED_VISUAL |
+| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_light_mg_4x` | AIR | `gfx/interface/technologies/mo_modules/aam_1.dds` | `071498e0` | VERIFIED_VISUAL |
+| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_mo_aam_bvr_1` | AIR | `gfx/interface/technologies/mo_modules/aam_2.dds` | `8daf791b` | VERIFIED_VISUAL |
+| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_mo_aam_bvr_2` | AIR | `gfx/interface/technologies/mo_modules/aam_3.dds` | `bd50ed36` | VERIFIED_VISUAL |
+| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_mo_aam_bvr_3` | AIR | `gfx/interface/technologies/mo_modules/aam_5.dds` | `9fc2cbe6` | VERIFIED_VISUAL |
+| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_mo_aam_bvr_4` | AIR | `gfx/interface/technologies/mo_modules/aam_6.dds` | `55a2a972` | VERIFIED_VISUAL |
+| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_mo_aam_ir_1` | AIR | `gfx/interface/technologies/mo_modules/aam_1.dds` | `071498e0` | VERIFIED_VISUAL |
+| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_mo_aam_ir_2` | AIR | `gfx/interface/technologies/mo_modules/aam_2.dds` | `8daf791b` | VERIFIED_VISUAL |
+| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_mo_aam_ir_3` | AIR | `gfx/interface/technologies/mo_modules/aam_3.dds` | `bd50ed36` | VERIFIED_VISUAL |
+| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_mo_aam_ir_4` | AIR | `gfx/interface/technologies/mo_modules/aam_4.dds` | `db5d4b20` | VERIFIED_VISUAL |
+| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_mo_agm_1` | AIR | `gfx/interface/technologies/mo_modules/ag_1.dds` | `2dfe3fec` | VERIFIED_VISUAL |
+| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_mo_agm_2` | AIR | `gfx/interface/technologies/mo_modules/ag_2.dds` | `508b7bd1` | VERIFIED_VISUAL |
+| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_mo_agm_3` | AIR | `gfx/interface/technologies/mo_modules/ag_3.dds` | `bf65f528` | VERIFIED_VISUAL |
+| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_mo_ashm_1` | AIR | `gfx/interface/technologies/mo_modules/asm_1.dds` | `f3828162` | VERIFIED_VISUAL |
+| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_mo_ashm_2` | AIR | `gfx/interface/technologies/mo_modules/asm_3.dds` | `40bd2f89` | VERIFIED_VISUAL |
+| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_mo_ashm_3` | AIR | `gfx/interface/technologies/mo_modules/asm_5.dds` | `167bff55` | VERIFIED_VISUAL |
+| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_mo_autocannon_modern` | AIR | `gfx/interface/technologies/mo_modules/autocannon_modern.dds` | `5bdf86df` | VERIFIED_VISUAL |
+| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_mo_jet_engine_1_1x` | AIR | `gfx/interface/technologies/mo_modules/jet_mod_1_1x.dds` | `01b49aa8` | VERIFIED_VISUAL |
+| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_mo_jet_engine_1_2x` | AIR | `gfx/interface/technologies/mo_modules/jet_mod_1_2x.dds` | `ac2ed2b7` | VERIFIED_VISUAL |
+| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_mo_jet_engine_1_3x` | AIR | `gfx/interface/technologies/mo_modules/jet_mod_1_3x.dds` | `ac2ed2b7` | PROXY_OK |
+| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_mo_jet_engine_1_4x` | AIR | `gfx/interface/technologies/mo_modules/jet_mod_1_4x.dds` | `a8b1ae01` | VERIFIED_VISUAL |
+| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_mo_jet_engine_1_6x` | AIR | `gfx/interface/technologies/mo_modules/jet_mod_1_6x.dds` | `6319032a` | VERIFIED_VISUAL |
+| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_mo_jet_engine_2_1x` | AIR | `gfx/interface/technologies/mo_modules/jet_mod_2_1x.dds` | `a094f795` | VERIFIED_VISUAL |
+| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_mo_jet_engine_2_2x` | AIR | `gfx/interface/technologies/mo_modules/jet_mod_2_2x.dds` | `bf3f5211` | VERIFIED_VISUAL |
+| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_mo_jet_engine_2_3x` | AIR | `gfx/interface/technologies/mo_modules/jet_mod_2_3x.dds` | `bf3f5211` | PROXY_OK |
+| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_mo_jet_engine_2_4x` | AIR | `gfx/interface/technologies/mo_modules/jet_mod_2_4x.dds` | `a0e2a703` | VERIFIED_VISUAL |
+| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_mo_jet_engine_2_6x` | AIR | `gfx/interface/technologies/mo_modules/jet_mod_2_6x.dds` | `61fee66e` | VERIFIED_VISUAL |
+| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_mo_jet_engine_3_1x` | AIR | `gfx/interface/technologies/mo_modules/jet_mod_3_1x.dds` | `94b1a730` | VERIFIED_VISUAL |
+| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_mo_jet_engine_3_2x` | AIR | `gfx/interface/technologies/mo_modules/jet_mod_3_2x.dds` | `54dc732c` | VERIFIED_VISUAL |
+| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_mo_jet_engine_3_3x` | AIR | `gfx/interface/technologies/mo_modules/jet_mod_3_3x.dds` | `54dc732c` | PROXY_OK |
+| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_mo_jet_engine_3_4x` | AIR | `gfx/interface/technologies/mo_modules/jet_mod_3_4x.dds` | `7dc1c634` | VERIFIED_VISUAL |
+| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_mo_jet_engine_3_6x` | AIR | `gfx/interface/technologies/mo_modules/jet_mod_3_6x.dds` | `17a1bcc3` | VERIFIED_VISUAL |
+| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_mo_jet_engine_4_1x` | AIR | `gfx/interface/technologies/mo_modules/jet_mod_4_1x.dds` | `e704ae65` | VERIFIED_VISUAL |
+| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_mo_jet_engine_4_2x` | AIR | `gfx/interface/technologies/mo_modules/jet_mod_4_2x.dds` | `b599cc44` | VERIFIED_VISUAL |
+| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_mo_jet_engine_4_3x` | AIR | `gfx/interface/technologies/mo_modules/jet_mod_4_3x.dds` | `b599cc44` | PROXY_OK |
+| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_mo_jet_engine_4_4x` | AIR | `gfx/interface/technologies/mo_modules/jet_mod_4_4x.dds` | `1ae1f554` | VERIFIED_VISUAL |
+| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_mo_jet_engine_4_6x` | AIR | `gfx/interface/technologies/mo_modules/jet_mod_4_6x.dds` | `d5dd9b36` | VERIFIED_VISUAL |
+| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_mo_jet_engine_5_1x` | AIR | `gfx/interface/technologies/mo_modules/jet_mod_5_1x.dds` | `e2081a65` | VERIFIED_VISUAL |
+| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_mo_jet_engine_5_2x` | AIR | `gfx/interface/technologies/mo_modules/jet_mod_5_2x.dds` | `fce61753` | VERIFIED_VISUAL |
+| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_mo_jet_engine_5_3x` | AIR | `gfx/interface/technologies/mo_modules/jet_mod_5_3x.dds` | `fce61753` | PROXY_OK |
+| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_mo_jet_engine_5_4x` | AIR | `gfx/interface/technologies/mo_modules/jet_mod_5_4x.dds` | `44124c8e` | VERIFIED_VISUAL |
+| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_mo_jet_engine_5_6x` | AIR | `gfx/interface/technologies/mo_modules/jet_mod_5_6x.dds` | `e01d5bc2` | VERIFIED_VISUAL |
+| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_mo_jet_engine_6_1x` | AIR | `gfx/interface/technologies/mo_modules/jet_mod_6_1x.dds` | `e2408e64` | VERIFIED_VISUAL |
+| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_mo_jet_engine_6_2x` | AIR | `gfx/interface/technologies/mo_modules/jet_mod_6_2x.dds` | `f7597e64` | VERIFIED_VISUAL |
+| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_mo_jet_engine_6_3x` | AIR | `gfx/interface/technologies/mo_modules/jet_mod_6_3x.dds` | `f7597e64` | PROXY_OK |
+| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_mo_jet_engine_6_4x` | AIR | `gfx/interface/technologies/mo_modules/jet_mod_6_4x.dds` | `7632cdd9` | VERIFIED_VISUAL |
+| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_mo_jet_engine_6_6x` | AIR | `gfx/interface/technologies/mo_modules/jet_mod_6_6x.dds` | `fbc9c243` | VERIFIED_VISUAL |
+| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_mo_kab_1` | AIR | `gfx/interface/technologies/mo_modules/ag_2.dds` | `508b7bd1` | VERIFIED_VISUAL |
+| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_mo_kab_2` | AIR | `gfx/interface/technologies/mo_modules/ag_3.dds` | `bf65f528` | VERIFIED_VISUAL |
+| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_mo_kab_3` | AIR | `gfx/interface/technologies/mo_modules/ag_4.dds` | `5fd2b76a` | VERIFIED_VISUAL |
+| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_torpedo_mounting` | AIR | `gfx/interface/technologies/mo_modules/asm_1.dds` | `f3828162` | VERIFIED_VISUAL |
+| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_torpedo_mounting_2` | AIR | `gfx/interface/technologies/mo_modules/asm_3.dds` | `40bd2f89` | VERIFIED_VISUAL |
+| `interface/zz_mo_plane_modules.gfx` | `GFX_EMI_torpedo_mounting_3` | AIR | `gfx/interface/technologies/mo_modules/asm_5.dds` | `167bff55` | VERIFIED_VISUAL |
+| `interface/zz_mo_plane_modules.gfx` | `GFX_engines_1_medium` | AIR | `gfx/interface/technologies/mo_modules/jet_tech_1.dds` | `4743223c` | VERIFIED_VISUAL |
+| `interface/zz_mo_plane_modules.gfx` | `GFX_engines_2_medium` | AIR | `gfx/interface/technologies/mo_modules/jet_tech_2.dds` | `d258bb5b` | VERIFIED_VISUAL |
+| `interface/zz_mo_plane_modules.gfx` | `GFX_engines_3_medium` | AIR | `gfx/interface/technologies/mo_modules/jet_tech_3.dds` | `f37b9297` | VERIFIED_VISUAL |
+| `interface/zz_mo_plane_modules.gfx` | `GFX_engines_4_medium` | AIR | `gfx/interface/technologies/mo_modules/jet_tech_4.dds` | `ffb9c927` | VERIFIED_VISUAL |
+| `interface/zz_mo_plane_modules.gfx` | `GFX_heavy_bombs_medium` | AIR | `gfx/interface/technologies/mo_modules/ag_3.dds` | `bf65f528` | VERIFIED_VISUAL |
+| `interface/zz_mo_plane_modules.gfx` | `GFX_mo_jet_engines_5_medium` | AIR | `gfx/interface/technologies/mo_modules/jet_tech_5.dds` | `399a5b81` | VERIFIED_VISUAL |
+| `interface/zz_mo_plane_modules.gfx` | `GFX_mo_jet_engines_6_medium` | AIR | `gfx/interface/technologies/mo_modules/jet_tech_6.dds` | `d5550113` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_advanced_computing_machine_medium` | IND_ELEC | `gfx/interface/technologies/mo/advanced_computing_machine.dds` | `05b2b9f2` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_advanced_heavy_tank_chassis_medium` | MBT | `gfx/interface/technologies/mo/advanced_heavy_tank_chassis.dds` | `3836b17a` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_advanced_heavy_tank_medium` | MBT | `gfx/interface/technologies/mo/advanced_heavy_tank.dds` | `3836b17a` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_advanced_infantry_weapons_medium` | INF | `gfx/interface/technologies/mo/advanced_infantry_weapons.dds` | `2b577495` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_advanced_infantry_weapons2_medium` | INF | `gfx/interface/technologies/mo/advanced_infantry_weapons2.dds` | `e3df8180` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_advanced_large_airframe_medium` | AIR | `gfx/interface/technologies/mo/advanced_large_airframe.dds` | `81d1c8f6` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_advanced_light_tank_chassis_medium` | MBT | `gfx/interface/technologies/mo/advanced_light_tank_chassis.dds` | `382bc14d` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_advanced_light_tank_medium` | AFV | `gfx/interface/technologies/mo/advanced_light_tank.dds` | `382bc14d` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_advanced_machine_tools_medium` | IND_ELEC | `gfx/interface/technologies/mo/advanced_machine_tools.dds` | `1b1292da` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_advanced_medium_airframe_medium` | AIR | `gfx/interface/technologies/mo/advanced_medium_airframe.dds` | `6e3bf3f0` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_advanced_medium_tank_chassis_medium` | MBT | `gfx/interface/technologies/mo/advanced_medium_tank_chassis.dds` | `3836b17a` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_advanced_medium_tank_medium` | MBT | `gfx/interface/technologies/mo/advanced_medium_tank.dds` | `3836b17a` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_advanced_ship_hull_carrier_medium` | NAVY | `gfx/interface/technologies/mo/advanced_ship_hull_carrier.dds` | `f872e53a` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_advanced_ship_hull_cruiser_medium` | NAVY | `gfx/interface/technologies/mo/advanced_ship_hull_cruiser.dds` | `27c79ea5` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_advanced_ship_hull_heavy_medium` | NAVY | `gfx/interface/technologies/mo/advanced_ship_hull_heavy.dds` | `f77ca3e5` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_advanced_ship_hull_light_medium` | NAVY | `gfx/interface/technologies/mo/advanced_ship_hull_light.dds` | `27c79ea5` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_advanced_ship_hull_submarine_medium` | NAVY | `gfx/interface/technologies/mo/advanced_ship_hull_submarine.dds` | `30400fbb` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_advanced_small_airframe_medium` | AIR | `gfx/interface/technologies/mo/advanced_small_airframe.dds` | `4b66ae90` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_advanced_submarine_medium` | NAVY | `gfx/interface/technologies/mo/advanced_submarine.dds` | `30400fbb` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_amphibious_tank_chassis_medium` | MBT | `gfx/interface/technologies/mo/amphibious_tank_chassis.dds` | `07f30b0b` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_antiair1_medium` | SAM | `gfx/interface/technologies/mo/antiair1.dds` | `9ce888fc` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_antiair2_medium` | SAM | `gfx/interface/technologies/mo/antiair2.dds` | `a73024e1` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_antiair3_medium` | SAM | `gfx/interface/technologies/mo/antiair3.dds` | `3175a45c` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_antitank1_medium` | ATGM | `gfx/interface/technologies/mo/antitank1.dds` | `55ecf262` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_antitank2_medium` | ATGM | `gfx/interface/technologies/mo/antitank2.dds` | `36e388de` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_antitank3_medium` | ATGM | `gfx/interface/technologies/mo/antitank3.dds` | `b022b83b` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_armor_tech_1_medium` | IND_ELEC | `gfx/interface/technologies/mo/armor_tech_1.dds` | `045fbc5d` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_armor_tech_2_medium` | IND_ELEC | `gfx/interface/technologies/mo/armor_tech_2.dds` | `d3b2ecab` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_armor_tech_3_medium` | IND_ELEC | `gfx/interface/technologies/mo/armor_tech_3.dds` | `5e5b3d62` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_armor_tech_4_medium` | IND_ELEC | `gfx/interface/technologies/mo/armor_tech_4.dds` | `89659ad4` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_artillery1_medium` | ARTY | `gfx/interface/technologies/mo/artillery1.dds` | `f21c76f0` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_artillery2_medium` | ARTY | `gfx/interface/technologies/mo/artillery2.dds` | `f2a30603` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_artillery3_medium` | ARTY | `gfx/interface/technologies/mo/artillery3.dds` | `f21c76f0` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_assembly_line_production_medium` | IND_ELEC | `gfx/interface/technologies/mo/assembly_line_production.dds` | `78454c53` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_atomic_research_medium` | IND_ELEC | `gfx/interface/technologies/mo/atomic_research.dds` | `c9f18479` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_basic_carrier_medium` | NAVY | `gfx/interface/technologies/mo/basic_carrier.dds` | `7b341707` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_basic_destroyer_medium` | NAVY | `gfx/interface/technologies/mo/basic_destroyer.dds` | `a3e99c54` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_basic_heavy_tank_chassis_medium` | MBT | `gfx/interface/technologies/mo/basic_heavy_tank_chassis.dds` | `2715ad78` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_basic_heavy_tank_medium` | MBT | `gfx/interface/technologies/mo/basic_heavy_tank.dds` | `2715ad78` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_basic_large_airframe_medium` | AIR | `gfx/interface/technologies/mo/basic_large_airframe.dds` | `5909bf17` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_basic_light_tank_chassis_medium` | MBT | `gfx/interface/technologies/mo/basic_light_tank_chassis.dds` | `aea1e95e` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_basic_light_tank_medium` | AFV | `gfx/interface/technologies/mo/basic_light_tank.dds` | `aea1e95e` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_basic_machine_tools_medium` | IND_ELEC | `gfx/interface/technologies/mo/basic_machine_tools.dds` | `308e0adf` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_basic_medium_airframe_medium` | AIR | `gfx/interface/technologies/mo/basic_medium_airframe.dds` | `92d730dc` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_basic_medium_tank_chassis_medium` | MBT | `gfx/interface/technologies/mo/basic_medium_tank_chassis.dds` | `2715ad78` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_basic_medium_tank_medium` | MBT | `gfx/interface/technologies/mo/basic_medium_tank.dds` | `2715ad78` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_basic_ship_hull_carrier_medium` | NAVY | `gfx/interface/technologies/mo/basic_ship_hull_carrier.dds` | `9d346062` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_basic_ship_hull_cruiser_medium` | NAVY | `gfx/interface/technologies/mo/basic_ship_hull_cruiser.dds` | `a3e99c54` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_basic_ship_hull_heavy_medium` | NAVY | `gfx/interface/technologies/mo/basic_ship_hull_heavy.dds` | `d813a75e` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_basic_ship_hull_light_medium` | NAVY | `gfx/interface/technologies/mo/basic_ship_hull_light.dds` | `a3e99c54` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_basic_ship_hull_submarine_medium` | NAVY | `gfx/interface/technologies/mo/basic_ship_hull_submarine.dds` | `cc900484` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_basic_small_airframe_medium` | AIR | `gfx/interface/technologies/mo/basic_small_airframe.dds` | `e87f5ac7` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_basic_submarine_medium` | NAVY | `gfx/interface/technologies/mo/basic_submarine.dds` | `cc900484` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_basic_train_medium` | TRAIN | `gfx/interface/technologies/mo/modern_train_1.dds` | `55722506` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_bba_early_transport_plane_medium` | AIR | `gfx/interface/technologies/mo/bba_early_transport_plane.dds` | `f563ef49` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_bba_improved_transport_plane_medium` | AIR | `gfx/interface/technologies/mo/bba_improved_transport_plane.dds` | `c838ba5e` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_bba_strategic_airlifter_medium` | AIR | `gfx/interface/technologies/mo/bba_strategic_airlifter.dds` | `04b05f29` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_CAS1_medium` | AIR | `gfx/interface/technologies/mo/CAS1.dds` | `feea97f2` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_CAS2_medium` | AIR | `gfx/interface/technologies/mo/CAS2.dds` | `8c3c9383` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_CAS3_medium` | AIR | `gfx/interface/technologies/mo/CAS3.dds` | `8c3c9383` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_cavity_magnatron_medium` | IND_ELEC | `gfx/interface/technologies/mo/cavity_magnatron.dds` | `1849a17b` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_centimetric_radar_medium` | IND_ELEC | `gfx/interface/technologies/mo/centimetric_radar.dds` | `1849a17b` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_computing_machine_medium` | IND_ELEC | `gfx/interface/technologies/mo/computing_machine.dds` | `a6214a4f` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_concentrated_industry_medium` | IND_ELEC | `gfx/interface/technologies/mo/concentrated_industry.dds` | `2e3bc4f7` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_concentrated_industry2_medium` | IND_ELEC | `gfx/interface/technologies/mo/concentrated_industry2.dds` | `4d60db09` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_concentrated_industry3_medium` | IND_ELEC | `gfx/interface/technologies/mo/concentrated_industry3.dds` | `cc46160a` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_concentrated_industry4_medium` | IND_ELEC | `gfx/interface/technologies/mo/concentrated_industry4.dds` | `e22de110` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_concentrated_industry5_medium` | IND_ELEC | `gfx/interface/technologies/mo/concentrated_industry5.dds` | `5c401a41` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_construction1_medium` | IND_ELEC | `gfx/interface/technologies/mo/construction1.dds` | `9c2d2178` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_construction2_medium` | IND_ELEC | `gfx/interface/technologies/mo/construction2.dds` | `468710cf` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_construction3_medium` | IND_ELEC | `gfx/interface/technologies/mo/construction3.dds` | `68510fc3` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_construction4_medium` | IND_ELEC | `gfx/interface/technologies/mo/construction4.dds` | `3f3e13b3` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_construction5_medium` | IND_ELEC | `gfx/interface/technologies/mo/construction5.dds` | `1cb14a75` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_cruiser_submarines_medium` | NAVY | `gfx/interface/technologies/mo/cruiser_submarines.dds` | `29632cb5` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_dispersed_industry_medium` | IND_ELEC | `gfx/interface/technologies/mo/dispersed_industry.dds` | `765d506e` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_dispersed_industry2_medium` | IND_ELEC | `gfx/interface/technologies/mo/dispersed_industry2.dds` | `621366e0` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_dispersed_industry3_medium` | IND_ELEC | `gfx/interface/technologies/mo/dispersed_industry3.dds` | `345ef304` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_dispersed_industry4_medium` | IND_ELEC | `gfx/interface/technologies/mo/dispersed_industry4.dds` | `d1e176c7` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_dispersed_industry5_medium` | IND_ELEC | `gfx/interface/technologies/mo/dispersed_industry5.dds` | `5e48c949` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_early_carrier_medium` | NAVY | `gfx/interface/technologies/mo/early_carrier.dds` | `9d346062` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_early_destroyer_medium` | NAVY | `gfx/interface/technologies/mo/early_destroyer.dds` | `a3e99c54` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_early_fighter_medium` | AIR | `gfx/interface/technologies/mo/early_fighter.dds` | `cb062b51` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_early_ship_hull_carrier_medium` | NAVY | `gfx/interface/technologies/mo/early_ship_hull_carrier.dds` | `9d346062` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_early_ship_hull_cruiser_medium` | NAVY | `gfx/interface/technologies/mo/early_ship_hull_cruiser.dds` | `b3b10264` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_early_ship_hull_heavy_medium` | NAVY | `gfx/interface/technologies/mo/early_ship_hull_heavy.dds` | `158f5c2e` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_early_ship_hull_light_medium` | NAVY | `gfx/interface/technologies/mo/early_ship_hull_light.dds` | `b3b10264` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_early_ship_hull_submarine_medium` | NAVY | `gfx/interface/technologies/mo/early_ship_hull_submarine.dds` | `7c3e223b` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_early_submarine_medium` | NAVY | `gfx/interface/technologies/mo/early_submarine.dds` | `7c3e223b` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_electronic_mechanical_engineering_medium` | AIR | `gfx/interface/technologies/mo/electronic_mechanical_engineering.dds` | `2f253698` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_excavation1_medium` | IND_ELEC | `gfx/interface/technologies/mo/excavation1.dds` | `d015d4b1` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_excavation2_medium` | IND_ELEC | `gfx/interface/technologies/mo/excavation2.dds` | `8573924c` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_excavation3_medium` | IND_ELEC | `gfx/interface/technologies/mo/excavation3.dds` | `971ed27d` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_excavation4_medium` | IND_ELEC | `gfx/interface/technologies/mo/excavation4.dds` | `aef1cce5` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_excavation5_medium` | IND_ELEC | `gfx/interface/technologies/mo/excavation5.dds` | `f98b0d51` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_fighter1_medium` | AIR | `gfx/interface/technologies/mo/fighter1.dds` | `e87f5ac7` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_fighter2_medium` | AIR | `gfx/interface/technologies/mo/fighter2.dds` | `743e2d44` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_fighter3_medium` | AIR | `gfx/interface/technologies/mo/fighter3.dds` | `4b66ae90` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_fire_control_methods_1_medium` | IND_ELEC | `gfx/interface/technologies/mo/fire_control_methods_1.dds` | `2f253698` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_fire_control_methods_2_medium` | IND_ELEC | `gfx/interface/technologies/mo/fire_control_methods_2.dds` | `fc29d399` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_fire_control_methods_3_medium` | IND_ELEC | `gfx/interface/technologies/mo/fire_control_methods_3.dds` | `dde9af12` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_flexible_line_medium` | IND_ELEC | `gfx/interface/technologies/mo/flexible_line.dds` | `112c00cc` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_fuel_refining_medium` | IND_ELEC | `gfx/interface/technologies/mo/fuel_refining.dds` | `0606a925` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_fuel_refining2_medium` | IND_ELEC | `gfx/interface/technologies/mo/fuel_refining2.dds` | `966c9781` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_fuel_refining3_medium` | IND_ELEC | `gfx/interface/technologies/mo/fuel_refining3.dds` | `a5e7b076` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_fuel_refining4_medium` | IND_ELEC | `gfx/interface/technologies/mo/fuel_refining4.dds` | `103f2e64` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_fuel_refining5_medium` | IND_ELEC | `gfx/interface/technologies/mo/fuel_refining5.dds` | `5bcaad57` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_fuel_silos_medium` | IND_ELEC | `gfx/interface/technologies/mo/fuel_silos.dds` | `39930cf7` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_gw_artillery_medium` | ARTY | `gfx/interface/technologies/mo/gw_artillery.dds` | `12b0f754` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_gwtank_chassis_medium` | MBT | `gfx/interface/technologies/mo/gwtank_chassis.dds` | `a3cae0da` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_gwtank_medium` | IND_ELEC | `gfx/interface/technologies/mo/gwtank.dds` | `a3cae0da` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_improved_carrier_medium` | NAVY | `gfx/interface/technologies/mo/improved_carrier.dds` | `f872e53a` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_improved_computing_machine_medium` | IND_ELEC | `gfx/interface/technologies/mo/improved_computing_machine.dds` | `67fe68e7` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_improved_destroyer_medium` | NAVY | `gfx/interface/technologies/mo/improved_destroyer.dds` | `27c79ea5` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_improved_heavy_tank_chassis_medium` | MBT | `gfx/interface/technologies/mo/improved_heavy_tank_chassis.dds` | `df4a33db` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_improved_heavy_tank_medium` | MBT | `gfx/interface/technologies/mo/improved_heavy_tank.dds` | `df4a33db` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_improved_infantry_weapons_2_medium` | INF | `gfx/interface/technologies/mo/improved_infantry_weapons_2.dds` | `d78a55d7` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_improved_infantry_weapons_medium` | INF | `gfx/interface/technologies/mo/improved_infantry_weapons.dds` | `7b46f292` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_improved_large_airframe_medium` | AIR | `gfx/interface/technologies/mo/improved_large_airframe.dds` | `f803cc73` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_improved_light_tank_chassis_medium` | MBT | `gfx/interface/technologies/mo/improved_light_tank_chassis.dds` | `ecc4b467` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_improved_light_tank_medium` | AFV | `gfx/interface/technologies/mo/improved_light_tank.dds` | `ecc4b467` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_improved_machine_tools_medium` | IND_ELEC | `gfx/interface/technologies/mo/improved_machine_tools.dds` | `f27b4573` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_improved_medium_airframe_medium` | AIR | `gfx/interface/technologies/mo/improved_medium_airframe.dds` | `21d1499b` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_improved_medium_tank_chassis_medium` | MBT | `gfx/interface/technologies/mo/improved_medium_tank_chassis.dds` | `df4a33db` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_improved_medium_tank_medium` | MBT | `gfx/interface/technologies/mo/improved_medium_tank.dds` | `df4a33db` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_improved_ship_hull_carrier_medium` | NAVY | `gfx/interface/technologies/mo/improved_ship_hull_carrier.dds` | `7b341707` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_improved_ship_hull_cruiser_medium` | NAVY | `gfx/interface/technologies/mo/improved_ship_hull_cruiser.dds` | `27c79ea5` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_improved_ship_hull_heavy_medium` | NAVY | `gfx/interface/technologies/mo/improved_ship_hull_heavy.dds` | `1c9f6c15` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_improved_ship_hull_light_medium` | NAVY | `gfx/interface/technologies/mo/improved_ship_hull_light.dds` | `a3e99c54` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_improved_ship_hull_submarine_medium` | NAVY | `gfx/interface/technologies/mo/improved_ship_hull_submarine.dds` | `7f87d09c` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_improved_small_airframe_medium` | AIR | `gfx/interface/technologies/mo/improved_small_airframe.dds` | `743e2d44` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_improved_submarine_medium` | NAVY | `gfx/interface/technologies/mo/improved_submarine.dds` | `7f87d09c` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_infantry_at_medium` | INF | `gfx/interface/technologies/mo/infantry_at.dds` | `b022b83b` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_infantry_at2_medium` | INF | `gfx/interface/technologies/mo/infantry_at2.dds` | `b022b83b` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_infantry_weapons_medium` | INF | `gfx/interface/technologies/mo/infantry_weapons.dds` | `798650f5` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_infantry_weapons1_medium` | INF | `gfx/interface/technologies/mo/infantry_weapons1.dds` | `2c00eb03` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_infantry_weapons2_medium` | INF | `gfx/interface/technologies/mo/infantry_weapons2.dds` | `415f081e` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_interwar_antiair_medium` | SAM | `gfx/interface/technologies/mo/interwar_antiair.dds` | `f3fdda94` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_interwar_antitank_medium` | ATGM | `gfx/interface/technologies/mo/interwar_antitank.dds` | `90bdc9bf` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_interwar_artillery_medium` | ARTY | `gfx/interface/technologies/mo/interwar_artillery.dds` | `8083ab91` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_iw_large_airframe_medium` | AIR | `gfx/interface/technologies/mo/iw_large_airframe.dds` | `08afefa1` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_iw_medium_airframe_medium` | AIR | `gfx/interface/technologies/mo/iw_medium_airframe.dds` | `feea97f2` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_iw_small_airframe_medium` | AIR | `gfx/interface/technologies/mo/iw_small_airframe.dds` | `cb062b51` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_jet_fighter1_medium` | AIR | `gfx/interface/technologies/mo/jet_fighter1.dds` | `502ea4d4` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_jet_fighter2_medium` | AIR | `gfx/interface/technologies/mo/jet_fighter2.dds` | `6e3bf3f0` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_main_battle_tank_chassis_medium` | MBT | `gfx/interface/technologies/mo/main_battle_tank_chassis.dds` | `3973c8d4` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_main_battle_tank_medium` | MBT | `gfx/interface/technologies/mo/main_battle_tank.dds` | `3973c8d4` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_marines_medium` | INF | `gfx/interface/technologies/mo/marines.dds` | `1111eead` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_marines2_medium` | INF | `gfx/interface/technologies/mo/marines2.dds` | `0f59f483` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_marines3_medium` | INF | `gfx/interface/technologies/mo/marines3.dds` | `b7afa92a` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_mechanical_computing_medium` | AFV | `gfx/interface/technologies/mo/mechanical_computing.dds` | `2f253698` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_mechanised_infantry_medium` | AFV | `gfx/interface/technologies/mo/mechanised_infantry.dds` | `aea1e95e` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_mechanised_infantry2_medium` | AFV | `gfx/interface/technologies/mo/mechanised_infantry2.dds` | `531a5822` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_mechanised_infantry3_medium` | AFV | `gfx/interface/technologies/mo/mechanised_infantry3.dds` | `b7c68afc` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_mo_ai_uav_2030_medium` | UAV | `gfx/interface/technologies/mo/mo_ai_uav_2030.dds` | `bbbb6e3e` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_mo_air_avionics_2035_medium` | AIR | `gfx/interface/technologies/mo/mo_air_avionics_2035.dds` | `1b415314` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_mo_antidrone_eq_2027_medium` | UAV | `gfx/interface/technologies/mo/mo_antidrone_eq_2027.dds` | `803d1911` | PROXY_OK |
+| `interface/zz_mo_technologies.gfx` | `GFX_mo_apc_1970_medium` | AFV | `gfx/interface/technologies/mo/mo_apc_1970.dds` | `0cd2d9ff` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_mo_apc_1990_medium` | AFV | `gfx/interface/technologies/mo/mo_apc_1990.dds` | `3663273c` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_mo_apc_2015_medium` | AFV | `gfx/interface/technologies/mo/mo_apc_2015.dds` | `765decf7` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_mo_apc_2027_medium` | AFV | `gfx/interface/technologies/mo/mo_apc_2027.dds` | `7ec13091` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_mo_apc_eq_1978_medium` | AFV | `gfx/interface/technologies/mo/mo_apc_eq_1978.dds` | `0cd2d9ff` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_mo_apc_eq_1990_medium` | AFV | `gfx/interface/technologies/mo/mo_apc_eq_1990.dds` | `3663273c` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_mo_apc_eq_2015_medium` | AFV | `gfx/interface/technologies/mo/mo_apc_eq_2015.dds` | `765decf7` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_mo_apc_eq_2027_medium` | AFV | `gfx/interface/technologies/mo/mo_apc_eq_2027.dds` | `b30537f9` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_mo_apc_eq_medium` | AFV | `gfx/interface/technologies/mo/mo_apc_eq.dds` | `0cd2d9ff` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_mo_armor_cages_2027_medium` | MBT | `gfx/interface/technologies/mo/mo_armor_cages_2027.dds` | `f8f7525b` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_mo_armor_fcs_2040_medium` | IND_ELEC | `gfx/interface/technologies/mo/mo_armor_fcs_2040.dds` | `c9cac1e8` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_mo_arty_1960_medium` | ARTY | `gfx/interface/technologies/mo/mo_arty_1960.dds` | `c6be9593` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_mo_arty_1990_medium` | ARTY | `gfx/interface/technologies/mo/mo_arty_1990.dds` | `9cddc284` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_mo_arty_2024_gmlrs_medium` | MLRS | `gfx/interface/technologies/mo/mo_arty_2024_gmlrs.dds` | `2336d191` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_mo_arty_2035_cheap_medium` | ARTY | `gfx/interface/technologies/mo/mo_arty_2035_cheap.dds` | `a4c61b2a` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_mo_arty_cheap_2035_medium` | ARTY | `gfx/interface/technologies/mo/mo_arty_cheap_2035.dds` | `a4c61b2a` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_mo_arty_counterbattery_2018_medium` | ARTY | `gfx/interface/technologies/mo/mo_arty_counterbattery_2018.dds` | `1849a17b` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_mo_arty_eq_medium` | ARTY | `gfx/interface/technologies/mo/mo_arty_eq.dds` | `9cddc284` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_mo_arty_spg_1990_medium` | ARTY | `gfx/interface/technologies/mo/mo_arty_spg_1990.dds` | `9cddc284` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_mo_arty_towed_1960_medium` | ARTY | `gfx/interface/technologies/mo/mo_arty_towed_1960.dds` | `c6be9593` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_mo_atgm_2027_medium` | ATGM | `gfx/interface/technologies/mo/mo_atgm_2027.dds` | `36e388de` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_mo_atgm_eq_1990_medium` | ATGM | `gfx/interface/technologies/mo/mo_atgm_eq_1990.dds` | `36e388de` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_mo_automated_lines_2022_medium` | IND_ELEC | `gfx/interface/technologies/mo/mo_automated_lines_2022.dds` | `cdf578ed` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_mo_civil_defense_2040_medium` | IND_ELEC | `gfx/interface/technologies/mo/mo_civil_defense_2040.dds` | `837939b8` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_mo_coastal_ashm_1990_medium` | NAVY | `gfx/interface/technologies/mo/mo_coastal_ashm_1990.dds` | `40bd2f89` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_mo_cruise_missiles_2025_medium` | IND_ELEC | `gfx/interface/technologies/mo/mo_cruise_missiles_2025.dds` | `c537ace9` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_mo_dome_ew_2025_medium` | INF | `gfx/interface/technologies/mo/mo_dome_ew_2025.dds` | `f7a6bb47` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_mo_drone_eq_medium` | UAV | `gfx/interface/technologies/mo/mo_drone_eq.dds` | `a74f02f7` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_mo_drone_fiber_2027_medium` | UAV | `gfx/interface/technologies/mo/mo_drone_fiber_2027.dds` | `85c9bed4` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_mo_drone_fpv_2024_medium` | UAV | `gfx/interface/technologies/mo/mo_drone_fpv_2024.dds` | `88c24ffc` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_mo_drone_mass_2035_medium` | UAV | `gfx/interface/technologies/mo/mo_drone_mass_2035.dds` | `3b8b6740` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_mo_drone_recon_2010_medium` | UAV | `gfx/interface/technologies/mo/mo_drone_recon_2010.dds` | `a74f02f7` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_mo_ew_pack_eq_2030_medium` | INF | `gfx/interface/technologies/mo/mo_ew_pack_eq_2030.dds` | `dde9af12` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_mo_fiber_swarm_2026_medium` | UAV | `gfx/interface/technologies/mo/mo_fiber_swarm_2026.dds` | `85c9bed4` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_mo_fpv_drones_2023_medium` | UAV | `gfx/interface/technologies/mo/mo_fpv_drones_2023.dds` | `88c24ffc` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_mo_glide_bombs_2024_medium` | AIR | `gfx/interface/technologies/mo/mo_glide_bombs_2024.dds` | `5fd2b76a` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_mo_grid_resilience_2026_medium` | IND_ELEC | `gfx/interface/technologies/mo/mo_grid_resilience_2026.dds` | `12931646` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_mo_heli_atk_1967_medium` | HELI | `gfx/interface/technologies/mo/mo_heli_atk_eq_1967.dds` | `83535c96` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_mo_heli_atk_1980_medium` | HELI | `gfx/interface/technologies/mo/mo_heli_atk_eq_1980.dds` | `1d56e3d9` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_mo_heli_atk_1995_medium` | HELI | `gfx/interface/technologies/mo/mo_heli_atk_eq_1995.dds` | `b518ac2b` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_mo_heli_atk_2010_medium` | HELI | `gfx/interface/technologies/mo/mo_heli_atk_eq_2010.dds` | `99fd061d` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_mo_heli_atk_2024_medium` | HELI | `gfx/interface/technologies/mo/mo_heli_atk_eq_2024.dds` | `8b7f17a8` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_mo_heli_atk_2032_medium` | HELI | `gfx/interface/technologies/mo/mo_heli_atk_eq_2032.dds` | `b35b050d` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_mo_heli_atk_eq_1967_medium` | HELI | `gfx/interface/technologies/mo/mo_heli_atk_eq_1967.dds` | `83535c96` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_mo_heli_atk_eq_1980_medium` | HELI | `gfx/interface/technologies/mo/mo_heli_atk_eq_1980.dds` | `1d56e3d9` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_mo_heli_atk_eq_1995_medium` | HELI | `gfx/interface/technologies/mo/mo_heli_atk_eq_1995.dds` | `b518ac2b` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_mo_heli_atk_eq_2010_medium` | HELI | `gfx/interface/technologies/mo/mo_heli_atk_eq_2010.dds` | `99fd061d` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_mo_heli_atk_eq_2024_medium` | HELI | `gfx/interface/technologies/mo/mo_heli_atk_eq_2024.dds` | `8b7f17a8` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_mo_heli_atk_eq_2032_medium` | HELI | `gfx/interface/technologies/mo/mo_heli_atk_eq_2032.dds` | `b35b050d` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_mo_heli_atk_eq_medium` | HELI | `gfx/interface/technologies/mo/mo_heli_atk_eq.dds` | `1d56e3d9` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_mo_heli_util_1960_medium` | HELI | `gfx/interface/technologies/mo/mo_heli_util_eq_1960.dds` | `02c7959b` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_mo_heli_util_1978_medium` | HELI | `gfx/interface/technologies/mo/mo_heli_util_eq_1978.dds` | `6452f277` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_mo_heli_util_1995_medium` | HELI | `gfx/interface/technologies/mo/mo_heli_util_eq_1995.dds` | `c2ed3742` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_mo_heli_util_2015_medium` | HELI | `gfx/interface/technologies/mo/mo_heli_util_eq_2015.dds` | `07fc4bde` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_mo_heli_util_2027_medium` | HELI | `gfx/interface/technologies/mo/mo_heli_util_eq_2027.dds` | `535b83bc` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_mo_heli_util_2035_medium` | HELI | `gfx/interface/technologies/mo/mo_heli_util_eq_2035.dds` | `bc7584b9` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_mo_heli_util_eq_1960_medium` | HELI | `gfx/interface/technologies/mo/mo_heli_util_eq_1960.dds` | `02c7959b` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_mo_heli_util_eq_1978_medium` | HELI | `gfx/interface/technologies/mo/mo_heli_util_eq_1978.dds` | `6452f277` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_mo_heli_util_eq_1995_medium` | HELI | `gfx/interface/technologies/mo/mo_heli_util_eq_1995.dds` | `c2ed3742` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_mo_heli_util_eq_2015_medium` | HELI | `gfx/interface/technologies/mo/mo_heli_util_eq_2015.dds` | `07fc4bde` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_mo_heli_util_eq_2027_medium` | HELI | `gfx/interface/technologies/mo/mo_heli_util_eq_2027.dds` | `535b83bc` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_mo_heli_util_eq_2035_medium` | HELI | `gfx/interface/technologies/mo/mo_heli_util_eq_2035.dds` | `bc7584b9` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_mo_heli_util_eq_medium` | HELI | `gfx/interface/technologies/mo/mo_heli_util_eq.dds` | `6452f277` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_mo_hypersonic_intercept_2032_medium` | SAM | `gfx/interface/technologies/mo/mo_hypersonic_intercept_2032.dds` | `e4249118` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_mo_hypersonic_strike_2030_medium` | IND_ELEC | `gfx/interface/technologies/mo/mo_hypersonic_strike_2030.dds` | `167bff55` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_mo_inf_antidrone_eq_medium` | UAV | `gfx/interface/technologies/mo/mo_inf_antidrone_eq.dds` | `803d1911` | PROXY_OK |
+| `interface/zz_mo_technologies.gfx` | `GFX_mo_inf_antidrone_shotguns_2027_medium` | UAV | `gfx/interface/technologies/mo/mo_inf_antidrone_shotguns_2027.dds` | `803d1911` | PROXY_OK |
+| `interface/zz_mo_technologies.gfx` | `GFX_mo_inf_atgm_1990_medium` | ATGM | `gfx/interface/technologies/mo/mo_inf_atgm_1990.dds` | `08fa0ccf` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_mo_inf_ew_backpacks_2030_medium` | INF | `gfx/interface/technologies/mo/mo_inf_ew_backpacks_2030.dds` | `dde9af12` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_mo_inf_kit_2027_medium` | IND_ELEC | `gfx/interface/technologies/mo/mo_inf_kit_2027.dds` | `7b46f292` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_mo_inf_manpads_2010_medium` | SAM | `gfx/interface/technologies/mo/mo_inf_manpads_2010.dds` | `bf2cb2ed` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_mo_inf_mass_2035_medium` | IND_ELEC | `gfx/interface/technologies/mo/mo_inf_mass_2035.dds` | `d78a55d7` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_mo_inf_optics_2018_medium` | INF | `gfx/interface/technologies/mo/mo_inf_optics_2018.dds` | `ab45247e` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_mo_inf_small_arms_1960_medium` | INF | `gfx/interface/technologies/mo/mo_infantry_eq_1960.dds` | `798650f5` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_mo_inf_small_arms_1980_medium` | INF | `gfx/interface/technologies/mo/mo_infantry_eq_1980.dds` | `2c00eb03` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_mo_inf_small_arms_2000_medium` | INF | `gfx/interface/technologies/mo/mo_infantry_eq_2000.dds` | `415f081e` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_mo_infantry_eq_1960_medium` | INF | `gfx/interface/technologies/mo/mo_infantry_eq_1960.dds` | `798650f5` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_mo_infantry_eq_1980_medium` | INF | `gfx/interface/technologies/mo/mo_infantry_eq_1980.dds` | `2c00eb03` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_mo_infantry_eq_2000_medium` | INF | `gfx/interface/technologies/mo/mo_infantry_eq_2000.dds` | `415f081e` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_mo_infantry_eq_2018_medium` | INF | `gfx/interface/technologies/mo/mo_infantry_eq_2018.dds` | `b029cdf3` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_mo_infantry_eq_2027_medium` | INF | `gfx/interface/technologies/mo/mo_infantry_eq_2027.dds` | `7b46f292` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_mo_infantry_eq_2035_mass_medium` | INF | `gfx/interface/technologies/mo/mo_infantry_eq_2035_mass.dds` | `d78a55d7` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_mo_infantry_eq_medium` | INF | `gfx/interface/technologies/mo/mo_infantry_eq.dds` | `798650f5` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_mo_integrated_bmd_2028_medium` | SAM | `gfx/interface/technologies/mo/mo_integrated_bmd_2028.dds` | `f79150af` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_mo_manpads_eq_2010_medium` | SAM | `gfx/interface/technologies/mo/mo_manpads_eq_2010.dds` | `bf2cb2ed` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_mo_manpads_shorad_2020_medium` | SAM | `gfx/interface/technologies/mo/mo_manpads_shorad_2020.dds` | `2e4c8a56` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_mo_mbt_1960_medium` | MBT | `gfx/interface/technologies/mo/mo_mbt_1960.dds` | `a3cae0da` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_mo_mbt_1980_medium` | MBT | `gfx/interface/technologies/mo/mo_mbt_1980.dds` | `2715ad78` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_mo_mbt_2000_medium` | MBT | `gfx/interface/technologies/mo/mo_mbt_2000.dds` | `df4a33db` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_mo_mbt_2024_medium` | MBT | `gfx/interface/technologies/mo/mo_mbt_2024.dds` | `3836b17a` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_mo_mbt_2027_cages_medium` | MBT | `gfx/interface/technologies/mo/mo_mbt_2027_cages.dds` | `f8f7525b` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_mo_mbt_2030_aps_medium` | MBT | `gfx/interface/technologies/mo/mo_mbt_2030_aps.dds` | `3973c8d4` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_mo_mbt_2035_mob_medium` | MBT | `gfx/interface/technologies/mo/mo_mbt_2035_mob.dds` | `13dc507a` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_mo_mbt_aps_2030_medium` | MBT | `gfx/interface/technologies/mo/mo_mbt_aps_2030.dds` | `3973c8d4` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_mo_mbt_eq_medium` | MBT | `gfx/interface/technologies/mo/mo_mbt_eq.dds` | `a3cae0da` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_mo_mbt_gen1_1960_medium` | MBT | `gfx/interface/technologies/mo/mo_mbt_gen1_1960.dds` | `a3cae0da` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_mo_mbt_gen2_1980_medium` | MBT | `gfx/interface/technologies/mo/mo_mbt_gen2_1980.dds` | `2715ad78` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_mo_mbt_gen3_2000_medium` | MBT | `gfx/interface/technologies/mo/mo_mbt_gen3_2000.dds` | `df4a33db` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_mo_mbt_gen3p_2024_medium` | MBT | `gfx/interface/technologies/mo/mo_mbt_gen3p_2024.dds` | `3836b17a` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_mo_mbt_mob_2035_medium` | MBT | `gfx/interface/technologies/mo/mo_mbt_mob_2035.dds` | `13dc507a` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_mo_mlrs_1970_medium` | MLRS | `gfx/interface/technologies/mo/mo_mlrs_1970.dds` | `3e95a95a` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_mo_mlrs_1990_medium` | MLRS | `gfx/interface/technologies/mo/mo_mlrs_1990.dds` | `d4ad19cc` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_mo_mlrs_2020_medium` | MLRS | `gfx/interface/technologies/mo/mo_mlrs_2020.dds` | `593d7a95` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_mo_mlrs_2027_medium` | MLRS | `gfx/interface/technologies/mo/mo_mlrs_2027.dds` | `09d88903` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_mo_mlrs_2035_medium` | MLRS | `gfx/interface/technologies/mo/mo_mlrs_2035.dds` | `a4c61b2a` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_mo_mlrs_eq_medium` | MLRS | `gfx/interface/technologies/mo/mo_mlrs_eq.dds` | `2336d191` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_mo_mot_log_2015_medium` | IND_ELEC | `gfx/interface/technologies/mo/mo_mot_log_2015.dds` | `1b15841f` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_mo_mot_truck_2015_medium` | INF | `gfx/interface/technologies/mo/mo_mot_truck_2015.dds` | `1b15841f` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_mo_mrap_1990_medium` | AFV | `gfx/interface/technologies/mo/mo_mrap_1990.dds` | `9da71bcb` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_mo_mrap_2015_medium` | AFV | `gfx/interface/technologies/mo/mo_mrap_2015.dds` | `03bafae3` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_mo_mrap_2027_medium` | AFV | `gfx/interface/technologies/mo/mo_mrap_2027.dds` | `8e9dc269` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_mo_mrap_eq_1990_medium` | AFV | `gfx/interface/technologies/mo/mo_mrap_eq_1990.dds` | `9da71bcb` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_mo_mrap_eq_2015_medium` | AFV | `gfx/interface/technologies/mo/mo_mrap_eq_2015.dds` | `03bafae3` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_mo_mrap_eq_2027_medium` | AFV | `gfx/interface/technologies/mo/mo_mrap_eq_2027.dds` | `8e9dc269` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_mo_mrap_eq_medium` | AFV | `gfx/interface/technologies/mo/mo_mrap_eq.dds` | `38c5257b` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_mo_naval_mines_mcm_2018_medium` | NAVY | `gfx/interface/technologies/mo/mo_naval_mines_mcm_2018.dds` | `668b0acd` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_mo_network_ew_2029_medium` | INF | `gfx/interface/technologies/mo/mo_network_ew_2029.dds` | `c9cac1e8` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_mo_precision_mlrs_2021_medium` | MLRS | `gfx/interface/technologies/mo/mo_precision_mlrs_2021.dds` | `2336d191` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_mo_sam_1970_medium` | SAM | `gfx/interface/technologies/mo/mo_sam_1970.dds` | `9ce888fc` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_mo_sam_2000_medium` | SAM | `gfx/interface/technologies/mo/mo_sam_2000.dds` | `a73024e1` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_mo_sam_2027_medium` | SAM | `gfx/interface/technologies/mo/mo_sam_2027.dds` | `3175a45c` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_mo_sam_2035_mob_medium` | SAM | `gfx/interface/technologies/mo/mo_sam_2035_mob.dds` | `41b151c0` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_mo_sam_eq_medium` | SAM | `gfx/interface/technologies/mo/mo_sam_eq.dds` | `9ce888fc` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_mo_sam_long_range_2024_medium` | SAM | `gfx/interface/technologies/mo/mo_sam_long_range_2024.dds` | `6e4e0e19` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_mo_satcom_grid_2023_medium` | IND_ELEC | `gfx/interface/technologies/mo/mo_satcom_grid_2023.dds` | `e4dd58bb` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_mo_semicon_local_2027_medium` | IND_ELEC | `gfx/interface/technologies/mo/mo_semicon_local_2027.dds` | `45b9d18a` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_mo_semicon_stockpile_2027_medium` | IND_ELEC | `gfx/interface/technologies/mo/mo_semicon_stockpile_2027.dds` | `4d60db09` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_mo_tactical_ew_2021_medium` | INF | `gfx/interface/technologies/mo/mo_tactical_ew_2021.dds` | `1849a17b` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_mo_uav_recon_2020_medium` | UAV | `gfx/interface/technologies/mo/mo_uav_recon_2020.dds` | `6f13215e` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_mo_ugv_2030_medium` | UAV | `gfx/interface/technologies/mo/mo_ugv_2030.dds` | `d7f36565` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_mo_ugv_eq_medium` | UAV | `gfx/interface/technologies/mo/mo_ugv_eq.dds` | `d7f36565` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_mo_ugv_logistics_2030_medium` | UAV | `gfx/interface/technologies/mo/mo_ugv_logistics_2030.dds` | `d7f36565` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_mo_underground_industry_2030_medium` | IND_ELEC | `gfx/interface/technologies/mo/mo_underground_industry_2030.dds` | `211df93d` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_mo_usv_1990_medium` | NAVY | `gfx/interface/technologies/mo/mo_usv_1990.dds` | `84d86f5a` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_mo_usv_2018_medium` | NAVY | `gfx/interface/technologies/mo/mo_usv_2018.dds` | `a35c7ff2` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_mo_usv_2027_medium` | NAVY | `gfx/interface/technologies/mo/mo_usv_2027.dds` | `b7722ebd` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_mo_usv_2035_medium` | NAVY | `gfx/interface/technologies/mo/mo_usv_2035.dds` | `28d9c13e` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_mo_usv_eq_medium` | NAVY | `gfx/interface/technologies/mo/mo_usv_eq.dds` | `c388b424` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_mo_usv_strike_2027_medium` | NAVY | `gfx/interface/technologies/mo/mo_usv_strike_2027.dds` | `b7722ebd` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_mo_usv_swarm_2035_medium` | NAVY | `gfx/interface/technologies/mo/mo_usv_swarm_2035.dds` | `28d9c13e` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_modern_large_airframe_medium` | AIR | `gfx/interface/technologies/mo/modern_large_airframe.dds` | `81d1c8f6` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_modern_medium_airframe_medium` | AIR | `gfx/interface/technologies/mo/modern_medium_airframe.dds` | `60c092d0` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_modern_small_airframe_medium` | AIR | `gfx/interface/technologies/mo/modern_small_airframe.dds` | `502ea4d4` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_monopole_radar_medium` | IND_ELEC | `gfx/interface/technologies/mo/monopole_radar.dds` | `1849a17b` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_motorised_infantry_medium` | INF | `gfx/interface/technologies/mo/motorised_infantry.dds` | `0ba54db4` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_night_vision_medium` | INF | `gfx/interface/technologies/mo/night_vision.dds` | `ab45247e` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_night_vision2_medium` | INF | `gfx/interface/technologies/mo/night_vision2.dds` | `72d9b145` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_nuclear_reactor_medium` | IND_ELEC | `gfx/interface/technologies/mo/nuclear_reactor.dds` | `c9f18479` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_nukes_medium` | IND_ELEC | `gfx/interface/technologies/mo/nukes.dds` | `c9f18479` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_paratroopers_medium` | INF | `gfx/interface/technologies/mo/paratroopers.dds` | `9e5b7abc` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_paratroopers2_medium` | INF | `gfx/interface/technologies/mo/paratroopers2.dds` | `d664838d` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_paratroopers3_medium` | INF | `gfx/interface/technologies/mo/paratroopers3.dds` | `cc2be254` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_phased_array_medium` | IND_ELEC | `gfx/interface/technologies/mo/phased_array.dds` | `1849a17b` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_radio_detection_medium` | IND_ELEC | `gfx/interface/technologies/mo/radio_detection.dds` | `1849a17b` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_radio_medium` | IND_ELEC | `gfx/interface/technologies/mo/radio.dds` | `2f253698` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_rocket_artillery_medium` | MLRS | `gfx/interface/technologies/mo/rocket_artillery.dds` | `6b0f6a24` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_rocket_artillery2_medium` | MLRS | `gfx/interface/technologies/mo/rocket_artillery2.dds` | `2336d191` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_rocket_artillery3_medium` | MLRS | `gfx/interface/technologies/mo/rocket_artillery3.dds` | `09d88903` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_rubber_processing_medium` | IND_ELEC | `gfx/interface/technologies/mo/rubber_processing.dds` | `89659ad4` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_strategic_bomber1_medium` | AIR | `gfx/interface/technologies/mo/strategic_bomber1.dds` | `08afefa1` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_strategic_bomber2_medium` | AIR | `gfx/interface/technologies/mo/strategic_bomber2.dds` | `f803cc73` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_strategic_bomber3_medium` | AIR | `gfx/interface/technologies/mo/strategic_bomber3.dds` | `81d1c8f6` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_streamlined_line_medium` | IND_ELEC | `gfx/interface/technologies/mo/streamlined_line.dds` | `19502456` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_super_heavy_tank_chassis_medium` | MBT | `gfx/interface/technologies/mo/super_heavy_tank_chassis.dds` | `3973c8d4` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_super_heavy_tank_medium` | MBT | `gfx/interface/technologies/mo/super_heavy_tank.dds` | `3973c8d4` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_support_weapons_medium` | INF | `gfx/interface/technologies/mo/support_weapons.dds` | `773b7f2d` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_support_weapons2_medium` | INF | `gfx/interface/technologies/mo/support_weapons2.dds` | `8262c7d7` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_support_weapons3_medium` | INF | `gfx/interface/technologies/mo/support_weapons3.dds` | `0e1c4c6a` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_support_weapons4_medium` | INF | `gfx/interface/technologies/mo/support_weapons4.dds` | `bd94eff0` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_synth_oil_experiments_medium` | IND_ELEC | `gfx/interface/technologies/mo/synth_oil_experiments.dds` | `d3b2ecab` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_tactical_bomber1_medium` | AIR | `gfx/interface/technologies/mo/tactical_bomber1.dds` | `92d730dc` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_tactical_bomber2_medium` | AIR | `gfx/interface/technologies/mo/tactical_bomber2.dds` | `6004d8be` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_tactical_bomber3_medium` | AIR | `gfx/interface/technologies/mo/tactical_bomber3.dds` | `f803cc73` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_tech_mountaineers_medium` | INF | `gfx/interface/technologies/mo/tech_mountaineers.dds` | `368387f6` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_tech_mountaineers2_medium` | INF | `gfx/interface/technologies/mo/tech_mountaineers2.dds` | `bdd47737` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_tech_mountaineers3_medium` | INF | `gfx/interface/technologies/mo/tech_mountaineers3.dds` | `7b46f292` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_tech_trucks_medium` | INF | `gfx/interface/technologies/mo/tech_trucks.dds` | `0ba54db4` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_train_equipment_1_medium` | TRAIN | `gfx/interface/technologies/mo/modern_train_1.dds` | `55722506` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_train_equipment_2_medium` | TRAIN | `gfx/interface/technologies/mo/modern_train_2.dds` | `0b31f452` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_advanced_battleship_medium` | NAVY | `gfx/interface/technologies/mo/USA_advanced_battleship.dds` | `f77ca3e5` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_advanced_heavy_cruiser_medium` | NAVY | `gfx/interface/technologies/mo/shared_USA_NAV_DDGX.dds` | `27c79ea5` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_advanced_heavy_tank_chassis_medium` | MBT | `gfx/interface/technologies/mo/USA_advanced_heavy_tank_chassis.dds` | `305333f1` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_advanced_heavy_tank_medium` | MBT | `gfx/interface/technologies/mo_countries/USA/mo_mbt_2024.dds` | `002d2c2f` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_advanced_infantry_weapons_medium` | INF | `gfx/interface/technologies/mo/USA_advanced_infantry_weapons.dds` | `e96de981` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_advanced_infantry_weapons2_medium` | INF | `gfx/interface/technologies/mo/USA_advanced_infantry_weapons2.dds` | `749404ad` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_advanced_large_airframe_medium` | AIR | `gfx/interface/technologies/mo/USA_advanced_large_airframe.dds` | `81d1c8f6` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_advanced_light_spaa_medium` | SAM | `gfx/interface/technologies/mo/USA_advanced_light_spaa.dds` | `600f3d3c` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_advanced_light_tank_chassis_medium` | MBT | `gfx/interface/technologies/mo/USA_advanced_light_tank_chassis.dds` | `3bdd6766` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_advanced_light_tank_medium` | AFV | `gfx/interface/technologies/mo/shared_USA_LAND_BradleyLT.dds` | `3bdd6766` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_advanced_light_td_medium` | IND_ELEC | `gfx/interface/technologies/mo/USA_advanced_light_td.dds` | `3bdd6766` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_advanced_medium_airframe_medium` | AIR | `gfx/interface/technologies/mo/USA_advanced_medium_airframe.dds` | `6e3bf3f0` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_advanced_medium_art_medium` | IND_ELEC | `gfx/interface/technologies/mo/USA_advanced_medium_art.dds` | `0c427cf9` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_advanced_medium_tank_chassis_medium` | MBT | `gfx/interface/technologies/mo/USA_advanced_medium_tank_chassis.dds` | `74ef9039` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_advanced_medium_tank_medium` | MBT | `gfx/interface/technologies/mo_countries/USA/mo_mbt_2030_aps.dds` | `74ef9039` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_advanced_medium_td_medium` | IND_ELEC | `gfx/interface/technologies/mo/USA_advanced_medium_td.dds` | `2d3670e9` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_advanced_ship_hull_cruiser_medium` | NAVY | `gfx/interface/technologies/mo/shared_USA_NAV_DDGX.dds` | `27c79ea5` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_advanced_ship_hull_heavy_medium` | NAVY | `gfx/interface/technologies/mo/USA_advanced_ship_hull_heavy.dds` | `f77ca3e5` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_advanced_small_airframe_medium` | AIR | `gfx/interface/technologies/mo/USA_advanced_small_airframe.dds` | `4b66ae90` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_amphibious_mechanized_infantry_2_medium` | AFV | `gfx/interface/technologies/mo/USA_amphibious_mechanized_infantry_2.dds` | `a721f917` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_amphibious_mechanized_infantry_medium` | AFV | `gfx/interface/technologies/mo/USA_amphibious_mechanized_infantry.dds` | `51163969` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_amphibious_tank_2_medium` | AFV | `gfx/interface/technologies/mo/USA_amphibious_tank_2.dds` | `a721f917` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_amphibious_tank_chassis_medium` | MBT | `gfx/interface/technologies/mo/USA_amphibious_tank_chassis.dds` | `51163969` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_amphibious_tank_medium` | AFV | `gfx/interface/technologies/mo/USA_amphibious_tank.dds` | `51163969` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_anti_air_equipment_0_medium` | SAM | `gfx/interface/technologies/mo/USA_anti_air_equipment_0.dds` | `bf2cb2ed` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_anti_air_equipment_2_medium` | SAM | `gfx/interface/technologies/mo/USA_anti_air_equipment_2.dds` | `99a7fbef` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_anti_air_equipment_3_medium` | SAM | `gfx/interface/technologies/mo/USA_anti_air_equipment_3.dds` | `e4249118` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_anti_tank_equipment_0_medium` | ATGM | `gfx/interface/technologies/mo/USA_anti_tank_equipment_0.dds` | `3d0af35d` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_anti_tank_equipment_1_medium` | ATGM | `gfx/interface/technologies/mo/USA_anti_tank_equipment_1.dds` | `b022b83b` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_antiair2_medium` | SAM | `gfx/interface/technologies/mo/shared_USA_LAND_NASAMS.dds` | `99a7fbef` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_antiair5_medium` | SAM | `gfx/interface/technologies/mo/shared_USA_LAND_patriot.dds` | `e4249118` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_antitank2_medium` | ATGM | `gfx/interface/technologies/mo/shared_USA_INF_Javelin.dds` | `b022b83b` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_antitank5_medium` | ATGM | `gfx/interface/technologies/mo/shared_USA_INF_Javelin.dds` | `b022b83b` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_armored_car1_medium` | AFV | `gfx/interface/technologies/mo/USA_armored_car1.dds` | `a83c1574` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_armored_car2_medium` | AFV | `gfx/interface/technologies/mo/USA_armored_car2.dds` | `51163969` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_armored_car3_medium` | AFV | `gfx/interface/technologies/mo/USA_armored_car3.dds` | `a721f917` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_armored_support_vehicle_command_medium` | AFV | `gfx/interface/technologies/mo/USA_armored_support_vehicle_command.dds` | `be9b8ae0` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_armored_support_vehicle_medium` | AFV | `gfx/interface/technologies/mo/USA_armored_support_vehicle.dds` | `5ca28cf7` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_armored_support_vehicle_recovery_medium` | AFV | `gfx/interface/technologies/mo/USA_armored_support_vehicle_recovery.dds` | `9357c9f3` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_artillery_equipment_0_medium` | ARTY | `gfx/interface/technologies/mo/USA_artillery_equipment_0.dds` | `f21c76f0` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_artillery_equipment_1_medium` | ARTY | `gfx/interface/technologies/mo/USA_artillery_equipment_1.dds` | `f21c76f0` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_artillery_equipment_2_medium` | ARTY | `gfx/interface/technologies/mo/USA_artillery_equipment_2.dds` | `0c427cf9` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_artillery_equipment_3_medium` | ARTY | `gfx/interface/technologies/mo/USA_artillery_equipment_3.dds` | `0c468057` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_artillery1_medium` | ARTY | `gfx/interface/technologies/mo/USA_improved_light_art.dds` | `f2a30603` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_artillery4_medium` | ARTY | `gfx/interface/technologies/mo/USA_improved_medium_art.dds` | `d364a6e0` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_basic_heavy_cruiser_medium` | NAVY | `gfx/interface/technologies/mo/shared_USA_NAV_DDG.dds` | `a3e99c54` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_basic_heavy_tank_chassis_medium` | MBT | `gfx/interface/technologies/mo/USA_basic_heavy_tank_chassis.dds` | `9048fb3a` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_basic_heavy_tank_medium` | MBT | `gfx/interface/technologies/mo/USA_gw_tank_chassis.dds` | `9048fb3a` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_basic_heavy_td_medium` | IND_ELEC | `gfx/interface/technologies/mo/USA_basic_heavy_td.dds` | `a571d1c9` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_basic_large_airframe_medium` | AIR | `gfx/interface/technologies/mo/USA_basic_large_airframe.dds` | `5909bf17` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_basic_light_art_medium` | IND_ELEC | `gfx/interface/technologies/mo/USA_basic_light_art.dds` | `9312d1b2` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_basic_light_tank_chassis_medium` | MBT | `gfx/interface/technologies/mo/USA_basic_light_tank_chassis.dds` | `51163969` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_basic_light_tank_medium` | AFV | `gfx/interface/technologies/mo/USA_light_tank_chassis_1.dds` | `51163969` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_basic_light_td_medium` | IND_ELEC | `gfx/interface/technologies/mo/USA_basic_light_td.dds` | `e76d6059` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_basic_medium_airframe_medium` | AIR | `gfx/interface/technologies/mo/USA_basic_medium_airframe.dds` | `92d730dc` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_basic_medium_art_medium` | IND_ELEC | `gfx/interface/technologies/mo/USA_basic_medium_art.dds` | `f21c76f0` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_basic_medium_spaa_medium` | SAM | `gfx/interface/technologies/mo/shared_USA_LAND_NASAMS.dds` | `99a7fbef` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_basic_medium_tank_chassis_medium` | MBT | `gfx/interface/technologies/mo/USA_basic_medium_tank_chassis.dds` | `5ab4ba4f` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_basic_medium_tank_medium` | MBT | `gfx/interface/technologies/mo_countries/USA/mo_mbt_2000.dds` | `5ab4ba4f` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_basic_medium_td_medium` | IND_ELEC | `gfx/interface/technologies/mo/USA_basic_medium_td.dds` | `81e885bc` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_basic_ship_hull_cruiser_medium` | NAVY | `gfx/interface/technologies/mo/shared_USA_NAV_DDG.dds` | `a3e99c54` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_basic_small_airframe_medium` | AIR | `gfx/interface/technologies/mo/USA_basic_small_airframe.dds` | `e87f5ac7` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_basic_train_medium` | TRAIN | `gfx/interface/technologies/mo/USA_basic_train.dds` | `5f7bb840` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_bba_early_transport_plane_medium` | AIR | `gfx/interface/technologies/mo/USA_bba_early_transport_plane.dds` | `f563ef49` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_bba_improved_transport_plane_medium` | AIR | `gfx/interface/technologies/mo/USA_bba_improved_transport_plane.dds` | `c838ba5e` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_bba_strategic_airlifter_medium` | AIR | `gfx/interface/technologies/mo/USA_bba_strategic_airlifter.dds` | `04b05f29` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_CAS1_medium` | AIR | `gfx/interface/technologies/mo/USA_CAS1.dds` | `feea97f2` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_CAS2_medium` | AIR | `gfx/interface/technologies/mo/USA_CAS2.dds` | `8c3c9383` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_CAS3_medium` | AIR | `gfx/interface/technologies/mo/USA_CAS3.dds` | `8c3c9383` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_cruiser_submarine_medium` | NAVY | `gfx/interface/technologies/mo/shared_USA_NAV_Columbia.dds` | `30400fbb` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_cv_CAS2_medium` | AIR | `gfx/interface/technologies/mo/shared_USA_AIR_A-10C.dds` | `8c3c9383` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_cv_CAS3_medium` | AIR | `gfx/interface/technologies/mo/shared_USA_AIR_F-35B.dds` | `6e3bf3f0` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_cv_fighter1_medium` | AIR | `gfx/interface/technologies/mo/shared_USA_AIR_F-16C.dds` | `e87f5ac7` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_cv_fighter2_medium` | AIR | `gfx/interface/technologies/mo/shared_USA_AIR_F-15C.dds` | `743e2d44` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_cv_fighter3_medium` | AIR | `gfx/interface/technologies/mo/shared_USA_AIR_F-35A.dds` | `4b66ae90` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_cv_naval_bomber1_medium` | NAVY | `gfx/interface/technologies/mo/shared_USA_AIR_MQ-9B_SG.dds` | `e80a9f59` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_cv_naval_bomber2_medium` | NAVY | `gfx/interface/technologies/mo/shared_USA_AIR_MQ-9B_SG.dds` | `e80a9f59` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_cv_naval_bomber3_medium` | NAVY | `gfx/interface/technologies/mo/shared_USA_AIR_MQ-9B_SG.dds` | `e80a9f59` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_destroyer_0_medium` | NAVY | `gfx/interface/technologies/mo/shared_USA_NAV_DDG.dds` | `a3e99c54` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_early_bomber_medium` | AIR | `gfx/interface/technologies/mo/USA_early_bomber.dds` | `08afefa1` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_early_fighter_medium` | AIR | `gfx/interface/technologies/mo/USA_early_fighter.dds` | `cb062b51` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_early_transport_plane_medium` | AIR | `gfx/interface/technologies/mo/USA_early_transport_plane.dds` | `f563ef49` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_fighter1_medium` | AIR | `gfx/interface/technologies/mo/USA_fighter1.dds` | `e87f5ac7` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_fighter2_medium` | AIR | `gfx/interface/technologies/mo/USA_fighter2.dds` | `743e2d44` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_fighter3_medium` | AIR | `gfx/interface/technologies/mo/USA_fighter3.dds` | `4b66ae90` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_generic_modern_tank_chassis_antiair_medium` | MBT | `gfx/interface/technologies/mo/USA_generic_modern_tank_chassis_antiair.dds` | `4149b780` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_gw_artillery_equipment_medium` | ARTY | `gfx/interface/technologies/mo/USA_gw_artillery_equipment.dds` | `f21c76f0` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_gw_artillery_medium` | ARTY | `gfx/interface/technologies/mo/USA_basic_light_art.dds` | `9312d1b2` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_gw_tank_chassis_medium` | MBT | `gfx/interface/technologies/mo/USA_gw_tank_chassis.dds` | `9048fb3a` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_gw_tank_equipment_medium` | IND_ELEC | `gfx/interface/technologies/mo/USA_gw_tank_equipment.dds` | `9048fb3a` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_heavy_fighter1_medium` | AIR | `gfx/interface/technologies/mo/USA_heavy_fighter1.dds` | `743e2d44` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_heavy_fighter2_medium` | AIR | `gfx/interface/technologies/mo/USA_heavy_fighter2.dds` | `21d1499b` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_heavy_fighter3_medium` | AIR | `gfx/interface/technologies/mo/USA_heavy_fighter3.dds` | `6e3bf3f0` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_heavy_plane_1_medium` | AIR | `gfx/interface/technologies/mo/shared_USA_AIR_B-2A.dds` | `f803cc73` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_heavy_plane_2_medium` | AIR | `gfx/interface/technologies/mo/shared_USA_AIR_B-2A.dds` | `f803cc73` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_heavy_plane_3_medium` | AIR | `gfx/interface/technologies/mo/shared_USA_AIR_B-21.dds` | `81d1c8f6` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_heavy_tank_chassis_0_medium` | MBT | `gfx/interface/technologies/mo/USA_heavy_tank_chassis_0.dds` | `9048fb3a` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_heavy_tank_chassis_1_medium` | MBT | `gfx/interface/technologies/mo/USA_heavy_tank_chassis_1.dds` | `9abe9839` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_heavy_tank_chassis_2_medium` | MBT | `gfx/interface/technologies/mo/USA_heavy_tank_chassis_2.dds` | `9dabb16b` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_heavy_tank_chassis_3_medium` | MBT | `gfx/interface/technologies/mo/USA_heavy_tank_chassis_3.dds` | `305333f1` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_helicopter_1_equipment_medium` | HELI | `gfx/interface/technologies/mo/USA_helicopter_1_equipment.dds` | `150bbc09` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_helicopter_equipment_medium` | HELI | `gfx/interface/technologies/mo/USA_helicopter_equipment.dds` | `f9d1323c` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_improved_battleship_medium` | NAVY | `gfx/interface/technologies/mo/USA_improved_battleship.dds` | `d294b7d5` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_improved_heavy_art_medium` | IND_ELEC | `gfx/interface/technologies/mo/USA_improved_heavy_art.dds` | `2e069b21` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_improved_heavy_cruiser_medium` | NAVY | `gfx/interface/technologies/mo/shared_USA_NAV_DDGX.dds` | `27c79ea5` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_improved_heavy_tank_chassis_medium` | MBT | `gfx/interface/technologies/mo/USA_improved_heavy_tank_chassis.dds` | `9dabb16b` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_improved_heavy_tank_medium` | MBT | `gfx/interface/technologies/mo_countries/USA/mo_mbt_2000.dds` | `5ab4ba4f` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_improved_infantry_weapons_2_medium` | INF | `gfx/interface/technologies/mo/USA_improved_infantry_weapons_2.dds` | `7b46f292` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_improved_infantry_weapons_medium` | INF | `gfx/interface/technologies/mo/USA_improved_infantry_weapons.dds` | `7b46f292` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_improved_large_airframe_medium` | AIR | `gfx/interface/technologies/mo/USA_improved_large_airframe.dds` | `f803cc73` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_improved_light_art_medium` | IND_ELEC | `gfx/interface/technologies/mo/USA_improved_light_art.dds` | `f2a30603` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_improved_light_spaa_medium` | SAM | `gfx/interface/technologies/mo/shared_USA_LAND_NASAMS.dds` | `99a7fbef` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_improved_light_tank_chassis_medium` | MBT | `gfx/interface/technologies/mo/USA_improved_light_tank_chassis.dds` | `d2073e0a` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_improved_light_tank_medium` | AFV | `gfx/interface/technologies/mo/USA_light_tank_chassis_2.dds` | `d2073e0a` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_improved_light_td_medium` | IND_ELEC | `gfx/interface/technologies/mo/USA_improved_light_td.dds` | `d2073e0a` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_improved_medium_airframe_medium` | AIR | `gfx/interface/technologies/mo/USA_improved_medium_airframe.dds` | `21d1499b` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_improved_medium_art_medium` | IND_ELEC | `gfx/interface/technologies/mo/USA_improved_medium_art.dds` | `d364a6e0` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_improved_medium_spaa_medium` | SAM | `gfx/interface/technologies/mo/shared_USA_LAND_NASAMS.dds` | `99a7fbef` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_improved_medium_tank_chassis_medium` | MBT | `gfx/interface/technologies/mo/USA_improved_medium_tank_chassis.dds` | `002d2c2f` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_improved_medium_tank_medium` | MBT | `gfx/interface/technologies/mo_countries/USA/mo_mbt_2024.dds` | `002d2c2f` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_improved_medium_td_medium` | IND_ELEC | `gfx/interface/technologies/mo/USA_improved_medium_td.dds` | `86f4cb5e` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_improved_ship_hull_cruiser_medium` | NAVY | `gfx/interface/technologies/mo/shared_USA_NAV_DDGX.dds` | `27c79ea5` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_improved_ship_hull_heavy_medium` | NAVY | `gfx/interface/technologies/mo/USA_improved_ship_hull_heavy.dds` | `d294b7d5` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_improved_small_airframe_medium` | AIR | `gfx/interface/technologies/mo/USA_improved_small_airframe.dds` | `743e2d44` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_improved_transport_plane_medium` | AIR | `gfx/interface/technologies/mo/USA_improved_transport_plane.dds` | `c838ba5e` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_infantry_equipment_0_medium` | INF | `gfx/interface/technologies/mo/USA_infantry_equipment_0.dds` | `b4abac41` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_infantry_equipment_1_medium` | INF | `gfx/interface/technologies/mo/USA_infantry_equipment_1.dds` | `64d3e60f` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_infantry_equipment_2_medium` | INF | `gfx/interface/technologies/mo/USA_infantry_equipment_2.dds` | `5d542933` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_infantry_equipment_3_medium` | INF | `gfx/interface/technologies/mo/USA_infantry_equipment_3.dds` | `e96de981` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_infantry_weapons_medium` | INF | `gfx/interface/technologies/mo/USA_infantry_weapons.dds` | `b4abac41` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_infantry_weapons1_medium` | INF | `gfx/interface/technologies/mo/USA_infantry_weapons1.dds` | `64d3e60f` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_infantry_weapons2_medium` | INF | `gfx/interface/technologies/mo/USA_infantry_weapons2.dds` | `5d542933` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_interwar_antitank_medium` | ATGM | `gfx/interface/technologies/mo/USA_interwar_antitank.dds` | `e7a1118f` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_iw_large_airframe_medium` | AIR | `gfx/interface/technologies/mo/USA_iw_large_airframe.dds` | `08afefa1` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_iw_medium_airframe_medium` | AIR | `gfx/interface/technologies/mo/USA_iw_medium_airframe.dds` | `feea97f2` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_iw_small_airframe_medium` | AIR | `gfx/interface/technologies/mo/USA_iw_small_airframe.dds` | `cb062b51` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_jet_medium_plane_1_medium` | AIR | `gfx/interface/technologies/mo/shared_USA_AIR_F-16C.dds` | `e87f5ac7` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_jet_plane_1_medium` | AIR | `gfx/interface/technologies/mo/shared_USA_AIR_F-22A.dds` | `502ea4d4` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_jet_plane_2_medium` | AIR | `gfx/interface/technologies/mo/shared_USA_AIR_F-22A.dds` | `502ea4d4` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_land_cruiser_armor_medium` | NAVY | `gfx/interface/technologies/mo/USA_land_cruiser_armor.dds` | `305333f1` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_land_cruiser_chassis_medium` | NAVY | `gfx/interface/technologies/mo/USA_land_cruiser_chassis.dds` | `305333f1` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_large_plane_airframe_0_medium` | AIR | `gfx/interface/technologies/mo/USA_large_plane_airframe_0.dds` | `08afefa1` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_large_plane_airframe_1_medium` | AIR | `gfx/interface/technologies/mo/USA_large_plane_airframe_1.dds` | `5909bf17` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_large_plane_airframe_2_medium` | AIR | `gfx/interface/technologies/mo/USA_large_plane_airframe_2.dds` | `f803cc73` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_large_plane_airframe_3_medium` | AIR | `gfx/interface/technologies/mo/USA_large_plane_airframe_3.dds` | `81d1c8f6` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_large_plane_airframe_4_medium` | AIR | `gfx/interface/technologies/mo/USA_large_plane_airframe_4.dds` | `81d1c8f6` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_light_flame_tank_medium` | IND_ELEC | `gfx/interface/technologies/mo/USA_light_flame_tank.dds` | `e78f5c9d` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_light_plane_1_medium` | AIR | `gfx/interface/technologies/mo/shared_USA_AIR_F-16C.dds` | `e87f5ac7` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_light_plane_2_medium` | AIR | `gfx/interface/technologies/mo/shared_USA_AIR_F-15C.dds` | `743e2d44` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_light_plane_3_medium` | AIR | `gfx/interface/technologies/mo/shared_USA_AIR_F-35A.dds` | `4b66ae90` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_light_plane_4_medium` | AIR | `gfx/interface/technologies/mo/shared_USA_AIR_F-22A.dds` | `502ea4d4` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_light_tank_chassis_0_medium` | MBT | `gfx/interface/technologies/mo/USA_light_tank_chassis_0.dds` | `a83c1574` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_light_tank_chassis_1_medium` | MBT | `gfx/interface/technologies/mo/USA_light_tank_chassis_1.dds` | `51163969` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_light_tank_chassis_2_medium` | MBT | `gfx/interface/technologies/mo/USA_light_tank_chassis_2.dds` | `d2073e0a` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_light_tank_chassis_3_medium` | MBT | `gfx/interface/technologies/mo/USA_light_tank_chassis_3.dds` | `3bdd6766` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_main_battle_tank_chassis_medium` | MBT | `gfx/interface/technologies/mo/USA_main_battle_tank_chassis.dds` | `305333f1` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_main_battle_tank_medium` | MBT | `gfx/interface/technologies/mo_countries/USA/mo_mbt_2030_aps.dds` | `74ef9039` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_mechanized_equipment_1_medium` | AFV | `gfx/interface/technologies/mo/USA_mechanized_equipment_1.dds` | `3782ec05` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_mechanized_equipment_2_medium` | AFV | `gfx/interface/technologies/mo/USA_mechanized_equipment_2.dds` | `3bdd6766` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_mechanized_equipment_3_medium` | AFV | `gfx/interface/technologies/mo/USA_mechanized_equipment_3.dds` | `cdc30b26` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_medium_flame_tank_medium` | IND_ELEC | `gfx/interface/technologies/mo_countries/USA/mo_mbt_2000.dds` | `5ab4ba4f` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_medium_plane_1_medium` | AIR | `gfx/interface/technologies/mo/USA_medium_plane_1.dds` | `feea97f2` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_medium_plane_2_medium` | AIR | `gfx/interface/technologies/mo/USA_medium_plane_2.dds` | `8c3c9383` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_medium_plane_3_medium` | AIR | `gfx/interface/technologies/mo/USA_medium_plane_3.dds` | `21d1499b` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_medium_plane_airframe_0_medium` | AIR | `gfx/interface/technologies/mo/USA_medium_plane_airframe_0.dds` | `feea97f2` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_medium_plane_airframe_1_medium` | AIR | `gfx/interface/technologies/mo/USA_medium_plane_airframe_1.dds` | `8c3c9383` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_medium_plane_airframe_2_medium` | AIR | `gfx/interface/technologies/mo/USA_medium_plane_airframe_2.dds` | `21d1499b` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_medium_plane_airframe_3_medium` | AIR | `gfx/interface/technologies/mo/USA_medium_plane_airframe_3.dds` | `6e3bf3f0` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_medium_plane_airframe_4_medium` | AIR | `gfx/interface/technologies/mo/USA_medium_plane_airframe_4.dds` | `60c092d0` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_medium_tank_chassis_0_medium` | MBT | `gfx/interface/technologies/mo/USA_medium_tank_chassis_0.dds` | `9048fb3a` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_medium_tank_chassis_1_medium` | MBT | `gfx/interface/technologies/mo/USA_medium_tank_chassis_1.dds` | `5ab4ba4f` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_medium_tank_chassis_2_medium` | MBT | `gfx/interface/technologies/mo/USA_medium_tank_chassis_2.dds` | `002d2c2f` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_medium_tank_chassis_3_medium` | MBT | `gfx/interface/technologies/mo/USA_medium_tank_chassis_3.dds` | `74ef9039` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_modern_large_airframe_medium` | AIR | `gfx/interface/technologies/mo/USA_modern_large_airframe.dds` | `81d1c8f6` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_modern_medium_airframe_medium` | AIR | `gfx/interface/technologies/mo/USA_modern_medium_airframe.dds` | `60c092d0` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_modern_small_airframe_medium` | AIR | `gfx/interface/technologies/mo/USA_modern_small_airframe.dds` | `502ea4d4` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_modern_tank_chassis_1_medium` | MBT | `gfx/interface/technologies/mo/USA_modern_tank_chassis_1.dds` | `305333f1` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_mothership_equipment_medium` | NAVY | `gfx/interface/technologies/mo/shared_USA_AIR_MQ-9.dds` | `93742625` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_motorised_infantry_medium` | INF | `gfx/interface/technologies/mo/USA_motorised_infantry.dds` | `0ba54db4` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_motorized_equipment_0_medium` | INF | `gfx/interface/technologies/mo/USA_motorized_equipment_0.dds` | `0ba54db4` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_motorized_equipment_1_medium` | INF | `gfx/interface/technologies/mo/USA_motorized_equipment_1.dds` | `0ba54db4` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_motorized_rocket_equipment_1_medium` | INF | `gfx/interface/technologies/mo/USA_motorized_rocket_equipment_1.dds` | `0c468057` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_motorized_rocket_unit_medium` | INF | `gfx/interface/technologies/mo/shared_USA_LAND_M142.dds` | `0c468057` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_naval_bomber1_medium` | NAVY | `gfx/interface/technologies/mo/shared_USA_AIR_MQ-9B_SG.dds` | `e80a9f59` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_naval_bomber2_medium` | NAVY | `gfx/interface/technologies/mo/shared_USA_AIR_MQ-9B_SG.dds` | `e80a9f59` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_naval_bomber3_medium` | NAVY | `gfx/interface/technologies/mo/shared_USA_AIR_MQ-9B_SG.dds` | `e80a9f59` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_nuclear_missile_equipment_1_medium` | IND_ELEC | `gfx/interface/technologies/mo/USA_nuclear_missile_equipment_1.dds` | `40bd2f89` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_nuclear_missile_equipment_2_medium` | IND_ELEC | `gfx/interface/technologies/mo/USA_nuclear_missile_equipment_2.dds` | `167bff55` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_nuclear_missile_submarine_medium` | NAVY | `gfx/interface/technologies/mo/shared_USA_NAV_Columbia.dds` | `30400fbb` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_nuclear_submarine_medium` | NAVY | `gfx/interface/technologies/mo/shared_USA_NAV_Columbia.dds` | `30400fbb` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_prototype_armor_0_medium` | IND_ELEC | `gfx/interface/technologies/mo/USA_gw_tank_chassis.dds` | `9048fb3a` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_prototype_armor_1_medium` | IND_ELEC | `gfx/interface/technologies/mo/USA_gw_tank_chassis.dds` | `9048fb3a` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_prototype_armor_2_medium` | IND_ELEC | `gfx/interface/technologies/mo_countries/USA/mo_mbt_2000.dds` | `5ab4ba4f` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_prototype_armor_3_medium` | IND_ELEC | `gfx/interface/technologies/mo_countries/USA/mo_mbt_2024.dds` | `002d2c2f` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_prototype_armor_4_medium` | IND_ELEC | `gfx/interface/technologies/mo_countries/USA/mo_mbt_2030_aps.dds` | `74ef9039` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_prototype_armor_5_medium` | IND_ELEC | `gfx/interface/technologies/mo_countries/USA/mo_mbt_2035_mob.dds` | `305333f1` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_prototype_plane_0_medium` | AIR | `gfx/interface/technologies/mo/shared_USA_AIR_F-16C.dds` | `e87f5ac7` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_railway_gun_medium` | IND_ELEC | `gfx/interface/technologies/mo/USA_improved_medium_art.dds` | `d364a6e0` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_rocket_artillery_equipment_1_medium` | MLRS | `gfx/interface/technologies/mo/USA_rocket_artillery_equipment_1.dds` | `2e069b21` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_rocket_artillery_equipment_2_medium` | MLRS | `gfx/interface/technologies/mo/USA_rocket_artillery_equipment_2.dds` | `dbb2726e` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_rocket_artillery_medium` | MLRS | `gfx/interface/technologies/mo/shared_USA_LAND_M142.dds` | `0c468057` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_rocket_artillery4_medium` | MLRS | `gfx/interface/technologies/mo/shared_USA_LAND_M142.dds` | `0c468057` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_scout_plane1_medium` | AIR | `gfx/interface/technologies/mo/shared_USA_AIR_MQ-9.dds` | `93742625` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_scout_plane2_medium` | AIR | `gfx/interface/technologies/mo/shared_USA_AIR_MQ-9.dds` | `93742625` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_ship_hull_carrier_2_medium` | NAVY | `gfx/interface/technologies/mo/USA_ship_hull_carrier_2.dds` | `9d346062` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_ship_hull_carrier_3_medium` | NAVY | `gfx/interface/technologies/mo/USA_ship_hull_carrier_3.dds` | `7b341707` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_ship_hull_carrier_4_medium` | NAVY | `gfx/interface/technologies/mo/USA_ship_hull_carrier_4.dds` | `f872e53a` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_ship_hull_cruiser_4_medium` | NAVY | `gfx/interface/technologies/mo/USA_ship_hull_cruiser_4.dds` | `27c79ea5` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_ship_hull_cruiser_submarine_medium` | NAVY | `gfx/interface/technologies/mo/shared_USA_NAV_Columbia.dds` | `30400fbb` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_ship_hull_light_3_medium` | NAVY | `gfx/interface/technologies/mo/USA_ship_hull_light_3.dds` | `a3e99c54` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_ship_hull_light_4_medium` | NAVY | `gfx/interface/technologies/mo/USA_ship_hull_light_4.dds` | `27c79ea5` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_ship_hull_nuclear_submarine_medium` | NAVY | `gfx/interface/technologies/mo/shared_USA_NAV_Columbia.dds` | `30400fbb` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_ship_hull_submarine_2_medium` | NAVY | `gfx/interface/technologies/mo/USA_ship_hull_submarine_2.dds` | `7c3e223b` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_ship_hull_submarine_3_medium` | NAVY | `gfx/interface/technologies/mo/USA_ship_hull_submarine_3.dds` | `7f87d09c` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_ship_hull_submarine_4_medium` | NAVY | `gfx/interface/technologies/mo/USA_ship_hull_submarine_4.dds` | `30400fbb` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_small_plane_airframe_0_medium` | AIR | `gfx/interface/technologies/mo/USA_small_plane_airframe_0.dds` | `cb062b51` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_small_plane_airframe_1_medium` | AIR | `gfx/interface/technologies/mo/USA_small_plane_airframe_1.dds` | `e87f5ac7` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_small_plane_airframe_2_medium` | AIR | `gfx/interface/technologies/mo/USA_small_plane_airframe_2.dds` | `743e2d44` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_small_plane_airframe_3_medium` | AIR | `gfx/interface/technologies/mo/USA_small_plane_airframe_3.dds` | `4b66ae90` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_small_plane_airframe_4_medium` | AIR | `gfx/interface/technologies/mo/USA_small_plane_airframe_4.dds` | `502ea4d4` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_small_plane_airframe_5_medium` | AIR | `gfx/interface/technologies/mo/shared_USA_AIR_F-22A.dds` | `502ea4d4` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_strat_bomber_intercontinental_equipment_medium` | AIR | `gfx/interface/technologies/mo/shared_USA_AIR_B-21.dds` | `81d1c8f6` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_strategic_airlifter_medium` | AIR | `gfx/interface/technologies/mo/USA_strategic_airlifter.dds` | `04b05f29` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_strategic_bomber1_medium` | AIR | `gfx/interface/technologies/mo/shared_USA_AIR_B-2A.dds` | `f803cc73` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_strategic_bomber2_medium` | AIR | `gfx/interface/technologies/mo/shared_USA_AIR_B-2A.dds` | `f803cc73` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_strategic_bomber3_medium` | AIR | `gfx/interface/technologies/mo/shared_USA_AIR_B-21.dds` | `81d1c8f6` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_super_heavy_artillery_equipment_medium` | ARTY | `gfx/interface/technologies/mo/USA_advanced_medium_art.dds` | `0c427cf9` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_super_heavy_railway_gun_equipment_medium` | IND_ELEC | `gfx/interface/technologies/mo/USA_advanced_medium_art.dds` | `0c427cf9` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_super_heavy_tank_chassis_medium` | MBT | `gfx/interface/technologies/mo/USA_super_heavy_tank_chassis.dds` | `6eee1586` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_super_heavy_tank_equipment_1_medium` | MBT | `gfx/interface/technologies/mo_countries/USA/mo_mbt_2035_mob.dds` | `305333f1` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_super_heavy_tank_medium` | MBT | `gfx/interface/technologies/mo_countries/USA/mo_mbt_2035_mob.dds` | `305333f1` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_supersonic_fighter1_medium` | AIR | `gfx/interface/technologies/mo/shared_USA_AIR_F-22A.dds` | `502ea4d4` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_tactical_bomber1_medium` | AIR | `gfx/interface/technologies/mo/USA_tactical_bomber1.dds` | `92d730dc` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_tactical_bomber2_medium` | AIR | `gfx/interface/technologies/mo/USA_tactical_bomber2.dds` | `6004d8be` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_tactical_bomber3_medium` | AIR | `gfx/interface/technologies/mo/shared_USA_AIR_F-35B.dds` | `6e3bf3f0` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_tech_trucks_medium` | INF | `gfx/interface/technologies/mo/USA_tech_trucks.dds` | `0ba54db4` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_train_equipment_1_medium` | TRAIN | `gfx/interface/technologies/mo/USA_train_equipment_1.dds` | `5f7bb840` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_train_equipment_2_medium` | TRAIN | `gfx/interface/technologies/mo/USA_train_equipment_2.dds` | `f0c9cdd8` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_transport_plane_equipment_1_medium` | AIR | `gfx/interface/technologies/mo/USA_transport_plane_equipment_1.dds` | `f563ef49` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_transport_plane_equipment_2_medium` | AIR | `gfx/interface/technologies/mo/USA_transport_plane_equipment_2.dds` | `c838ba5e` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_transport_plane_equipment_3_medium` | AIR | `gfx/interface/technologies/mo/USA_transport_plane_equipment_3.dds` | `04b05f29` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_UNUSED_motorised_infantry_medium` | INF | `gfx/interface/technologies/mo/USA_UNUSED_motorised_infantry.dds` | `0ba54db4` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_UNUSED_motorized_equipment_1_medium` | INF | `gfx/interface/technologies/mo/USA_UNUSED_motorized_equipment_1.dds` | `0ba54db4` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_USA_wartime_train_medium` | TRAIN | `gfx/interface/technologies/mo/USA_wartime_train.dds` | `f0c9cdd8` | VERIFIED_VISUAL |
+| `interface/zz_mo_technologies.gfx` | `GFX_wartime_train_medium` | TRAIN | `gfx/interface/technologies/mo/modern_train_2.dds` | `0b31f452` | VERIFIED_VISUAL |

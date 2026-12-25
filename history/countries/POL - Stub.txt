@@ -28,6 +28,11 @@ set_popularities = {
 recruit_character = POL_donald_tusk
 
 set_technology = {
+	mo_jet_engines_5 = 1
+	aa_cannon_3 = 1
+	heavy_bombs = 1
+	mo_glide_bombs_2024 = 1
+	mo_dome_ew_2025 = 1
 	engines_1 = 1
 	engines_2 = 1
 	engines_3 = 1
@@ -380,7 +385,7 @@ if = {
 			fixed_auxiliary_weapon_slot_1 = mo_agm_2
 			fixed_auxiliary_weapon_slot_2 = mo_kab_1
 			fixed_auxiliary_weapon_slot_3 = empty
-			engine_type_slot = mo_jet_engine_4_1x
+			engine_type_slot = mo_jet_engine_5_1x
 		}
 	}
 	create_equipment_variant = {

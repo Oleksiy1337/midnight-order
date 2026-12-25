@@ -2017,11 +2017,11 @@ spriteTypes = {
 	}
 	SpriteType = {
 		name = "GFX_mo_semicon_local_2027_medium"
-		texturefile = "gfx/interface/technologies/mo/shared_0_generic_Industry_microchip_production_4.dds"
+		texturefile = "gfx/interface/technologies/mo/mo_semicon_local_2027.dds"
 	}
 	SpriteType = {
 		name = "GFX_mo_semicon_stockpile_2027_medium"
-		texturefile = "gfx/interface/technologies/mo/shared_0_generic_Industry_microchip_production_4.dds"
+		texturefile = "gfx/interface/technologies/mo/mo_semicon_stockpile_2027.dds"
 	}
 	SpriteType = {
 		name = "GFX_mo_ugv_logistics_2030_medium"

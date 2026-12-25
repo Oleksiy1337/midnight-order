@@ -55,6 +55,7 @@ declare_war_on = {
 }
 
 set_technology = {
+	mo_integrated_bmd_2028 = 1
 	engines_1 = 1
 	engines_2 = 1
 	engines_3 = 1
