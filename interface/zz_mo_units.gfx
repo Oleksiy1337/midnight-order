@@ -34,4 +34,40 @@ spriteTypes = {
 	spriteType = { name = "GFX_unit_mo_heli_transport_company_icon_medium_white" textureFile = "gfx/interface/counters/mo/mo_heli_transport_company_onmap.dds" noOfFrames = 2 }
 	spriteType = { name = "GFX_unit_mo_usv_company_icon_medium" textureFile = "gfx/interface/counters/mo/mo_usv_company.dds" noOfFrames = 2 }
 	spriteType = { name = "GFX_unit_mo_usv_company_icon_medium_white" textureFile = "gfx/interface/counters/mo/mo_usv_company_onmap.dds" noOfFrames = 2 }
+
+	# Маленькие значки для текста: подсказки, шаблоны, список потерь
+	spriteType = { name = "GFX_unit_mo_apc_infantry_icon_small" texturefile = "gfx/texticons/unit_mo_apc_infantry_icon_small.dds" legacy_lazy_load = no noOfFrames = 2 }
+	spriteType = { name = "GFX_nato_unit_mo_apc_infantry_icon_small" texturefile = "gfx/texticons/nato_unit_mo_apc_infantry_icon_small.dds" legacy_lazy_load = no }
+	spriteType = { name = "GFX_unit_mo_mrap_infantry_icon_small" texturefile = "gfx/texticons/unit_mo_mrap_infantry_icon_small.dds" legacy_lazy_load = no noOfFrames = 2 }
+	spriteType = { name = "GFX_nato_unit_mo_mrap_infantry_icon_small" texturefile = "gfx/texticons/nato_unit_mo_mrap_infantry_icon_small.dds" legacy_lazy_load = no }
+	spriteType = { name = "GFX_unit_mo_assault_infantry_icon_small" texturefile = "gfx/texticons/unit_mo_assault_infantry_icon_small.dds" legacy_lazy_load = no noOfFrames = 2 }
+	spriteType = { name = "GFX_nato_unit_mo_assault_infantry_icon_small" texturefile = "gfx/texticons/nato_unit_mo_assault_infantry_icon_small.dds" legacy_lazy_load = no }
+	spriteType = { name = "GFX_unit_mo_territorial_icon_small" texturefile = "gfx/texticons/unit_mo_territorial_icon_small.dds" legacy_lazy_load = no noOfFrames = 2 }
+	spriteType = { name = "GFX_nato_unit_mo_territorial_icon_small" texturefile = "gfx/texticons/nato_unit_mo_territorial_icon_small.dds" legacy_lazy_load = no }
+	spriteType = { name = "GFX_unit_mo_spg_battalion_icon_small" texturefile = "gfx/texticons/unit_mo_spg_battalion_icon_small.dds" legacy_lazy_load = no noOfFrames = 2 }
+	spriteType = { name = "GFX_nato_unit_mo_spg_battalion_icon_small" texturefile = "gfx/texticons/nato_unit_mo_spg_battalion_icon_small.dds" legacy_lazy_load = no }
+	spriteType = { name = "GFX_unit_mo_mlrs_battalion_icon_small" texturefile = "gfx/texticons/unit_mo_mlrs_battalion_icon_small.dds" legacy_lazy_load = no noOfFrames = 2 }
+	spriteType = { name = "GFX_nato_unit_mo_mlrs_battalion_icon_small" texturefile = "gfx/texticons/nato_unit_mo_mlrs_battalion_icon_small.dds" legacy_lazy_load = no }
+	spriteType = { name = "GFX_unit_mo_sam_battalion_icon_small" texturefile = "gfx/texticons/unit_mo_sam_battalion_icon_small.dds" legacy_lazy_load = no noOfFrames = 2 }
+	spriteType = { name = "GFX_nato_unit_mo_sam_battalion_icon_small" texturefile = "gfx/texticons/nato_unit_mo_sam_battalion_icon_small.dds" legacy_lazy_load = no }
+	spriteType = { name = "GFX_unit_mo_drone_battalion_icon_small" texturefile = "gfx/texticons/unit_mo_drone_battalion_icon_small.dds" legacy_lazy_load = no noOfFrames = 2 }
+	spriteType = { name = "GFX_nato_unit_mo_drone_battalion_icon_small" texturefile = "gfx/texticons/nato_unit_mo_drone_battalion_icon_small.dds" legacy_lazy_load = no }
+	spriteType = { name = "GFX_unit_mo_drone_company_icon_small" texturefile = "gfx/texticons/unit_mo_drone_company_icon_small.dds" legacy_lazy_load = no noOfFrames = 2 }
+	spriteType = { name = "GFX_nato_unit_mo_drone_company_icon_small" texturefile = "gfx/texticons/nato_unit_mo_drone_company_icon_small.dds" legacy_lazy_load = no }
+	spriteType = { name = "GFX_unit_mo_ew_company_icon_small" texturefile = "gfx/texticons/unit_mo_ew_company_icon_small.dds" legacy_lazy_load = no noOfFrames = 2 }
+	spriteType = { name = "GFX_nato_unit_mo_ew_company_icon_small" texturefile = "gfx/texticons/nato_unit_mo_ew_company_icon_small.dds" legacy_lazy_load = no }
+	spriteType = { name = "GFX_unit_mo_antidrone_company_icon_small" texturefile = "gfx/texticons/unit_mo_antidrone_company_icon_small.dds" legacy_lazy_load = no noOfFrames = 2 }
+	spriteType = { name = "GFX_nato_unit_mo_antidrone_company_icon_small" texturefile = "gfx/texticons/nato_unit_mo_antidrone_company_icon_small.dds" legacy_lazy_load = no }
+	spriteType = { name = "GFX_unit_mo_shorad_company_icon_small" texturefile = "gfx/texticons/unit_mo_shorad_company_icon_small.dds" legacy_lazy_load = no noOfFrames = 2 }
+	spriteType = { name = "GFX_nato_unit_mo_shorad_company_icon_small" texturefile = "gfx/texticons/nato_unit_mo_shorad_company_icon_small.dds" legacy_lazy_load = no }
+	spriteType = { name = "GFX_unit_mo_spg_company_icon_small" texturefile = "gfx/texticons/unit_mo_spg_company_icon_small.dds" legacy_lazy_load = no noOfFrames = 2 }
+	spriteType = { name = "GFX_nato_unit_mo_spg_company_icon_small" texturefile = "gfx/texticons/nato_unit_mo_spg_company_icon_small.dds" legacy_lazy_load = no }
+	spriteType = { name = "GFX_unit_mo_ugv_company_icon_small" texturefile = "gfx/texticons/unit_mo_ugv_company_icon_small.dds" legacy_lazy_load = no noOfFrames = 2 }
+	spriteType = { name = "GFX_nato_unit_mo_ugv_company_icon_small" texturefile = "gfx/texticons/nato_unit_mo_ugv_company_icon_small.dds" legacy_lazy_load = no }
+	spriteType = { name = "GFX_unit_mo_heli_attack_company_icon_small" texturefile = "gfx/texticons/unit_mo_heli_attack_company_icon_small.dds" legacy_lazy_load = no noOfFrames = 2 }
+	spriteType = { name = "GFX_nato_unit_mo_heli_attack_company_icon_small" texturefile = "gfx/texticons/nato_unit_mo_heli_attack_company_icon_small.dds" legacy_lazy_load = no }
+	spriteType = { name = "GFX_unit_mo_heli_transport_company_icon_small" texturefile = "gfx/texticons/unit_mo_heli_transport_company_icon_small.dds" legacy_lazy_load = no noOfFrames = 2 }
+	spriteType = { name = "GFX_nato_unit_mo_heli_transport_company_icon_small" texturefile = "gfx/texticons/nato_unit_mo_heli_transport_company_icon_small.dds" legacy_lazy_load = no }
+	spriteType = { name = "GFX_unit_mo_usv_company_icon_small" texturefile = "gfx/texticons/unit_mo_usv_company_icon_small.dds" legacy_lazy_load = no noOfFrames = 2 }
+	spriteType = { name = "GFX_nato_unit_mo_usv_company_icon_small" texturefile = "gfx/texticons/nato_unit_mo_usv_company_icon_small.dds" legacy_lazy_load = no }
 }

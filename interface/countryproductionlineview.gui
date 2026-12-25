@@ -1132,112 +1132,153 @@ guiTypes = {
 
 			iconType = {
 				name = "oil_icon"
-				position = { x=0 y=2 }
+				position = { x = 0 y = 4 }
 				spriteType = "GFX_resources_strip"
 				frame = 1
-				#pdx_tooltip = "PRODUCTION_MATERIALS_OIL"
+				scale = 0.8
 			}
 
 			buttonType = {
 				name = "oil_checkbox"
-				position = { x = 28 y = 1 }
+				position = { x = 22 y = 3 }
 				quadTextureSprite ="GFX_generic_checkbox"
+				scale = 0.8
 				Orientation = "UPPER_LEFT"
 				clicksound = click_checkbox
 			}
 
 			iconType = {
 				name = "rubber_icon"
-				position = { x=66 y=2 }
+				position = { x = 51 y = 4 }
 				spriteType = "GFX_resources_strip"
 				frame = 3
-				#pdx_tooltip = "PRODUCTION_MATERIALS_RUBBER"
+				scale = 0.8
 			}
 
 			buttonType = {
 				name = "rubber_checkbox"
-				position = { x = 94 y = 1 }
+				position = { x = 73 y = 3 }
 				quadTextureSprite ="GFX_generic_checkbox"
+				scale = 0.8
 				Orientation = "UPPER_LEFT"
 				clicksound = click_checkbox
 			}
 
 			iconType = {
 				name = "steel_icon"
-				position = { x=132 y=2 }
+				position = { x = 102 y = 4 }
 				spriteType = "GFX_resources_strip"
 				frame = 5
-				#pdx_tooltip = "PRODUCTION_MATERIALS_STEEL"
+				scale = 0.8
 			}
 
 			buttonType = {
 				name = "steel_checkbox"
-				position = { x = 160 y = 1 }
+				position = { x = 124 y = 3 }
 				quadTextureSprite ="GFX_generic_checkbox"
+				scale = 0.8
 				Orientation = "UPPER_LEFT"
 				clicksound = click_checkbox
 			}
 
 			iconType = {
 				name = "aluminium_icon"
-				position = { x=198 y=2 }
+				position = { x = 153 y = 4 }
 				spriteType = "GFX_resources_strip"
 				frame = 2
-				#pdx_tooltip = "PRODUCTION_MATERIALS_ALUMINIUM"
+				scale = 0.8
 			}
 
 			buttonType = {
 				name = "aluminium_checkbox"
-				position = { x = 226 y = 1 }
+				position = { x = 175 y = 3 }
 				quadTextureSprite ="GFX_generic_checkbox"
+				scale = 0.8
 				Orientation = "UPPER_LEFT"
 				clicksound = click_checkbox
 			}
 
 			iconType = {
 				name = "tungsten_icon"
-				position = { x=264 y=2 }
+				position = { x = 204 y = 4 }
 				spriteType = "GFX_resources_strip"
 				frame = 4
-				#pdx_tooltip = "PRODUCTION_MATERIALS_TUNGSTEN"
+				scale = 0.8
 			}
 
 			buttonType = {
 				name = "tungsten_checkbox"
-				position = { x = 292 y = 1 }
+				position = { x = 226 y = 3 }
 				quadTextureSprite ="GFX_generic_checkbox"
+				scale = 0.8
 				Orientation = "UPPER_LEFT"
 				clicksound = click_checkbox
 			}
 
 			iconType = {
 				name = "chromium_icon"
-				position = { x=330 y=2 }
+				position = { x = 255 y = 4 }
 				spriteType = "GFX_resources_strip"
 				frame = 6
-				#pdx_tooltip = "PRODUCTION_MATERIALS_CHROMIUM"
+				scale = 0.8
 			}
 
 			buttonType = {
 				name = "chromium_checkbox"
-				position = { x = 358 y = 1 }
+				position = { x = 277 y = 3 }
 				quadTextureSprite ="GFX_generic_checkbox"
+				scale = 0.8
 				Orientation = "UPPER_LEFT"
 				clicksound = click_checkbox
 			}
 
 			iconType = {
 				name = "coal_icon"
-				position = { x=396 y=2 }
+				position = { x = 306 y = 4 }
 				spriteType = "GFX_resources_strip"
 				frame = 7
-				#pdx_tooltip = "PRODUCTION_MATERIALS_COAL"
+				scale = 0.8
 			}
 
 			buttonType = {
 				name = "coal_checkbox"
-				position = { x = 424 y = 1 }
+				position = { x = 328 y = 3 }
 				quadTextureSprite ="GFX_generic_checkbox"
+				scale = 0.8
+				Orientation = "UPPER_LEFT"
+				clicksound = click_checkbox
+			}
+
+			iconType = {
+				name = "mo_microchips_icon"
+				position = { x = 357 y = 4 }
+				spriteType = "GFX_resources_strip"
+				frame = 8
+				scale = 0.8
+			}
+
+			buttonType = {
+				name = "mo_microchips_checkbox"
+				position = { x = 379 y = 3 }
+				quadTextureSprite ="GFX_generic_checkbox"
+				scale = 0.8
+				Orientation = "UPPER_LEFT"
+				clicksound = click_checkbox
+			}
+
+			iconType = {
+				name = "mo_explosives_icon"
+				position = { x = 408 y = 4 }
+				spriteType = "GFX_resources_strip"
+				frame = 9
+				scale = 0.8
+			}
+
+			buttonType = {
+				name = "mo_explosives_checkbox"
+				position = { x = 430 y = 3 }
+				quadTextureSprite ="GFX_generic_checkbox"
+				scale = 0.8
 				Orientation = "UPPER_LEFT"
 				clicksound = click_checkbox
 			}
