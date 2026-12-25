@@ -1259,7 +1259,7 @@ instant_effect = {
 			type = mo_mbt_2024
 			creator = "RUS"
 		}
-		requested_factories = 9
+		requested_factories = 17
 		progress = 0.2
 		efficiency = 80
 	}
@@ -1268,7 +1268,7 @@ instant_effect = {
 			type = mo_apc_eq_2015
 			creator = "RUS"
 		}
-		requested_factories = 7
+		requested_factories = 14
 		progress = 0.2
 		efficiency = 80
 	}
@@ -1277,7 +1277,7 @@ instant_effect = {
 			type = mechanized_equipment_2
 			creator = "RUS"
 		}
-		requested_factories = 5
+		requested_factories = 11
 		progress = 0.2
 		efficiency = 80
 	}
@@ -1286,7 +1286,7 @@ instant_effect = {
 			type = support_equipment_1
 			creator = "RUS"
 		}
-		requested_factories = 4
+		requested_factories = 9
 		progress = 0.2
 		efficiency = 80
 	}
@@ -1295,7 +1295,7 @@ instant_effect = {
 			type = mo_drone_fiber_2027
 			creator = "RUS"
 		}
-		requested_factories = 4
+		requested_factories = 9
 		progress = 0.2
 		efficiency = 80
 	}
@@ -1304,7 +1304,7 @@ instant_effect = {
 			type = infantry_equipment_2
 			creator = "RUS"
 		}
-		requested_factories = 3
+		requested_factories = 8
 		progress = 0.2
 		efficiency = 80
 	}
@@ -1313,7 +1313,7 @@ instant_effect = {
 			type = mo_arty_2024_gmlrs
 			creator = "RUS"
 		}
-		requested_factories = 2
+		requested_factories = 5
 		progress = 0.2
 		efficiency = 80
 	}
@@ -1322,7 +1322,7 @@ instant_effect = {
 			type = motorized_equipment_1
 			creator = "RUS"
 		}
-		requested_factories = 2
+		requested_factories = 5
 		progress = 0.2
 		efficiency = 80
 	}
@@ -1331,7 +1331,7 @@ instant_effect = {
 			type = mo_sam_2000
 			creator = "RUS"
 		}
-		requested_factories = 1
+		requested_factories = 4
 		progress = 0.2
 		efficiency = 80
 	}
@@ -1340,7 +1340,7 @@ instant_effect = {
 			type = artillery_equipment_3
 			creator = "RUS"
 		}
-		requested_factories = 1
+		requested_factories = 4
 		progress = 0.2
 		efficiency = 80
 	}
@@ -1349,7 +1349,7 @@ instant_effect = {
 			type = mo_mrap_eq_2015
 			creator = "RUS"
 		}
-		requested_factories = 1
+		requested_factories = 4
 		progress = 0.2
 		efficiency = 80
 	}
@@ -1358,7 +1358,7 @@ instant_effect = {
 			type = mo_antidrone_eq_2027
 			creator = "RUS"
 		}
-		requested_factories = 1
+		requested_factories = 3
 		progress = 0.2
 		efficiency = 80
 	}
@@ -1367,7 +1367,16 @@ instant_effect = {
 			type = mo_usv_2018
 			creator = "RUS"
 		}
-		requested_factories = 1
+		requested_factories = 3
+		progress = 0.2
+		efficiency = 80
+	}
+	add_equipment_production = {
+		equipment = {
+			type = mo_shell_eq_1
+			creator = "RUS"
+		}
+		requested_factories = 5
 		progress = 0.2
 		efficiency = 80
 	}

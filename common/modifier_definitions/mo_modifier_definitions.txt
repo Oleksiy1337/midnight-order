@@ -30,3 +30,18 @@ mo_survival_bmd_buildings = {
 	precision = 0
 	category = country
 }
+
+# Электроэнергия: выработка станций и потребление центров обработки данных, ТВт·ч в год на уровень постройки.
+# Игра сама эти модификаторы не использует. Потребление читает mo_power_factories, выработка нужна для подсказки постройки.
+mo_power_output = {
+	color_type = good
+	value_type = number
+	precision = 0
+	category = country
+}
+mo_power_use = {
+	color_type = bad
+	value_type = number
+	precision = 0
+	category = country
+}

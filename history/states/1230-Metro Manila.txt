@@ -16,8 +16,8 @@ state = {
 		victory_points = { 10265 25 } # Manila
 
 		buildings = {
-			industrial_complex = 2
-			arms_factory = 1
+			industrial_complex = 3
+			dockyard = 2
 			air_base = 6
 			10265 = {
 				naval_base = 8
@@ -27,9 +27,6 @@ state = {
 					allowed = { has_dlc = "No Compromise, No Surrender" }
 				}
 			}
-			dockyard = 1
-			mo_chip_plant = 1
-			mo_power_plant = 1
 		}
 
 	}

@@ -4,9 +4,9 @@ state = {
 
 	resources = {
 		oil = 2
-		coal = 2
-		steel = 16
-		rubber = 5
+		rubber = 2
+		steel = 17
+		coal = 1
 	}
 
 	history = {
@@ -22,12 +22,13 @@ state = {
 		}
 		buildings = {
 			infrastructure = 2
-			industrial_complex = 2
+			industrial_complex = 3
+			mo_power_plant = 1
+			mo_hydro_plant = 1
 			air_base = 2
 			6029 = {
 				naval_base = 2
 			}
-			synthetic_refinery = 1
 		}
 		add_core_of = MAY
 

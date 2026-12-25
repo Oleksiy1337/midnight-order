@@ -6,16 +6,17 @@ state = {
 
 	history = {
 		owner = MLD
+		add_extra_state_shared_building_slots = 1
 		add_core_of = MLD
 		victory_points = { 4967 3 } #Malé
 
 		buildings = {
 			infrastructure = 2
+			industrial_complex = 1
 			air_base = 3
 			4967 = {
 				naval_base = 2
 			}
-			industrial_complex = 1
 		}
 
 	}

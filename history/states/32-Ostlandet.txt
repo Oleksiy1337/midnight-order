@@ -3,7 +3,7 @@ state = {
 	name = "STATE_32"
 
 	resources = {
-		aluminium = 3
+		aluminium = 2
 	}
 
 	history = {
@@ -19,16 +19,14 @@ state = {
 		}
 		buildings = {
 			infrastructure = 2
-			arms_factory = 3
-			industrial_complex = 5
-			dockyard = 1
+			industrial_complex = 2
+			arms_factory = 2
+			mo_hydro_plant = 4
 			air_base = 4
 			6115 = {
 				naval_base = 4
 				land_facility = 1
 			}
-			mo_data_center = 1
-			mo_power_plant = 2
 			mo_shelter = 1
 		}
 		add_core_of = NRY

@@ -1,0 +1,82 @@
+# Midnight Order: электроэнергия и снаряды. docs/ECONOMY.md
+add_namespace = mo_power
+add_namespace = mo_shell
+
+# Игрок впервые видит отключения: кому свет в первую очередь. ИИ решает сам в mo_power_ai
+country_event = {
+	id = mo_power.1
+	title = mo_power.1.t
+	desc = mo_power.1.d
+	picture = GFX_report_event_generic_factory
+
+	is_triggered_only = yes
+
+	option = {
+		name = mo_power.1.a
+		custom_effect_tooltip = mo_tt_pw_mode_works
+		hidden_effect = {
+			set_variable = { mo_pw_mode = 1 }
+			mo_power_update = yes
+		}
+		ai_chance = { base = 1 }
+	}
+	option = {
+		name = mo_power.1.b
+		custom_effect_tooltip = mo_tt_pw_mode_homes
+		hidden_effect = {
+			set_variable = { mo_pw_mode = 2 }
+			mo_power_update = yes
+		}
+		ai_chance = { base = 1 }
+	}
+	option = {
+		name = mo_power.1.c
+		custom_effect_tooltip = mo_tt_pw_mode_even
+		hidden_effect = {
+			set_variable = { mo_pw_mode = 0 }
+			mo_power_update = yes
+		}
+		ai_chance = { base = 1 }
+	}
+}
+
+# Удар по энергосистеме игрока. Урон уже нанесён в mo_power_hit. FROM: кто ударил
+country_event = {
+	id = mo_power.2
+	title = mo_power.2.t
+	desc = mo_power.2.d
+	picture = GFX_report_event_generic_ruins
+
+	is_triggered_only = yes
+
+	option = {
+		name = mo_power.2.a
+		custom_effect_tooltip = mo_tt_pw_after_strike
+		ai_chance = { base = 1 }
+	}
+}
+
+# Снаряды на фронте впервые выдают по карточкам
+country_event = {
+	id = mo_shell.1
+	title = mo_shell.1.t
+	desc = mo_shell.1.d
+	picture = GFX_report_event_generic_army
+
+	is_triggered_only = yes
+
+	option = {
+		name = mo_shell.1.a
+		custom_effect_tooltip = mo_tt_sh_mode_save
+		hidden_effect = {
+			set_variable = { mo_sh_mode = 1 }
+			mo_shell_update = yes
+		}
+		ai_chance = { base = 1 }
+	}
+	option = {
+		name = mo_shell.1.b
+		custom_effect_tooltip = mo_tt_sh_mode_keep
+		ai_chance = { base = 1 }
+	}
+}

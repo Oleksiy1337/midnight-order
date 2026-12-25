@@ -20,7 +20,7 @@ set_popularities = {
 
 add_ideas = {
 	civilian_economy
-	export_focus
+	free_trade
 	volunteer_only
 }
 

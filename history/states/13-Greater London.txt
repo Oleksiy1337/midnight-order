@@ -12,7 +12,8 @@ state = {
 		}
 		buildings = {
 			infrastructure = 4
-			industrial_complex = 3
+			industrial_complex = 2
+			mo_data_center = 1
 			air_base = 10
 			anti_air_building = 1
 			11333 = {
@@ -26,8 +27,6 @@ state = {
 					level = 1
 				}
 			}
-			mo_data_center = 2
-			mo_power_plant = 1
 		}
 
 	}

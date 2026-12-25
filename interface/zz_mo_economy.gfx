@@ -1,0 +1,26 @@
+# Midnight Order: значок артиллерийских снарядов (нарисован для мода) и короткая полоса повреждений для окна региона
+spriteTypes = {
+	SpriteType = {
+		name = "GFX_archetype_mo_shell_eq_medium"
+		texturefile = "gfx/interface/technologies/mo/archetype_mo_shell_eq.dds"
+	}
+	SpriteType = {
+		name = "GFX_mo_shell_eq_medium"
+		texturefile = "gfx/interface/technologies/mo/archetype_mo_shell_eq.dds"
+	}
+	SpriteType = {
+		name = "GFX_mo_shell_eq_1_medium"
+		texturefile = "gfx/interface/technologies/mo/mo_shell_eq.dds"
+	}
+
+	# как GFX_damage_bar игры, но короче: для ячеек в countrystateview.gui
+	progressbartype = {
+		name = "GFX_mo_damage_bar_small"
+		color = { 1.0 1.0 1.0 }
+		colortwo = { 1.0 1.0 1.0 }
+		textureFile1 = "gfx/interface/building_damage_bar.dds"
+		textureFile2 = "gfx/interface/building_damage_bar_bg.dds"
+		size = { x = 26 y = 4 }
+		effectFile = "gfx/FX/progress_startend.lua"
+	}
+}

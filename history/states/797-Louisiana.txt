@@ -5,8 +5,8 @@ state = {
 	state_category = megalopolis
 
 	resources = {
-		oil = 48
-		coal = 14
+		oil = 47
+		coal = 12
 	}
 
 	history = {
@@ -29,18 +29,17 @@ state = {
 
 		buildings = {
 			infrastructure = 4
-			dockyard = 1
+			industrial_complex = 3
+			synthetic_refinery = 5
+			mo_explosives_plant = 2
+			mo_lng_terminal = 3
+			mo_power_plant = 9
+			nuclear_reactor = 2
 			fuel_silo = 4
 			air_base = 6
-			industrial_complex = 3
-			nuclear_reactor = 1
 			7552 = {
 				naval_base = 2
 			}
-			synthetic_refinery = 3
-			mo_explosives_plant = 1
-			mo_power_plant = 1
-			mo_lng_terminal = 3
 			mo_strategic_reserve = 1
 		}
 		add_core_of = USA

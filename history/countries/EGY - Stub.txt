@@ -23,7 +23,7 @@ set_popularities = {
 
 add_ideas = {
 	low_economic_mobilisation
-	export_focus
+	limited_exports
 	limited_conscription
 	mo_afr_import_bread
 	mo_egy_nile_question
@@ -232,3 +232,5 @@ if = {
 		}
 	}
 }
+# Топливо для электростанций, записывает tools/economy/economy.py
+create_import = { resource = coal factories = 1 exporter = USA }

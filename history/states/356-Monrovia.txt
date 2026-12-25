@@ -3,7 +3,7 @@ state = {
 	name = "STATE_356"
 
 	resources = {
-		rubber = 4
+		rubber = 1
 	}
 
 	history = {
@@ -17,11 +17,11 @@ state = {
 		}
 		buildings = {
 			infrastructure = 0
+			industrial_complex = 1
 			air_base = 1
 			7959 = {
 				naval_base = 1
 			}
-			industrial_complex = 1
 		}
 		LIB = {
 			set_province_controller = 13240

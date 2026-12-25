@@ -10,8 +10,8 @@ state = {
 		victory_points = { 4556 3 } #Maseru
 		buildings = {
 			infrastructure = 0
-			air_base = 1
 			industrial_complex = 1
+			air_base = 1
 		}
 
 	}

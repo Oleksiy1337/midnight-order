@@ -4,10 +4,6 @@ state = {
 	manpower = 2582000
 	state_category = rural
 
-	resources = {
-		aluminium = 4
-	}
-
 	history = {
 		owner = JAM
 		add_core_of = JAM
@@ -15,8 +11,9 @@ state = {
 		victory_points = { 12304 5 } #Kingston
 		buildings = {
 			infrastructure = 1
-			air_base = 2
 			industrial_complex = 1
+			mo_power_plant = 1
+			air_base = 2
 
 			12304 = {
 				naval_base = 2

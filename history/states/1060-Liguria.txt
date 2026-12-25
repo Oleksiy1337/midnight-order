@@ -9,7 +9,7 @@ state = {
 		}
 		buildings = {
 			infrastructure = 3
-			dockyard = 3
+			dockyard = 1
 			6788 = {
 				naval_base = 8
 				# fincantieri mil department
@@ -30,7 +30,6 @@ state = {
 					}
 				}
 			}
-			mo_power_plant = 1
 		}
 		add_core_of = ITA
 

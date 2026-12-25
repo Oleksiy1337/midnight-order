@@ -41,10 +41,11 @@ state = {
 		}
 		buildings = {
 			infrastructure = 3
-			industrial_complex = 1
-			arms_factory = 2
+			industrial_complex = 6
+			arms_factory = 3
+			mo_power_plant = 7
+			mo_renewable_plant = 4
 			air_base = 6
-			mo_power_plant = 1
 		}
 		add_core_of = CHI
 		add_core_of = TAI

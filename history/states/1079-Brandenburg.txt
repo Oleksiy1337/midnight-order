@@ -5,8 +5,8 @@ state = {
 	state_category = town
 
 	resources = {
-		coal = 2
-		steel = 5
+		steel = 6
+		coal = 1
 	}
 
 	history = {
@@ -16,11 +16,12 @@ state = {
 		}
 		buildings = {
 			infrastructure = 3
-			arms_factory = 1
 			industrial_complex = 2
+			arms_factory = 1
+			mo_power_plant = 1
+			mo_renewable_plant = 4
 			air_base = 6
 			radar_station = 2
-			mo_power_plant = 1
 			mo_bmd_site = 1
 		}
 		add_core_of = GER

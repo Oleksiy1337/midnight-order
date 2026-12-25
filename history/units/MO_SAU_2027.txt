@@ -299,7 +299,7 @@ instant_effect = {
 			type = mo_mbt_2024
 			creator = "SAU"
 		}
-		requested_factories = 2
+		requested_factories = 1
 		progress = 0.2
 		efficiency = 60
 	}

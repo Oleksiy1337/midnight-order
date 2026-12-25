@@ -10,9 +10,9 @@ state = {
 
 		buildings = {
 			infrastructure = 3
-			anti_air_building = 4
 			arms_factory = 1
-			industrial_complex = 1
+			mo_power_plant = 1
+			anti_air_building = 4
 			mo_shelter = 2
 			mo_command_bunker = 1
 		}

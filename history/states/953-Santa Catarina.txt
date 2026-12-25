@@ -18,11 +18,15 @@ state = {
 		}
 		buildings = {
 			infrastructure = 2
+			industrial_complex = 1
+			mo_power_plant = 1
+			nuclear_reactor = 2
+			mo_hydro_plant = 1
+			mo_renewable_plant = 2
 			air_base = 3
 			10405 = {
 				naval_base = 2
 			}
-			industrial_complex = 1
 		}
 		add_core_of = BRA
 		add_core_of = SUL

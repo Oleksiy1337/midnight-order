@@ -125,10 +125,38 @@
 
 ---
 
+## 5а. Электричество и снаряды
+
+Две системы отвечают на вопрос, сколько месяцев страна продержится в войне. Числа, примеры и поведение ИИ: [ECONOMY.md](ECONOMY.md), разделы 4, 5 и 8.
+
+| | Электричество | Снаряды |
+| :--- | :--- | :--- |
+| **Выбор игрока** | Кому отключить свет: цеху или дому | Стрелять сегодня или оставить на весну |
+| **Кого касается** | Всех стран, у которых есть станции | Воюющих стран с артиллерией |
+| **Когда считается** | Раз в месяц, после решения и удара сразу | Раз в неделю |
+| **Откуда берётся** | Электростанции × целость сетей × топливо | Военные заводы, закупка, эшелоны союзников |
+| **На что уходит** | Дома, заводы, центры обработки данных | Стволы, и тем быстрее, чем больше дивизий в бою |
+| **Чем кончается нехватка** | Падают выпуск, стройка и исследования или стабильность и поддержка войны | Слабеет артиллерия |
+| **Кто может навредить** | Удары по сетям, блокада угля и газа | Нехватка взрывчатки, потеря союзников |
+
+**Связь с остальным:**
+
+* Украинская опора «Свет» и есть целость сетей, опора «Деньги» решает, сколько сырья доезжает до заводов партнёров ([UKR_CONTENT.md](UKR_CONTENT.md)).
+* Позиция ПРО даёт `survival_bmd` в полночь, а до неё вдвое ослабляет удары по сетям.
+* Удар по атомной станции обычным оружием невозможен, его открывает только поломка «Мирного атома». Удар по подстанциям Часы не двигает.
+* Блокада пролива бьёт по свету. Тайвань без привозного топлива остаётся с четвертью нужного тока, Япония и Корея с половиной.
+
+---
+
 ## 6. Текущие файлы реализации
 
 * [mo_on_actions.txt](../common/on_actions/mo_on_actions.txt) — инициализация переменных на старте.
 * [mo_decision_categories.txt](../common/decisions/categories/mo_decision_categories.txt) — категории `mo_doomsday_category` и `mo_survival_category`.
 * [mo_doomsday_decisions.txt](../common/decisions/mo_doomsday_decisions.txt) — стартовые решения (`mo_emergency_hotline`, `mo_raise_nuclear_readiness`, `mo_decentralize_industry`, `mo_expand_civil_shelters`).
 * [mo_doomsday_events.txt](../events/mo_doomsday_events.txt) — заглушка события `mo_doomsday.1` (`00:00`).
+* [mo_power_effects.txt](../common/scripted_effects/mo_power_effects.txt) — электроэнергия: спрос, выработка, отключения, программа ИИ.
+* [mo_shell_effects.txt](../common/scripted_effects/mo_shell_effects.txt) — снаряды: расход, паёк, режимы огня, передача.
+* [mo_aid_effects.txt](../common/scripted_effects/mo_aid_effects.txt) — сырьё для заводов партнёров Украины.
+* [mo_economy_start.txt](../common/scripted_effects/mo_economy_start.txt) — стартовые данные, их пишет [economy.py](../tools/economy/economy.py), руками не править.
+* [mo_economy_on_actions.txt](../common/on_actions/mo_economy_on_actions.txt), [mo_economy_decisions.txt](../common/decisions/mo_economy_decisions.txt), [mo_economy_events.txt](../events/mo_economy_events.txt) — когда считать, что может сделать страна, что видит игрок.
 * [mo_l_russian.yml](../localisation/russian/mo_l_russian.yml) и [mo_l_english.yml](../localisation/english/mo_l_english.yml) — локализация (UTF-8 with BOM).

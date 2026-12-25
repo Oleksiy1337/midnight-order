@@ -5,19 +5,24 @@ state = {
 	state_category = megalopolis
 
 	resources = {
-		steel = 12
+		steel = 41
 	}
 
 	history = {
 		owner = CHI
+		add_extra_state_shared_building_slots = 30
 		victory_points = { 7014 20 } #Shanghai
 		victory_points = { 12076 2 } #Jinshan
-		add_extra_state_shared_building_slots = 1
 		buildings = {
 			infrastructure = 4
-			industrial_complex = 11
-			arms_factory = 2
-			dockyard = 1
+			industrial_complex = 6
+			arms_factory = 3
+			dockyard = 20
+			synthetic_refinery = 4
+			mo_chip_plant = 13
+			mo_data_center = 2
+			mo_power_plant = 18
+			mo_renewable_plant = 1
 			air_base = 10
 			12076 = {
 				naval_base = 10
@@ -33,10 +38,6 @@ state = {
 				#naval_facility = 1
 			}
 			anti_air_building = 3
-			synthetic_refinery = 1
-			mo_chip_plant = 4
-			mo_data_center = 1
-			mo_power_plant = 3
 			mo_shelter = 2
 		}
 		add_core_of = CHI

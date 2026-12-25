@@ -12,6 +12,7 @@ state = {
 
 		buildings = {
 			infrastructure = 2
+			mo_renewable_plant = 1
 			air_base = 2
 		}
 

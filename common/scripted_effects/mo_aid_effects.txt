@@ -1,0 +1,32 @@
+# Midnight Order: заводы партнёров, которые работают на воюющую страну за границей. Замысел: docs/ECONOMY.md, раздел «Помощь Украине».
+# Сами заводы и полный список сырья ставит mo_aid_start (common/scripted_effects/mo_economy_start.txt).
+
+# Сколько сырья доезжает до этих заводов: при «Деньгах» 55 всё, при нуле половина, при полных на 30 % больше.
+# Вызывает mo_ukr_state_refresh. Область: страна
+mo_aid_update = {
+	set_temp_variable = { aid_f = global.mo_ukr_money }
+	divide_temp_variable = { aid_f = 110 }
+	add_to_temp_variable = { aid_f = 0.5 }
+	clamp_temp_variable = { var = aid_f min = 0.5 max = 1.3 }
+	set_variable = { mo_aid_steel = mo_aid_full_steel }
+	multiply_variable = { mo_aid_steel = aid_f }
+	round_variable = mo_aid_steel
+	set_variable = { mo_aid_aluminium = mo_aid_full_aluminium }
+	multiply_variable = { mo_aid_aluminium = aid_f }
+	round_variable = mo_aid_aluminium
+	set_variable = { mo_aid_chromium = mo_aid_full_chromium }
+	multiply_variable = { mo_aid_chromium = aid_f }
+	round_variable = mo_aid_chromium
+	set_variable = { mo_aid_tungsten = mo_aid_full_tungsten }
+	multiply_variable = { mo_aid_tungsten = aid_f }
+	round_variable = mo_aid_tungsten
+	set_variable = { mo_aid_rubber = mo_aid_full_rubber }
+	multiply_variable = { mo_aid_rubber = aid_f }
+	round_variable = mo_aid_rubber
+	set_variable = { mo_aid_microchips = mo_aid_full_microchips }
+	multiply_variable = { mo_aid_microchips = aid_f }
+	round_variable = mo_aid_microchips
+	set_variable = { mo_aid_explosives = mo_aid_full_explosives }
+	multiply_variable = { mo_aid_explosives = aid_f }
+	round_variable = mo_aid_explosives
+}

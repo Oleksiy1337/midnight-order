@@ -2,26 +2,57 @@
 # Собственные здания мода ИИ без стратегии не строит совсем, поэтому каждому нужен свой повод.
 # Условия дешёвые: баланс ресурса, флаг войны, число заводов. Перебора регионов нет.
 
-# Не хватает угля и газа: атомная станция и терминал СПГ. Если берега нет, движок терминал пропускает
-mo_eco_energy_nuclear = {
+# Электроэнергия. Флаги раз в месяц ставит mo_power_ai (common/scripted_effects/mo_power_effects.txt).
+# Когда запас мощности кончился совсем, страна вдобавок запускает там же свою программу стройки за гражданские заводы.
+
+# Запас мощности меньше 8 %: строить станции заранее, а не после отключений
+mo_eco_power_low = {
+	enable = { has_country_flag = mo_pw_low }
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = build_building
+		id = mo_power_plant
+		value = 60
+	}
+	ai_strategy = {
+		type = build_building
+		id = mo_renewable_plant
+		value = 25
+	}
+}
+
+# Не хватает угля и газа: станции, которым топливо не нужно
+mo_eco_power_no_fuel = {
+	enable = { has_country_flag = mo_pw_no_fuel }
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = build_building
+		id = mo_renewable_plant
+		value = 60
+	}
+}
+
+# Атомные станции строят только большие экономики
+mo_eco_power_nuclear = {
 	enable = {
-		has_resources_in_country = { resource = coal amount < 1 }
-		num_of_factories > 25
+		OR = {
+			has_country_flag = mo_pw_no_fuel
+			has_country_flag = mo_pw_low
+		}
+		num_of_factories > 40
 	}
 	abort_when_not_enabled = yes
 
 	ai_strategy = {
 		type = build_building
 		id = nuclear_reactor
-		value = 40
-	}
-	ai_strategy = {
-		type = build_building
-		id = mo_power_plant
-		value = 60
+		value = 20
 	}
 }
 
+# Терминал СПГ. Если берега нет, движок его пропускает
 mo_eco_energy_lng = {
 	enable = {
 		has_resources_in_country = { resource = coal amount < 1 }
@@ -63,6 +94,22 @@ mo_eco_explosives = {
 		type = build_building
 		id = mo_explosives_plant
 		value = 80
+	}
+}
+
+# Микросхем не хватает: пока они приходят из-за моря, их проще купить, а после блокады остаётся строить у себя
+mo_eco_chips_short = {
+	enable = {
+		has_tech = mo_semicon_local_2027
+		has_resources_in_country = { resource = mo_microchips amount < 1 }
+		num_of_factories > 25
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = build_building
+		id = mo_chip_plant
+		value = 50
 	}
 }
 
@@ -143,5 +190,125 @@ mo_eco_midnight = {
 		type = build_building
 		id = mo_underground_works
 		value = 20
+	}
+}
+
+# ===== СНАРЯДЫ =====
+# mo_sh_need раз в неделю считает mo_shell_week: сколько военных заводов закроют расход фронта, но не больше 30 % своих.
+# Ступени складываются: 1, 2, 4, 8 и 16 линий. Если линий не хватает, mo_shell_ai добирает остаток срочным заказом.
+
+mo_shell_lines_peace = {
+	enable = {
+		has_war = no
+		has_country_flag = mo_sh_refill
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = equipment_production_min_factories_archetype
+		id = mo_shell_eq
+		value = 1
+	}
+}
+
+mo_shell_lines_1 = {
+	enable = {
+		has_war = yes
+		check_variable = { mo_sh_need > 0.4 }
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = equipment_production_min_factories_archetype
+		id = mo_shell_eq
+		value = 1
+	}
+}
+
+mo_shell_lines_2 = {
+	enable = {
+		has_war = yes
+		check_variable = { mo_sh_need > 1.5 }
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = equipment_production_min_factories_archetype
+		id = mo_shell_eq
+		value = 1
+	}
+}
+
+mo_shell_lines_4 = {
+	enable = {
+		has_war = yes
+		check_variable = { mo_sh_need > 3 }
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = equipment_production_min_factories_archetype
+		id = mo_shell_eq
+		value = 2
+	}
+}
+
+mo_shell_lines_8 = {
+	enable = {
+		has_war = yes
+		check_variable = { mo_sh_need > 6 }
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = equipment_production_min_factories_archetype
+		id = mo_shell_eq
+		value = 4
+	}
+}
+
+mo_shell_lines_16 = {
+	enable = {
+		has_war = yes
+		check_variable = { mo_sh_need > 12 }
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = equipment_production_min_factories_archetype
+		id = mo_shell_eq
+		value = 8
+	}
+}
+
+# Запаса меньше 12 недель: докупать на рынке снаряжения, если он есть
+mo_shell_market = {
+	enable = { has_country_flag = mo_sh_hungry }
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = equipment_market_buying_threshold
+		id = mo_shell_eq
+		value = 150
+	}
+	ai_strategy = {
+		type = equipment_market_buy
+		equipment_type = mo_shell_eq
+		value = 100
+	}
+}
+
+# Фронт получает меньше половины нужного: не лезть в наступления
+mo_shell_empty_front = {
+	enable = { has_country_flag = mo_sh_empty }
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = front_control
+		country_trigger = { has_war_with = FROM }
+		ratio = 0.0
+		priority = 60
+		ordertype = front
+		execution_type = careful
 	}
 }

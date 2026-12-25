@@ -3,10 +3,10 @@ state = {
 	name = "STATE_726"
 
 	resources = {
-		oil = 2
-		coal = 6
+		oil = 1
+		tungsten = 1
 		steel = 5
-		tungsten = 6
+		coal = 6
 	}
 
 	history = {
@@ -24,9 +24,10 @@ state = {
 		victory_points = { 10205 1 }
 		buildings = {
 			infrastructure = 1
-			air_base = 6
 			industrial_complex = 1
-			synthetic_refinery = 1
+			mo_power_plant = 4
+			mo_renewable_plant = 1
+			air_base = 6
 		}
 
 	}

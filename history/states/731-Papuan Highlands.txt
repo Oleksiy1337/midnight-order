@@ -3,7 +3,7 @@ state = {
 	name = "STATE_731"
 	resources = {
 		oil = 1
-		coal = 4
+		coal = 2
 	}
 
 	history = {
@@ -19,6 +19,7 @@ state = {
 		}
 		buildings = {
 			infrastructure = 0
+			mo_power_plant = 1
 		}
 		add_core_of = PAP
 	}

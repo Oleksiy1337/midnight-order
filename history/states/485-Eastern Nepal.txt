@@ -2,6 +2,10 @@ state = {
 	id = 485
 	name = "STATE_485"
 
+	resources = {
+		steel = 1
+	}
+
 	history = {
 		owner = NEP
 		add_core_of = NEP
@@ -15,6 +19,7 @@ state = {
 		buildings = {
 			infrastructure = 0
 			industrial_complex = 1
+			mo_hydro_plant = 1
 			air_base = 4
 		}
 

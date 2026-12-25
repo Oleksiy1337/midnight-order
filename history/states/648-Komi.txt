@@ -2,9 +2,9 @@ state = {
 	id = 648
 	name = "STATE_648"
 	resources = {
-		oil = 7
-		coal = 3
-		chromium = 8
+		oil = 6
+		chromium = 2
+		coal = 4
 	}
 
 	history = {
@@ -30,6 +30,7 @@ state = {
 
 		buildings = {
 			infrastructure = 2
+			mo_power_plant = 1
 			radar_station = 1
 		}
 		add_core_of = KOM

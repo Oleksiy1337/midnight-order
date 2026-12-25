@@ -6,6 +6,7 @@ state = {
 
 	history = {
 		owner = USA
+		add_extra_state_shared_building_slots = 3
 		victory_points = { 788 10 } #Norfolk
 		victory_points = { 865 5 } #Newport News
 		victory_points = { 3823 11 } #Richmond
@@ -20,10 +21,16 @@ state = {
 
 		buildings = {
 			infrastructure = 4
-			dockyard = 5
+			industrial_complex = 4
+			arms_factory = 4
+			dockyard = 3
+			mo_explosives_plant = 4
+			mo_data_center = 5
+			mo_power_plant = 17
+			nuclear_reactor = 7
+			mo_hydro_plant = 1
+			mo_renewable_plant = 2
 			air_base = 10
-			industrial_complex = 3
-			nuclear_reactor = 1
 			788 = {
 				naval_base = 10
 			}
@@ -40,11 +47,7 @@ state = {
 				# northsmthsmth
 				#naval_facility = 1
 			}
-			arms_factory = 2
 			anti_air_building = 1
-			mo_explosives_plant = 2
-			mo_data_center = 3
-			mo_power_plant = 2
 		}
 		add_core_of = USA
 	}

@@ -3,12 +3,12 @@ state = {
 	name = "STATE_1249"
 
 	resources = {
-		tungsten = 2
-		chromium = 8
+		chromium = 3
 	}
 
 	history = {
 		owner = UKR
+		add_extra_state_shared_building_slots = 1
 		add_core_of = UKR
 
 		victory_points = { 9533 3 } #Zhytomyr

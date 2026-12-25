@@ -30,13 +30,13 @@ state = {
 
 		buildings = {
 			infrastructure = 4
-			industrial_complex = 1
-			dockyard = 3
+			industrial_complex = 5
+			mo_power_plant = 9
+			mo_renewable_plant = 8
 			air_base = 10
 			6837 = {
 				naval_base = 4
 			}
-			mo_power_plant = 1
 		}
 		add_core_of = CHI
 		add_core_of = TAI

@@ -1,0 +1,84 @@
+# Midnight Order: электроэнергия и снаряды. docs/ECONOMY.md
+
+# Порядок отключений
+defined_text = {
+	name = GetMoPowerMode
+	text = {
+		trigger = { check_variable = { mo_pw_short = 0 } }
+		localization_key = mo_pw_mode_none
+	}
+	text = {
+		trigger = { check_variable = { mo_pw_mode = 1 } }
+		localization_key = mo_pw_mode_works
+	}
+	text = {
+		trigger = { check_variable = { mo_pw_mode = 2 } }
+		localization_key = mo_pw_mode_homes
+	}
+	text = { localization_key = mo_pw_mode_even }
+}
+
+# Главная беда энергосистемы и что с ней делать
+defined_text = {
+	name = GetMoPowerAdvice
+	text = {
+		trigger = {
+			tag = UKR
+			check_variable = { mo_pw_grid < 0.95 }
+		}
+		localization_key = mo_pw_advice_light
+	}
+	text = {
+		trigger = { check_variable = { mo_pw_fuel < 0.95 } }
+		localization_key = mo_pw_advice_fuel
+	}
+	text = {
+		trigger = { check_variable = { mo_pw_grid < 0.9 } }
+		localization_key = mo_pw_advice_grid
+	}
+	text = {
+		trigger = { check_variable = { mo_pw_short > 0 } }
+		localization_key = mo_pw_advice_short
+	}
+	text = {
+		trigger = { check_variable = { mo_pw_rsv < 0.05 } }
+		localization_key = mo_pw_advice_reserve
+	}
+	text = { localization_key = mo_pw_advice_fine }
+}
+
+# Снаряды: война или мир
+defined_text = {
+	name = GetMoShellStatus
+	text = {
+		trigger = { check_variable = { mo_sh_use > 0 } }
+		localization_key = mo_sh_status_war
+	}
+	text = { localization_key = mo_sh_status_peace }
+}
+
+defined_text = {
+	name = GetMoShellMode
+	text = {
+		trigger = { check_variable = { mo_sh_mode = 1 } }
+		localization_key = mo_sh_mode_save
+	}
+	text = {
+		trigger = { check_variable = { mo_sh_mode = 2 } }
+		localization_key = mo_sh_mode_barrage
+	}
+	text = { localization_key = mo_sh_mode_normal }
+}
+
+defined_text = {
+	name = GetMoShellAdvice
+	text = {
+		trigger = { check_variable = { mo_sh_ratio < 0.99 } }
+		localization_key = mo_sh_advice_empty
+	}
+	text = {
+		trigger = { check_variable = { mo_sh_weeks < 12 } }
+		localization_key = mo_sh_advice_low
+	}
+	text = { localization_key = mo_sh_advice_fine }
+}

@@ -1,0 +1,14 @@
+# Midnight Order: электроэнергия и снаряды. docs/ECONOMY.md
+mo_power_category = {
+	icon = generic_industry
+	priority = 50
+	visible_when_empty = yes
+	visible = { check_variable = { mo_pw_on = 1 } }
+}
+# Категорию видит и мирная страна: в ней запас, норма и список тех, кому можно помочь
+mo_shell_category = {
+	icon = generic_arms_trade
+	priority = 55
+	visible_when_empty = yes
+	visible = { check_variable = { mo_sh_norm > 0 } }
+}

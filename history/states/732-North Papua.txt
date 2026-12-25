@@ -2,6 +2,10 @@ state = {
 	id = 732
 	name = "STATE_732"
 
+	resources = {
+		tungsten = 1
+	}
+
 	history = {
 		owner = PAP
 		victory_points = {

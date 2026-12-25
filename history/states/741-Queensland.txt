@@ -6,10 +6,10 @@ state = {
 	state_category = city
 
 	resources = {
-		coal = 27
-		aluminium = 14
-		tungsten = 6
-		chromium = 4
+		aluminium = 7
+		tungsten = 1
+		chromium = 3
+		coal = 19
 	}
 
 	history = {
@@ -29,8 +29,11 @@ state = {
 		victory_points = { 4632 1 }
 		buildings = {
 			infrastructure = 3
+			industrial_complex = 3
 			arms_factory = 1
-			industrial_complex = 5
+			mo_lng_terminal = 1
+			mo_power_plant = 5
+			mo_renewable_plant = 3
 			air_base = 4
 			4520 = {
 				naval_base = 2
@@ -39,8 +42,6 @@ state = {
 				naval_base = 1
 			}
 			radar_station = 1
-			mo_power_plant = 1
-			mo_lng_terminal = 1
 		}
 
 	}

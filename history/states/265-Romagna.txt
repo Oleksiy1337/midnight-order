@@ -3,7 +3,7 @@ state = {
 	name = "STATE_265"
 
 	resources = {
-		steel = 4
+		steel = 5
 	}
 
 	history = {
@@ -28,14 +28,15 @@ state = {
 		}
 		buildings = {
 			infrastructure = 4
-			industrial_complex = 4
+			industrial_complex = 3
+			synthetic_refinery = 1
+			mo_power_plant = 2
+			mo_renewable_plant = 1
 			air_base = 2
 			anti_air_building = 1
 			782 = {
 				naval_base = 2
 			}
-			synthetic_refinery = 1
-			mo_power_plant = 1
 		}
 		add_core_of = ITA
 

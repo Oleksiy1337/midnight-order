@@ -4,10 +4,6 @@ state = {
 	manpower = 5378332
 	state_category = city
 
-	resources = {
-		coal = 1
-	}
-
 	history = {
 		owner = JAP
 		victory_points = { 10444 10 } #Sapporo
@@ -22,8 +18,11 @@ state = {
 		victory_points = { 14884 1 } #Nemuro
 		buildings = {
 			infrastructure = 4
-			arms_factory = 1
 			industrial_complex = 3
+			mo_chip_plant = 2
+			mo_power_plant = 1
+			nuclear_reactor = 1
+			mo_renewable_plant = 1
 			fuel_silo = 2
 			air_base = 4
 			10444 = {
@@ -31,8 +30,6 @@ state = {
 			}
 			anti_air_building = 1
 			radar_station = 2
-			mo_chip_plant = 1
-			mo_power_plant = 1
 			mo_strategic_reserve = 1
 		}
 		add_core_of = JAP

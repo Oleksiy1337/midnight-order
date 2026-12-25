@@ -10,11 +10,11 @@ state = {
 		}
 		buildings = {
 			infrastructure = 3
-			industrial_complex = 2
+			industrial_complex = 1
+			nuclear_reactor = 2
 			11525 = {
 				nuclear_facility = 1
 			}
-			nuclear_reactor = 1
 		}
 
 	}

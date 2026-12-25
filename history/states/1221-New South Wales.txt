@@ -2,9 +2,9 @@ state = {
 	id = 1221
 	name = "STATE_1221"
 	resources = {
-		coal = 18
-		steel = 7
-		aluminium = 13
+		aluminium = 7
+		steel = 6
+		coal = 12
 	}
 
 	history = {
@@ -23,8 +23,11 @@ state = {
 		buildings = {
 			infrastructure = 3
 			industrial_complex = 2
-			arms_factory = 1
-			dockyard = 2
+			dockyard = 1
+			mo_data_center = 1
+			mo_power_plant = 5
+			mo_hydro_plant = 1
+			mo_renewable_plant = 2
 			air_base = 6
 			12406 = {
 				naval_base = 10
@@ -35,8 +38,6 @@ state = {
 					}
 				}
 			}
-			mo_data_center = 1
-			mo_power_plant = 1
 		}
 
 	}

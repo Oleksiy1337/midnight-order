@@ -19,6 +19,9 @@ state = {
 		buildings = {
 			infrastructure = 3
 			industrial_complex = 2
+			synthetic_refinery = 1
+			mo_power_plant = 1
+			mo_renewable_plant = 1
 			air_base = 10
 			radar_station = 2
 			10074 = {
@@ -33,8 +36,6 @@ state = {
 			4014 = {
 				naval_base = 7
 			}
-			synthetic_refinery = 1
-			mo_chip_plant = 1
 		}
 		add_core_of = ITA
 

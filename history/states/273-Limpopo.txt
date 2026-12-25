@@ -3,8 +3,8 @@ state = {
 	name = "STATE_273"
 
 	resources = {
+		chromium = 34
 		coal = 2
-		chromium = 50
 	}
 
 	history = {
@@ -17,7 +17,8 @@ state = {
 		}
 		buildings = {
 			infrastructure = 1
-			industrial_complex = 2
+			industrial_complex = 1
+			mo_power_plant = 2
 			air_base = 4
 
 		}

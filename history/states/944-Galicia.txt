@@ -2,7 +2,7 @@ state = {
 	id = 944
 	name = "STATE_944"
 	resources = {
-		aluminium = 7
+		aluminium = 1
 	}
 
 	history = {
@@ -21,15 +21,15 @@ state = {
 		}
 		buildings = {
 			infrastructure = 3
-			dockyard = 3
 			industrial_complex = 1
+			mo_hydro_plant = 1
+			mo_renewable_plant = 2
 			air_base = 2
 			758 = {
 				naval_base = 6
 				# Navantal
 				#naval_facility = 1
 			}
-			mo_power_plant = 1
 		}
 		add_core_of = SPR
 		add_core_of = GAL

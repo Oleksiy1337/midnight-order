@@ -5,10 +5,9 @@ state = {
 	state_category = city
 
 	resources = {
-		oil = 8
+		oil = 6
+		rubber = 75
 		coal = 3
-		rubber = 102
-		tungsten = 4
 	}
 
 	history = {
@@ -23,15 +22,14 @@ state = {
 
 		buildings = {
 			infrastructure = 3
-			arms_factory = 1
 			industrial_complex = 4
+			mo_power_plant = 1
 			fuel_silo = 1
 			air_base = 4
 
 			12230 = {
 				naval_base = 4
 			}
-			mo_power_plant = 1
 		}
 		add_core_of = SIA
 

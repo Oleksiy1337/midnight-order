@@ -5,7 +5,7 @@ state = {
 	state_category = town
 
 	resources = {
-		steel = 7
+		steel = 8
 	}
 
 	history = {
@@ -17,12 +17,13 @@ state = {
 		victory_points = { 1058 1 } #Souk Ahras
 		buildings = {
 			infrastructure = 1
-			air_base = 2
 			industrial_complex = 1
+			mo_explosives_plant = 1
+			mo_power_plant = 2
+			air_base = 2
 			1160 = {
 				naval_base = 4
 			}
-			synthetic_refinery = 1
 		}
 	}
 

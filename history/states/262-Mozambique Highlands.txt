@@ -3,7 +3,7 @@ state = {
 	name = "STATE_262"
 
 	resources = {
-		coal = 5
+		coal = 3
 	}
 
 	history = {
@@ -19,6 +19,7 @@ state = {
 		}
 		buildings = {
 			infrastructure = 0
+			mo_hydro_plant = 2
 
 		}
 		add_core_of = MOZ

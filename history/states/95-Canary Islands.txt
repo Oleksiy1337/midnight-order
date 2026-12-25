@@ -9,6 +9,7 @@ state = {
 		victory_points = { 13071 3 } #Las Palmas
 		buildings = {
 			infrastructure = 4
+			mo_power_plant = 1
 			air_base = 2
 			13071 = {
 				naval_base = 1

@@ -9,7 +9,7 @@ state = {
 		victory_points = { 13278 2 } #Tripoli
 		buildings = {
 			infrastructure = 1
-			arms_factory = 1
+			mo_power_plant = 1
 		}
 		add_core_of = LEB
 		add_core_of = HEZ

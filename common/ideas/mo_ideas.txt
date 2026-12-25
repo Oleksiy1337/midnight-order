@@ -138,8 +138,8 @@ ideas = {
 			allowed = { always = no }
 			removal_cost = -1
 			picture = generic_production_bonus
+			# Простой заводов из-за отключений считает электроэнергия: common/scripted_effects/mo_power_effects.txt
 			modifier = {
-				industrial_capacity_factory = -0.08
 				production_speed_infrastructure_factor = -0.10
 				consumer_goods_expected_value = 0.03
 			}

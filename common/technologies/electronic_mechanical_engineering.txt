@@ -1768,7 +1768,7 @@ technologies = {
 		
 		enable_building = {
 			building = nuclear_reactor
-			level = 1
+			level = 20
 		}
 	}
 

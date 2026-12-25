@@ -13,9 +13,11 @@ state = {
 		}
 		buildings = {
 			infrastructure = 3
-			industrial_complex = 2
+			industrial_complex = 1
+			nuclear_reactor = 2
+			mo_hydro_plant = 1
+			mo_renewable_plant = 1
 			air_base = 3
-			dockyard = 1
 			11215 = {
 				naval_base = 5
 				#naval_facility = 1
@@ -24,7 +26,6 @@ state = {
 				naval_base = 5
 				#naval_facility = 1
 			}
-			mo_power_plant = 1
 			mo_shelter = 1
 		}
 

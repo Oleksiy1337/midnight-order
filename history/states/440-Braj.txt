@@ -23,8 +23,9 @@ state = {
 		}
 		buildings = {
 			infrastructure = 2
-			industrial_complex = 3
+			industrial_complex = 5
 			arms_factory = 1
+			mo_power_plant = 3
 			air_base = 2
 			4915 = {
 				landmark_taj_mahal = {
@@ -32,7 +33,6 @@ state = {
 					level = 1
 				}
 			}
-			mo_power_plant = 1
 		}
 		add_core_of = RAJ
 

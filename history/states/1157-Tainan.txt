@@ -4,21 +4,22 @@ state = {
 
 	history = {
 		owner = TAI
+		add_extra_state_shared_building_slots = 9
 		victory_points = {
 			12068 5
 		}
 		buildings = {
 			infrastructure = 4
+			industrial_complex = 5
+			synthetic_refinery = 3
+			mo_chip_plant = 10
+			mo_power_plant = 9
 			air_base = 6
 			12068 = {
 				naval_base = 2
 
 			}
-			industrial_complex = 4
 			anti_air_building = 2
-			synthetic_refinery = 1
-			mo_chip_plant = 4
-			mo_power_plant = 1
 			mo_shelter = 1
 		}
 		add_core_of = TAI

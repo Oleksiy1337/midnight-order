@@ -331,7 +331,7 @@ instant_effect = {
 			type = mo_mbt_2024
 			creator = "POL"
 		}
-		requested_factories = 2
+		requested_factories = 1
 		progress = 0.2
 		efficiency = 60
 	}
@@ -364,29 +364,11 @@ instant_effect = {
 	}
 	add_equipment_production = {
 		equipment = {
-			type = mo_arty_2024_gmlrs
+			type = mo_shell_eq_1
 			creator = "POL"
 		}
 		requested_factories = 1
 		progress = 0.2
-		efficiency = 60
-	}
-	add_equipment_production = {
-		equipment = {
-			type = mo_drone_fpv_2024
-			creator = "POL"
-		}
-		requested_factories = 1
-		progress = 0.2
-		efficiency = 60
-	}
-	add_equipment_production = {
-		equipment = {
-			type = mo_apc_eq_2015
-			creator = "POL"
-		}
-		requested_factories = 1
-		progress = 0.2
-		efficiency = 60
+		efficiency = 80
 	}
 }

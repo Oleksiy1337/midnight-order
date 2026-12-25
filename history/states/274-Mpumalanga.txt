@@ -3,9 +3,9 @@ state = {
 	name = "STATE_274"
 
 	resources = {
-		coal = 18
-		steel = 5
-		chromium = 50
+		steel = 4
+		chromium = 34
+		coal = 17
 	}
 
 	history = {
@@ -21,8 +21,8 @@ state = {
 		}
 		buildings = {
 			infrastructure = 2
-			industrial_complex = 1
 			synthetic_refinery = 1
+			mo_power_plant = 12
 
 		}
 		add_core_of = SAF

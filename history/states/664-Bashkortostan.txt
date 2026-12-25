@@ -5,11 +5,12 @@ state = {
 	state_category = town
 
 	resources = {
-		oil = 14
+		oil = 13
 	}
 
 	history = {
 		owner = RUS
+		add_extra_state_shared_building_slots = 1
 		victory_points = {
 			1278 5
 		}
@@ -34,9 +35,10 @@ state = {
 
 		buildings = {
 			infrastructure = 3
-			air_base = 2
 			industrial_complex = 2
 			synthetic_refinery = 2
+			mo_power_plant = 2
+			air_base = 2
 			anti_air_building = 1
 			mo_underground_works = 1
 			mo_command_bunker = 1

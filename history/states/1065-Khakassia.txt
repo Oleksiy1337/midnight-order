@@ -5,8 +5,8 @@ state = {
 	state_category = pastoral
 
 	resources = {
-		coal = 2
-		aluminium = 15
+		aluminium = 10
+		coal = 3
 	}
 
 	history = {

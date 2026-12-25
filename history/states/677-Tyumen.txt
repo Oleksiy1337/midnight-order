@@ -5,12 +5,13 @@ state = {
 	state_category = town
 
 	resources = {
-		oil = 24
-		coal = 3
+		oil = 22
+		coal = 4
 	}
 
 	history = {
 		owner = RUS
+		add_extra_state_shared_building_slots = 1
 
 		victory_points = { 4824 10 } #Tyumen
 		victory_points = { 4659 3 } #Tobolsk
@@ -21,6 +22,7 @@ state = {
 			infrastructure = 3
 			industrial_complex = 1
 			synthetic_refinery = 2
+			mo_power_plant = 1
 			fuel_silo = 1
 		}
 		add_core_of = RUS

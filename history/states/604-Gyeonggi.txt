@@ -2,11 +2,12 @@ state = {
 	id = 604
 	name = "STATE_604"
 	resources = {
-		steel = 3
+		steel = 5
 	}
 
 	history = {
 		owner = KOR
+		add_extra_state_shared_building_slots = 27
 		victory_points = {
 			7221 53
 		}
@@ -31,12 +32,14 @@ state = {
 		victory_points = {
 			7125 1
 		}
-		add_extra_state_shared_building_slots = 5
 		buildings = {
 			infrastructure = 3
-			industrial_complex = 9
-			arms_factory = 5
-			dockyard = 2
+			industrial_complex = 19
+			arms_factory = 3
+			mo_chip_plant = 15
+			mo_data_center = 1
+			mo_power_plant = 19
+			mo_renewable_plant = 4
 			air_base = 10
 			radar_station = 3
 			stronghold_network = 1 #South Korean DMZ depots, etc
@@ -71,9 +74,6 @@ state = {
 			}
 			anti_air_building = 4
 			fuel_silo = 2
-			mo_chip_plant = 4
-			mo_data_center = 1
-			mo_power_plant = 3
 			mo_ew_center = 1
 			mo_shelter = 3
 			mo_command_bunker = 1

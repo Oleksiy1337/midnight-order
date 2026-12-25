@@ -3,7 +3,7 @@ state = {
 	name = "STATE_1061"
 
 	resources = {
-		steel = 4
+		steel = 5
 	}
 
 	history = {

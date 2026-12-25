@@ -5,8 +5,8 @@ state = {
 	state_category = large_city
 
 	resources = {
-		coal = 4
-		steel = 10
+		steel = 12
+		coal = 5
 	}
 
 	history = {
@@ -25,9 +25,8 @@ state = {
 		}
 		buildings = {
 			infrastructure = 1
-			arms_factory = 1
-			dockyard = 1
-			industrial_complex = 4
+			industrial_complex = 5
+			mo_power_plant = 6
 			air_base = 7
 			4076 = {
 				naval_base = 8
@@ -39,9 +38,7 @@ state = {
 					}
 				}
 			}
-			synthetic_refinery = 1
 			fuel_silo = 1
-			mo_power_plant = 1
 		}
 		add_core_of = EGY
 

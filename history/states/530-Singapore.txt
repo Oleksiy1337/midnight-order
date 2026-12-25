@@ -5,21 +5,24 @@ state = {
 	state_category = megalopolis
 
 	resources = {
-		steel = 3
+		steel = 1
 	}
 
 	history = {
 		owner = SIN
+		add_extra_state_shared_building_slots = 10
 		add_core_of = SIN
 		add_claim_by = MAY
 		victory_points = { 12299 30 } #Singapore
 
-		add_extra_state_shared_building_slots = 1
 		buildings = {
 			infrastructure = 3
-			industrial_complex = 8
+			industrial_complex = 10
 			arms_factory = 2
-			dockyard = 2
+			synthetic_refinery = 4
+			mo_chip_plant = 7
+			mo_data_center = 1
+			mo_power_plant = 6
 			fuel_silo = 2
 			air_base = 10
 			radar_station = 3
@@ -28,10 +31,6 @@ state = {
 				naval_base = 4
 				#naval_facility = 1
 			}
-			synthetic_refinery = 1
-			mo_chip_plant = 3
-			mo_data_center = 2
-			mo_power_plant = 3
 			mo_shelter = 2
 		}
 

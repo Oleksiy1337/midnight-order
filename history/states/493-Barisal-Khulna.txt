@@ -15,11 +15,12 @@ state = {
 		}
 		buildings = {
 			infrastructure = 0
+			industrial_complex = 3
+			mo_power_plant = 1
 			10035 = {
 				naval_base = 2
 
 			}
-			industrial_complex = 2
 		}
 		add_core_of = BAN
 	}

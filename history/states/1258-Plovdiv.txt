@@ -9,10 +9,6 @@ state = {
 	local_supplies = 0
 	state_category = town
 
-	resources = {
-		coal = 3
-	}
-
 	history = {
 		owner = BUL
 		add_core_of = BUL
@@ -23,9 +19,7 @@ state = {
 
 		buildings = {
 			infrastructure = 2
-			industrial_complex = 3
-			mo_explosives_plant = 1
-			mo_power_plant = 1
+			industrial_complex = 2
 		}
 
 		

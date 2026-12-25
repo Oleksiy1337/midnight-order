@@ -5,7 +5,7 @@ state = {
 	state_category = city
 
 	resources = {
-		steel = 3
+		steel = 5
 	}
 
 	history = {
@@ -18,13 +18,12 @@ state = {
 
 		buildings = {
 			infrastructure = 1
-			industrial_complex = 7
+			industrial_complex = 4
 			air_base = 4
 
 			5107 = {
 				naval_base = 2
 			}
-			mo_power_plant = 2
 		}
 		add_core_of = BRA
 

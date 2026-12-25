@@ -3,11 +3,12 @@ state = {
 	name = "STATE_607"
 
 	resources = {
-		steel = 29
+		steel = 46
 	}
 
 	history = {
 		owner = KOR
+		add_extra_state_shared_building_slots = 10
 		victory_points = {
 			3261 11
 		}
@@ -20,24 +21,21 @@ state = {
 		victory_points = {
 			10110 1
 		}
-		add_extra_state_shared_building_slots = 5
 		buildings = {
 			infrastructure = 4
-			industrial_complex = 3
-			arms_factory = 4
+			industrial_complex = 5
+			arms_factory = 3
+			dockyard = 13
+			synthetic_refinery = 5
+			nuclear_reactor = 5
 			air_base = 4
-			nuclear_reactor = 2
 			10110 = {
 				naval_base = 8
 			}
 			3261 = {
 				air_facility = 1
 			}
-			synthetic_refinery = 2
-			dockyard = 12
 			radar_station = 1
-			mo_explosives_plant = 1
-			mo_power_plant = 3
 		}
 		add_core_of = NKO
 		add_core_of = KOR

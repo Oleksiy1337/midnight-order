@@ -28,13 +28,15 @@ state = {
 		}
 		buildings = {
 			infrastructure = 1
-			industrial_complex = 5
+			industrial_complex = 3
+			mo_power_plant = 2
+			mo_hydro_plant = 1
+			mo_renewable_plant = 1
 			air_base = 2
 			10730 = {
 				naval_base = 3
 
 			}
-			mo_power_plant = 1
 		}
 		add_core_of = MEX
 		add_core_of = TRC

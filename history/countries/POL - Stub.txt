@@ -6,7 +6,7 @@ set_war_support = 0.60
 
 add_ideas = {
 	partial_economic_mobilisation
-	export_focus
+	limited_exports
 	volunteer_only
 	mo_pol_eastern_flank_shield
 }

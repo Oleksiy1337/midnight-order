@@ -33,10 +33,11 @@ state = {
 		}
 		buildings = {
 			infrastructure = 1
+			industrial_complex = 1
+			mo_power_plant = 1
 			air_base = 2
 			anti_air_building = 1
 			radar_station = 2
-			industrial_complex = 1
 		}
 		add_core_of = BRA
 		add_to_array = { BRA.amazon_states = THIS.id }

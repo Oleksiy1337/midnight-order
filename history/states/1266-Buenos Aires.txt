@@ -6,7 +6,7 @@ state = {
 	state_category = metropolis
 
 	resources = {
-		steel = 8
+		steel = 7
 	}
 
 	history = {
@@ -19,18 +19,15 @@ state = {
 		victory_points = { 10402 1 }
 		buildings = {
 			infrastructure = 2
-			industrial_complex = 5
-			fuel_silo = 1
-			arms_factory = 2
-			dockyard = 1
-			air_base = 3
+			industrial_complex = 6
+			mo_power_plant = 3
 			nuclear_reactor = 1
+			fuel_silo = 1
+			air_base = 3
 			12364 = {
 				naval_base = 6
 				land_facility = 1
 			}
-			synthetic_refinery = 1
-			mo_power_plant = 2
 		}
 
 	}

@@ -1,0 +1,548 @@
+# Midnight Order: электроэнергия всего мира. Замысел, формулы и примеры: docs/ECONOMY.md, раздел «Электроэнергия».
+#
+# Единица расчёта: 10 ТВт·ч в год. Столько даёт один уровень любой электростанции.
+# Спрос = дома (раскладываются по регионам на старте) + заводы + центры обработки данных.
+# Выработка = станции × целость сетей × топливо. Нехватка бьёт по заводам и по людям, порядок отключений выбирает страна.
+# Считается раз в месяц: каждая страна перебирает только свои регионы. Решения и удары пересчитывают итог сразу, без перебора.
+#
+# Переменные страны:
+#   mo_pw_on     1, если страна участвует в расчёте        mo_pw_need   во сколько раз спрос выше выработки на старте
+#   mo_pw_th     целые уровни ТЭС                          mo_pw_nf     целые уровни АЭС, ГЭС, ветра и солнца
+#   mo_pw_homes  спрос домов                               mo_pw_e      спрос одного завода
+#   mo_pw_grid   целость сетей, 0–1                        mo_pw_fuel   какая доля нужного угля и газа есть, 0–1
+#   mo_pw_import аварийный импорт                          mo_pw_mode   отключения: 0 поровну, 1 сначала заводам, 2 сначала домам
+#   mo_pw_short  нехватка, доля спроса                     mo_pw_rsv    запас мощности, доля спроса
+#   mo_pw_m_*    значения для динамического модификатора mo_power_state (common/dynamic_modifiers)
+#   mo_pw_s_*    числа для показа игроку: ТВт·ч и проценты
+# Переменная региона: mo_pw_home, спрос домов этого региона. Переходит вместе с регионом.
+
+# Станции в нужде дают на 20 % больше, чем в обычный год
+@PW_RESERVE = 1.2
+# Нехватка до 3 % спроса незаметна
+@PW_DEADZONE = 0.03
+# Восстановление сетей за месяц
+@PW_GRID_REPAIR = 0.025
+
+# Старт кампании. Область: любая
+mo_power_init = {
+	if = {
+		limit = { NOT = { has_global_flag = mo_power_initialised } }
+		set_global_flag = mo_power_initialised
+		set_variable = { global.mo_power_log_left = 3 }
+		every_country = {
+			mo_power_new_country = yes
+			mo_power_start_need = yes
+			mo_power_count = yes
+			# У кого атомная станция уже работает, тот умеет строить новые. Остальным нужен проект «Ядерный реактор»
+			if = {
+				limit = { any_controlled_state = { check_variable = { building_level@nuclear_reactor > 0 } } }
+				set_technology = { nuclear_reactor = 1 popup = no }
+			}
+			mo_power_baseline = yes
+			mo_power_story = yes
+			mo_power_update = yes
+			mo_power_log = yes
+		}
+	}
+}
+
+# Раз в месяц для каждой страны (on_monthly). Область: страна
+mo_power_month = {
+	if = {
+		limit = { NOT = { has_variable = mo_pw_grid } }
+		mo_power_new_country = yes
+	}
+	mo_power_count = yes
+	# Страна без станций получила их вместе с землёй или построила сама
+	if = {
+		limit = {
+			check_variable = { mo_pw_on = 0 }
+			OR = {
+				check_variable = { mo_pw_th > 0 }
+				check_variable = { mo_pw_nf > 0 }
+			}
+		}
+		mo_power_switch_on = yes
+	}
+	if = {
+		limit = { check_variable = { mo_pw_on = 1 } }
+		# Топливо: какую долю нужного угля и газа страна нашла
+		set_variable = { mo_pw_fuel = energy_ratio }
+		clamp_variable = { var = mo_pw_fuel min = 0 max = 1 }
+		# Ремонтные бригады работают всегда
+		add_to_variable = { mo_pw_grid = @PW_GRID_REPAIR }
+		clamp_variable = { var = mo_pw_grid min = 0.3 max = 1 }
+		mo_power_story = yes
+		mo_power_update = yes
+		mo_power_neighbours = yes
+		if = {
+			limit = { is_ai = yes }
+			mo_power_ai = yes
+		}
+		else = { mo_power_warn = yes }
+		mo_power_log = yes
+	}
+}
+
+# Начальные значения. Область: страна
+mo_power_new_country = {
+	set_variable = { mo_pw_on = 0 }
+	set_variable = { mo_pw_need = 1 }
+	set_variable = { mo_pw_e = 0.35 }
+	set_variable = { mo_pw_grid = 1 }
+	set_variable = { mo_pw_fuel = 1 }
+	set_variable = { mo_pw_mode = 0 }
+	set_variable = { mo_pw_import = 0 }
+	set_variable = { mo_pw_short = 0 }
+	set_variable = { mo_pw_rsv = 0 }
+	set_variable = { mo_pw_prog = 0 }
+	set_variable = { mo_pw_civ_prog = 0 }
+	set_variable = { mo_pw_civ_buy = 0 }
+	set_variable = { mo_pw_civ_fix = 0 }
+}
+
+mo_power_switch_on = {
+	set_variable = { mo_pw_on = 1 }
+	add_dynamic_modifier = { modifier = mo_power_state }
+}
+
+# Перебор своих регионов: станции и дома. Область: страна
+mo_power_count = {
+	set_temp_variable = { pw_t = 0 }
+	set_temp_variable = { pw_a = 0 }
+	set_temp_variable = { pw_h = 0 }
+	every_controlled_state = {
+		add_to_temp_variable = { pw_t = non_damaged_building_level@mo_power_plant }
+		add_to_temp_variable = { pw_a = non_damaged_building_level@nuclear_reactor }
+		add_to_temp_variable = { pw_a = non_damaged_building_level@commercial_nuclear_reactor }
+		add_to_temp_variable = { pw_a = non_damaged_building_level@mo_hydro_plant }
+		add_to_temp_variable = { pw_a = non_damaged_building_level@mo_renewable_plant }
+		add_to_temp_variable = { pw_h = mo_pw_home }
+	}
+	set_variable = { mo_pw_th = pw_t }
+	set_variable = { mo_pw_nf = pw_a }
+	set_variable = { mo_pw_homes = pw_h }
+}
+
+# Стартовый спрос. Станции страны на старте закрывают его ровно, а в странах с отключениями не дотягивают в mo_pw_need раз.
+# Заводы берут не больше 0,5 единицы каждый, остальное дома. Дома делятся по регионам по числу жителей. Область: страна
+mo_power_baseline = {
+	set_temp_variable = { pw_s = mo_pw_th }
+	add_to_temp_variable = { pw_s = mo_pw_nf }
+	if = {
+		limit = { check_variable = { pw_s > 0 } }
+		mo_power_switch_on = yes
+		# Спрос одного завода
+		set_temp_variable = { pw_n = num_of_controlled_factories }
+		set_variable = { mo_pw_e = 0.5 }
+		if = {
+			limit = { check_variable = { pw_n > 0 } }
+			set_variable = { mo_pw_e = pw_s }
+			multiply_variable = { mo_pw_e = 0.6 }
+			divide_variable = { mo_pw_e = pw_n }
+			clamp_variable = { var = mo_pw_e min = 0.1 max = 0.5 }
+		}
+		# Дома: всё, что осталось, но не меньше 30 % выработки
+		set_temp_variable = { pw_f = 0 }
+		set_temp_variable = { pw_x = 0 }
+		mo_power_factories = yes
+		set_temp_variable = { pw_h = pw_s }
+		multiply_temp_variable = { pw_h = mo_pw_need }
+		subtract_from_temp_variable = { pw_h = pw_f }
+		set_temp_variable = { pw_x = pw_s }
+		multiply_temp_variable = { pw_x = 0.3 }
+		clamp_temp_variable = { var = pw_h min = pw_x }
+		# По регионам: сотни тысяч жителей, чтобы не терять точность
+		set_temp_variable = { pw_p = 0 }
+		every_controlled_state = {
+			set_variable = { mo_pw_home = state_population_k }
+			divide_variable = { mo_pw_home = 100 }
+			add_to_temp_variable = { pw_p = mo_pw_home }
+		}
+		if = {
+			limit = { check_variable = { pw_p > 0 } }
+			every_controlled_state = {
+				multiply_variable = { mo_pw_home = pw_h }
+				divide_variable = { mo_pw_home = pw_p }
+			}
+		}
+		set_variable = { mo_pw_homes = pw_h }
+	}
+}
+
+# Спрос заводов и центров обработки данных. Итог во временных pw_n (заводов) и pw_f (единиц).
+# Временную переменную, созданную внутри, вызвавший код может не увидеть, поэтому pw_n, pw_f и pw_x он заводит заранее. Область: страна
+mo_power_factories = {
+	set_temp_variable = { pw_n = num_of_controlled_factories }
+	set_temp_variable = { pw_f = pw_n }
+	multiply_temp_variable = { pw_f = mo_pw_e }
+	set_temp_variable = { pw_x = modifier@mo_power_use }
+	divide_temp_variable = { pw_x = 10 }
+	add_to_temp_variable = { pw_f = pw_x }
+}
+
+# Весь расчёт без перебора регионов: спрос, выработка, нехватка, штрафы. Область: страна
+mo_power_update = {
+	if = {
+		limit = { check_variable = { mo_pw_on = 1 } }
+		set_temp_variable = { pw_n = 0 }
+		set_temp_variable = { pw_f = 0 }
+		set_temp_variable = { pw_x = 0 }
+		mo_power_factories = yes
+		set_temp_variable = { pw_d = mo_pw_homes }
+		add_to_temp_variable = { pw_d = pw_f }
+		clamp_temp_variable = { var = pw_d min = 0.1 }
+
+		# Что дают станции без топлива и импорт, что могут дать тепловые
+		set_temp_variable = { pw_a = mo_pw_nf }
+		multiply_temp_variable = { pw_a = mo_pw_grid }
+		set_temp_variable = { pw_c = mo_pw_th }
+		multiply_temp_variable = { pw_c = mo_pw_grid }
+		multiply_temp_variable = { pw_c = @PW_RESERVE }
+
+		# Остаток спроса ложится на тепловые станции, отсюда и расход угля с газом
+		set_temp_variable = { pw_t = pw_d }
+		subtract_from_temp_variable = { pw_t = pw_a }
+		subtract_from_temp_variable = { pw_t = mo_pw_import }
+		clamp_temp_variable = { var = pw_t min = 0 max = pw_c }
+		set_variable = { mo_pw_m_fuel = 0 }
+		if = {
+			limit = { check_variable = { pw_n > 0 } }
+			set_variable = { mo_pw_m_fuel = pw_t }
+			divide_variable = { mo_pw_m_fuel = pw_n }
+			add_to_variable = { mo_pw_m_fuel = -1 }
+			clamp_variable = { var = mo_pw_m_fuel min = -0.95 }
+		}
+
+		# Запас мощности: всё, что можно включить, против спроса
+		multiply_temp_variable = { pw_a = @PW_RESERVE }
+		add_to_temp_variable = { pw_a = mo_pw_import }
+		set_variable = { mo_pw_rsv = pw_c }
+		add_to_variable = { mo_pw_rsv = pw_a }
+		divide_variable = { mo_pw_rsv = pw_d }
+		add_to_variable = { mo_pw_rsv = -1 }
+
+		# Выработка и нехватка
+		set_temp_variable = { pw_s = pw_t }
+		multiply_temp_variable = { pw_s = mo_pw_fuel }
+		add_to_temp_variable = { pw_s = pw_a }
+		clamp_temp_variable = { var = pw_s max = pw_d }
+		set_temp_variable = { pw_q = pw_d }
+		subtract_from_temp_variable = { pw_q = pw_s }
+		set_variable = { mo_pw_short = pw_q }
+		divide_variable = { mo_pw_short = pw_d }
+		if = {
+			limit = { check_variable = { mo_pw_short < @PW_DEADZONE } }
+			set_variable = { mo_pw_short = 0 }
+			set_temp_variable = { pw_q = 0 }
+		}
+
+		# Кого отключают: pw_y доля отключений у заводов, pw_z у домов
+		set_temp_variable = { pw_y = mo_pw_short }
+		set_temp_variable = { pw_z = mo_pw_short }
+		set_temp_variable = { pw_h = mo_pw_homes }
+		clamp_temp_variable = { var = pw_h min = 0.05 }
+		clamp_temp_variable = { var = pw_f min = 0.05 }
+		if = {
+			limit = {
+				check_variable = { mo_pw_short > 0 }
+				check_variable = { mo_pw_mode = 1 }
+			}
+			# Сначала ток заводам: дома теряют до 80 %, остальное цеха
+			set_temp_variable = { pw_z = pw_q }
+			divide_temp_variable = { pw_z = pw_h }
+			clamp_temp_variable = { var = pw_z min = 0 max = 0.8 }
+			set_temp_variable = { pw_y = pw_z }
+			multiply_temp_variable = { pw_y = pw_h }
+			subtract_from_temp_variable = { pw_q = pw_y }
+			set_temp_variable = { pw_y = pw_q }
+			divide_temp_variable = { pw_y = pw_f }
+			clamp_temp_variable = { var = pw_y min = 0 max = 1 }
+		}
+		else_if = {
+			limit = {
+				check_variable = { mo_pw_short > 0 }
+				check_variable = { mo_pw_mode = 2 }
+			}
+			# Сначала ток домам: цеха теряют до 90 %, остальное дома
+			set_temp_variable = { pw_y = pw_q }
+			divide_temp_variable = { pw_y = pw_f }
+			clamp_temp_variable = { var = pw_y min = 0 max = 0.9 }
+			set_temp_variable = { pw_z = pw_y }
+			multiply_temp_variable = { pw_z = pw_f }
+			subtract_from_temp_variable = { pw_q = pw_z }
+			set_temp_variable = { pw_z = pw_q }
+			divide_temp_variable = { pw_z = pw_h }
+			clamp_temp_variable = { var = pw_z min = 0 max = 1 }
+		}
+
+		# Последствия
+		set_variable = { mo_pw_m_out = pw_y }
+		multiply_variable = { mo_pw_m_out = -0.6 }
+		set_variable = { mo_pw_m_build = pw_y }
+		multiply_variable = { mo_pw_m_build = -0.5 }
+		set_variable = { mo_pw_m_res = pw_y }
+		multiply_variable = { mo_pw_m_res = -0.3 }
+		set_variable = { mo_pw_m_stab = pw_z }
+		multiply_variable = { mo_pw_m_stab = -0.25 }
+		set_variable = { mo_pw_m_ws = pw_z }
+		multiply_variable = { mo_pw_m_ws = -0.1 }
+		set_variable = { mo_pw_m_pp = pw_z }
+		multiply_variable = { mo_pw_m_pp = -0.2 }
+		set_variable = { mo_pw_m_civ = mo_pw_civ_prog }
+		add_to_variable = { mo_pw_m_civ = mo_pw_civ_buy }
+		add_to_variable = { mo_pw_m_civ = mo_pw_civ_fix }
+
+		# Числа для игрока
+		set_variable = { mo_pw_s_need = pw_d }
+		multiply_variable = { mo_pw_s_need = 10 }
+		set_variable = { mo_pw_s_have = pw_s }
+		multiply_variable = { mo_pw_s_have = 10 }
+		set_variable = { mo_pw_s_short = mo_pw_short }
+		multiply_variable = { mo_pw_s_short = 100 }
+		set_variable = { mo_pw_s_rsv = mo_pw_rsv }
+		multiply_variable = { mo_pw_s_rsv = 100 }
+		set_variable = { mo_pw_s_grid = mo_pw_grid }
+		multiply_variable = { mo_pw_s_grid = 100 }
+		set_variable = { mo_pw_s_fuel = mo_pw_fuel }
+		multiply_variable = { mo_pw_s_fuel = 100 }
+		# Сколько гражданских заводов займут закупка тока и ремонт сетей
+		set_variable = { mo_pw_s_buy = mo_pw_s_need }
+		divide_variable = { mo_pw_s_buy = 500 }
+		add_to_variable = { mo_pw_s_buy = 1 }
+		round_variable = mo_pw_s_buy
+		set_variable = { mo_pw_s_fix = mo_pw_s_need }
+		divide_variable = { mo_pw_s_fix = 250 }
+		add_to_variable = { mo_pw_s_fix = 1 }
+		round_variable = mo_pw_s_fix
+	}
+}
+
+# Украина: сети живут по опоре «Свет» (docs/UKR_RUS_DESIGN.md), общее восстановление на них не действует. Область: страна
+mo_power_story = {
+	if = {
+		limit = {
+			tag = UKR
+			has_global_flag = mo_ur_initialised
+			has_variable = mo_pw_grid
+		}
+		set_variable = { mo_pw_grid = global.mo_ukr_light }
+		multiply_variable = { mo_pw_grid = 0.004 }
+		add_to_variable = { mo_pw_grid = 0.6 }
+		clamp_variable = { var = mo_pw_grid min = 0.3 max = 1 }
+	}
+}
+
+# Есть ли у кого купить ток. Соседей перебирают только страны с нехваткой. Область: страна
+mo_power_neighbours = {
+	clr_country_flag = mo_pw_can_buy
+	if = {
+		limit = {
+			check_variable = { mo_pw_short > 0 }
+			any_neighbor_country = {
+				NOT = { has_war_with = ROOT }
+				check_variable = { mo_pw_on = 1 }
+				check_variable = { mo_pw_rsv > 0.03 }
+				check_variable = { mo_pw_short = 0 }
+			}
+		}
+		set_country_flag = mo_pw_can_buy
+	}
+}
+
+# Предупреждение игроку, когда света впервые не хватает. Область: страна
+mo_power_warn = {
+	if = {
+		limit = {
+			check_variable = { mo_pw_short > 0.05 }
+			NOT = { tag = UKR }
+			NOT = { has_country_flag = mo_pw_warned }
+		}
+		set_country_flag = { flag = mo_pw_warned value = 1 days = 720 }
+		country_event = { id = mo_power.1 days = 1 }
+	}
+}
+
+# ИИ: порядок отключений, поводы для стратегий стройки и своя программа, если запас мощности кончился. Область: страна
+mo_power_ai = {
+	if = {
+		limit = { NOT = { tag = UKR } }
+		if = {
+			limit = {
+				check_variable = { mo_pw_short > 0 }
+				has_stability < 0.4
+			}
+			set_variable = { mo_pw_mode = 2 }
+		}
+		else_if = {
+			limit = {
+				check_variable = { mo_pw_short > 0 }
+				has_war = yes
+			}
+			set_variable = { mo_pw_mode = 1 }
+		}
+		else = { set_variable = { mo_pw_mode = 0 } }
+	}
+	# Флаги читает common/ai_strategy/mo_economy.txt
+	if = {
+		limit = { check_variable = { mo_pw_rsv < 0.08 } }
+		set_country_flag = mo_pw_low
+	}
+	else = { clr_country_flag = mo_pw_low }
+	if = {
+		limit = { check_variable = { mo_pw_fuel < 0.95 } }
+		set_country_flag = mo_pw_no_fuel
+	}
+	else = { clr_country_flag = mo_pw_no_fuel }
+	# Программа строительства: занимает гражданские заводы на четыре месяца по той же цене, что и обычная стройка
+	if = {
+		limit = { check_variable = { mo_pw_prog > 0 } }
+		add_to_variable = { mo_pw_prog = -1 }
+		if = {
+			limit = { check_variable = { mo_pw_prog < 1 } }
+			mo_power_program_done = yes
+		}
+	}
+	else_if = {
+		limit = {
+			OR = {
+				check_variable = { mo_pw_rsv < 0.02 }
+				check_variable = { mo_pw_fuel < 0.8 }
+			}
+			num_of_available_civilian_factories > 4
+		}
+		mo_power_program_start = yes
+	}
+	mo_power_update = yes
+}
+
+mo_power_program_start = {
+	# Цена уровня в гражданских заводах: ТЭС 3,3, ветер и солнце 7,5 (base_cost / 120 дней / 5 единиц в день)
+	set_temp_variable = { pw_x = 3.3 }
+	set_variable = { mo_pw_prog_kind = 0 }
+	if = {
+		limit = { check_variable = { mo_pw_fuel < 0.95 } }
+		set_temp_variable = { pw_x = 7.5 }
+		set_variable = { mo_pw_prog_kind = 1 }
+	}
+	# Сколько уровней нужно до запаса в 10 %, не меньше одного и не больше 30
+	set_variable = { mo_pw_prog_n = 0.1 }
+	subtract_from_variable = { mo_pw_prog_n = mo_pw_rsv }
+	if = {
+		limit = { check_variable = { mo_pw_prog_kind = 1 } }
+		set_variable = { mo_pw_prog_n = 1 }
+		subtract_from_variable = { mo_pw_prog_n = mo_pw_fuel }
+	}
+	multiply_variable = { mo_pw_prog_n = mo_pw_s_need }
+	divide_variable = { mo_pw_prog_n = 12 }
+	clamp_variable = { var = mo_pw_prog_n min = 1 max = 30 }
+	# Не больше 40 % свободных гражданских заводов
+	set_temp_variable = { pw_y = num_of_available_civilian_factories }
+	multiply_temp_variable = { pw_y = 0.4 }
+	divide_temp_variable = { pw_y = pw_x }
+	clamp_variable = { var = mo_pw_prog_n max = pw_y }
+	round_variable = mo_pw_prog_n
+	if = {
+		limit = { check_variable = { mo_pw_prog_n > 0 } }
+		set_variable = { mo_pw_civ_prog = mo_pw_prog_n }
+		multiply_variable = { mo_pw_civ_prog = pw_x }
+		round_variable = mo_pw_civ_prog
+		set_variable = { mo_pw_prog = 4 }
+	}
+}
+
+mo_power_program_done = {
+	set_variable = { mo_pw_civ_prog = 0 }
+	set_variable = { mo_pw_prog = 0 }
+	for_loop_effect = {
+		end = mo_pw_prog_n
+		value = pw_i
+		if = {
+			limit = { check_variable = { mo_pw_prog_kind = 1 } }
+			random_owned_controlled_state = {
+				limit = { check_variable = { building_level@mo_renewable_plant < 50 } }
+				add_building_construction = { type = mo_renewable_plant level = 1 instant_build = yes }
+			}
+		}
+		else = {
+			random_owned_controlled_state = {
+				limit = { check_variable = { building_level@mo_power_plant < 50 } }
+				add_building_construction = { type = mo_power_plant level = 1 instant_build = yes }
+			}
+		}
+	}
+}
+
+# Удар по энергосистеме: подстанции и часть ТЭС. Площадки ПРО вдвое ослабляют удар. Область: страна, по которой бьют
+mo_power_hit = {
+	set_temp_variable = { pw_x = -0.08 }
+	set_temp_variable = { pw_y = modifier@mo_survival_bmd_buildings }
+	if = {
+		limit = { check_variable = { pw_y > 3 } }
+		set_temp_variable = { pw_x = -0.04 }
+	}
+	add_to_variable = { mo_pw_grid = pw_x }
+	clamp_variable = { var = mo_pw_grid min = 0.3 max = 1 }
+	random_controlled_state = {
+		limit = { check_variable = { building_level@mo_power_plant > 0 } }
+		damage_building = { type = mo_power_plant damage = 2 }
+	}
+	mo_power_update = yes
+}
+
+# Аварийный импорт: десятая часть спроса на 90 дней. Область: страна
+mo_power_buy_start = {
+	set_variable = { mo_pw_import = mo_pw_s_need }
+	divide_variable = { mo_pw_import = 100 }
+	set_variable = { mo_pw_civ_buy = mo_pw_s_buy }
+	mo_power_update = yes
+}
+mo_power_buy_end = {
+	set_variable = { mo_pw_import = 0 }
+	set_variable = { mo_pw_civ_buy = 0 }
+	mo_power_update = yes
+}
+
+# Аварийный ремонт сетей: 45 дней работ, потом +10 % целости. Область: страна
+mo_power_fix_start = {
+	set_variable = { mo_pw_civ_fix = mo_pw_s_fix }
+	mo_power_update = yes
+}
+mo_power_fix_end = {
+	set_variable = { mo_pw_civ_fix = 0 }
+	add_to_variable = { mo_pw_grid = 0.1 }
+	clamp_variable = { var = mo_pw_grid min = 0.3 max = 1 }
+	mo_power_update = yes
+}
+
+# Проверочные строки в game.log: старт и первые два месяца, только у крупных стран. Область: страна
+mo_power_log = {
+	if = {
+		limit = {
+			check_variable = { global.mo_power_log_left > 0 }
+			OR = {
+				tag = CHI
+				tag = USA
+				tag = RUS
+				tag = UKR
+				tag = RAJ
+				tag = JAP
+				tag = KOR
+				tag = TAI
+				tag = GER
+				tag = PER
+				tag = ISR
+				tag = NIG
+			}
+		}
+		log = "MO_POWER [THIS.GetTag]: need [?mo_pw_s_need|0] have [?mo_pw_s_have|0] thermal [?mo_pw_th|0] other [?mo_pw_nf|0] homes [?mo_pw_homes|1] factories [?num_of_controlled_factories|0]"
+		log = "MO_POWER2 [THIS.GetTag]: short [?mo_pw_s_short|1] reserve [?mo_pw_s_rsv|1] fuel [?mo_pw_fuel|2] fuelmod [?mo_pw_m_fuel|2] grid [?mo_pw_grid|2] civuse [?mo_pw_m_civ|1]"
+	}
+	if = {
+		limit = {
+			tag = USA
+			check_variable = { global.mo_power_log_left > 0 }
+		}
+		add_to_variable = { global.mo_power_log_left = -1 }
+	}
+}

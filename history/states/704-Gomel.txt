@@ -4,7 +4,7 @@ state = {
 
 	resources = {
 		oil = 1
-		steel = 7
+		steel = 5
 	}
 
 	history = {
@@ -17,7 +17,6 @@ state = {
 		}
 		buildings = {
 			infrastructure = 2
-			synthetic_refinery = 1
 		}
 		add_core_of = BLR
 

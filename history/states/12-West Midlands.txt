@@ -26,9 +26,11 @@ state = {
 		}
 		buildings = {
 			infrastructure = 4
-			arms_factory = 1
-			air_base = 6
 			industrial_complex = 2
+			arms_factory = 2
+			mo_power_plant = 1
+			mo_renewable_plant = 1
+			air_base = 6
 			3369 = {
 				naval_base = 2
 			}
@@ -36,7 +38,6 @@ state = {
 				# thales
 				land_facility = 1
 			}
-			mo_power_plant = 1
 		}
 		add_core_of = ENG
 

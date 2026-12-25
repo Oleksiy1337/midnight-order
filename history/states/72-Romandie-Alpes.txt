@@ -12,13 +12,14 @@ state = {
 		}
 		buildings = {
 			infrastructure = 4
+			industrial_complex = 3
+			mo_hydro_plant = 1
+			mo_renewable_plant = 1
 			air_base = 5
-			industrial_complex = 4
 			stronghold_network = 1 #swiss underground bunkers
 			6666 = {
 				air_facility = 1
 			}
-			mo_power_plant = 1
 			mo_shelter = 3
 			mo_command_bunker = 1
 		}

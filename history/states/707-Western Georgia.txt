@@ -15,13 +15,12 @@ state = {
 		}
 		buildings = {
 			infrastructure = 1
+			industrial_complex = 1
+			mo_hydro_plant = 1
 			air_base = 2
-			industrial_complex = 2
-			arms_factory = 1 #Tbilisi Aircraft Plant
 			772 = {
 				naval_base = 1
 			}
-			mo_power_plant = 1
 		}
 		add_core_of = GEO
 

@@ -14,8 +14,8 @@ state = {
 			315 1
 		}
 		buildings = {
-			industrial_complex = 1
 			infrastructure = 0
+			mo_hydro_plant = 1
 
 		}
 		add_core_of = ETH

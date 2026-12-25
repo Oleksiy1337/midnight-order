@@ -6,6 +6,7 @@ state = {
 
 	history = {
 		owner = NCY
+		add_extra_state_shared_building_slots = 1
 		add_core_of = CYP
 		add_core_of = NCY
 		victory_points = {

@@ -4,6 +4,7 @@ state = {
 
 	history = {
 		owner = ITA
+		add_extra_state_shared_building_slots = 1
 		add_core_of = ITA
 		victory_points = {
 			11598 1
@@ -11,11 +12,12 @@ state = {
 		buildings = {
 			infrastructure = 3
 			industrial_complex = 1
+			mo_explosives_plant = 1
+			mo_hydro_plant = 1
 			11598 = {
 				# IVECO
 				land_facility = 1
 			}
-			mo_explosives_plant = 1
 		}
 
 	}

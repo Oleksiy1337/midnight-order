@@ -11,6 +11,7 @@ state = {
 		victory_points = { 13327 1 } #Ponce
 		buildings = {
 			infrastructure = 3
+			mo_power_plant = 1
 			air_base = 2
 			fuel_silo = 1
 			1440 = {

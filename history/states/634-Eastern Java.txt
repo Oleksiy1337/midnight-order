@@ -4,7 +4,7 @@ state = {
 
 	resources = {
 		oil = 2
-		steel = 2
+		steel = 3
 	}
 
 	history = {
@@ -29,16 +29,13 @@ state = {
 		}
 		buildings = {
 			infrastructure = 3
-			industrial_complex = 4
-			arms_factory = 1
-			dockyard = 1
+			industrial_complex = 6
+			mo_power_plant = 7
 			air_base = 5
 			4608 = {
 				naval_base = 4
 				nuclear_facility = 1
 			}
-			synthetic_refinery = 1
-			mo_power_plant = 1
 		}
 		add_core_of = IND
 

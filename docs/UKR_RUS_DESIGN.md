@@ -479,6 +479,7 @@
 | Национальные духи, 111 | `common/ideas/mo_ukr_rus_ideas.txt` |
 | «Крепость и Дом», «Страна и Наследие» | `common/bop/mo_ukr_rus_bop.txt` |
 | Опоры, Страх, перемирие, лестница, станция, мир | `common/scripted_effects/mo_ukr_rus_effects.txt` |
+| «Свет» как целость сетей, «Деньги» как сырьё для заводов партнёров, снаряды | `mo_power_effects.txt`, `mo_aid_effects.txt`, `mo_shell_effects.txt` там же, описание в [ECONOMY.md](ECONOMY.md) |
 | Тексты | `localisation/russian/mo_ukr_rus_l_russian.yml` |
 | Каких картинок не хватает | [UKR_RUS_ART.md](UKR_RUS_ART.md) |
 

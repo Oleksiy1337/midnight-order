@@ -439,7 +439,7 @@ instant_effect = {
 			type = mo_infantry_eq_2027
 			creator = "RAJ"
 		}
-		requested_factories = 6
+		requested_factories = 5
 		progress = 0.2
 		efficiency = 60
 	}
@@ -448,7 +448,7 @@ instant_effect = {
 			type = mo_mbt_2024
 			creator = "RAJ"
 		}
-		requested_factories = 6
+		requested_factories = 5
 		progress = 0.2
 		efficiency = 60
 	}
@@ -466,7 +466,7 @@ instant_effect = {
 			type = support_equipment_1
 			creator = "RAJ"
 		}
-		requested_factories = 2
+		requested_factories = 3
 		progress = 0.2
 		efficiency = 60
 	}
@@ -475,7 +475,7 @@ instant_effect = {
 			type = mechanized_equipment_3
 			creator = "RAJ"
 		}
-		requested_factories = 2
+		requested_factories = 3
 		progress = 0.2
 		efficiency = 60
 	}
@@ -484,7 +484,7 @@ instant_effect = {
 			type = mo_drone_recon_2010
 			creator = "RAJ"
 		}
-		requested_factories = 2
+		requested_factories = 3
 		progress = 0.2
 		efficiency = 60
 	}
@@ -493,7 +493,7 @@ instant_effect = {
 			type = motorized_equipment_1
 			creator = "RAJ"
 		}
-		requested_factories = 1
+		requested_factories = 2
 		progress = 0.2
 		efficiency = 60
 	}
@@ -502,8 +502,17 @@ instant_effect = {
 			type = mo_arty_2024_gmlrs
 			creator = "RAJ"
 		}
-		requested_factories = 1
+		requested_factories = 2
 		progress = 0.2
 		efficiency = 60
+	}
+	add_equipment_production = {
+		equipment = {
+			type = mo_shell_eq_1
+			creator = "RAJ"
+		}
+		requested_factories = 1
+		progress = 0.2
+		efficiency = 80
 	}
 }

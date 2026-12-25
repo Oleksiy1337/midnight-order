@@ -5,8 +5,8 @@ state = {
 	state_category = city
 
 	resources = {
-		steel = 6
-		aluminium = 6
+		aluminium = 1
+		steel = 8
 	}
 
 	history = {
@@ -25,9 +25,12 @@ state = {
 
 		buildings = {
 			infrastructure = 4
-			air_base = 10
 			industrial_complex = 3
-			nuclear_reactor = 2
+			mo_power_plant = 9
+			nuclear_reactor = 7
+			mo_hydro_plant = 1
+			mo_renewable_plant = 2
+			air_base = 10
 			7202 = {
 				naval_base = 10
 				naval_supply_hub = {
@@ -38,7 +41,6 @@ state = {
 				}
 			}
 			nuclear_reactor_heavy_water = 1
-			mo_power_plant = 1
 		}
 		add_core_of = USA
 	}

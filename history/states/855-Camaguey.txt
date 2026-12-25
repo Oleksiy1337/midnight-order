@@ -23,7 +23,7 @@ state = {
 
 		buildings = {
 			infrastructure = 1
-			industrial_complex = 1
+			mo_power_plant = 1
 			air_base = 3
 			1550 = {
 				naval_base = 3

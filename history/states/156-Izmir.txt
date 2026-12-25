@@ -3,8 +3,8 @@ state = {
 	name = "STATE_156"
 
 	resources = {
+		steel = 17
 		coal = 1
-		steel = 11
 	}
 
 	history = {
@@ -26,14 +26,13 @@ state = {
 			infrastructure = 3
 			industrial_complex = 2
 			arms_factory = 2
-			dockyard = 1
+			mo_power_plant = 1
+			mo_renewable_plant = 3
 			air_base = 5
 			radar_station = 1
 			4112 = {
 				naval_base = 6
 			}
-			synthetic_refinery = 1
-			mo_power_plant = 1
 		}
 		add_core_of = TUR
 

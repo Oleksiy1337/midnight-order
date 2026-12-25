@@ -26,12 +26,14 @@ state = {
 		}
 		buildings = {
 			infrastructure = 4
+			industrial_complex = 16
+			mo_power_plant = 29
+			mo_hydro_plant = 1
+			mo_renewable_plant = 1
 			air_base = 3
-			industrial_complex = 6
 			11982 = {
 				nuclear_facility = 1
 			}
-			mo_power_plant = 1
 			mo_shelter = 1
 		}
 		add_core_of = CHI

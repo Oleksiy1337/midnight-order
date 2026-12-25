@@ -17,8 +17,8 @@ state = {
 		victory_points = { 1234 1 } # Kidapawan
 
 		buildings = {
-			industrial_complex = 1
 			infrastructure = 1
+			industrial_complex = 1
 			air_base = 2
 		}
 

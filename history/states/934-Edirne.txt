@@ -17,7 +17,7 @@ state = {
 		add_core_of = TUR
 		buildings = {
 			infrastructure = 2
-			industrial_complex = 1
+			mo_power_plant = 2
 		}
 
 		

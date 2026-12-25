@@ -2,12 +2,13 @@ state = {
 	id = 658
 	name = "STATE_658"
 	resources = {
-		oil = 10
-		chromium = 16
+		oil = 9
+		chromium = 3
 	}
 
 	history = {
 		owner = RUS
+		add_extra_state_shared_building_slots = 4
 		victory_points = {
 			7375 5
 		}
@@ -32,11 +33,12 @@ state = {
 
 		buildings = {
 			infrastructure = 3
-			arms_factory = 2
-			air_base = 2
 			industrial_complex = 1
+			arms_factory = 5
 			mo_explosives_plant = 1
-			mo_power_plant = 1
+			mo_power_plant = 3
+			mo_hydro_plant = 1
+			air_base = 2
 		}
 
 		add_core_of = RUS

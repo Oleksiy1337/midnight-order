@@ -5,9 +5,8 @@ state = {
 	state_category = metropolis
 
 	resources = {
-		rubber = 33
-		tungsten = 2
-		chromium = 10
+		rubber = 18
+		chromium = 4
 	}
 
 	history = {
@@ -20,8 +19,11 @@ state = {
 
 		buildings = {
 			infrastructure = 2
-			dockyard = 1
+			industrial_complex = 2
 			arms_factory = 1
+			dockyard = 1
+			nuclear_reactor = 2
+			mo_hydro_plant = 2
 			air_base = 2
 			radar_station = 1
 			1238 = {
@@ -35,8 +37,6 @@ state = {
 					}
 				}
 			}
-			industrial_complex = 1
-			mo_power_plant = 1
 		}
 		add_core_of = RAJ
 

@@ -12,7 +12,6 @@ state = {
 			4051 1
 		}
 		buildings = {
-			industrial_complex = 1
 			infrastructure = 0
 			air_base = 2
 

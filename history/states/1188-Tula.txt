@@ -3,11 +3,12 @@ state = {
 	name = "STATE_1188"
 
 	resources = {
-		steel = 4
+		steel = 5
 	}
 
 	history = {
 		owner = RUS
+		add_extra_state_shared_building_slots = 4
 		add_core_of = RUS
 		victory_points = {
 			6262 5
@@ -26,11 +27,11 @@ state = {
 		}
 		buildings = {
 			infrastructure = 3
-			arms_factory = 3
 			industrial_complex = 1
-			anti_air_building = 2
+			arms_factory = 7
 			mo_explosives_plant = 1
 			mo_power_plant = 1
+			anti_air_building = 2
 		}
 	}
 

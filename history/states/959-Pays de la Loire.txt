@@ -15,10 +15,11 @@ state = {
 		}
 		buildings = {
 			infrastructure = 3
-			dockyard = 7
+			industrial_complex = 1
+			dockyard = 2
+			mo_power_plant = 1
+			mo_renewable_plant = 1
 			air_base = 2
-			industrial_complex = 2
-			mo_power_plant = 2
 		}
 		add_core_of = FRA
 

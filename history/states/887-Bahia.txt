@@ -4,8 +4,8 @@ state = {
 
 	resources = {
 		oil = 2
-		rubber = 2
-		chromium = 12
+		rubber = 1
+		chromium = 11
 	}
 
 	history = {
@@ -48,12 +48,15 @@ state = {
 		}
 		buildings = {
 			infrastructure = 1
+			industrial_complex = 1
+			synthetic_refinery = 1
+			mo_power_plant = 2
+			mo_hydro_plant = 4
+			mo_renewable_plant = 8
 			air_base = 2
 			10946 = {
 				naval_base = 5
 			}
-			industrial_complex = 1
-			synthetic_refinery = 1
 		}
 		add_core_of = BRA
 

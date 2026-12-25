@@ -2,7 +2,7 @@ state = {
 	id = 7
 	name = "STATE_7"
 	resources = {
-		aluminium = 21
+		aluminium = 10
 	}
 
 	history = {
@@ -13,6 +13,8 @@ state = {
 		}
 		buildings = {
 			infrastructure = 2
+			mo_hydro_plant = 1
+			mo_renewable_plant = 1
 			air_base = 6
 			13255 = {
 				naval_base = 1

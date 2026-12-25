@@ -23,7 +23,7 @@ set_popularities = {
 
 add_ideas = {
 	civilian_economy
-	export_focus
+	limited_exports
 	volunteer_only
 	mo_saf_coalition
 	mo_afr_cape_route

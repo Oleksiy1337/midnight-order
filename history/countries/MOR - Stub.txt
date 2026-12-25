@@ -67,3 +67,5 @@ set_technology = {
 }
 
 recruit_character = MOR_mohammed_vi
+# Топливо для электростанций, записывает tools/economy/economy.py
+create_import = { resource = coal factories = 1 exporter = RUS }

@@ -4,10 +4,6 @@ state = {
 	manpower = 7332669
 	state_category = large_town
 
-	resources = {
-		steel = 1
-	}
-
 	history = {
 		owner = HKG
 		add_core_of = HKG
@@ -16,12 +12,12 @@ state = {
 
 		buildings = {
 			infrastructure = 3
-			industrial_complex = 4
+			industrial_complex = 1
+			mo_power_plant = 4
 			air_base = 2
 			10062 = {
 				naval_base = 4
 			}
-			mo_power_plant = 1
 		}
 
 	}

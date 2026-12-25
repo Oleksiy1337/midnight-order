@@ -5,7 +5,7 @@ state = {
 	state_category = rural
 
 	resources = {
-		tungsten = 4
+		tungsten = 2
 	}
 
 	history = {
@@ -28,8 +28,10 @@ state = {
 
 		buildings = {
 			infrastructure = 2
-			air_base = 3
 			mo_chip_plant = 1
+			mo_hydro_plant = 1
+			mo_renewable_plant = 1
+			air_base = 3
 		}
 		add_core_of = USA
 	}

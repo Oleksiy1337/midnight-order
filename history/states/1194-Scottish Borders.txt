@@ -11,8 +11,8 @@ state = {
 		}
 		buildings = {
 			infrastructure = 4
-			industrial_complex = 1
 			nuclear_reactor = 1
+			mo_renewable_plant = 1
 		}
 		add_core_of = ENG
 		add_core_of = SCO

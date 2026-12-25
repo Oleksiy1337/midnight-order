@@ -5,12 +5,13 @@ state = {
 	state_category = megalopolis
 
 	resources = {
-		steel = 11
-		chromium = 25
+		steel = 17
+		chromium = 15
 	}
 
 	history = {
 		owner = JAP
+		add_extra_state_shared_building_slots = 5
 		victory_points = { 7072 15 } #Osaka
 		victory_points = { 6168 5 } #Kobe
 		victory_points = { 11960 5 } #Kyoto
@@ -23,11 +24,16 @@ state = {
 		victory_points = { 4054 1 } #Matsusaka
 		buildings = {
 			infrastructure = 4
-			industrial_complex = 12
+			industrial_complex = 13
 			arms_factory = 1
 			dockyard = 2
+			synthetic_refinery = 4
+			mo_data_center = 1
+			mo_power_plant = 13
+			nuclear_reactor = 1
+			mo_hydro_plant = 1
+			mo_renewable_plant = 2
 			air_base = 10
-			nuclear_reactor = 2
 			1136 = {
 				naval_base = 6
 			}
@@ -39,9 +45,6 @@ state = {
 				#naval_facility = 1
 			}
 			anti_air_building = 1
-			synthetic_refinery = 1
-			mo_data_center = 1
-			mo_power_plant = 3
 		}
 		add_core_of = JAP
 

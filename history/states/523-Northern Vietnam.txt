@@ -5,8 +5,8 @@ state = {
 	state_category = large_town
 
 	resources = {
-		steel = 8
-		tungsten = 20
+		tungsten = 3
+		steel = 13
 	}
 
 	history = {
@@ -18,12 +18,12 @@ state = {
 		buildings = {
 			infrastructure = 2
 			industrial_complex = 2
+			mo_power_plant = 4
 
 			1157 = {
 				naval_base = 2
 			}
 			radar_station = 1
-			mo_explosives_plant = 1
 		}
 		add_core_of = VIE
 

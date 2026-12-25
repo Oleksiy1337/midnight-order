@@ -2,9 +2,9 @@ state = {
 	id = 399
 	name = "STATE_399"
 	resources = {
-		oil = 86
+		oil = 102
+		steel = 24
 		coal = 2
-		steel = 14
 	}
 
 	history = {
@@ -32,15 +32,16 @@ state = {
 		}
 		buildings = {
 			infrastructure = 1
+			industrial_complex = 2
+			synthetic_refinery = 1
+			mo_power_plant = 4
+			mo_hydro_plant = 1
 			air_base = 2
-			industrial_complex = 3
 			anti_air_building = 2
 			7953 = {
 				naval_base = 4
 			}
-			synthetic_refinery = 2
 			fuel_silo = 1
-			mo_power_plant = 1
 		}
 		add_core_of = PER
 		add_core_of = ARA

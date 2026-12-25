@@ -2,10 +2,6 @@ state = {
 	id = 481
 	name = "STATE_481"
 
-	resources = {
-		chromium = 4
-	}
-
 	history = {
 		owner = SRI
 		add_core_of = SRI

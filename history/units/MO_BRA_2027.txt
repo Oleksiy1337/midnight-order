@@ -288,7 +288,7 @@ instant_effect = {
 			type = infantry_equipment_3
 			creator = "BRA"
 		}
-		requested_factories = 2
+		requested_factories = 1
 		progress = 0.2
 		efficiency = 60
 	}
@@ -304,33 +304,6 @@ instant_effect = {
 	add_equipment_production = {
 		equipment = {
 			type = mo_apc_eq_1990
-			creator = "BRA"
-		}
-		requested_factories = 1
-		progress = 0.2
-		efficiency = 60
-	}
-	add_equipment_production = {
-		equipment = {
-			type = mo_mbt_2000
-			creator = "BRA"
-		}
-		requested_factories = 1
-		progress = 0.2
-		efficiency = 60
-	}
-	add_equipment_production = {
-		equipment = {
-			type = mo_drone_recon_2010
-			creator = "BRA"
-		}
-		requested_factories = 1
-		progress = 0.2
-		efficiency = 60
-	}
-	add_equipment_production = {
-		equipment = {
-			type = mechanized_equipment_2
 			creator = "BRA"
 		}
 		requested_factories = 1

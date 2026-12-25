@@ -9,12 +9,13 @@ state = {
 		victory_points = { 3379 2 } #Belfast
 		buildings = {
 			infrastructure = 4
-			industrial_complex = 4
+			industrial_complex = 2
 			arms_factory = 1
+			mo_power_plant = 1
+			mo_renewable_plant = 1
 			3379 = {
 				naval_base = 4
 			}
-			mo_power_plant = 1
 		}
 		add_core_of = ENG
 		add_core_of = IRE

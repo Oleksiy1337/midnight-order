@@ -204,3 +204,5 @@ add_equipment_to_stockpile = { type = artillery_equipment_2 amount = 10 producer
 add_equipment_to_stockpile = { type = infantry_equipment_2 amount = 180 producer = IRE }
 add_equipment_to_stockpile = { type = support_equipment_1 amount = 16 producer = IRE }
 # --- Армия на 1 января 2027 года: конец ---
+# Топливо для электростанций, записывает tools/economy/economy.py
+create_import = { resource = coal factories = 1 exporter = ENG }

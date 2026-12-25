@@ -3,22 +3,24 @@ state = {
 	name = "STATE_1156"
 
 	resources = {
-		steel = 9
+		steel = 10
 	}
 
 	history = {
 		owner = TAI
+		add_extra_state_shared_building_slots = 4
 		victory_points = { 11959 5 } #Taichung
 		victory_points = { 14411 1 } #Nantou
 		buildings = {
 			infrastructure = 3
-			industrial_complex = 5
+			industrial_complex = 8
+			arms_factory = 2
+			mo_chip_plant = 7
+			mo_power_plant = 6
+			mo_hydro_plant = 1
+			mo_renewable_plant = 1
 			air_base = 2
-			arms_factory = 3
 			anti_air_building = 2
-			mo_chip_plant = 3
-			mo_explosives_plant = 1
-			mo_power_plant = 2
 			mo_shelter = 1
 		}
 		add_core_of = TAI

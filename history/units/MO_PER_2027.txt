@@ -390,7 +390,7 @@ instant_effect = {
 			type = mo_mbt_2000
 			creator = "PER"
 		}
-		requested_factories = 2
+		requested_factories = 1
 		progress = 0.2
 		efficiency = 60
 	}
@@ -399,7 +399,7 @@ instant_effect = {
 			type = infantry_equipment_3
 			creator = "PER"
 		}
-		requested_factories = 2
+		requested_factories = 1
 		progress = 0.2
 		efficiency = 60
 	}
@@ -408,7 +408,7 @@ instant_effect = {
 			type = mo_drone_fpv_2024
 			creator = "PER"
 		}
-		requested_factories = 2
+		requested_factories = 1
 		progress = 0.2
 		efficiency = 60
 	}
@@ -477,11 +477,11 @@ instant_effect = {
 	}
 	add_equipment_production = {
 		equipment = {
-			type = mo_usv_2018
+			type = mo_shell_eq_1
 			creator = "PER"
 		}
 		requested_factories = 1
 		progress = 0.2
-		efficiency = 60
+		efficiency = 80
 	}
 }

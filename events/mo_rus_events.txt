@@ -23,6 +23,7 @@ country_event = {
 		ai_chance = { base = 45 }
 		army_experience = 10
 		add_war_support = 0.01
+		add_equipment_to_stockpile = { type = mo_shell_eq_1 amount = 120 producer = RUS }
 		hidden_effect = {
 			set_country_flag = mo_quiet_shells
 		}
@@ -31,6 +32,7 @@ country_event = {
 		name = mo_quiet_term.c
 		ai_chance = { base = 30 }
 		add_to_variable = { global.mo_line_trust = -2 tooltip = mo_tt_trust }
+		add_equipment_to_stockpile = { type = mo_shell_eq_1 amount = 60 producer = RUS }
 		hidden_effect = {
 			set_country_flag = mo_quiet_extended
 			set_country_flag = mo_quiet_shells

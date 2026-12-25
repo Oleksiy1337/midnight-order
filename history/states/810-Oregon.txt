@@ -6,6 +6,7 @@ state = {
 
 	history = {
 		owner = USA
+		add_extra_state_shared_building_slots = 2
 		victory_points = { 3513 15 } #Portland
 		victory_points = { 528 8 } #Eugene
 		victory_points = { 11733 5 } #Medford
@@ -24,12 +25,12 @@ state = {
 
 		buildings = {
 			infrastructure = 4
+			industrial_complex = 3
+			mo_chip_plant = 4
+			mo_data_center = 2
+			mo_hydro_plant = 1
 			air_base = 3
 			anti_air_building = 1
-			industrial_complex = 3
-			mo_chip_plant = 3
-			mo_data_center = 1
-			mo_power_plant = 1
 		}
 		add_core_of = USA
 

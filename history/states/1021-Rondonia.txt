@@ -16,6 +16,7 @@ state = {
 
 		buildings = {
 			infrastructure = 0
+			mo_hydro_plant = 3
 			air_base = 1
 		}
 		add_core_of = BRA

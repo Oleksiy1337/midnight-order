@@ -3,11 +3,12 @@ state = {
 	name = "STATE_149"
 
 	resources = {
-		steel = 3
+		steel = 1
 	}
 
 	history = {
 		owner = PMR
+		add_extra_state_shared_building_slots = 1
 		add_core_of = MLV
 		add_core_of = PMR
 		add_core_of = ROM
@@ -16,8 +17,9 @@ state = {
 		}
 		buildings = {
 			infrastructure = 1
-			air_base = 2
 			industrial_complex = 1
+			mo_power_plant = 1
+			air_base = 2
 		}
 
 	}

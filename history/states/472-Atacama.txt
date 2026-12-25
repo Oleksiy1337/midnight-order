@@ -3,7 +3,7 @@ state = {
 	name = "STATE_472"
 
 	resources = {
-		tungsten = 7
+		tungsten = 9
 	}
 
 	history = {
@@ -19,9 +19,9 @@ state = {
 			# Regional economic redesign: industrial support for mining. Resource nerf and
 			# power generation restored.
 			infrastructure = 2
+			mo_renewable_plant = 2
 			air_base = 2
 			radar_station = 1
-			industrial_complex = 1
 		}
 	}
 

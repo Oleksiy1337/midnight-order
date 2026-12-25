@@ -267,7 +267,7 @@ instant_effect = {
 			type = mo_infantry_eq_2027
 			creator = "JAP"
 		}
-		requested_factories = 2
+		requested_factories = 1
 		progress = 0.2
 		efficiency = 60
 	}
@@ -276,7 +276,7 @@ instant_effect = {
 			type = support_equipment_1
 			creator = "JAP"
 		}
-		requested_factories = 2
+		requested_factories = 1
 		progress = 0.2
 		efficiency = 60
 	}
@@ -327,29 +327,11 @@ instant_effect = {
 	}
 	add_equipment_production = {
 		equipment = {
-			type = mechanized_equipment_3
+			type = mo_shell_eq_1
 			creator = "JAP"
 		}
 		requested_factories = 1
 		progress = 0.2
-		efficiency = 60
-	}
-	add_equipment_production = {
-		equipment = {
-			type = mo_arty_2024_gmlrs
-			creator = "JAP"
-		}
-		requested_factories = 1
-		progress = 0.2
-		efficiency = 60
-	}
-	add_equipment_production = {
-		equipment = {
-			type = motorized_equipment_1
-			creator = "JAP"
-		}
-		requested_factories = 1
-		progress = 0.2
-		efficiency = 60
+		efficiency = 80
 	}
 }

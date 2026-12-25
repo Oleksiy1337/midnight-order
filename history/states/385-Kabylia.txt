@@ -14,8 +14,8 @@ state = {
 		victory_points = { 7166 1 } #Tizi Ouzou
 		buildings = {
 			infrastructure = 1
+			industrial_complex = 1
 			air_base = 2
-			industrial_complex = 2
 			10078 = {
 				naval_base = 2
 			}

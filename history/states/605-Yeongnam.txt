@@ -3,13 +3,12 @@ state = {
 	name = "STATE_605"
 
 	resources = {
-		steel = 40
-		aluminium = 6
-		tungsten = 5
+		steel = 64
 	}
 
 	history = {
 		owner = KOR
+		add_extra_state_shared_building_slots = 28
 		victory_points = {
 			4056 25
 		}
@@ -34,15 +33,18 @@ state = {
 		victory_points = {
 			4103 1
 		}
-		add_extra_state_shared_building_slots = 5
 		buildings = {
 			infrastructure = 3
-			industrial_complex = 5
-			arms_factory = 4
+			industrial_complex = 10
+			arms_factory = 3
+			dockyard = 20
+			synthetic_refinery = 6
+			mo_explosives_plant = 1
+			mo_power_plant = 10
+			nuclear_reactor = 13
+			mo_renewable_plant = 1
 			fuel_silo = 2
-			dockyard = 7
 			air_base = 6
-			nuclear_reactor = 3
 			4056 = {
 				naval_base = 4
 			}
@@ -50,11 +52,8 @@ state = {
 				# Daewoo
 				#naval_facility = 1
 			}
-			synthetic_refinery = 2
 			anti_air_building = 2
 			radar_station = 1
-			mo_explosives_plant = 1
-			mo_power_plant = 3
 			mo_bmd_site = 1
 			mo_strategic_reserve = 1
 			mo_shelter = 1

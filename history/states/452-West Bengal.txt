@@ -5,8 +5,8 @@ state = {
 	state_category = megalopolis
 
 	resources = {
-		coal = 2
-		steel = 10
+		steel = 28
+		coal = 3
 	}
 
 	history = {
@@ -21,9 +21,11 @@ state = {
 
 		buildings = {
 			infrastructure = 2
+			industrial_complex = 7
 			arms_factory = 1
-			industrial_complex = 4
-			dockyard = 2
+			dockyard = 1
+			synthetic_refinery = 1
+			mo_power_plant = 10
 			air_base = 2
 			1159 = {
 				naval_base = 6
@@ -31,8 +33,6 @@ state = {
 			4062 = {
 				naval_base = 2
 			}
-			synthetic_refinery = 1
-			mo_power_plant = 2
 		}
 
 	}

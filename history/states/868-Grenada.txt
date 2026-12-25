@@ -6,13 +6,14 @@ state = {
 
 	history = {
 		owner = GRA
+		add_extra_state_shared_building_slots = 1
 		add_core_of = GRA
 		victory_points = { 11106 1 } #St. Georges
 
 		buildings = {
 			infrastructure = 2
-			air_base = 1
 			industrial_complex = 1
+			air_base = 1
 			11106 = {
 				naval_base = 1
 			}

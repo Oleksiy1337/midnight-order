@@ -5,13 +5,14 @@ state = {
 	state_category = megalopolis
 
 	resources = {
-		oil = 6
-		steel = 43
-		chromium = 21
+		oil = 5
+		steel = 147
+		chromium = 31
 	}
 
 	history = {
 		owner = CHI
+		add_extra_state_shared_building_slots = 30
 		victory_points = {
 			1150 10
 		}
@@ -52,12 +53,17 @@ state = {
 			6868 1
 		}
 
-		add_extra_state_shared_building_slots = 5
 		buildings = {
 			infrastructure = 4
-			industrial_complex = 4
-			arms_factory = 4
-			dockyard = 10
+			industrial_complex = 12
+			arms_factory = 6
+			dockyard = 17
+			synthetic_refinery = 8
+			mo_explosives_plant = 3
+			mo_power_plant = 10
+			nuclear_reactor = 5
+			mo_hydro_plant = 1
+			mo_renewable_plant = 2
 			air_base = 10
 			1150 = {
 				naval_base = 10
@@ -72,11 +78,7 @@ state = {
 				# Shenyan
 				air_facility = 1
 			}
-			synthetic_refinery = 2
 			anti_air_building = 2
-			nuclear_reactor = 2
-			mo_explosives_plant = 2
-			mo_power_plant = 3
 			mo_strategic_reserve = 1
 		}
 		add_core_of = CHI

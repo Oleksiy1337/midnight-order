@@ -4,6 +4,7 @@ state = {
 
 	history = {
 		owner = RUS
+		add_extra_state_shared_building_slots = 1
 		victory_points = {
 			6124 5
 		}
@@ -25,7 +26,8 @@ state = {
 
 		buildings = {
 			infrastructure = 2
-			arms_factory = 1
+			arms_factory = 2
+			mo_power_plant = 1
 		}
 
 		add_core_of = RUS

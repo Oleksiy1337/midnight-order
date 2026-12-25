@@ -10,6 +10,7 @@ state = {
 
 	history = {
 		owner = CHI
+		add_extra_state_shared_building_slots = 30
 		victory_points = {
 			1047 10
 		}
@@ -31,12 +32,15 @@ state = {
 		victory_points = {
 			14594 3
 		}
-		add_extra_state_shared_building_slots = 2
 		buildings = {
 			infrastructure = 4
-			industrial_complex = 12
-			arms_factory = 1
-			dockyard = 4
+			industrial_complex = 26
+			arms_factory = 2
+			dockyard = 6
+			synthetic_refinery = 4
+			mo_chip_plant = 10
+			mo_power_plant = 28
+			nuclear_reactor = 7
 			air_base = 10
 			4189 = {
 				naval_base = 4
@@ -45,9 +49,6 @@ state = {
 				naval_base = 2
 			}
 			anti_air_building = 3
-			synthetic_refinery = 1
-			mo_chip_plant = 3
-			mo_power_plant = 3
 		}
 		add_core_of = CHI
 		add_core_of = TAI

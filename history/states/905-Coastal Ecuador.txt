@@ -6,8 +6,8 @@ state = {
 	state_category = large_town
 
 	resources = {
+		rubber = 1
 		steel = 2
-		rubber = 2
 	}
 
 	history = {
@@ -20,7 +20,7 @@ state = {
 		buildings = {
 			infrastructure = 1
 			industrial_complex = 1
-			arms_factory = 1
+			mo_power_plant = 1
 			air_base = 2
 			8252 = {
 				naval_base = 4

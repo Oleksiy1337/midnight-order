@@ -17,9 +17,8 @@ state = {
 		victory_points = { 4150 1 } #Sidi bel Abbès
 		buildings = {
 			infrastructure = 2
-			dockyard = 1
-			arms_factory = 1
-			industrial_complex = 2
+			industrial_complex = 1
+			mo_power_plant = 2
 			air_base = 4
 			7132 = {
 				naval_base = 8
@@ -31,8 +30,6 @@ state = {
 					}
 				}
 			}
-			mo_power_plant = 1
-			mo_lng_terminal = 1
 		}
 	}
 

@@ -14,10 +14,11 @@ state = {
 		}
 		buildings = {
 			infrastructure = 3
+			industrial_complex = 1
+			arms_factory = 3
+			dockyard = 1
+			mo_renewable_plant = 1
 			air_base = 2
-			industrial_complex = 2
-			arms_factory = 2
-			dockyard = 3
 			9392 = {
 				naval_base = 5
 			}
@@ -30,7 +31,6 @@ state = {
 					}
 				}
 			}
-			mo_power_plant = 2
 		}
 		add_core_of = ENG
 		add_core_of = SCO

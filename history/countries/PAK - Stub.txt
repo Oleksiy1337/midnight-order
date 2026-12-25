@@ -6,7 +6,7 @@ set_war_support = 0.55
 
 add_ideas = {
 	low_economic_mobilisation
-	export_focus
+	limited_exports
 	volunteer_only
 	mo_pak_two_front_pressure
 }

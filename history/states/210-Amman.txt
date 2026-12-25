@@ -10,8 +10,8 @@ state = {
 		victory_points = { 7170 5 } #Irbid
 		buildings = {
 			infrastructure = 1
-			industrial_complex = 1
-			arms_factory = 1
+			industrial_complex = 2
+			mo_power_plant = 1
 			air_base = 6
 		}
 		add_core_of = JOR

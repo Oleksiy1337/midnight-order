@@ -5,7 +5,7 @@ state = {
 	state_category = megalopolis
 
 	resources = {
-		steel = 28
+		steel = 44
 	}
 
 	history = {
@@ -18,12 +18,15 @@ state = {
 		victory_points = { 1167 1 } #Tottori
 		victory_points = { 10052 1 } #Iwakuni
 		victory_points = { 14458 1 } #Oki
-		add_extra_state_shared_building_slots = 2
 		buildings = {
 			infrastructure = 5
-			industrial_complex = 10
-			arms_factory = 2
-			dockyard = 7
+			industrial_complex = 6
+			arms_factory = 1
+			dockyard = 5
+			mo_chip_plant = 3
+			mo_power_plant = 4
+			mo_hydro_plant = 1
+			mo_renewable_plant = 2
 			air_base = 4
 			1092 = {
 				naval_base = 7
@@ -31,9 +34,6 @@ state = {
 			14458 = {
 				naval_base = 1
 			}
-			nuclear_reactor = 1
-			mo_chip_plant = 1
-			mo_power_plant = 3
 		}
 		add_core_of = JAP
 

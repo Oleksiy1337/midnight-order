@@ -1,0 +1,334 @@
+# Создано tools/economy/economy.py --write, вручную не править.
+
+# Во сколько раз спрос на электричество больше того, что вырабатывают станции (страны с отключениями)
+mo_power_start_need = {
+	set_variable = { mo_pw_need = 1 }
+	if = {
+		limit = {
+			OR = {
+				tag = EGY
+			}
+		}
+		set_variable = { mo_pw_need = 1.03 }
+	}
+	if = {
+		limit = {
+			OR = {
+				tag = ECU
+				tag = GAH
+				tag = KUW
+				tag = SAF
+			}
+		}
+		set_variable = { mo_pw_need = 1.05 }
+	}
+	if = {
+		limit = {
+			OR = {
+				tag = BAN
+				tag = ETH
+				tag = KOS
+			}
+		}
+		set_variable = { mo_pw_need = 1.1 }
+	}
+	if = {
+		limit = {
+			OR = {
+				tag = KYR
+				tag = PAK
+				tag = TAJ
+			}
+		}
+		set_variable = { mo_pw_need = 1.12 }
+	}
+	if = {
+		limit = {
+			OR = {
+				tag = CYR
+				tag = LBA
+				tag = PER
+			}
+		}
+		set_variable = { mo_pw_need = 1.15 }
+	}
+	if = {
+		limit = {
+			OR = {
+				tag = UKR
+				tag = VEN
+				tag = ZAM
+			}
+		}
+		set_variable = { mo_pw_need = 1.25 }
+	}
+	if = {
+		limit = {
+			OR = {
+				tag = GUI
+				tag = ZIM
+			}
+		}
+		set_variable = { mo_pw_need = 1.3 }
+	}
+	if = {
+		limit = {
+			OR = {
+				tag = IRQ
+				tag = KUR
+				tag = NKO
+			}
+		}
+		set_variable = { mo_pw_need = 1.35 }
+	}
+	if = {
+		limit = {
+			OR = {
+				tag = BRM
+				tag = BUR
+				tag = DRC
+				tag = ERI
+				tag = FRN
+				tag = KAC
+				tag = KAR
+				tag = LIB
+				tag = MAD
+				tag = MAL
+				tag = MLW
+				tag = NGR
+				tag = SHN
+				tag = TUA
+				tag = WAA
+			}
+		}
+		set_variable = { mo_pw_need = 1.4 }
+	}
+	if = {
+		limit = {
+			OR = {
+				tag = CUB
+			}
+		}
+		set_variable = { mo_pw_need = 1.45 }
+	}
+	if = {
+		limit = {
+			OR = {
+				tag = GUB
+				tag = NIG
+				tag = SIE
+				tag = TAL
+			}
+		}
+		set_variable = { mo_pw_need = 1.5 }
+	}
+	if = {
+		limit = {
+			OR = {
+				tag = AIA
+				tag = DAR
+				tag = HEZ
+				tag = JUB
+				tag = LEB
+				tag = PUN
+				tag = SML
+				tag = SOM
+				tag = SUD
+				tag = SWS
+				tag = SYR
+			}
+		}
+		set_variable = { mo_pw_need = 1.6 }
+	}
+	if = {
+		limit = {
+			OR = {
+				tag = HAI
+				tag = YEM
+			}
+		}
+		set_variable = { mo_pw_need = 1.7 }
+	}
+	if = {
+		limit = {
+			OR = {
+				tag = CAR
+				tag = CHA
+				tag = SSU
+			}
+		}
+		set_variable = { mo_pw_need = 1.8 }
+	}
+	if = {
+		limit = {
+			OR = {
+				tag = HAM
+				tag = PAL
+			}
+		}
+		set_variable = { mo_pw_need = 2 }
+	}
+}
+
+# Запас снарядов: 300 выстрелов на ствол, единица снаряжения = 1000 выстрелов
+mo_shell_start_stock = {
+	ABK = { add_equipment_to_stockpile = { type = mo_shell_eq_1 amount = 14 producer = ABK } }
+	AGL = { add_equipment_to_stockpile = { type = mo_shell_eq_1 amount = 36 producer = AGL } }
+	ALG = { add_equipment_to_stockpile = { type = mo_shell_eq_1 amount = 86 producer = ALG } }
+	ARG = { add_equipment_to_stockpile = { type = mo_shell_eq_1 amount = 65 producer = ARG } }
+	ARM = { add_equipment_to_stockpile = { type = mo_shell_eq_1 amount = 52 producer = ARM } }
+	AST = { add_equipment_to_stockpile = { type = mo_shell_eq_1 amount = 59 producer = AST } }
+	AUS = { add_equipment_to_stockpile = { type = mo_shell_eq_1 amount = 25 producer = AUS } }
+	AZE = { add_equipment_to_stockpile = { type = mo_shell_eq_1 amount = 95 producer = AZE } }
+	BAN = { add_equipment_to_stockpile = { type = mo_shell_eq_1 amount = 151 producer = BAN } }
+	BEL = { add_equipment_to_stockpile = { type = mo_shell_eq_1 amount = 13 producer = BEL } }
+	BHR = { add_equipment_to_stockpile = { type = mo_shell_eq_1 amount = 11 producer = BHR } }
+	BLR = { add_equipment_to_stockpile = { type = mo_shell_eq_1 amount = 97 producer = BLR } }
+	BOL = { add_equipment_to_stockpile = { type = mo_shell_eq_1 amount = 36 producer = BOL } }
+	BOS = { add_equipment_to_stockpile = { type = mo_shell_eq_1 amount = 22 producer = BOS } }
+	BRA = { add_equipment_to_stockpile = { type = mo_shell_eq_1 amount = 97 producer = BRA } }
+	BRM = { add_equipment_to_stockpile = { type = mo_shell_eq_1 amount = 274 producer = BRM } }
+	BRU = { add_equipment_to_stockpile = { type = mo_shell_eq_1 amount = 7 producer = BRU } }
+	BUL = { add_equipment_to_stockpile = { type = mo_shell_eq_1 amount = 25 producer = BUL } }
+	CAM = { add_equipment_to_stockpile = { type = mo_shell_eq_1 amount = 14 producer = CAM } }
+	CAN = { add_equipment_to_stockpile = { type = mo_shell_eq_1 amount = 50 producer = CAN } }
+	CBD = { add_equipment_to_stockpile = { type = mo_shell_eq_1 amount = 65 producer = CBD } }
+	CDI = { add_equipment_to_stockpile = { type = mo_shell_eq_1 amount = 14 producer = CDI } }
+	CHI = { add_equipment_to_stockpile = { type = mo_shell_eq_1 amount = 810 producer = CHI } }
+	CHL = { add_equipment_to_stockpile = { type = mo_shell_eq_1 amount = 54 producer = CHL } }
+	COL = { add_equipment_to_stockpile = { type = mo_shell_eq_1 amount = 94 producer = COL } }
+	CRO = { add_equipment_to_stockpile = { type = mo_shell_eq_1 amount = 11 producer = CRO } }
+	CUB = { add_equipment_to_stockpile = { type = mo_shell_eq_1 amount = 65 producer = CUB } }
+	CYP = { add_equipment_to_stockpile = { type = mo_shell_eq_1 amount = 22 producer = CYP } }
+	CYR = { add_equipment_to_stockpile = { type = mo_shell_eq_1 amount = 22 producer = CYR } }
+	CZE = { add_equipment_to_stockpile = { type = mo_shell_eq_1 amount = 18 producer = CZE } }
+	DAR = { add_equipment_to_stockpile = { type = mo_shell_eq_1 amount = 36 producer = DAR } }
+	DEN = { add_equipment_to_stockpile = { type = mo_shell_eq_1 amount = 18 producer = DEN } }
+	DOM = { add_equipment_to_stockpile = { type = mo_shell_eq_1 amount = 22 producer = DOM } }
+	ECU = { add_equipment_to_stockpile = { type = mo_shell_eq_1 amount = 36 producer = ECU } }
+	EGU = { add_equipment_to_stockpile = { type = mo_shell_eq_1 amount = 7 producer = EGU } }
+	EGY = { add_equipment_to_stockpile = { type = mo_shell_eq_1 amount = 130 producer = EGY } }
+	ELS = { add_equipment_to_stockpile = { type = mo_shell_eq_1 amount = 14 producer = ELS } }
+	ENG = { add_equipment_to_stockpile = { type = mo_shell_eq_1 amount = 81 producer = ENG } }
+	ERI = { add_equipment_to_stockpile = { type = mo_shell_eq_1 amount = 58 producer = ERI } }
+	EST = { add_equipment_to_stockpile = { type = mo_shell_eq_1 amount = 27 producer = EST } }
+	ETH = { add_equipment_to_stockpile = { type = mo_shell_eq_1 amount = 144 producer = ETH } }
+	FIJ = { add_equipment_to_stockpile = { type = mo_shell_eq_1 amount = 7 producer = FIJ } }
+	FIN = { add_equipment_to_stockpile = { type = mo_shell_eq_1 amount = 94 producer = FIN } }
+	FRA = { add_equipment_to_stockpile = { type = mo_shell_eq_1 amount = 63 producer = FRA } }
+	FRN = { add_equipment_to_stockpile = { type = mo_shell_eq_1 amount = 36 producer = FRN } }
+	FYR = { add_equipment_to_stockpile = { type = mo_shell_eq_1 amount = 7 producer = FYR } }
+	GAH = { add_equipment_to_stockpile = { type = mo_shell_eq_1 amount = 14 producer = GAH } }
+	GEO = { add_equipment_to_stockpile = { type = mo_shell_eq_1 amount = 50 producer = GEO } }
+	GER = { add_equipment_to_stockpile = { type = mo_shell_eq_1 amount = 92 producer = GER } }
+	GRE = { add_equipment_to_stockpile = { type = mo_shell_eq_1 amount = 95 producer = GRE } }
+	GUA = { add_equipment_to_stockpile = { type = mo_shell_eq_1 amount = 14 producer = GUA } }
+	GUY = { add_equipment_to_stockpile = { type = mo_shell_eq_1 amount = 7 producer = GUY } }
+	HEZ = { add_equipment_to_stockpile = { type = mo_shell_eq_1 amount = 36 producer = HEZ } }
+	HOL = { add_equipment_to_stockpile = { type = mo_shell_eq_1 amount = 25 producer = HOL } }
+	HON = { add_equipment_to_stockpile = { type = mo_shell_eq_1 amount = 14 producer = HON } }
+	HUN = { add_equipment_to_stockpile = { type = mo_shell_eq_1 amount = 18 producer = HUN } }
+	IND = { add_equipment_to_stockpile = { type = mo_shell_eq_1 amount = 148 producer = IND } }
+	IRE = { add_equipment_to_stockpile = { type = mo_shell_eq_1 amount = 14 producer = IRE } }
+	IRQ = { add_equipment_to_stockpile = { type = mo_shell_eq_1 amount = 133 producer = IRQ } }
+	ISR = { add_equipment_to_stockpile = { type = mo_shell_eq_1 amount = 153 producer = ISR } }
+	ITA = { add_equipment_to_stockpile = { type = mo_shell_eq_1 amount = 74 producer = ITA } }
+	JAM = { add_equipment_to_stockpile = { type = mo_shell_eq_1 amount = 7 producer = JAM } }
+	JAP = { add_equipment_to_stockpile = { type = mo_shell_eq_1 amount = 173 producer = JAP } }
+	JOR = { add_equipment_to_stockpile = { type = mo_shell_eq_1 amount = 47 producer = JOR } }
+	KAC = { add_equipment_to_stockpile = { type = mo_shell_eq_1 amount = 43 producer = KAC } }
+	KAR = { add_equipment_to_stockpile = { type = mo_shell_eq_1 amount = 29 producer = KAR } }
+	KAZ = { add_equipment_to_stockpile = { type = mo_shell_eq_1 amount = 79 producer = KAZ } }
+	KEN = { add_equipment_to_stockpile = { type = mo_shell_eq_1 amount = 14 producer = KEN } }
+	KOR = { add_equipment_to_stockpile = { type = mo_shell_eq_1 amount = 310 producer = KOR } }
+	KOS = { add_equipment_to_stockpile = { type = mo_shell_eq_1 amount = 7 producer = KOS } }
+	KUR = { add_equipment_to_stockpile = { type = mo_shell_eq_1 amount = 36 producer = KUR } }
+	KUW = { add_equipment_to_stockpile = { type = mo_shell_eq_1 amount = 22 producer = KUW } }
+	KYR = { add_equipment_to_stockpile = { type = mo_shell_eq_1 amount = 22 producer = KYR } }
+	LAO = { add_equipment_to_stockpile = { type = mo_shell_eq_1 amount = 29 producer = LAO } }
+	LAT = { add_equipment_to_stockpile = { type = mo_shell_eq_1 amount = 27 producer = LAT } }
+	LBA = { add_equipment_to_stockpile = { type = mo_shell_eq_1 amount = 22 producer = LBA } }
+	LEB = { add_equipment_to_stockpile = { type = mo_shell_eq_1 amount = 65 producer = LEB } }
+	LIB = { add_equipment_to_stockpile = { type = mo_shell_eq_1 amount = 7 producer = LIB } }
+	LIT = { add_equipment_to_stockpile = { type = mo_shell_eq_1 amount = 32 producer = LIT } }
+	MAL = { add_equipment_to_stockpile = { type = mo_shell_eq_1 amount = 29 producer = MAL } }
+	MAY = { add_equipment_to_stockpile = { type = mo_shell_eq_1 amount = 70 producer = MAY } }
+	MEX = { add_equipment_to_stockpile = { type = mo_shell_eq_1 amount = 94 producer = MEX } }
+	MLV = { add_equipment_to_stockpile = { type = mo_shell_eq_1 amount = 14 producer = MLV } }
+	MON = { add_equipment_to_stockpile = { type = mo_shell_eq_1 amount = 14 producer = MON } }
+	MOR = { add_equipment_to_stockpile = { type = mo_shell_eq_1 amount = 86 producer = MOR } }
+	NCY = { add_equipment_to_stockpile = { type = mo_shell_eq_1 amount = 14 producer = NCY } }
+	NEP = { add_equipment_to_stockpile = { type = mo_shell_eq_1 amount = 36 producer = NEP } }
+	NIC = { add_equipment_to_stockpile = { type = mo_shell_eq_1 amount = 14 producer = NIC } }
+	NIG = { add_equipment_to_stockpile = { type = mo_shell_eq_1 amount = 86 producer = NIG } }
+	NKO = { add_equipment_to_stockpile = { type = mo_shell_eq_1 amount = 761 producer = NKO } }
+	NRY = { add_equipment_to_stockpile = { type = mo_shell_eq_1 amount = 32 producer = NRY } }
+	NZL = { add_equipment_to_stockpile = { type = mo_shell_eq_1 amount = 13 producer = NZL } }
+	OMA = { add_equipment_to_stockpile = { type = mo_shell_eq_1 amount = 27 producer = OMA } }
+	PAK = { add_equipment_to_stockpile = { type = mo_shell_eq_1 amount = 544 producer = PAK } }
+	PAP = { add_equipment_to_stockpile = { type = mo_shell_eq_1 amount = 7 producer = PAP } }
+	PAR = { add_equipment_to_stockpile = { type = mo_shell_eq_1 amount = 29 producer = PAR } }
+	PER = { add_equipment_to_stockpile = { type = mo_shell_eq_1 amount = 454 producer = PER } }
+	PHI = { add_equipment_to_stockpile = { type = mo_shell_eq_1 amount = 113 producer = PHI } }
+	PMR = { add_equipment_to_stockpile = { type = mo_shell_eq_1 amount = 14 producer = PMR } }
+	POL = { add_equipment_to_stockpile = { type = mo_shell_eq_1 amount = 137 producer = POL } }
+	POR = { add_equipment_to_stockpile = { type = mo_shell_eq_1 amount = 18 producer = POR } }
+	PRU = { add_equipment_to_stockpile = { type = mo_shell_eq_1 amount = 79 producer = PRU } }
+	QAT = { add_equipment_to_stockpile = { type = mo_shell_eq_1 amount = 18 producer = QAT } }
+	RAJ = { add_equipment_to_stockpile = { type = mo_shell_eq_1 amount = 812 producer = RAJ } }
+	ROM = { add_equipment_to_stockpile = { type = mo_shell_eq_1 amount = 52 producer = ROM } }
+	RUS = { add_equipment_to_stockpile = { type = mo_shell_eq_1 amount = 788 producer = RUS } }
+	RWA = { add_equipment_to_stockpile = { type = mo_shell_eq_1 amount = 14 producer = RWA } }
+	SAF = { add_equipment_to_stockpile = { type = mo_shell_eq_1 amount = 29 producer = SAF } }
+	SAU = { add_equipment_to_stockpile = { type = mo_shell_eq_1 amount = 112 producer = SAU } }
+	SER = { add_equipment_to_stockpile = { type = mo_shell_eq_1 amount = 34 producer = SER } }
+	SHN = { add_equipment_to_stockpile = { type = mo_shell_eq_1 amount = 29 producer = SHN } }
+	SIA = { add_equipment_to_stockpile = { type = mo_shell_eq_1 amount = 133 producer = SIA } }
+	SIN = { add_equipment_to_stockpile = { type = mo_shell_eq_1 amount = 43 producer = SIN } }
+	SLO = { add_equipment_to_stockpile = { type = mo_shell_eq_1 amount = 11 producer = SLO } }
+	SLV = { add_equipment_to_stockpile = { type = mo_shell_eq_1 amount = 14 producer = SLV } }
+	SOO = { add_equipment_to_stockpile = { type = mo_shell_eq_1 amount = 7 producer = SOO } }
+	SPR = { add_equipment_to_stockpile = { type = mo_shell_eq_1 amount = 70 producer = SPR } }
+	SRI = { add_equipment_to_stockpile = { type = mo_shell_eq_1 amount = 94 producer = SRI } }
+	SUD = { add_equipment_to_stockpile = { type = mo_shell_eq_1 amount = 50 producer = SUD } }
+	SUR = { add_equipment_to_stockpile = { type = mo_shell_eq_1 amount = 7 producer = SUR } }
+	SWE = { add_equipment_to_stockpile = { type = mo_shell_eq_1 amount = 58 producer = SWE } }
+	SWI = { add_equipment_to_stockpile = { type = mo_shell_eq_1 amount = 45 producer = SWI } }
+	SYR = { add_equipment_to_stockpile = { type = mo_shell_eq_1 amount = 158 producer = SYR } }
+	TAI = { add_equipment_to_stockpile = { type = mo_shell_eq_1 amount = 151 producer = TAI } }
+	TAJ = { add_equipment_to_stockpile = { type = mo_shell_eq_1 amount = 22 producer = TAJ } }
+	TAL = { add_equipment_to_stockpile = { type = mo_shell_eq_1 amount = 122 producer = TAL } }
+	TNZ = { add_equipment_to_stockpile = { type = mo_shell_eq_1 amount = 14 producer = TNZ } }
+	TRI = { add_equipment_to_stockpile = { type = mo_shell_eq_1 amount = 7 producer = TRI } }
+	TRK = { add_equipment_to_stockpile = { type = mo_shell_eq_1 amount = 29 producer = TRK } }
+	TUN = { add_equipment_to_stockpile = { type = mo_shell_eq_1 amount = 14 producer = TUN } }
+	TUR = { add_equipment_to_stockpile = { type = mo_shell_eq_1 amount = 203 producer = TUR } }
+	UAE = { add_equipment_to_stockpile = { type = mo_shell_eq_1 amount = 36 producer = UAE } }
+	UGA = { add_equipment_to_stockpile = { type = mo_shell_eq_1 amount = 22 producer = UGA } }
+	UKR = { add_equipment_to_stockpile = { type = mo_shell_eq_1 amount = 625 producer = UKR } }
+	URG = { add_equipment_to_stockpile = { type = mo_shell_eq_1 amount = 29 producer = URG } }
+	USA = { add_equipment_to_stockpile = { type = mo_shell_eq_1 amount = 369 producer = USA } }
+	UZB = { add_equipment_to_stockpile = { type = mo_shell_eq_1 amount = 65 producer = UZB } }
+	VEN = { add_equipment_to_stockpile = { type = mo_shell_eq_1 amount = 65 producer = VEN } }
+	VIE = { add_equipment_to_stockpile = { type = mo_shell_eq_1 amount = 425 producer = VIE } }
+	WAA = { add_equipment_to_stockpile = { type = mo_shell_eq_1 amount = 29 producer = WAA } }
+	YEM = { add_equipment_to_stockpile = { type = mo_shell_eq_1 amount = 108 producer = YEM } }
+	ZIM = { add_equipment_to_stockpile = { type = mo_shell_eq_1 amount = 14 producer = ZIM } }
+}
+
+# Заводы партнёров за границей и сырьё, которое им возят. Дальше сырьём управляет mo_aid_update
+mo_aid_start = {
+	UKR = {
+		add_offsite_building = { type = arms_factory level = 14 }
+		add_offsite_building = { type = industrial_complex level = 7 }
+		set_variable = { mo_aid_full_aluminium = 5 }
+		set_variable = { mo_aid_full_chromium = 2 }
+		set_variable = { mo_aid_full_explosives = 9 }
+		set_variable = { mo_aid_full_microchips = 6 }
+		set_variable = { mo_aid_full_rubber = 8 }
+		set_variable = { mo_aid_full_steel = 22 }
+		set_variable = { mo_aid_full_tungsten = 3 }
+		add_dynamic_modifier = { modifier = mo_aid_state }
+		mo_aid_update = yes
+	}
+}

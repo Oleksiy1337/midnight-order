@@ -5,7 +5,7 @@ state = {
 	state_category = pastoral
 
 	resources = {
-		aluminium = 5
+		aluminium = 1
 	}
 
 	history = {
@@ -18,7 +18,7 @@ state = {
 		buildings = {
 			air_base = 1
 			infrastructure = 3
-			industrial_complex = 1
+			mo_renewable_plant = 1
 			11064 = {
 				naval_base = 6
 			}

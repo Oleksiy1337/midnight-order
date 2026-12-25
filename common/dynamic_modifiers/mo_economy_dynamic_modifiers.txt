@@ -1,0 +1,44 @@
+# Midnight Order: электроэнергия. Все значения раз в месяц считает mo_power_update (common/scripted_effects/mo_power_effects.txt)
+mo_power_state = {
+	icon = GFX_idea_generic_energy_concern
+	enable = { always = yes }
+	# сколько угля и газа просят тепловые станции
+	factory_energy_consumption = mo_pw_m_fuel
+	# заводы, занятые своей программой станций, импортом тока и ремонтом сетей
+	civilian_factory_use = mo_pw_m_civ
+	# отключения у заводов
+	industrial_capacity_factory = mo_pw_m_out
+	industrial_capacity_dockyard = mo_pw_m_out
+	production_speed_buildings_factor = mo_pw_m_build
+	research_speed_factor = mo_pw_m_res
+	# отключения в домах
+	stability_factor = mo_pw_m_stab
+	war_support_factor = mo_pw_m_ws
+	political_power_factor = mo_pw_m_pp
+}
+
+# Midnight Order: снаряды. Есть только у воюющих стран, значения раз в неделю считает mo_shell_week (common/scripted_effects/mo_shell_effects.txt)
+mo_shell_state = {
+	icon = GFX_idea_raj_ammunition_factory_khadki
+	enable = { always = yes }
+	army_artillery_attack_factor = mo_sh_m_att
+	army_artillery_defence_factor = mo_sh_m_def
+	army_attack_factor = mo_sh_m_all
+	# срочные заказы ИИ занимают его же военные заводы
+	industrial_capacity_factory = mo_sh_m_out
+	# закупка за границей
+	civilian_factory_use = mo_sh_buy
+}
+
+# Midnight Order: сырьё для заводов партнёров за границей. Значения считает mo_aid_update (common/scripted_effects/mo_aid_effects.txt)
+mo_aid_state = {
+	icon = GFX_idea_generic_foreign_capital
+	enable = { always = yes }
+	country_resource_steel = mo_aid_steel
+	country_resource_aluminium = mo_aid_aluminium
+	country_resource_chromium = mo_aid_chromium
+	country_resource_tungsten = mo_aid_tungsten
+	country_resource_rubber = mo_aid_rubber
+	country_resource_mo_microchips = mo_aid_microchips
+	country_resource_mo_explosives = mo_aid_explosives
+}

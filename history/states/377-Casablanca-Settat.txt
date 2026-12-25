@@ -2,7 +2,7 @@ state = {
 	id = 377
 	name = "STATE_377"
 	resources = {
-		steel = 5
+		steel = 4
 	}
 
 	history = {
@@ -18,8 +18,8 @@ state = {
 		}
 		buildings = {
 			infrastructure = 2
-			arms_factory = 2
 			industrial_complex = 2
+			mo_power_plant = 1
 			air_base = 10
 			7069 = {
 				naval_base = 10
@@ -31,8 +31,6 @@ state = {
 					}
 				}
 			}
-			dockyard = 1
-			mo_power_plant = 1
 		}
 
 		add_core_of = MOR

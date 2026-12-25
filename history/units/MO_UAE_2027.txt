@@ -195,7 +195,7 @@ instant_effect = {
 			type = mechanized_equipment_2
 			creator = "UAE"
 		}
-		requested_factories = 1
+		requested_factories = 2
 		progress = 0.2
 		efficiency = 60
 	}

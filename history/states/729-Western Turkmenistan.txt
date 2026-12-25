@@ -6,8 +6,8 @@ state = {
 	state_category = town
 
 	resources = {
-		oil = 8
-		coal = 4
+		oil = 5
+		coal = 2
 	}
 
 	history = {
@@ -22,11 +22,11 @@ state = {
 		buildings = {
 			infrastructure = 2
 			industrial_complex = 2
+			mo_power_plant = 2
 			air_base = 7
 			7477 = {
 				naval_base = 1
 			}
-			synthetic_refinery = 1
 		}
 
 	}

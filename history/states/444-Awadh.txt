@@ -21,9 +21,10 @@ state = {
 		buildings = {
 			air_base = 2
 			infrastructure = 1
-			industrial_complex = 3
+			industrial_complex = 6
 			arms_factory = 1
-			mo_power_plant = 1
+			mo_power_plant = 5
+			mo_renewable_plant = 1
 		}
 		add_core_of = RAJ
 

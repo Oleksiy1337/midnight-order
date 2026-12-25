@@ -5,8 +5,8 @@ state = {
 	state_category = metropolis
 
 	resources = {
+		steel = 9
 		coal = 3
-		steel = 7
 	}
 
 	history = {
@@ -28,11 +28,12 @@ state = {
 
 		buildings = {
 			infrastructure = 4
-			air_base = 3
 			industrial_complex = 7
-			nuclear_reactor = 3
-			synthetic_refinery = 1
-			mo_power_plant = 2
+			synthetic_refinery = 2
+			mo_power_plant = 11
+			nuclear_reactor = 10
+			mo_renewable_plant = 3
+			air_base = 3
 		}
 		add_core_of = USA
 		add_core_of = GLC

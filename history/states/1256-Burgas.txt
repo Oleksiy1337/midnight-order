@@ -23,10 +23,10 @@ state = {
 
 		buildings = {
 			infrastructure = 1
+			mo_power_plant = 1
 			9902 = {
 				naval_base = 1
 			}
-			synthetic_refinery = 1
 		}
 
 		

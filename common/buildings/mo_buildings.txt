@@ -17,7 +17,7 @@ buildings = {
 
 		level_cap = {
 			shares_slots = yes
-			state_max = 5
+			state_max = 15
 		}
 	}
 
@@ -47,7 +47,7 @@ buildings = {
 
 		level_cap = {
 			shares_slots = yes
-			state_max = 4
+			state_max = 5
 		}
 	}
 
@@ -64,34 +64,80 @@ buildings = {
 			modifiers = {
 				research_speed_factor = 0.01
 				decryption_factor = 0.01
-				factory_energy_consumption = 0.01
+				mo_power_use = 10
 			}
 		}
 
 		level_cap = {
 			shares_slots = yes
-			state_max = 3
+			state_max = 5
 		}
 	}
 
 	# ---------------------------------------------------------------------
 	# ЭНЕРГЕТИКА: главная цель зимних ударов
+	# Уровень любой станции даёт 10 ТВт·ч в год. Атомная станция (nuclear_reactor) описана в 00_buildings.txt.
+	# Цена постройки: 1 млрд долларов настоящих вложений = 1000 единиц.
+	# Общих ячеек станции не занимают, баланс считает mo_power_update (common/scripted_effects/mo_power_effects.txt).
 	# ---------------------------------------------------------------------
 	mo_power_plant = {
-		base_cost = 9000
+		base_cost = 2000
 		icon_frame = 34
 		value = 6
 		affects_energy = yes
 		infrastructure_construction_effect = yes
 		show_modifier = yes
 
-		state_modifiers = {
-			local_factory_energy_consumption = -0.10
-			state_production_speed_buildings_factor = 0.03
+		country_modifiers = {
+			modifiers = {
+				mo_power_output = 10
+			}
 		}
 
 		level_cap = {
-			state_max = 3
+			state_max = 50
+		}
+	}
+
+	# Плотину за время кампании не построить, поэтому новых ГЭС нет
+	mo_hydro_plant = {
+		base_cost = 5700
+		icon_frame = 26
+		value = 8
+		damage_factor = 0.3
+		is_buildable = no
+		only_display_if_exists = yes
+		affects_energy = yes
+		show_modifier = yes
+
+		country_modifiers = {
+			modifiers = {
+				mo_power_output = 10
+			}
+		}
+
+		level_cap = {
+			state_max = 50
+		}
+	}
+
+	mo_renewable_plant = {
+		base_cost = 4500
+		icon_frame = 43
+		value = 4
+		damage_factor = 0.5
+		affects_energy = yes
+		infrastructure_construction_effect = yes
+		show_modifier = yes
+
+		country_modifiers = {
+			modifiers = {
+				mo_power_output = 10
+			}
+		}
+
+		level_cap = {
+			state_max = 50
 		}
 	}
 

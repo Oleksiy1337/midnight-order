@@ -13,6 +13,7 @@ state = {
 
 		buildings = {
 			infrastructure = 1
+			mo_hydro_plant = 1
 		}
 
 	}

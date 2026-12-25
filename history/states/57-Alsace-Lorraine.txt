@@ -3,7 +3,7 @@ state = {
 	name = "STATE_57"
 
 	resources = {
-		steel = 3
+		steel = 2
 	}
 
 	history = {
@@ -19,9 +19,10 @@ state = {
 		}
 		buildings = {
 			infrastructure = 4
+			industrial_complex = 1
+			nuclear_reactor = 4
+			mo_hydro_plant = 1
 			air_base = 5
-			industrial_complex = 2
-			nuclear_reactor = 1
 			anti_air_building = 2
 		}
 		add_core_of = FRA

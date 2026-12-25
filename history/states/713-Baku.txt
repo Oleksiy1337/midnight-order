@@ -2,9 +2,9 @@ state = {
 	id = 713
 	name = "STATE_713"
 	resources = {
-		oil = 18
-		coal = 6
-		steel = 2
+		oil = 16
+		steel = 1
+		coal = 5
 	}
 
 	history = {
@@ -14,14 +14,13 @@ state = {
 		victory_points = { 4477 1 }
 		buildings = {
 			infrastructure = 2
-			industrial_complex = 3
+			industrial_complex = 2
+			arms_factory = 1
+			mo_power_plant = 1
 			air_base = 6
 			7661 = {
 				naval_base = 1
 			}
-			synthetic_refinery = 1
-			arms_factory = 1
-			mo_power_plant = 1
 			mo_shelter = 1
 		}
 

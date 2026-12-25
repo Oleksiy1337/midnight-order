@@ -12,7 +12,6 @@ state = {
 
 		buildings = {
 			infrastructure = 2
-			dockyard = 1
 			8435 = {
 				naval_base = 1
 			}
