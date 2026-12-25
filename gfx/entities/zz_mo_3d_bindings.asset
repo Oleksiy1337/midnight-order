@@ -42,7 +42,10 @@ entity = {
 	state = { name = "idle"    animation = "idle"   animation_blend_time = 0.3 }
 	state = { name = "move"    animation = "move"   animation_blend_time = 0.3 }
 	state = { name = "retreat" animation = "move"   animation_blend_time = 0.3 }
-	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3	}
+	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_particle" keep_particle = yes sound = { soundeffect = medium_armour_fire } }
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_smoke_particle" keep_particle = yes }
+	}
 	state = { name = "defend"  animation = "attack" animation_blend_time = 0.3 }
 	scale = 0.65
 }
@@ -52,7 +55,10 @@ entity = {
 	state = { name = "idle"    animation = "idle"   animation_blend_time = 0.3 }
 	state = { name = "move"    animation = "move"   animation_blend_time = 0.3 }
 	state = { name = "retreat" animation = "move"   animation_blend_time = 0.3 }
-	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3	}
+	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_particle" keep_particle = yes sound = { soundeffect = medium_armour_fire } }
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_smoke_particle" keep_particle = yes }
+	}
 	state = { name = "defend"  animation = "attack" animation_blend_time = 0.3 }
 	scale = 0.65
 }
@@ -62,7 +68,10 @@ entity = {
 	state = { name = "idle"    animation = "idle"   animation_blend_time = 0.3 }
 	state = { name = "move"    animation = "move"   animation_blend_time = 0.3 }
 	state = { name = "retreat" animation = "move"   animation_blend_time = 0.3 }
-	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3	}
+	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_particle" keep_particle = yes sound = { soundeffect = medium_armour_fire } }
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_smoke_particle" keep_particle = yes }
+	}
 	state = { name = "defend"  animation = "attack" animation_blend_time = 0.3 }
 	scale = 0.65
 }
@@ -72,7 +81,10 @@ entity = {
 	state = { name = "idle"    animation = "idle"   animation_blend_time = 0.3 }
 	state = { name = "move"    animation = "move"   animation_blend_time = 0.3 }
 	state = { name = "retreat" animation = "move"   animation_blend_time = 0.3 }
-	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3	}
+	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_particle" keep_particle = yes sound = { soundeffect = medium_armour_fire } }
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_smoke_particle" keep_particle = yes }
+	}
 	state = { name = "defend"  animation = "attack" animation_blend_time = 0.3 }
 	scale = 0.65
 }
@@ -209,7 +221,10 @@ entity = {
 	state = { name = "idle"    animation = "idle"   animation_blend_time = 0.3 }
 	state = { name = "move"    animation = "move"   animation_blend_time = 0.3 }
 	state = { name = "retreat" animation = "move"   animation_blend_time = 0.3 }
-	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3	}
+	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_particle" keep_particle = yes sound = { soundeffect = medium_armour_fire } }
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_smoke_particle" keep_particle = yes }
+	}
 	state = { name = "defend"  animation = "attack" animation_blend_time = 0.3 }
 	scale = 0.65
 }
@@ -219,7 +234,10 @@ entity = {
 	state = { name = "idle"    animation = "idle"   animation_blend_time = 0.3 }
 	state = { name = "move"    animation = "move"   animation_blend_time = 0.3 }
 	state = { name = "retreat" animation = "move"   animation_blend_time = 0.3 }
-	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3	}
+	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_particle" keep_particle = yes sound = { soundeffect = medium_armour_fire } }
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_smoke_particle" keep_particle = yes }
+	}
 	state = { name = "defend"  animation = "attack" animation_blend_time = 0.3 }
 	scale = 0.65
 }
@@ -229,7 +247,10 @@ entity = {
 	state = { name = "idle"    animation = "idle"   animation_blend_time = 0.3 }
 	state = { name = "move"    animation = "move"   animation_blend_time = 0.3 }
 	state = { name = "retreat" animation = "move"   animation_blend_time = 0.3 }
-	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3	}
+	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_particle" keep_particle = yes sound = { soundeffect = medium_armour_fire } }
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_smoke_particle" keep_particle = yes }
+	}
 	state = { name = "defend"  animation = "attack" animation_blend_time = 0.3 }
 	scale = 0.65
 }
@@ -366,7 +387,10 @@ entity = {
 	state = { name = "idle"    animation = "idle"   animation_blend_time = 0.3 }
 	state = { name = "move"    animation = "move"   animation_blend_time = 0.3 }
 	state = { name = "retreat" animation = "move"   animation_blend_time = 0.3 }
-	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3	}
+	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_particle" keep_particle = yes sound = { soundeffect = medium_armour_fire } }
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_smoke_particle" keep_particle = yes }
+	}
 	state = { name = "defend"  animation = "attack" animation_blend_time = 0.3 }
 	scale = 0.65
 }
@@ -376,7 +400,10 @@ entity = {
 	state = { name = "idle"    animation = "idle"   animation_blend_time = 0.3 }
 	state = { name = "move"    animation = "move"   animation_blend_time = 0.3 }
 	state = { name = "retreat" animation = "move"   animation_blend_time = 0.3 }
-	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3	}
+	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_particle" keep_particle = yes sound = { soundeffect = medium_armour_fire } }
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_smoke_particle" keep_particle = yes }
+	}
 	state = { name = "defend"  animation = "attack" animation_blend_time = 0.3 }
 	scale = 0.65
 }
@@ -386,7 +413,10 @@ entity = {
 	state = { name = "idle"    animation = "idle"   animation_blend_time = 0.3 }
 	state = { name = "move"    animation = "move"   animation_blend_time = 0.3 }
 	state = { name = "retreat" animation = "move"   animation_blend_time = 0.3 }
-	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3	}
+	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_particle" keep_particle = yes sound = { soundeffect = medium_armour_fire } }
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_smoke_particle" keep_particle = yes }
+	}
 	state = { name = "defend"  animation = "attack" animation_blend_time = 0.3 }
 	scale = 0.65
 }
@@ -523,7 +553,10 @@ entity = {
 	state = { name = "idle"    animation = "idle"   animation_blend_time = 0.3 }
 	state = { name = "move"    animation = "move"   animation_blend_time = 0.3 }
 	state = { name = "retreat" animation = "move"   animation_blend_time = 0.3 }
-	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3	}
+	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_particle" keep_particle = yes sound = { soundeffect = medium_armour_fire } }
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_smoke_particle" keep_particle = yes }
+	}
 	state = { name = "defend"  animation = "attack" animation_blend_time = 0.3 }
 	scale = 0.65
 }
@@ -533,7 +566,10 @@ entity = {
 	state = { name = "idle"    animation = "idle"   animation_blend_time = 0.3 }
 	state = { name = "move"    animation = "move"   animation_blend_time = 0.3 }
 	state = { name = "retreat" animation = "move"   animation_blend_time = 0.3 }
-	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3	}
+	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_particle" keep_particle = yes sound = { soundeffect = medium_armour_fire } }
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_smoke_particle" keep_particle = yes }
+	}
 	state = { name = "defend"  animation = "attack" animation_blend_time = 0.3 }
 	scale = 0.65
 }
@@ -543,7 +579,10 @@ entity = {
 	state = { name = "idle"    animation = "idle"   animation_blend_time = 0.3 }
 	state = { name = "move"    animation = "move"   animation_blend_time = 0.3 }
 	state = { name = "retreat" animation = "move"   animation_blend_time = 0.3 }
-	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3	}
+	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_particle" keep_particle = yes sound = { soundeffect = medium_armour_fire } }
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_smoke_particle" keep_particle = yes }
+	}
 	state = { name = "defend"  animation = "attack" animation_blend_time = 0.3 }
 	scale = 0.65
 }
@@ -680,7 +719,10 @@ entity = {
 	state = { name = "idle"    animation = "idle"   animation_blend_time = 0.3 }
 	state = { name = "move"    animation = "move"   animation_blend_time = 0.3 }
 	state = { name = "retreat" animation = "move"   animation_blend_time = 0.3 }
-	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3	}
+	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_particle" keep_particle = yes sound = { soundeffect = medium_armour_fire } }
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_smoke_particle" keep_particle = yes }
+	}
 	state = { name = "defend"  animation = "attack" animation_blend_time = 0.3 }
 	scale = 0.65
 }
@@ -690,7 +732,10 @@ entity = {
 	state = { name = "idle"    animation = "idle"   animation_blend_time = 0.3 }
 	state = { name = "move"    animation = "move"   animation_blend_time = 0.3 }
 	state = { name = "retreat" animation = "move"   animation_blend_time = 0.3 }
-	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3	}
+	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_particle" keep_particle = yes sound = { soundeffect = medium_armour_fire } }
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_smoke_particle" keep_particle = yes }
+	}
 	state = { name = "defend"  animation = "attack" animation_blend_time = 0.3 }
 	scale = 0.65
 }
@@ -700,7 +745,10 @@ entity = {
 	state = { name = "idle"    animation = "idle"   animation_blend_time = 0.3 }
 	state = { name = "move"    animation = "move"   animation_blend_time = 0.3 }
 	state = { name = "retreat" animation = "move"   animation_blend_time = 0.3 }
-	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3	}
+	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_particle" keep_particle = yes sound = { soundeffect = medium_armour_fire } }
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_smoke_particle" keep_particle = yes }
+	}
 	state = { name = "defend"  animation = "attack" animation_blend_time = 0.3 }
 	scale = 0.65
 }
@@ -837,7 +885,10 @@ entity = {
 	state = { name = "idle"    animation = "idle"   animation_blend_time = 0.3 }
 	state = { name = "move"    animation = "move"   animation_blend_time = 0.3 }
 	state = { name = "retreat" animation = "move"   animation_blend_time = 0.3 }
-	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3	}
+	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_particle" keep_particle = yes sound = { soundeffect = medium_armour_fire } }
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_smoke_particle" keep_particle = yes }
+	}
 	state = { name = "defend"  animation = "attack" animation_blend_time = 0.3 }
 	scale = 0.65
 }
@@ -847,7 +898,10 @@ entity = {
 	state = { name = "idle"    animation = "idle"   animation_blend_time = 0.3 }
 	state = { name = "move"    animation = "move"   animation_blend_time = 0.3 }
 	state = { name = "retreat" animation = "move"   animation_blend_time = 0.3 }
-	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3	}
+	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_particle" keep_particle = yes sound = { soundeffect = medium_armour_fire } }
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_smoke_particle" keep_particle = yes }
+	}
 	state = { name = "defend"  animation = "attack" animation_blend_time = 0.3 }
 	scale = 0.65
 }
@@ -857,7 +911,10 @@ entity = {
 	state = { name = "idle"    animation = "idle"   animation_blend_time = 0.3 }
 	state = { name = "move"    animation = "move"   animation_blend_time = 0.3 }
 	state = { name = "retreat" animation = "move"   animation_blend_time = 0.3 }
-	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3	}
+	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_particle" keep_particle = yes sound = { soundeffect = medium_armour_fire } }
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_smoke_particle" keep_particle = yes }
+	}
 	state = { name = "defend"  animation = "attack" animation_blend_time = 0.3 }
 	scale = 0.65
 }
@@ -994,7 +1051,10 @@ entity = {
 	state = { name = "idle"    animation = "idle"   animation_blend_time = 0.3 }
 	state = { name = "move"    animation = "move"   animation_blend_time = 0.3 }
 	state = { name = "retreat" animation = "move"   animation_blend_time = 0.3 }
-	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3	}
+	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_particle" keep_particle = yes sound = { soundeffect = medium_armour_fire } }
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_smoke_particle" keep_particle = yes }
+	}
 	state = { name = "defend"  animation = "attack" animation_blend_time = 0.3 }
 	scale = 0.65
 }
@@ -1004,7 +1064,10 @@ entity = {
 	state = { name = "idle"    animation = "idle"   animation_blend_time = 0.3 }
 	state = { name = "move"    animation = "move"   animation_blend_time = 0.3 }
 	state = { name = "retreat" animation = "move"   animation_blend_time = 0.3 }
-	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3	}
+	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_particle" keep_particle = yes sound = { soundeffect = medium_armour_fire } }
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_smoke_particle" keep_particle = yes }
+	}
 	state = { name = "defend"  animation = "attack" animation_blend_time = 0.3 }
 	scale = 0.65
 }
@@ -1014,7 +1077,10 @@ entity = {
 	state = { name = "idle"    animation = "idle"   animation_blend_time = 0.3 }
 	state = { name = "move"    animation = "move"   animation_blend_time = 0.3 }
 	state = { name = "retreat" animation = "move"   animation_blend_time = 0.3 }
-	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3	}
+	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_particle" keep_particle = yes sound = { soundeffect = medium_armour_fire } }
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_smoke_particle" keep_particle = yes }
+	}
 	state = { name = "defend"  animation = "attack" animation_blend_time = 0.3 }
 	scale = 0.65
 }
@@ -1151,7 +1217,10 @@ entity = {
 	state = { name = "idle"    animation = "idle"   animation_blend_time = 0.3 }
 	state = { name = "move"    animation = "move"   animation_blend_time = 0.3 }
 	state = { name = "retreat" animation = "move"   animation_blend_time = 0.3 }
-	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3	}
+	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_particle" keep_particle = yes sound = { soundeffect = medium_armour_fire } }
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_smoke_particle" keep_particle = yes }
+	}
 	state = { name = "defend"  animation = "attack" animation_blend_time = 0.3 }
 	scale = 0.65
 }
@@ -1161,7 +1230,10 @@ entity = {
 	state = { name = "idle"    animation = "idle"   animation_blend_time = 0.3 }
 	state = { name = "move"    animation = "move"   animation_blend_time = 0.3 }
 	state = { name = "retreat" animation = "move"   animation_blend_time = 0.3 }
-	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3	}
+	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_particle" keep_particle = yes sound = { soundeffect = medium_armour_fire } }
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_smoke_particle" keep_particle = yes }
+	}
 	state = { name = "defend"  animation = "attack" animation_blend_time = 0.3 }
 	scale = 0.65
 }
@@ -1171,7 +1243,10 @@ entity = {
 	state = { name = "idle"    animation = "idle"   animation_blend_time = 0.3 }
 	state = { name = "move"    animation = "move"   animation_blend_time = 0.3 }
 	state = { name = "retreat" animation = "move"   animation_blend_time = 0.3 }
-	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3	}
+	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_particle" keep_particle = yes sound = { soundeffect = medium_armour_fire } }
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_smoke_particle" keep_particle = yes }
+	}
 	state = { name = "defend"  animation = "attack" animation_blend_time = 0.3 }
 	scale = 0.65
 }
@@ -1308,7 +1383,10 @@ entity = {
 	state = { name = "idle"    animation = "idle"   animation_blend_time = 0.3 }
 	state = { name = "move"    animation = "move"   animation_blend_time = 0.3 }
 	state = { name = "retreat" animation = "move"   animation_blend_time = 0.3 }
-	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3	}
+	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_particle" keep_particle = yes sound = { soundeffect = medium_armour_fire } }
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_smoke_particle" keep_particle = yes }
+	}
 	state = { name = "defend"  animation = "attack" animation_blend_time = 0.3 }
 	scale = 0.65
 }
@@ -1318,7 +1396,10 @@ entity = {
 	state = { name = "idle"    animation = "idle"   animation_blend_time = 0.3 }
 	state = { name = "move"    animation = "move"   animation_blend_time = 0.3 }
 	state = { name = "retreat" animation = "move"   animation_blend_time = 0.3 }
-	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3	}
+	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_particle" keep_particle = yes sound = { soundeffect = medium_armour_fire } }
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_smoke_particle" keep_particle = yes }
+	}
 	state = { name = "defend"  animation = "attack" animation_blend_time = 0.3 }
 	scale = 0.65
 }
@@ -1328,7 +1409,10 @@ entity = {
 	state = { name = "idle"    animation = "idle"   animation_blend_time = 0.3 }
 	state = { name = "move"    animation = "move"   animation_blend_time = 0.3 }
 	state = { name = "retreat" animation = "move"   animation_blend_time = 0.3 }
-	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3	}
+	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_particle" keep_particle = yes sound = { soundeffect = medium_armour_fire } }
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_smoke_particle" keep_particle = yes }
+	}
 	state = { name = "defend"  animation = "attack" animation_blend_time = 0.3 }
 	scale = 0.65
 }
@@ -1465,7 +1549,10 @@ entity = {
 	state = { name = "idle"    animation = "idle"   animation_blend_time = 0.3 }
 	state = { name = "move"    animation = "move"   animation_blend_time = 0.3 }
 	state = { name = "retreat" animation = "move"   animation_blend_time = 0.3 }
-	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3	}
+	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_particle" keep_particle = yes sound = { soundeffect = medium_armour_fire } }
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_smoke_particle" keep_particle = yes }
+	}
 	state = { name = "defend"  animation = "attack" animation_blend_time = 0.3 }
 	scale = 0.65
 }
@@ -1475,7 +1562,10 @@ entity = {
 	state = { name = "idle"    animation = "idle"   animation_blend_time = 0.3 }
 	state = { name = "move"    animation = "move"   animation_blend_time = 0.3 }
 	state = { name = "retreat" animation = "move"   animation_blend_time = 0.3 }
-	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3	}
+	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_particle" keep_particle = yes sound = { soundeffect = medium_armour_fire } }
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_smoke_particle" keep_particle = yes }
+	}
 	state = { name = "defend"  animation = "attack" animation_blend_time = 0.3 }
 	scale = 0.65
 }
@@ -1485,7 +1575,10 @@ entity = {
 	state = { name = "idle"    animation = "idle"   animation_blend_time = 0.3 }
 	state = { name = "move"    animation = "move"   animation_blend_time = 0.3 }
 	state = { name = "retreat" animation = "move"   animation_blend_time = 0.3 }
-	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3	}
+	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_particle" keep_particle = yes sound = { soundeffect = medium_armour_fire } }
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_smoke_particle" keep_particle = yes }
+	}
 	state = { name = "defend"  animation = "attack" animation_blend_time = 0.3 }
 	scale = 0.65
 }
@@ -1622,7 +1715,10 @@ entity = {
 	state = { name = "idle"    animation = "idle"   animation_blend_time = 0.3 }
 	state = { name = "move"    animation = "move"   animation_blend_time = 0.3 }
 	state = { name = "retreat" animation = "move"   animation_blend_time = 0.3 }
-	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3	}
+	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_particle" keep_particle = yes sound = { soundeffect = medium_armour_fire } }
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_smoke_particle" keep_particle = yes }
+	}
 	state = { name = "defend"  animation = "attack" animation_blend_time = 0.3 }
 	scale = 0.65
 }
@@ -1632,7 +1728,10 @@ entity = {
 	state = { name = "idle"    animation = "idle"   animation_blend_time = 0.3 }
 	state = { name = "move"    animation = "move"   animation_blend_time = 0.3 }
 	state = { name = "retreat" animation = "move"   animation_blend_time = 0.3 }
-	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3	}
+	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_particle" keep_particle = yes sound = { soundeffect = medium_armour_fire } }
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_smoke_particle" keep_particle = yes }
+	}
 	state = { name = "defend"  animation = "attack" animation_blend_time = 0.3 }
 	scale = 0.65
 }
@@ -1642,7 +1741,10 @@ entity = {
 	state = { name = "idle"    animation = "idle"   animation_blend_time = 0.3 }
 	state = { name = "move"    animation = "move"   animation_blend_time = 0.3 }
 	state = { name = "retreat" animation = "move"   animation_blend_time = 0.3 }
-	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3	}
+	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_particle" keep_particle = yes sound = { soundeffect = medium_armour_fire } }
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_smoke_particle" keep_particle = yes }
+	}
 	state = { name = "defend"  animation = "attack" animation_blend_time = 0.3 }
 	scale = 0.65
 }
@@ -1779,7 +1881,10 @@ entity = {
 	state = { name = "idle"    animation = "idle"   animation_blend_time = 0.3 }
 	state = { name = "move"    animation = "move"   animation_blend_time = 0.3 }
 	state = { name = "retreat" animation = "move"   animation_blend_time = 0.3 }
-	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3	}
+	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_particle" keep_particle = yes sound = { soundeffect = medium_armour_fire } }
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_smoke_particle" keep_particle = yes }
+	}
 	state = { name = "defend"  animation = "attack" animation_blend_time = 0.3 }
 	scale = 0.65
 }
@@ -1789,7 +1894,10 @@ entity = {
 	state = { name = "idle"    animation = "idle"   animation_blend_time = 0.3 }
 	state = { name = "move"    animation = "move"   animation_blend_time = 0.3 }
 	state = { name = "retreat" animation = "move"   animation_blend_time = 0.3 }
-	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3	}
+	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_particle" keep_particle = yes sound = { soundeffect = medium_armour_fire } }
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_smoke_particle" keep_particle = yes }
+	}
 	state = { name = "defend"  animation = "attack" animation_blend_time = 0.3 }
 	scale = 0.65
 }
@@ -1799,7 +1907,10 @@ entity = {
 	state = { name = "idle"    animation = "idle"   animation_blend_time = 0.3 }
 	state = { name = "move"    animation = "move"   animation_blend_time = 0.3 }
 	state = { name = "retreat" animation = "move"   animation_blend_time = 0.3 }
-	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3	}
+	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_particle" keep_particle = yes sound = { soundeffect = medium_armour_fire } }
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_smoke_particle" keep_particle = yes }
+	}
 	state = { name = "defend"  animation = "attack" animation_blend_time = 0.3 }
 	scale = 0.65
 }
@@ -1936,7 +2047,10 @@ entity = {
 	state = { name = "idle"    animation = "idle"   animation_blend_time = 0.3 }
 	state = { name = "move"    animation = "move"   animation_blend_time = 0.3 }
 	state = { name = "retreat" animation = "move"   animation_blend_time = 0.3 }
-	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3	}
+	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_particle" keep_particle = yes sound = { soundeffect = medium_armour_fire } }
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_smoke_particle" keep_particle = yes }
+	}
 	state = { name = "defend"  animation = "attack" animation_blend_time = 0.3 }
 	scale = 0.65
 }
@@ -1946,7 +2060,10 @@ entity = {
 	state = { name = "idle"    animation = "idle"   animation_blend_time = 0.3 }
 	state = { name = "move"    animation = "move"   animation_blend_time = 0.3 }
 	state = { name = "retreat" animation = "move"   animation_blend_time = 0.3 }
-	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3	}
+	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_particle" keep_particle = yes sound = { soundeffect = medium_armour_fire } }
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_smoke_particle" keep_particle = yes }
+	}
 	state = { name = "defend"  animation = "attack" animation_blend_time = 0.3 }
 	scale = 0.65
 }
@@ -1956,7 +2073,10 @@ entity = {
 	state = { name = "idle"    animation = "idle"   animation_blend_time = 0.3 }
 	state = { name = "move"    animation = "move"   animation_blend_time = 0.3 }
 	state = { name = "retreat" animation = "move"   animation_blend_time = 0.3 }
-	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3	}
+	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_particle" keep_particle = yes sound = { soundeffect = medium_armour_fire } }
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_smoke_particle" keep_particle = yes }
+	}
 	state = { name = "defend"  animation = "attack" animation_blend_time = 0.3 }
 	scale = 0.65
 }
@@ -2093,7 +2213,10 @@ entity = {
 	state = { name = "idle"    animation = "idle"   animation_blend_time = 0.3 }
 	state = { name = "move"    animation = "move"   animation_blend_time = 0.3 }
 	state = { name = "retreat" animation = "move"   animation_blend_time = 0.3 }
-	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3	}
+	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_particle" keep_particle = yes sound = { soundeffect = medium_armour_fire } }
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_smoke_particle" keep_particle = yes }
+	}
 	state = { name = "defend"  animation = "attack" animation_blend_time = 0.3 }
 	scale = 0.65
 }
@@ -2103,7 +2226,10 @@ entity = {
 	state = { name = "idle"    animation = "idle"   animation_blend_time = 0.3 }
 	state = { name = "move"    animation = "move"   animation_blend_time = 0.3 }
 	state = { name = "retreat" animation = "move"   animation_blend_time = 0.3 }
-	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3	}
+	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_particle" keep_particle = yes sound = { soundeffect = medium_armour_fire } }
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_smoke_particle" keep_particle = yes }
+	}
 	state = { name = "defend"  animation = "attack" animation_blend_time = 0.3 }
 	scale = 0.65
 }
@@ -2113,7 +2239,10 @@ entity = {
 	state = { name = "idle"    animation = "idle"   animation_blend_time = 0.3 }
 	state = { name = "move"    animation = "move"   animation_blend_time = 0.3 }
 	state = { name = "retreat" animation = "move"   animation_blend_time = 0.3 }
-	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3	}
+	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_particle" keep_particle = yes sound = { soundeffect = medium_armour_fire } }
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_smoke_particle" keep_particle = yes }
+	}
 	state = { name = "defend"  animation = "attack" animation_blend_time = 0.3 }
 	scale = 0.65
 }
@@ -2250,7 +2379,10 @@ entity = {
 	state = { name = "idle"    animation = "idle"   animation_blend_time = 0.3 }
 	state = { name = "move"    animation = "move"   animation_blend_time = 0.3 }
 	state = { name = "retreat" animation = "move"   animation_blend_time = 0.3 }
-	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3	}
+	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_particle" keep_particle = yes sound = { soundeffect = medium_armour_fire } }
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_smoke_particle" keep_particle = yes }
+	}
 	state = { name = "defend"  animation = "attack" animation_blend_time = 0.3 }
 	scale = 0.65
 }
@@ -2260,7 +2392,10 @@ entity = {
 	state = { name = "idle"    animation = "idle"   animation_blend_time = 0.3 }
 	state = { name = "move"    animation = "move"   animation_blend_time = 0.3 }
 	state = { name = "retreat" animation = "move"   animation_blend_time = 0.3 }
-	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3	}
+	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_particle" keep_particle = yes sound = { soundeffect = medium_armour_fire } }
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_smoke_particle" keep_particle = yes }
+	}
 	state = { name = "defend"  animation = "attack" animation_blend_time = 0.3 }
 	scale = 0.65
 }
@@ -2270,7 +2405,10 @@ entity = {
 	state = { name = "idle"    animation = "idle"   animation_blend_time = 0.3 }
 	state = { name = "move"    animation = "move"   animation_blend_time = 0.3 }
 	state = { name = "retreat" animation = "move"   animation_blend_time = 0.3 }
-	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3	}
+	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_particle" keep_particle = yes sound = { soundeffect = medium_armour_fire } }
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_smoke_particle" keep_particle = yes }
+	}
 	state = { name = "defend"  animation = "attack" animation_blend_time = 0.3 }
 	scale = 0.65
 }
@@ -2407,7 +2545,10 @@ entity = {
 	state = { name = "idle"    animation = "idle"   animation_blend_time = 0.3 }
 	state = { name = "move"    animation = "move"   animation_blend_time = 0.3 }
 	state = { name = "retreat" animation = "move"   animation_blend_time = 0.3 }
-	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3	}
+	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_particle" keep_particle = yes sound = { soundeffect = medium_armour_fire } }
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_smoke_particle" keep_particle = yes }
+	}
 	state = { name = "defend"  animation = "attack" animation_blend_time = 0.3 }
 	scale = 0.65
 }
@@ -2417,7 +2558,10 @@ entity = {
 	state = { name = "idle"    animation = "idle"   animation_blend_time = 0.3 }
 	state = { name = "move"    animation = "move"   animation_blend_time = 0.3 }
 	state = { name = "retreat" animation = "move"   animation_blend_time = 0.3 }
-	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3	}
+	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_particle" keep_particle = yes sound = { soundeffect = medium_armour_fire } }
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_smoke_particle" keep_particle = yes }
+	}
 	state = { name = "defend"  animation = "attack" animation_blend_time = 0.3 }
 	scale = 0.65
 }
@@ -2427,7 +2571,10 @@ entity = {
 	state = { name = "idle"    animation = "idle"   animation_blend_time = 0.3 }
 	state = { name = "move"    animation = "move"   animation_blend_time = 0.3 }
 	state = { name = "retreat" animation = "move"   animation_blend_time = 0.3 }
-	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3	}
+	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_particle" keep_particle = yes sound = { soundeffect = medium_armour_fire } }
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_smoke_particle" keep_particle = yes }
+	}
 	state = { name = "defend"  animation = "attack" animation_blend_time = 0.3 }
 	scale = 0.65
 }
@@ -2564,7 +2711,10 @@ entity = {
 	state = { name = "idle"    animation = "idle"   animation_blend_time = 0.3 }
 	state = { name = "move"    animation = "move"   animation_blend_time = 0.3 }
 	state = { name = "retreat" animation = "move"   animation_blend_time = 0.3 }
-	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3	}
+	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_particle" keep_particle = yes sound = { soundeffect = medium_armour_fire } }
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_smoke_particle" keep_particle = yes }
+	}
 	state = { name = "defend"  animation = "attack" animation_blend_time = 0.3 }
 	scale = 0.65
 }
@@ -2574,7 +2724,10 @@ entity = {
 	state = { name = "idle"    animation = "idle"   animation_blend_time = 0.3 }
 	state = { name = "move"    animation = "move"   animation_blend_time = 0.3 }
 	state = { name = "retreat" animation = "move"   animation_blend_time = 0.3 }
-	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3	}
+	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_particle" keep_particle = yes sound = { soundeffect = medium_armour_fire } }
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_smoke_particle" keep_particle = yes }
+	}
 	state = { name = "defend"  animation = "attack" animation_blend_time = 0.3 }
 	scale = 0.65
 }
@@ -2584,7 +2737,10 @@ entity = {
 	state = { name = "idle"    animation = "idle"   animation_blend_time = 0.3 }
 	state = { name = "move"    animation = "move"   animation_blend_time = 0.3 }
 	state = { name = "retreat" animation = "move"   animation_blend_time = 0.3 }
-	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3	}
+	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_particle" keep_particle = yes sound = { soundeffect = medium_armour_fire } }
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_smoke_particle" keep_particle = yes }
+	}
 	state = { name = "defend"  animation = "attack" animation_blend_time = 0.3 }
 	scale = 0.65
 }
@@ -2721,7 +2877,10 @@ entity = {
 	state = { name = "idle"    animation = "idle"   animation_blend_time = 0.3 }
 	state = { name = "move"    animation = "move"   animation_blend_time = 0.3 }
 	state = { name = "retreat" animation = "move"   animation_blend_time = 0.3 }
-	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3	}
+	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_particle" keep_particle = yes sound = { soundeffect = medium_armour_fire } }
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_smoke_particle" keep_particle = yes }
+	}
 	state = { name = "defend"  animation = "attack" animation_blend_time = 0.3 }
 	scale = 0.65
 }
@@ -2731,7 +2890,10 @@ entity = {
 	state = { name = "idle"    animation = "idle"   animation_blend_time = 0.3 }
 	state = { name = "move"    animation = "move"   animation_blend_time = 0.3 }
 	state = { name = "retreat" animation = "move"   animation_blend_time = 0.3 }
-	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3	}
+	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_particle" keep_particle = yes sound = { soundeffect = medium_armour_fire } }
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_smoke_particle" keep_particle = yes }
+	}
 	state = { name = "defend"  animation = "attack" animation_blend_time = 0.3 }
 	scale = 0.65
 }
@@ -2741,7 +2903,10 @@ entity = {
 	state = { name = "idle"    animation = "idle"   animation_blend_time = 0.3 }
 	state = { name = "move"    animation = "move"   animation_blend_time = 0.3 }
 	state = { name = "retreat" animation = "move"   animation_blend_time = 0.3 }
-	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3	}
+	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_particle" keep_particle = yes sound = { soundeffect = medium_armour_fire } }
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_smoke_particle" keep_particle = yes }
+	}
 	state = { name = "defend"  animation = "attack" animation_blend_time = 0.3 }
 	scale = 0.65
 }
@@ -2878,7 +3043,10 @@ entity = {
 	state = { name = "idle"    animation = "idle"   animation_blend_time = 0.3 }
 	state = { name = "move"    animation = "move"   animation_blend_time = 0.3 }
 	state = { name = "retreat" animation = "move"   animation_blend_time = 0.3 }
-	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3	}
+	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_particle" keep_particle = yes sound = { soundeffect = medium_armour_fire } }
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_smoke_particle" keep_particle = yes }
+	}
 	state = { name = "defend"  animation = "attack" animation_blend_time = 0.3 }
 	scale = 0.65
 }
@@ -2888,7 +3056,10 @@ entity = {
 	state = { name = "idle"    animation = "idle"   animation_blend_time = 0.3 }
 	state = { name = "move"    animation = "move"   animation_blend_time = 0.3 }
 	state = { name = "retreat" animation = "move"   animation_blend_time = 0.3 }
-	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3	}
+	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_particle" keep_particle = yes sound = { soundeffect = medium_armour_fire } }
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_smoke_particle" keep_particle = yes }
+	}
 	state = { name = "defend"  animation = "attack" animation_blend_time = 0.3 }
 	scale = 0.65
 }
@@ -2898,7 +3069,10 @@ entity = {
 	state = { name = "idle"    animation = "idle"   animation_blend_time = 0.3 }
 	state = { name = "move"    animation = "move"   animation_blend_time = 0.3 }
 	state = { name = "retreat" animation = "move"   animation_blend_time = 0.3 }
-	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3	}
+	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_particle" keep_particle = yes sound = { soundeffect = medium_armour_fire } }
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_smoke_particle" keep_particle = yes }
+	}
 	state = { name = "defend"  animation = "attack" animation_blend_time = 0.3 }
 	scale = 0.65
 }
@@ -3035,7 +3209,10 @@ entity = {
 	state = { name = "idle"    animation = "idle"   animation_blend_time = 0.3 }
 	state = { name = "move"    animation = "move"   animation_blend_time = 0.3 }
 	state = { name = "retreat" animation = "move"   animation_blend_time = 0.3 }
-	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3	}
+	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_particle" keep_particle = yes sound = { soundeffect = medium_armour_fire } }
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_smoke_particle" keep_particle = yes }
+	}
 	state = { name = "defend"  animation = "attack" animation_blend_time = 0.3 }
 	scale = 0.65
 }
@@ -3045,7 +3222,10 @@ entity = {
 	state = { name = "idle"    animation = "idle"   animation_blend_time = 0.3 }
 	state = { name = "move"    animation = "move"   animation_blend_time = 0.3 }
 	state = { name = "retreat" animation = "move"   animation_blend_time = 0.3 }
-	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3	}
+	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_particle" keep_particle = yes sound = { soundeffect = medium_armour_fire } }
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_smoke_particle" keep_particle = yes }
+	}
 	state = { name = "defend"  animation = "attack" animation_blend_time = 0.3 }
 	scale = 0.65
 }
@@ -3055,7 +3235,10 @@ entity = {
 	state = { name = "idle"    animation = "idle"   animation_blend_time = 0.3 }
 	state = { name = "move"    animation = "move"   animation_blend_time = 0.3 }
 	state = { name = "retreat" animation = "move"   animation_blend_time = 0.3 }
-	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3	}
+	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_particle" keep_particle = yes sound = { soundeffect = medium_armour_fire } }
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_smoke_particle" keep_particle = yes }
+	}
 	state = { name = "defend"  animation = "attack" animation_blend_time = 0.3 }
 	scale = 0.65
 }
@@ -3192,7 +3375,10 @@ entity = {
 	state = { name = "idle"    animation = "idle"   animation_blend_time = 0.3 }
 	state = { name = "move"    animation = "move"   animation_blend_time = 0.3 }
 	state = { name = "retreat" animation = "move"   animation_blend_time = 0.3 }
-	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3	}
+	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_particle" keep_particle = yes sound = { soundeffect = medium_armour_fire } }
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_smoke_particle" keep_particle = yes }
+	}
 	state = { name = "defend"  animation = "attack" animation_blend_time = 0.3 }
 	scale = 0.65
 }
@@ -3202,7 +3388,10 @@ entity = {
 	state = { name = "idle"    animation = "idle"   animation_blend_time = 0.3 }
 	state = { name = "move"    animation = "move"   animation_blend_time = 0.3 }
 	state = { name = "retreat" animation = "move"   animation_blend_time = 0.3 }
-	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3	}
+	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_particle" keep_particle = yes sound = { soundeffect = medium_armour_fire } }
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_smoke_particle" keep_particle = yes }
+	}
 	state = { name = "defend"  animation = "attack" animation_blend_time = 0.3 }
 	scale = 0.65
 }
@@ -3212,7 +3401,10 @@ entity = {
 	state = { name = "idle"    animation = "idle"   animation_blend_time = 0.3 }
 	state = { name = "move"    animation = "move"   animation_blend_time = 0.3 }
 	state = { name = "retreat" animation = "move"   animation_blend_time = 0.3 }
-	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3	}
+	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_particle" keep_particle = yes sound = { soundeffect = medium_armour_fire } }
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_smoke_particle" keep_particle = yes }
+	}
 	state = { name = "defend"  animation = "attack" animation_blend_time = 0.3 }
 	scale = 0.65
 }
@@ -3349,7 +3541,10 @@ entity = {
 	state = { name = "idle"    animation = "idle"   animation_blend_time = 0.3 }
 	state = { name = "move"    animation = "move"   animation_blend_time = 0.3 }
 	state = { name = "retreat" animation = "move"   animation_blend_time = 0.3 }
-	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3	}
+	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_particle" keep_particle = yes sound = { soundeffect = medium_armour_fire } }
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_smoke_particle" keep_particle = yes }
+	}
 	state = { name = "defend"  animation = "attack" animation_blend_time = 0.3 }
 	scale = 0.65
 }
@@ -3359,7 +3554,10 @@ entity = {
 	state = { name = "idle"    animation = "idle"   animation_blend_time = 0.3 }
 	state = { name = "move"    animation = "move"   animation_blend_time = 0.3 }
 	state = { name = "retreat" animation = "move"   animation_blend_time = 0.3 }
-	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3	}
+	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_particle" keep_particle = yes sound = { soundeffect = medium_armour_fire } }
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_smoke_particle" keep_particle = yes }
+	}
 	state = { name = "defend"  animation = "attack" animation_blend_time = 0.3 }
 	scale = 0.65
 }
@@ -3369,7 +3567,10 @@ entity = {
 	state = { name = "idle"    animation = "idle"   animation_blend_time = 0.3 }
 	state = { name = "move"    animation = "move"   animation_blend_time = 0.3 }
 	state = { name = "retreat" animation = "move"   animation_blend_time = 0.3 }
-	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3	}
+	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_particle" keep_particle = yes sound = { soundeffect = medium_armour_fire } }
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_smoke_particle" keep_particle = yes }
+	}
 	state = { name = "defend"  animation = "attack" animation_blend_time = 0.3 }
 	scale = 0.65
 }
@@ -3506,7 +3707,10 @@ entity = {
 	state = { name = "idle"    animation = "idle"   animation_blend_time = 0.3 }
 	state = { name = "move"    animation = "move"   animation_blend_time = 0.3 }
 	state = { name = "retreat" animation = "move"   animation_blend_time = 0.3 }
-	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3	}
+	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_particle" keep_particle = yes sound = { soundeffect = medium_armour_fire } }
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_smoke_particle" keep_particle = yes }
+	}
 	state = { name = "defend"  animation = "attack" animation_blend_time = 0.3 }
 	scale = 0.65
 }
@@ -3516,7 +3720,10 @@ entity = {
 	state = { name = "idle"    animation = "idle"   animation_blend_time = 0.3 }
 	state = { name = "move"    animation = "move"   animation_blend_time = 0.3 }
 	state = { name = "retreat" animation = "move"   animation_blend_time = 0.3 }
-	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3	}
+	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_particle" keep_particle = yes sound = { soundeffect = medium_armour_fire } }
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_smoke_particle" keep_particle = yes }
+	}
 	state = { name = "defend"  animation = "attack" animation_blend_time = 0.3 }
 	scale = 0.65
 }
@@ -3526,7 +3733,10 @@ entity = {
 	state = { name = "idle"    animation = "idle"   animation_blend_time = 0.3 }
 	state = { name = "move"    animation = "move"   animation_blend_time = 0.3 }
 	state = { name = "retreat" animation = "move"   animation_blend_time = 0.3 }
-	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3	}
+	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_particle" keep_particle = yes sound = { soundeffect = medium_armour_fire } }
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_smoke_particle" keep_particle = yes }
+	}
 	state = { name = "defend"  animation = "attack" animation_blend_time = 0.3 }
 	scale = 0.65
 }
@@ -3663,7 +3873,10 @@ entity = {
 	state = { name = "idle"    animation = "idle"   animation_blend_time = 0.3 }
 	state = { name = "move"    animation = "move"   animation_blend_time = 0.3 }
 	state = { name = "retreat" animation = "move"   animation_blend_time = 0.3 }
-	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3	}
+	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_particle" keep_particle = yes sound = { soundeffect = medium_armour_fire } }
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_smoke_particle" keep_particle = yes }
+	}
 	state = { name = "defend"  animation = "attack" animation_blend_time = 0.3 }
 	scale = 0.65
 }
@@ -3673,7 +3886,10 @@ entity = {
 	state = { name = "idle"    animation = "idle"   animation_blend_time = 0.3 }
 	state = { name = "move"    animation = "move"   animation_blend_time = 0.3 }
 	state = { name = "retreat" animation = "move"   animation_blend_time = 0.3 }
-	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3	}
+	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_particle" keep_particle = yes sound = { soundeffect = medium_armour_fire } }
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_smoke_particle" keep_particle = yes }
+	}
 	state = { name = "defend"  animation = "attack" animation_blend_time = 0.3 }
 	scale = 0.65
 }
@@ -3683,7 +3899,10 @@ entity = {
 	state = { name = "idle"    animation = "idle"   animation_blend_time = 0.3 }
 	state = { name = "move"    animation = "move"   animation_blend_time = 0.3 }
 	state = { name = "retreat" animation = "move"   animation_blend_time = 0.3 }
-	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3	}
+	state = { name = "attack"  animation = "attack" animation_blend_time = 0.3
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_particle" keep_particle = yes sound = { soundeffect = medium_armour_fire } }
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_smoke_particle" keep_particle = yes }
+	}
 	state = { name = "defend"  animation = "attack" animation_blend_time = 0.3 }
 	scale = 0.65
 }
