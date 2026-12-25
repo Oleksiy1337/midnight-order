@@ -1,0 +1,68 @@
+# Midnight Order: пустые духи с именами из базовой игры.
+# Файлы игры, которые мод не заменяет (черты командующих, корпуса кораблей, шасси), спрашивают has_idea по этим именам.
+# Без определения игра пишет ошибку в error.log при каждой проверке: за одну короткую партию набиралось около 16 тысяч строк.
+# Ни одна страна эти духи не получает.
+ideas = {
+	hidden_ideas = {
+		best_of_the_best_spirit = {
+			allowed = { always = no }
+			removal_cost = -1
+		}
+		academy_scholarships_spirit = {
+			allowed = { always = no }
+			removal_cost = -1
+		}
+		superior_firepower_academy_spirit = {
+			allowed = { always = no }
+			removal_cost = -1
+		}
+		mobile_warfare_academy_spirit = {
+			allowed = { always = no }
+			removal_cost = -1
+		}
+		mass_assault_academy_spirit = {
+			allowed = { always = no }
+			removal_cost = -1
+		}
+		best_of_the_best_naval_academy_spirit = {
+			allowed = { always = no }
+			removal_cost = -1
+		}
+		naval_academy_scholarships_spirit = {
+			allowed = { always = no }
+			removal_cost = -1
+		}
+		SOV_purged_junior_army_officers_3 = {
+			allowed = { always = no }
+			removal_cost = -1
+		}
+		SOV_purged_junior_navy_officers_3 = {
+			allowed = { always = no }
+			removal_cost = -1
+		}
+		BUL_army_restrictions = {
+			allowed = { always = no }
+			removal_cost = -1
+		}
+		BUL_army_restrictions_aat = {
+			allowed = { always = no }
+			removal_cost = -1
+		}
+		FIN_the_lone_wolf = {
+			allowed = { always = no }
+			removal_cost = -1
+		}
+		BRA_commonwealth_idea = {
+			allowed = { always = no }
+			removal_cost = -1
+		}
+		idea_INS_netherlands_most_precious_jewel = {
+			allowed = { always = no }
+			removal_cost = -1
+		}
+		theatre_training_spirit = {
+			allowed = { always = no }
+			removal_cost = -1
+		}
+	}
+}

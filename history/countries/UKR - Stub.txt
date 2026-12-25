@@ -35,6 +35,19 @@ recruit_character = UKR_mo_veres
 recruit_character = UKR_mo_gaidai
 recruit_character = UKR_mo_lun
 recruit_character = UKR_mo_stasiuk
+# --- Командующие: начало ---
+recruit_character = UKR_mykhailo_drapatyi
+recruit_character = UKR_ihor_skybiuk
+recruit_character = UKR_svyatoslav_zaits
+recruit_character = UKR_vadym_sukharevskyi
+recruit_character = UKR_andriy_biletskyi
+recruit_character = UKR_denys_prokopenko
+recruit_character = UKR_yevhen_lasiichuk
+recruit_character = UKR_dmytro_voloshyn
+recruit_character = UKR_artem_bohomolov
+recruit_character = UKR_vitalii_nashchubskyi
+recruit_character = UKR_oleksiy_neizhpapa
+# --- Командующие: конец ---
 
 set_technology = {
 	engines_1 = 1

@@ -33,6 +33,22 @@ recruit_character = RUS_vladimir_putin
 recruit_character = RUS_mo_heir
 recruit_character = RUS_mo_council
 recruit_character = RUS_mo_committee
+# --- Командующие: начало ---
+recruit_character = RUS_valery_gerasimov
+recruit_character = RUS_andrey_mordvichev
+recruit_character = RUS_mikhail_teplinsky
+recruit_character = RUS_yevgeny_nikiforov
+recruit_character = RUS_sergey_kuzovlev
+recruit_character = RUS_sergey_medvedev
+recruit_character = RUS_andrey_ivanaev
+recruit_character = RUS_pyotr_bolgarev
+recruit_character = RUS_denis_lyamin
+recruit_character = RUS_aleksandr_moiseyev
+recruit_character = RUS_konstantin_kabantsov
+recruit_character = RUS_sergey_pinchuk
+recruit_character = RUS_viktor_liina
+recruit_character = RUS_sergey_lipilin
+# --- Командующие: конец ---
 declare_war_on = {
 	target = UKR
 	type = annex_everything

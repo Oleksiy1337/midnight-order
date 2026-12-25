@@ -1,0 +1,869 @@
+﻿# Midnight Order: имена генералов, адмиралов и асов, которых игра придумывает сама.
+# Здесь страны, для которых в базовой игре имён нет, и восемь тегов, которые в моде означают другую страну:
+# без этого файла новый российский генерал получил бы английское имя, а малайзийский — имя индейца майя.
+# Имена взяты самые распространённые в этих странах.
+
+ADO = {
+	male = {
+		names = {
+			Antoni Carles Ferran Francesc Jaume Joan Jordi Josep Marc Pere Xavier
+		}
+	}
+	female = {
+		names = { Anna Maria Meritxell }
+	}
+	surnames = {
+		Areny Bartumeu Cinca Espot Font Martí Molné Naudi Pintat Ribas Riberaygua Sinca
+	}
+	callsigns = { }
+}
+
+ANT = {
+	male = {
+		names = {
+			Andrew Anthony Brian Carl Christopher Clive David Dwight Errol George Glenroy Junior
+			Keith Kenneth Lennox Mark Michael Patrick Ralph Trevor Winston
+		}
+	}
+	female = {
+		names = { Beverley Grace Marcia Sandra }
+	}
+	surnames = {
+		Alleyne Baptiste Bishop Browne Charles Clarke Douglas Edwards Francis Gittens Gonsalves Greenidge
+		Holder Joseph King Lewis Mitchell Payne Persaud Phillips Pierre Roberts Skerrit Thomas
+		Walcott Williams
+	}
+	callsigns = { }
+}
+
+AZE = {
+	male = {
+		names = {
+			Ali Anar Aydin Elchin Elnur Farid Hikmat Ilgar Karim Kamran Mammad Mehman
+			Namig Nijat Rashad Tural Vugar Zakir
+		}
+	}
+	female = {
+		names = { Aygun Gunay Leyla Nigar Sevda }
+	}
+	surnames = {
+		Abbasov Aliyev Asadov Babayev Barkhudarov Guliyev Hajiyev Hasanov Huseynov Ibrahimov Ismayilov Jafarov
+		Karimov Mammadov Mirzayev Orujov Rzayev Valiyev
+	}
+	callsigns = { }
+}
+
+BAR = {
+	male = {
+		names = {
+			Andrew Anthony Brian Carl Christopher Clive David Dwight Errol George Glenroy Junior
+			Keith Kenneth Lennox Mark Michael Patrick Ralph Trevor Winston
+		}
+	}
+	female = {
+		names = { Beverley Grace Marcia Sandra }
+	}
+	surnames = {
+		Alleyne Baptiste Bishop Browne Charles Clarke Douglas Edwards Francis Gittens Gonsalves Greenidge
+		Holder Joseph King Lewis Mitchell Payne Persaud Phillips Pierre Roberts Skerrit Thomas
+		Walcott Williams
+	}
+	callsigns = { }
+}
+
+BRU = {
+	male = {
+		names = {
+			Abdul Ahmad Amirul Azman Faizal Hafiz Hamzah Haji Ibrahim Ismail Iskandar Kamarul
+			Mahathir Mohamad Nizam Rashid Razak Roslan Shahrul Zainal Zulkifli
+		}
+	}
+	female = {
+		names = { Aishah Fatimah Nur Siti }
+	}
+	surnames = {
+		Abdullah Ahmad Aziz Bakar Hassan Hussein Ibrahim Idris Ismail Jaafar Kassim Latif
+		Mahmud Mokhtar Nordin Osman Rahman Salleh Shamsuddin Yusof Zakaria
+	}
+	callsigns = { }
+}
+
+CBD = {
+	male = {
+		names = {
+			Bun Chea Chhay Dara Heng Hun Kosal Meas Narith Phal Rith Samnang
+			Sarath Sokha Sophal Vannak Veasna
+		}
+	}
+	female = {
+		names = { Bopha Chanthou Sophea Sreymom }
+	}
+	surnames = {
+		Chan Chea Chhim Eav Hang Keo Kim Ly Mao Meas Neang Nhem
+		Pich Pol Sam Sar Sok Tea Vong
+	}
+	callsigns = { }
+}
+
+DMI = {
+	male = {
+		names = {
+			Andrew Anthony Brian Carl Christopher Clive David Dwight Errol George Glenroy Junior
+			Keith Kenneth Lennox Mark Michael Patrick Ralph Trevor Winston
+		}
+	}
+	female = {
+		names = { Beverley Grace Marcia Sandra }
+	}
+	surnames = {
+		Alleyne Baptiste Bishop Browne Charles Clarke Douglas Edwards Francis Gittens Gonsalves Greenidge
+		Holder Joseph King Lewis Mitchell Payne Persaud Phillips Pierre Roberts Skerrit Thomas
+		Walcott Williams
+	}
+	callsigns = { }
+}
+
+FAO = {
+	male = {
+		names = {
+			Bárður Heðin Hákun Høgni Jákup Jógvan Kári Ólavur Pætur Rói Sámal
+		}
+	}
+	female = {
+		names = { Annika Beinta Rannvá Sólrun }
+	}
+	surnames = {
+		Djurhuus Ellefsen Hansen Jacobsen Joensen Johannesen Nielsen Olsen Petersen Poulsen Samuelsen
+	}
+	callsigns = { }
+}
+
+FYR = {
+	male = {
+		names = {
+			Aleksandar Blagoj Boris Dimitar Dragan Goran Igor Ljupčo Marjan Mile Nikola Petar
+			Saško Stojan Vlado Zoran
+		}
+	}
+	female = {
+		names = { Ana Biljana Elena Marija Vesna }
+	}
+	surnames = {
+		Angelov Bogdanovski Dimitrovski Georgievski Gjurčinovski Ilievski Jovanovski Kostovski Lafčiski Mitrevski Nikolovski Petrovski
+		Popovski Stojanovski Trajkovski Velkovski
+	}
+	callsigns = { }
+}
+
+GRA = {
+	male = {
+		names = {
+			Andrew Anthony Brian Carl Christopher Clive David Dwight Errol George Glenroy Junior
+			Keith Kenneth Lennox Mark Michael Patrick Ralph Trevor Winston
+		}
+	}
+	female = {
+		names = { Beverley Grace Marcia Sandra }
+	}
+	surnames = {
+		Alleyne Baptiste Bishop Browne Charles Clarke Douglas Edwards Francis Gittens Gonsalves Greenidge
+		Holder Joseph King Lewis Mitchell Payne Persaud Phillips Pierre Roberts Skerrit Thomas
+		Walcott Williams
+	}
+	callsigns = { }
+}
+
+GUY = {
+	male = {
+		names = {
+			Andrew Anthony Brian Carl Christopher Clive David Dwight Errol George Glenroy Junior
+			Keith Kenneth Lennox Mark Michael Patrick Ralph Trevor Winston
+		}
+	}
+	female = {
+		names = { Beverley Grace Marcia Sandra }
+	}
+	surnames = {
+		Alleyne Baptiste Bishop Browne Charles Clarke Douglas Edwards Francis Gittens Gonsalves Greenidge
+		Holder Joseph King Lewis Mitchell Payne Persaud Phillips Pierre Roberts Skerrit Thomas
+		Walcott Williams
+	}
+	callsigns = { }
+}
+
+HAM = {
+	male = {
+		names = {
+			Abdullah Ahmed Ayman Fathi Hassan Ibrahim Imad Ismail Izz Khaled Mahmoud Marwan
+			Mohammed Mousa Nizar Omar Osama Raed Ramadan Yousef
+		}
+	}
+	female = {
+		names = { Amal Fatima Huda Samira }
+	}
+	surnames = {
+		Abed Abu-Amra Awad Barhoum Daoud Hamad Hamdan Khalil Masri Nasser Odeh Qasim
+		Radwan Saleh Shaheen Taha Zaqout
+	}
+	callsigns = { }
+}
+
+HEZ = {
+	male = {
+		names = {
+			Abbas Ali Fouad Hassan Haitham Hussein Ibrahim Jawad Khalil Mahdi Mohammad Mustafa
+			Nabil Naim Wafiq
+		}
+	}
+	female = {
+		names = { Fatima Maryam Zeinab }
+	}
+	surnames = {
+		Aqil Badreddine Chahine Darwish Fadlallah Haidar Hamadeh Harb Jaber Karaki Mansour Nasser
+		Qassem Safa Srour Tabatabai Yazbek Zein
+	}
+	callsigns = { }
+}
+
+HKG = {
+	male = {
+		names = {
+			"Ka-Chun" "Chi-Keung" "Chi-Ming" "Ho-Yin" "Kwok-Wai" "Man-Kit" "Tak-Wah" "Wai-Man" "Wing-Fai" "Yiu-Chung"
+		}
+	}
+	female = {
+		names = { "Mei-Ling" "Wai-Yee" }
+	}
+	surnames = {
+		Au Chan Cheng Cheung Chow Fung Ho Kwok Lam Lau Lee Leung
+		Ng Tam Wong Yip
+	}
+	callsigns = { }
+}
+
+HLS = {
+	male = {
+		names = {
+			Alessandro Andrea Angelo Antonio Carlo Claudio Domenico Fabio Francesco Giorgio Giovanni Lorenzo
+			Marco Paolo Pietro Stefano
+		}
+	}
+	female = {
+		names = { Anna Chiara Maria }
+	}
+	surnames = {
+		Beccari Belluzzi Casali Fabbri Gasperoni Giardi Lonfernini Mularoni Righi Rossi Stolfi Tonnini
+		Valentini Zafferani
+	}
+	callsigns = { }
+}
+
+IND = {
+	male = {
+		names = {
+			Agus Andika Bambang Budi Dedi Djoko Eko Gatot Hadi Hendra Heru Iwan
+			Joko Maruli Rudi Sigit Sugeng Tri Wahyu Yudi
+		}
+	}
+	female = {
+		names = { Dewi Fitri Ratna Sri Siti }
+	}
+	surnames = {
+		Gunawan Halim Hartono Hidayat Kusuma Kurniawan Lubis Mulyono Nasution Nugroho Pratama Purnomo
+		Santoso Setiawan Simanjuntak Siregar Subiyanto Sudirman Susanto Suryadi Wibowo Widodo
+	}
+	callsigns = { }
+}
+
+KAC = {
+	male = {
+		names = {
+			Awng Brang Gam Gun Hkun La Maw Naw Seng Tang Tu Zau
+		}
+	}
+	female = {
+		names = { Htu Kai Lu }
+	}
+	surnames = {
+		Awng Gam Hpan Hkawng Ja Kadoi Lahpai Lahtaw Maran Marip Nhkum Shawng
+		Sumlut
+	}
+	callsigns = { }
+}
+
+KAR = {
+	male = {
+		names = {
+			Aung Eh Hsar Htoo Kaw Mutu Ner Saw Say Shee Tamla Thaw
+			Wah
+		}
+	}
+	female = {
+		names = { Eh Naw Paw }
+	}
+	surnames = {
+		Baw Dah Gay Hla Htoo Johnny Kler Kwe Mya Phaw Poe Say
+		Sein Soe Wah
+	}
+	callsigns = { }
+}
+
+KIR = {
+	male = {
+		names = {
+			David Ioane James John Johnny Kioa Manasa Peter Samuela Simon Taneti Tom
+			William
+		}
+	}
+	female = {
+		names = { Grace Maria Tekoa }
+	}
+	surnames = {
+		Adeang Bwere Christian Heine Kaltak Kabua Maamau Natano Panuelo Remengesau Scotty Simina
+		Sopoaga Tabai Teo Tong Whipps
+	}
+	callsigns = { }
+}
+
+LIC = {
+	male = {
+		names = {
+			Adrian Alexander Daniel Franz Hans Josef Klaus Markus Otmar Thomas
+		}
+	}
+	female = {
+		names = { Aurelia Maria Sabine }
+	}
+	surnames = {
+		Beck Büchel Frick Frommelt Hasler Hilti Marxer Ospelt Quaderer Ritter Vogt Wille
+	}
+	callsigns = { }
+}
+
+MAC = {
+	male = {
+		names = {
+			"Ka-Chun" "Chi-Keung" "Chi-Ming" "Ho-Yin" "Kwok-Wai" "Man-Kit" "Tak-Wah" "Wai-Man" "Wing-Fai" "Yiu-Chung"
+		}
+	}
+	female = {
+		names = { "Mei-Ling" "Wai-Yee" }
+	}
+	surnames = {
+		Au Chan Cheng Cheung Chow Fung Ho Kwok Lam Lau Lee Leung
+		Ng Tam Wong Yip
+	}
+	callsigns = { }
+}
+
+MAR = {
+	male = {
+		names = {
+			David Ioane James John Johnny Kioa Manasa Peter Samuela Simon Taneti Tom
+			William
+		}
+	}
+	female = {
+		names = { Grace Maria Tekoa }
+	}
+	surnames = {
+		Adeang Bwere Christian Heine Kaltak Kabua Maamau Natano Panuelo Remengesau Scotty Simina
+		Sopoaga Tabai Teo Tong Whipps
+	}
+	callsigns = { }
+}
+
+MAY = {
+	male = {
+		names = {
+			Abdul Ahmad Amirul Azman Faizal Hafiz Hamzah Haji Ibrahim Ismail Iskandar Kamarul
+			Mahathir Mohamad Nizam Rashid Razak Roslan Shahrul Zainal Zulkifli
+		}
+	}
+	female = {
+		names = { Aishah Fatimah Nur Siti }
+	}
+	surnames = {
+		Abdullah Ahmad Aziz Bakar Hassan Hussein Ibrahim Idris Ismail Jaafar Kassim Latif
+		Mahmud Mokhtar Nordin Osman Rahman Salleh Shamsuddin Yusof Zakaria
+	}
+	callsigns = { }
+}
+
+MIC = {
+	male = {
+		names = {
+			David Ioane James John Johnny Kioa Manasa Peter Samuela Simon Taneti Tom
+			William
+		}
+	}
+	female = {
+		names = { Grace Maria Tekoa }
+	}
+	surnames = {
+		Adeang Bwere Christian Heine Kaltak Kabua Maamau Natano Panuelo Remengesau Scotty Simina
+		Sopoaga Tabai Teo Tong Whipps
+	}
+	callsigns = { }
+}
+
+MLV = {
+	male = {
+		names = {
+			Alexandru Andrei Anatolie Eduard Gheorghe Igor Ion Mihai Nicolae Petru Sergiu Ștefan
+			Valeriu Victor Vitalie
+		}
+	}
+	female = {
+		names = { Ana Elena Ion Irina Maria Natalia Olga }
+	}
+	surnames = {
+		Balan Botnari Ceban Ciobanu Cojocaru Croitoru Gaiciuc Lungu Marin Moraru Munteanu Ohladciuc
+		Popa Rusu Rotaru Sârbu Țurcanu
+	}
+	callsigns = { }
+}
+
+MNC = {
+	male = {
+		names = {
+			Albert Alain Didier Franck Jean Laurent Louis Michel Patrick Philippe
+		}
+	}
+	female = {
+		names = { Caroline Charlotte Marie }
+	}
+	surnames = {
+		Aureglia Boisson Crovetto Gastaud Guillaume Marquet Médecin Notari Pastor Rey Sosso
+	}
+	callsigns = { }
+}
+
+MON = {
+	male = {
+		names = {
+			Altangerel Bat Batbayar Batsaikhan Bold Chuluun Dorj Enkhbayar Ganbaatar Ganbold Gansukh Munkh
+			Naran Otgon Sukhbat Tomor Tsogt Zorig
+		}
+	}
+	female = {
+		names = { Altantsetseg Narantuya Oyun Solongo }
+	}
+	surnames = {
+		Batmunkh Bayarmagnai Choijamts Damdin Dashdorj Erdene Gankhuyag Ganzorig Jamsran Khurelbaatar Lkhagva Nyamdorj
+		Oyuun Purevdorj Sanjaa Sukhbaatar Togoo Tserendorj
+	}
+	callsigns = { }
+}
+
+NAU = {
+	male = {
+		names = {
+			David Ioane James John Johnny Kioa Manasa Peter Samuela Simon Taneti Tom
+			William
+		}
+	}
+	female = {
+		names = { Grace Maria Tekoa }
+	}
+	surnames = {
+		Adeang Bwere Christian Heine Kaltak Kabua Maamau Natano Panuelo Remengesau Scotty Simina
+		Sopoaga Tabai Teo Tong Whipps
+	}
+	callsigns = { }
+}
+
+NCY = {
+	male = {
+		names = {
+			Ahmet Ali Emre Fikret Hasan Hüseyin Kemal Mehmet Murat Mustafa Osman Özgür
+			Serdar Tufan
+		}
+	}
+	female = {
+		names = { Ayşe Fatma Sibel Zehra }
+	}
+	surnames = {
+		Akıncı Arıklı Atun Denktaş Erhürman Karadayı Küçük Özersay Özgürgün Saner Talat Tatar
+		Üstel Yılmaz
+	}
+	callsigns = { }
+}
+
+NKO = {
+	male = {
+		names = {
+			"Chang-Bok" "Chol-Min" "Il-Chol" "Jong-Chon" "Jong-Sik" "Kwang-Hyok" "Myong-Guk" "Pong-Ju" "Ryong-Hae" "Song-Nam" "Su-Gil" "Tae-Song"
+			"Yong-Bok" "Yong-Gil" "Yong-Ho"
+		}
+	}
+	female = {
+		names = { "Hye-Sung" "Sol-Mi" "Son-Hui" }
+	}
+	surnames = {
+		An Choe Han Hwang Hyon Jang Jo Jong Kang Kim Kwon O
+		Pak Ri Ro Ryu So Yun
+	}
+	callsigns = { }
+}
+
+NRY = {
+	male = {
+		names = {
+			Anders Arne Bjørn Eirik Erik Geir Gunnar Håkon Harald Henrik Ingrid Jan
+			Kjetil Knut Lars Magnus Morten Odd Olav Per Rune Sigurd Stein Sverre
+			Terje Tor
+		}
+	}
+	female = {
+		names = { Anne Astrid Berit Ingrid Kari Marit Solveig }
+	}
+	surnames = {
+		Aasen Andersen Bakke Berg Dahl Eide Haugen Hansen Haga Jensen Johansen Kristoffersen
+		Larsen Lund Moen Nilsen Olsen Pedersen Solberg Strand Tveit Vik Wold Ødegaard
+	}
+	callsigns = { }
+}
+
+PAP = {
+	male = {
+		names = {
+			Alfred Bob Charles Daniel David Francis Gilbert James John Joseph Mark Michael
+			Patrick Paul Peter Philip Thomas
+		}
+	}
+	female = {
+		names = { Grace Martha Mary Ruth }
+	}
+	surnames = {
+		Agwi Dademo Goina Kaupa Kila Kuri Marape Namah Okuk Polewara Siune Somare
+		Tau Toropo Wanma Wartovo
+	}
+	callsigns = { }
+}
+
+PAU = {
+	male = {
+		names = {
+			David Ioane James John Johnny Kioa Manasa Peter Samuela Simon Taneti Tom
+			William
+		}
+	}
+	female = {
+		names = { Grace Maria Tekoa }
+	}
+	surnames = {
+		Adeang Bwere Christian Heine Kaltak Kabua Maamau Natano Panuelo Remengesau Scotty Simina
+		Sopoaga Tabai Teo Tong Whipps
+	}
+	callsigns = { }
+}
+
+PMR = {
+	male = {
+		names = {
+			Aleksandr Aleksey Andrey Anton Vadim Valery Viktor Vitaly Vladimir Vyacheslav Gennady Denis
+			Dmitry Yevgeny Ivan Igor Ilya Konstantin Maksim Mikhail Nikolay Oleg Pavel Roman
+			Ruslan Sergey Stanislav Yury
+		}
+	}
+	female = {
+		names = { Anna Yekaterina Yelena Irina Maria Natalya Olga Svetlana Tatyana Yulia }
+	}
+	surnames = {
+		Bondarenko Vasilatiy Grosul Gushan Kolesnik Kravchuk Lipovtsev Moraru Obruchkov Popov Rotar Rudenko
+		Stoyanov Ursu Tsurkan Shevchuk
+	}
+	callsigns = { }
+}
+
+RUS = {
+	male = {
+		names = {
+			Aleksandr Aleksey Andrey Anton Vadim Valery Viktor Vitaly Vladimir Vyacheslav Gennady Denis
+			Dmitry Yevgeny Ivan Igor Ilya Konstantin Maksim Mikhail Nikolay Oleg Pavel Roman
+			Ruslan Sergey Stanislav Yury
+		}
+	}
+	female = {
+		names = { Anna Yekaterina Yelena Irina Maria Natalya Olga Svetlana Tatyana Yulia }
+	}
+	surnames = {
+		Abramov Baranov Belov Bogdanov Vlasov Volkov Vorobyov Gavrilov Golubev Grigoryev Gromov Danilov
+		Dorokhov Yegorov Yermakov Zhuravlyov Zaytsev Zimin Kazakov Karpov Kiselyov Kovalyov Komarov Korolyov
+		Kotov Krylov Kudryavtsev Lavrov Makarov Melnikov Mironov Nazarov Nikitin Osipov Pavlov Ryabov
+		Savelyev Sidorov Sokolov Stepanov Tarasov Titov Fomin Tsvetkov Chernov Shchukin Yakovlev
+	}
+	callsigns = { }
+}
+
+SHN = {
+	male = {
+		names = {
+			Hso Khun Kyaw Lao Loi Moe Pan Sai Sao Tun Yawd
+		}
+	}
+	female = {
+		names = { Nang Hseng Kham }
+	}
+	surnames = {
+		Aung Heng Hseng Htun Kham Khur Leng Mong Muang Noom Pha Serk
+		Tai Yawd
+	}
+	callsigns = { }
+}
+
+SIN = {
+	male = {
+		names = {
+			Benjamin Chan Daniel David Desmond Eng Goh Hock Kai Kelvin Lee Marcus
+			Melvin Ng Ravinder Sam Vincent Wei
+		}
+	}
+	female = {
+		names = { Grace Li Mei Siti }
+	}
+	surnames = {
+		Ang Beng Chan Chee Chew Goh Ho Koh Kumar Lee Lim Loh
+		Neo Ng Ong Pillai Rahman Seah Singh Tan Teo Wong Yeo
+	}
+	callsigns = { }
+}
+
+SMA = {
+	male = {
+		names = {
+			Alessandro Andrea Angelo Antonio Carlo Claudio Domenico Fabio Francesco Giorgio Giovanni Lorenzo
+			Marco Paolo Pietro Stefano
+		}
+	}
+	female = {
+		names = { Anna Chiara Maria }
+	}
+	surnames = {
+		Beccari Belluzzi Casali Fabbri Gasperoni Giardi Lonfernini Mularoni Righi Rossi Stolfi Tonnini
+		Valentini Zafferani
+	}
+	callsigns = { }
+}
+
+SOO = {
+	male = {
+		names = {
+			Alan Aslan Atsamaz Boris Dzambolat Eduard Kazbek Marat Oleg Ruslan Soslan Taymuraz
+			Vadim Valery
+		}
+	}
+	female = {
+		names = { Alana Zarina Madina Fatima }
+	}
+	surnames = {
+		Bibilov Bagaev Gagloev Gazzaev Dzagoev Dzhioev Kabisov Kokoev Kochiev Kulumbegov Sanakoev Tedeev
+		Tibilov Tskhovrebov Khugaev
+	}
+	callsigns = { }
+}
+
+SRI = {
+	male = {
+		names = {
+			Ajith Aruna Chaminda Dinesh Gamini Jagath Kamal Lasantha Mahesh Nalin Nimal Priyantha
+			Ranjith Roshan Sanath Shavendra Sunil Vikum
+		}
+	}
+	female = {
+		names = { Dilini Kumari Nadeeka Sandya }
+	}
+	surnames = {
+		Bandara de Silva Dias Fernando Goonetilleke Gunaratne Herath Jayasuriya Jayawardena Karunaratne Liyanage
+		Mendis Perera Rajapaksa Ranasinghe Senanayake Silva Wickramasinghe
+	}
+	callsigns = { }
+}
+
+STK = {
+	male = {
+		names = {
+			Andrew Anthony Brian Carl Christopher Clive David Dwight Errol George Glenroy Junior
+			Keith Kenneth Lennox Mark Michael Patrick Ralph Trevor Winston
+		}
+	}
+	female = {
+		names = { Beverley Grace Marcia Sandra }
+	}
+	surnames = {
+		Alleyne Baptiste Bishop Browne Charles Clarke Douglas Edwards Francis Gittens Gonsalves Greenidge
+		Holder Joseph King Lewis Mitchell Payne Persaud Phillips Pierre Roberts Skerrit Thomas
+		Walcott Williams
+	}
+	callsigns = { }
+}
+
+STL = {
+	male = {
+		names = {
+			Andrew Anthony Brian Carl Christopher Clive David Dwight Errol George Glenroy Junior
+			Keith Kenneth Lennox Mark Michael Patrick Ralph Trevor Winston
+		}
+	}
+	female = {
+		names = { Beverley Grace Marcia Sandra }
+	}
+	surnames = {
+		Alleyne Baptiste Bishop Browne Charles Clarke Douglas Edwards Francis Gittens Gonsalves Greenidge
+		Holder Joseph King Lewis Mitchell Payne Persaud Phillips Pierre Roberts Skerrit Thomas
+		Walcott Williams
+	}
+	callsigns = { }
+}
+
+STV = {
+	male = {
+		names = {
+			Andrew Anthony Brian Carl Christopher Clive David Dwight Errol George Glenroy Junior
+			Keith Kenneth Lennox Mark Michael Patrick Ralph Trevor Winston
+		}
+	}
+	female = {
+		names = { Beverley Grace Marcia Sandra }
+	}
+	surnames = {
+		Alleyne Baptiste Bishop Browne Charles Clarke Douglas Edwards Francis Gittens Gonsalves Greenidge
+		Holder Joseph King Lewis Mitchell Payne Persaud Phillips Pierre Roberts Skerrit Thomas
+		Walcott Williams
+	}
+	callsigns = { }
+}
+
+TAI = {
+	male = {
+		names = {
+			"Chia-Hao" "Chien-Hung" "Chih-Ming" "Chun-Chieh" "Jui-Hsiang" "Kuo-Wei" "Li-Hsiung" "Ming-Te" "Shih-Chang" "Tzu-Chiang" "Wei-Ting" "Wen-Hsiung"
+			"Yi-Ming" "Yu-Lin"
+		}
+	}
+	female = {
+		names = { "Hsiu-Ying" "Mei-Hua" "Shu-Fen" }
+	}
+	surnames = {
+		Chang Chen Cheng Chiu Chou Hsieh Hsu Huang Kao Koo Kuo Lai
+		Li Liao Lin Liu Mei Tsai Tseng Wang Wu Yang Yen
+	}
+	callsigns = { }
+}
+
+TAL = {
+	male = {
+		names = {
+			Abdul Ahmad Amir Daud Fazl Gul Habibullah Hamid Ibrahim Jalal Khan Mahmoud
+			Mohammad Nasir Noor Rahim Sadar Sher Yaqoob
+		}
+	}
+	female = {
+		names = { Fatima Laila Zarmina }
+	}
+	surnames = {
+		Achakzai Agha Akhund Akhundzada Baradar Durrani Haqqani Hotak Mansour Mazhari Mohammadi Mujahid
+		Muttaqi Noorzai Omari Popal Stanikzai Wardak Zadran Zakir
+	}
+	callsigns = { }
+}
+
+TIM = {
+	male = {
+		names = {
+			Alberto António Carlos Domingos Falur Fernando Francisco João José Júlio Lere Manuel
+			Mariano Paulo Taur
+		}
+	}
+	female = {
+		names = { Ana Fernanda Maria Rosa }
+	}
+	surnames = {
+		Alves Belo "da Costa" "da Silva" "dos Santos" Freitas Gusmão Guterres Lobato Lopes Pereira Soares
+		Timur Ximenes
+	}
+	callsigns = { }
+}
+
+TON = {
+	male = {
+		names = {
+			Siaosi Sione Semisi Siale Taniela Tevita Viliami Vaea Lord "Aho" Fatafehi Maui
+		}
+	}
+	female = {
+		names = { Ana Mele Sela }
+	}
+	surnames = {
+		Fakafanua Fielakepa Fua Hu Pohiva Sevele Sovaleni Taufa Tuita Tupou Vaea Vaipulu
+	}
+	callsigns = { }
+}
+
+TRK = {
+	male = {
+		names = {
+			Annamyrat Arslan Batyr Begench Berdi Dovran Gurban Kakajan Maksat Myrat Orazmyrat Rahym
+			Serdar Yaylym
+		}
+	}
+	female = {
+		names = { Aygul Bahar Gozel Maral Oguljan }
+	}
+	surnames = {
+		Amanov Annayev Atayev Batyrov Berdiyev Durdyyev Garayev Gurbanov Hojayev Meredov Nuryyev Orazov
+		Rejepov Saparov Yazmyradov
+	}
+	callsigns = { }
+}
+
+TUL = {
+	male = {
+		names = {
+			David Ioane James John Johnny Kioa Manasa Peter Samuela Simon Taneti Tom
+			William
+		}
+	}
+	female = {
+		names = { Grace Maria Tekoa }
+	}
+	surnames = {
+		Adeang Bwere Christian Heine Kaltak Kabua Maamau Natano Panuelo Remengesau Scotty Simina
+		Sopoaga Tabai Teo Tong Whipps
+	}
+	callsigns = { }
+}
+
+VIE = {
+	male = {
+		names = {
+			Anh Bảo Chiến Công Cường Dũng Đức Giang Hải Hiếu Hùng Khánh
+			Long Minh Nam Nghĩa Phong Quang Sơn Thắng Tuấn Trung Việt
+		}
+	}
+	female = {
+		names = { Hoa Lan Linh Mai Thu }
+	}
+	surnames = {
+		Bùi Đặng Đinh Đỗ Dương Hồ Hoàng Lê Lương Lý Mai Ngô
+		Nguyễn Phạm Phan Tô Trần Trịnh Trương Võ Vũ
+	}
+	callsigns = { }
+}
+
+WAA = {
+	male = {
+		names = {
+			Ai Bao Kaung Kham Lao Nyi Pan San Sam Tax Xiao Zhao
+		}
+	}
+	female = {
+		names = { Ye Yi Mei }
+	}
+	surnames = {
+		Bao Chao Khun Li Lo Luo Nap Pan Rang Wei Xiao Yang
+		Zhao
+	}
+	callsigns = { }
+}

@@ -1,0 +1,405 @@
+# Midnight Order: командующие России и Украины на 1 января 2027 года.
+# Должности сверены по открытым источникам, список и оговорки в docs/ARMIES.md. Портреты общие, свои появятся позже.
+# Сумма навыков по правилу игры: 3 × уровень + 1.
+characters = {
+	# Валерий Герасимов: начальник Генерального штаба, командующий Объединённой группировкой
+	RUS_valery_gerasimov = {
+		name = RUS_valery_gerasimov
+		portraits = {
+			army = { large = "gfx/leaders/Europe/Portrait_Europe_Generic_land_1.dds" }
+		}
+		field_marshal = {
+			traits = { career_officer inflexible_strategist }
+			skill = 4
+			attack_skill = 3
+			defense_skill = 3
+			planning_skill = 4
+			logistics_skill = 3
+			legacy_id = -1
+		}
+	}
+	# Андрей Мордвичёв: главнокомандующий Сухопутными войсками
+	RUS_andrey_mordvichev = {
+		name = RUS_andrey_mordvichev
+		portraits = {
+			army = { large = "gfx/leaders/Europe/Portrait_Europe_Generic_land_2.dds" }
+		}
+		field_marshal = {
+			traits = { harsh_leader aggressive_assaulter }
+			skill = 3
+			attack_skill = 4
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+			legacy_id = -1
+		}
+	}
+	# Михаил Теплинский: командующий ВДВ и группировкой «Днепр»
+	RUS_mikhail_teplinsky = {
+		name = RUS_mikhail_teplinsky
+		portraits = {
+			army = { large = "gfx/leaders/Europe/Portrait_Europe_Generic_land_3.dds" }
+		}
+		field_marshal = {
+			traits = { war_hero inspirational_leader }
+			skill = 4
+			attack_skill = 4
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 3
+			legacy_id = -1
+		}
+	}
+	# Евгений Никифоров: командующий группировкой «Север»
+	RUS_yevgeny_nikiforov = {
+		name = RUS_yevgeny_nikiforov
+		portraits = {
+			army = { large = "gfx/leaders/Europe/Portrait_Europe_Generic_land_4.dds" }
+		}
+		corps_commander = {
+			traits = { infantry_officer trait_cautious }
+			skill = 3
+			attack_skill = 2
+			defense_skill = 4
+			planning_skill = 2
+			logistics_skill = 2
+			legacy_id = -1
+		}
+	}
+	# Сергей Кузовлев: командующий группировкой «Запад»
+	RUS_sergey_kuzovlev = {
+		name = RUS_sergey_kuzovlev
+		portraits = {
+			army = { large = "gfx/leaders/Europe/Portrait_Europe_Generic_land_5.dds" }
+		}
+		corps_commander = {
+			traits = { career_officer infantry_officer }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 3
+			planning_skill = 2
+			logistics_skill = 2
+			legacy_id = -1
+		}
+	}
+	# Сергей Медведев: командующий Южной группировкой
+	RUS_sergey_medvedev = {
+		name = RUS_sergey_medvedev
+		portraits = {
+			army = { large = "gfx/leaders/Europe/Portrait_Europe_Generic_land_1.dds" }
+		}
+		corps_commander = {
+			traits = { armor_officer urban_assault_specialist }
+			skill = 3
+			attack_skill = 4
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+			legacy_id = -1
+		}
+	}
+	# Андрей Иванаев: командующий группировкой «Центр»
+	RUS_andrey_ivanaev = {
+		name = RUS_andrey_ivanaev
+		portraits = {
+			army = { large = "gfx/leaders/Europe/Portrait_Europe_Generic_land_2.dds" }
+		}
+		corps_commander = {
+			traits = { infantry_officer career_officer }
+			skill = 4
+			attack_skill = 4
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 3
+			legacy_id = -1
+		}
+	}
+	# Пётр Болгарев: исполняющий обязанности командующего группировкой «Восток»
+	RUS_pyotr_bolgarev = {
+		name = RUS_pyotr_bolgarev
+		portraits = {
+			army = { large = "gfx/leaders/Europe/Portrait_Europe_Generic_land_3.dds" }
+		}
+		corps_commander = {
+			traits = { infantry_officer }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 1
+			legacy_id = -1
+		}
+	}
+	# Денис Лямин: начальник войск беспилотных систем
+	RUS_denis_lyamin = {
+		name = RUS_denis_lyamin
+		portraits = {
+			army = { large = "gfx/leaders/Europe/Portrait_Europe_Generic_land_4.dds" }
+		}
+		corps_commander = {
+			traits = { engineer_officer trickster }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 1
+			planning_skill = 3
+			logistics_skill = 1
+			legacy_id = -1
+		}
+	}
+	# Александр Моисеев: главнокомандующий ВМФ
+	RUS_aleksandr_moiseyev = {
+		name = RUS_aleksandr_moiseyev
+		portraits = {
+			navy = { large = "gfx/leaders/Europe/Portrait_Europe_Generic_navy_1.dds" }
+		}
+		navy_leader = {
+			traits = { submarine_officer }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 3
+			maneuvering_skill = 2
+			coordination_skill = 2
+			legacy_id = -1
+		}
+	}
+	# Константин Кабанцов: командующий Северным флотом
+	RUS_konstantin_kabantsov = {
+		name = RUS_konstantin_kabantsov
+		portraits = {
+			navy = { large = "gfx/leaders/Europe/Portrait_Europe_Generic_navy_2.dds" }
+		}
+		navy_leader = {
+			traits = { submarine_officer navy_career_officer }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 2
+			maneuvering_skill = 2
+			coordination_skill = 3
+			legacy_id = -1
+		}
+	}
+	# Сергей Пинчук: командующий Черноморским флотом
+	RUS_sergey_pinchuk = {
+		name = RUS_sergey_pinchuk
+		portraits = {
+			navy = { large = "gfx/leaders/Europe/Portrait_Europe_Generic_navy_3.dds" }
+		}
+		navy_leader = {
+			traits = { navy_career_officer }
+			skill = 2
+			attack_skill = 1
+			defense_skill = 3
+			maneuvering_skill = 2
+			coordination_skill = 1
+			legacy_id = -1
+		}
+	}
+	# Виктор Лиина: командующий Тихоокеанским флотом
+	RUS_viktor_liina = {
+		name = RUS_viktor_liina
+		portraits = {
+			navy = { large = "gfx/leaders/Europe/Portrait_Europe_Generic_navy_1.dds" }
+		}
+		navy_leader = {
+			traits = { submarine_officer }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			maneuvering_skill = 2
+			coordination_skill = 1
+			legacy_id = -1
+		}
+	}
+	# Сергей Липилин: командующий Балтийским флотом
+	RUS_sergey_lipilin = {
+		name = RUS_sergey_lipilin
+		portraits = {
+			navy = { large = "gfx/leaders/Europe/Portrait_Europe_Generic_navy_2.dds" }
+		}
+		navy_leader = {
+			traits = { navy_career_officer }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			maneuvering_skill = 1
+			coordination_skill = 2
+			legacy_id = -1
+		}
+	}
+	# Михаил Драпатый: главнокомандующий с июля 2026 года
+	UKR_mykhailo_drapatyi = {
+		name = UKR_mykhailo_drapatyi
+		portraits = {
+			army = { large = "gfx/leaders/Europe/Portrait_Europe_Generic_land_5.dds" }
+		}
+		field_marshal = {
+			traits = { war_hero unyielding_defender }
+			skill = 4
+			attack_skill = 3
+			defense_skill = 4
+			planning_skill = 4
+			logistics_skill = 2
+			legacy_id = -1
+		}
+	}
+	# Игорь Скибюк: начальник Генерального штаба с июля 2026 года
+	UKR_ihor_skybiuk = {
+		name = UKR_ihor_skybiuk
+		portraits = {
+			army = { large = "gfx/leaders/Europe/Portrait_Europe_Generic_land_4.dds" }
+		}
+		field_marshal = {
+			traits = { career_officer organisational_leader }
+			skill = 3
+			attack_skill = 2
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 2
+			legacy_id = -1
+		}
+	}
+	# Святослав Заяц: командующий Сухопутными войсками с сентября 2026 года
+	UKR_svyatoslav_zaits = {
+		name = UKR_svyatoslav_zaits
+		portraits = {
+			army = { large = "gfx/leaders/Europe/Portrait_Europe_Generic_land_3.dds" }
+		}
+		corps_commander = {
+			traits = { infantry_officer paratrooper }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 3
+			planning_skill = 2
+			logistics_skill = 2
+			legacy_id = -1
+		}
+	}
+	# Вадим Сухаревский: командующий морской пехотой с декабря 2026 года
+	UKR_vadym_sukharevskyi = {
+		name = UKR_vadym_sukharevskyi
+		portraits = {
+			army = { large = "gfx/leaders/Europe/Portrait_Europe_Generic_land_2.dds" }
+		}
+		corps_commander = {
+			traits = { war_hero trickster }
+			skill = 3
+			attack_skill = 2
+			defense_skill = 4
+			planning_skill = 2
+			logistics_skill = 2
+			legacy_id = -1
+		}
+	}
+	# Андрей Билецкий: командир 3-го армейского корпуса
+	UKR_andriy_biletskyi = {
+		name = UKR_andriy_biletskyi
+		portraits = {
+			army = { large = "gfx/leaders/Europe/Portrait_Europe_Generic_land_1.dds" }
+		}
+		corps_commander = {
+			traits = { media_personality infantry_officer }
+			skill = 4
+			attack_skill = 4
+			defense_skill = 4
+			planning_skill = 3
+			logistics_skill = 2
+			legacy_id = -1
+		}
+	}
+	# Денис Прокопенко: командир 1-го корпуса Национальной гвардии
+	UKR_denys_prokopenko = {
+		name = UKR_denys_prokopenko
+		portraits = {
+			army = { large = "gfx/leaders/Europe/Portrait_Europe_Generic_land_5.dds" }
+		}
+		corps_commander = {
+			traits = { war_hero urban_assault_specialist }
+			skill = 4
+			attack_skill = 3
+			defense_skill = 5
+			planning_skill = 3
+			logistics_skill = 2
+			legacy_id = -1
+		}
+	}
+	# Евгений Ласийчук: командир 7-го корпуса десантно-штурмовых войск
+	UKR_yevhen_lasiichuk = {
+		name = UKR_yevhen_lasiichuk
+		portraits = {
+			army = { large = "gfx/leaders/Europe/Portrait_Europe_Generic_land_4.dds" }
+		}
+		corps_commander = {
+			traits = { infantry_officer paratrooper }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 4
+			planning_skill = 2
+			logistics_skill = 1
+			legacy_id = -1
+		}
+	}
+	# Дмитрий Волошин: командир 8-го корпуса десантно-штурмовых войск
+	UKR_dmytro_voloshyn = {
+		name = UKR_dmytro_voloshyn
+		portraits = {
+			army = { large = "gfx/leaders/Europe/Portrait_Europe_Generic_land_3.dds" }
+		}
+		corps_commander = {
+			traits = { career_officer paratrooper }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 3
+			planning_skill = 2
+			logistics_skill = 2
+			legacy_id = -1
+		}
+	}
+	# Артём Богомолов: командир 10-го армейского корпуса
+	UKR_artem_bohomolov = {
+		name = UKR_artem_bohomolov
+		portraits = {
+			army = { large = "gfx/leaders/Europe/Portrait_Europe_Generic_land_2.dds" }
+		}
+		corps_commander = {
+			traits = { infantry_officer }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 3
+			planning_skill = 1
+			logistics_skill = 1
+			legacy_id = -1
+		}
+	}
+	# Виталий Нащубский: командир 9-го армейского корпуса с декабря 2026 года
+	UKR_vitalii_nashchubskyi = {
+		name = UKR_vitalii_nashchubskyi
+		portraits = {
+			army = { large = "gfx/leaders/Europe/Portrait_Europe_Generic_land_1.dds" }
+		}
+		corps_commander = {
+			traits = { career_officer }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 1
+			legacy_id = -1
+		}
+	}
+	# Алексей Неижпапа: командующий Военно-морскими силами
+	UKR_oleksiy_neizhpapa = {
+		name = UKR_oleksiy_neizhpapa
+		portraits = {
+			navy = { large = "gfx/leaders/Europe/Portrait_Europe_Generic_navy_3.dds" }
+		}
+		navy_leader = {
+			traits = { navy_career_officer green_water_expert }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 3
+			maneuvering_skill = 2
+			coordination_skill = 2
+			legacy_id = -1
+		}
+	}
+}
