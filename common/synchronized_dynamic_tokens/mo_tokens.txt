@@ -1,0 +1,5 @@
+mo_survival_industry_buildings
+mo_survival_population_buildings
+mo_survival_stockpile_buildings
+mo_survival_command_buildings
+mo_survival_bmd_buildings

@@ -70,7 +70,7 @@ units = {
 		task_force = {
 			name = "Ударная группа «Шаньдун»"
 			location = 11981
-			ship = { name = "Шаньдун" definition = carrier equipment = { carrier_2 = { amount = 1 owner = CHI } } air_wings = { cv_fighter_equipment_2 = { owner = "CHI" amount = 30 } } }
+			ship = { name = "Шаньдун" definition = carrier equipment = { carrier_2 = { amount = 1 owner = CHI } } }
 			ship = { name = "Далянь" definition = heavy_cruiser equipment = { heavy_cruiser_4 = { amount = 1 owner = CHI } } }
 			ship = { name = "Яньань" definition = heavy_cruiser equipment = { heavy_cruiser_4 = { amount = 1 owner = CHI } } }
 			ship = { name = "Цзуньи" definition = heavy_cruiser equipment = { heavy_cruiser_4 = { amount = 1 owner = CHI } } }
@@ -91,7 +91,7 @@ units = {
 		task_force = {
 			name = "Ударная группа «Фуцзянь»"
 			location = 11981
-			ship = { name = "Фуцзянь" definition = carrier equipment = { carrier_3 = { amount = 1 owner = CHI } } air_wings = { cv_fighter_equipment_2 = { owner = "CHI" amount = 40 } } }
+			ship = { name = "Фуцзянь" definition = carrier equipment = { carrier_3 = { amount = 1 owner = CHI } } }
 			ship = { name = "Чжаньцзян" definition = destroyer equipment = { destroyer_4 = { amount = 1 owner = CHI } } }
 			ship = { name = "Баотоу" definition = destroyer equipment = { destroyer_4 = { amount = 1 owner = CHI } } }
 			ship = { name = "Шаосин" definition = destroyer equipment = { destroyer_4 = { amount = 1 owner = CHI } } }
@@ -137,7 +137,7 @@ units = {
 		task_force = {
 			name = "Ударная группа «Ляонин»"
 			location = 10000
-			ship = { name = "Ляонин" definition = carrier equipment = { carrier_2 = { amount = 1 owner = CHI } } air_wings = { cv_fighter_equipment_2 = { owner = "CHI" amount = 24 } } }
+			ship = { name = "Ляонин" definition = carrier equipment = { carrier_2 = { amount = 1 owner = CHI } } }
 			ship = { name = "Лхаса" definition = heavy_cruiser equipment = { heavy_cruiser_4 = { amount = 1 owner = CHI } } }
 			ship = { name = "Аньшань" definition = heavy_cruiser equipment = { heavy_cruiser_4 = { amount = 1 owner = CHI } } }
 			ship = { name = "Синин" definition = destroyer equipment = { destroyer_4 = { amount = 1 owner = CHI } } }

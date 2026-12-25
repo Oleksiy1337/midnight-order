@@ -16,4 +16,11 @@ air_wings = {
 	26 = { # Falkland Islands
 		fighter_equipment_3 = { owner = "ENG" amount = 4 } # Typhoon
 	}
+	# Палубная авиация: ключ — имя корабля из файла флота
+	"HMS Prince of Wales" = {
+		cv_fighter_equipment_3 = { owner = "ENG" amount = 24 }
+	}
+	"HMS Queen Elizabeth" = {
+		cv_fighter_equipment_3 = { owner = "ENG" amount = 12 }
+	}
 }

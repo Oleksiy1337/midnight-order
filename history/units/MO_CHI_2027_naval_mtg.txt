@@ -70,7 +70,7 @@ units = {
 		task_force = {
 			name = "Ударная группа «Шаньдун»"
 			location = 11981
-			ship = { name = "Шаньдун" definition = carrier start_experience_factor = 0.2 equipment = { ship_hull_carrier_2 = { amount = 1 owner = CHI version_name = "Тип 001 и 002 «Ляонин»" } } air_wings = { cv_small_plane_airframe_2 = { owner = "CHI" amount = 30 version_name = "J-15T" } } }
+			ship = { name = "Шаньдун" definition = carrier start_experience_factor = 0.2 equipment = { ship_hull_carrier_2 = { amount = 1 owner = CHI version_name = "Тип 001 и 002 «Ляонин»" } } }
 			ship = { name = "Далянь" definition = heavy_cruiser start_experience_factor = 0.2 equipment = { ship_hull_cruiser_4 = { amount = 1 owner = CHI version_name = "Тип 055" } } }
 			ship = { name = "Яньань" definition = heavy_cruiser start_experience_factor = 0.2 equipment = { ship_hull_cruiser_4 = { amount = 1 owner = CHI version_name = "Тип 055" } } }
 			ship = { name = "Цзуньи" definition = heavy_cruiser start_experience_factor = 0.2 equipment = { ship_hull_cruiser_4 = { amount = 1 owner = CHI version_name = "Тип 055" } } }
@@ -91,7 +91,7 @@ units = {
 		task_force = {
 			name = "Ударная группа «Фуцзянь»"
 			location = 11981
-			ship = { name = "Фуцзянь" definition = carrier start_experience_factor = 0.2 equipment = { ship_hull_carrier_3 = { amount = 1 owner = CHI version_name = "Тип 003 «Фуцзянь»" } } air_wings = { cv_small_plane_airframe_2 = { owner = "CHI" amount = 40 version_name = "J-15T" } } }
+			ship = { name = "Фуцзянь" definition = carrier start_experience_factor = 0.2 equipment = { ship_hull_carrier_3 = { amount = 1 owner = CHI version_name = "Тип 003 «Фуцзянь»" } } }
 			ship = { name = "Чжаньцзян" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_4 = { amount = 1 owner = CHI version_name = "Тип 052D" } } }
 			ship = { name = "Баотоу" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_4 = { amount = 1 owner = CHI version_name = "Тип 052D" } } }
 			ship = { name = "Шаосин" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_4 = { amount = 1 owner = CHI version_name = "Тип 052D" } } }
@@ -137,7 +137,7 @@ units = {
 		task_force = {
 			name = "Ударная группа «Ляонин»"
 			location = 10000
-			ship = { name = "Ляонин" definition = carrier start_experience_factor = 0.2 equipment = { ship_hull_carrier_2 = { amount = 1 owner = CHI version_name = "Тип 001 и 002 «Ляонин»" } } air_wings = { cv_small_plane_airframe_2 = { owner = "CHI" amount = 24 version_name = "J-15T" } } }
+			ship = { name = "Ляонин" definition = carrier start_experience_factor = 0.2 equipment = { ship_hull_carrier_2 = { amount = 1 owner = CHI version_name = "Тип 001 и 002 «Ляонин»" } } }
 			ship = { name = "Лхаса" definition = heavy_cruiser start_experience_factor = 0.2 equipment = { ship_hull_cruiser_4 = { amount = 1 owner = CHI version_name = "Тип 055" } } }
 			ship = { name = "Аньшань" definition = heavy_cruiser start_experience_factor = 0.2 equipment = { ship_hull_cruiser_4 = { amount = 1 owner = CHI version_name = "Тип 055" } } }
 			ship = { name = "Синин" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_4 = { amount = 1 owner = CHI version_name = "Тип 052D" } } }

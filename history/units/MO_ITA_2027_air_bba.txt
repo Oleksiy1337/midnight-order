@@ -16,4 +16,11 @@ air_wings = {
 		small_plane_airframe_3 = { owner = "ITA" amount = 24 version_name = "Typhoon" }
 		large_plane_maritime_patrol_plane_airframe_1 = { owner = "ITA" amount = 6 version_name = "P-3C Orion" }
 	}
+	# Палубная авиация: ключ — имя корабля из файла флота
+	"Cavour" = {
+		cv_small_plane_airframe_4 = { owner = "ITA" amount = 12 version_name = "F-35B" }
+	}
+	"Trieste" = {
+		cv_small_plane_airframe_4 = { owner = "ITA" amount = 6 version_name = "F-35B" }
+	}
 }

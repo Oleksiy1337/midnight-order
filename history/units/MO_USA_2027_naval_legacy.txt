@@ -6,7 +6,7 @@ units = {
 		task_force = {
 			name = "Ударная группа «Джеральд Форд»"
 			location = 788
-			ship = { name = "USS Gerald R. Ford" definition = carrier equipment = { carrier_3 = { amount = 1 owner = USA } } air_wings = { cv_fighter_equipment_3 = { owner = "USA" amount = 40 } cv_fighter_equipment_3 = { owner = "USA" amount = 10 } } }
+			ship = { name = "USS Gerald R. Ford" definition = carrier equipment = { carrier_3 = { amount = 1 owner = USA } } }
 			ship = { name = "USS Bainbridge" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = USA } } }
 			ship = { name = "USS Mahan" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = USA } } }
 			ship = { name = "USS Winston S. Churchill" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = USA } } }
@@ -15,7 +15,7 @@ units = {
 		task_force = {
 			name = "Ударная группа «Гарри Трумэн»"
 			location = 788
-			ship = { name = "USS Harry S. Truman" definition = carrier equipment = { carrier_3 = { amount = 1 owner = USA } } air_wings = { cv_fighter_equipment_3 = { owner = "USA" amount = 50 } } }
+			ship = { name = "USS Harry S. Truman" definition = carrier equipment = { carrier_3 = { amount = 1 owner = USA } } }
 			ship = { name = "USS Gettysburg" definition = heavy_cruiser equipment = { heavy_cruiser_3 = { amount = 1 owner = USA } } }
 			ship = { name = "USS Stout" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = USA } } }
 			ship = { name = "USS Jason Dunham" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = USA } } }
@@ -24,7 +24,7 @@ units = {
 		task_force = {
 			name = "Ударная группа «Джордж Буш»"
 			location = 788
-			ship = { name = "USS George H. W. Bush" definition = carrier equipment = { carrier_3 = { amount = 1 owner = USA } } air_wings = { cv_fighter_equipment_3 = { owner = "USA" amount = 50 } } }
+			ship = { name = "USS George H. W. Bush" definition = carrier equipment = { carrier_3 = { amount = 1 owner = USA } } }
 			ship = { name = "USS Truxtun" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = USA } } }
 			ship = { name = "USS Farragut" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = USA } } }
 			ship = { name = "USS Forrest Sherman" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = USA } } }
@@ -51,7 +51,7 @@ units = {
 		task_force = {
 			name = "Десантная группа «Иводзима»"
 			location = 788
-			ship = { name = "USS Iwo Jima" definition = carrier equipment = { carrier_2 = { amount = 1 owner = USA } } air_wings = { cv_fighter_equipment_3 = { owner = "USA" amount = 10 } } }
+			ship = { name = "USS Iwo Jima" definition = carrier equipment = { carrier_2 = { amount = 1 owner = USA } } }
 			ship = { name = "USS Kearsarge" definition = carrier equipment = { carrier_2 = { amount = 1 owner = USA } } }
 			ship = { name = "USS Bataan" definition = carrier equipment = { carrier_2 = { amount = 1 owner = USA } } }
 			ship = { name = "USS Wasp" definition = carrier equipment = { carrier_2 = { amount = 1 owner = USA } } }
@@ -90,7 +90,7 @@ units = {
 		task_force = {
 			name = "Ударная группа «Теодор Рузвельт»"
 			location = 1562
-			ship = { name = "USS Theodore Roosevelt" definition = carrier equipment = { carrier_3 = { amount = 1 owner = USA } } air_wings = { cv_fighter_equipment_3 = { owner = "USA" amount = 50 } } }
+			ship = { name = "USS Theodore Roosevelt" definition = carrier equipment = { carrier_3 = { amount = 1 owner = USA } } }
 			ship = { name = "USS Halsey" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = USA } } }
 			ship = { name = "USS Russell" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = USA } } }
 			ship = { name = "USS Daniel Inouye" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = USA } } }
@@ -99,7 +99,7 @@ units = {
 		task_force = {
 			name = "Ударная группа «Карл Винсон»"
 			location = 1562
-			ship = { name = "USS Carl Vinson" definition = carrier equipment = { carrier_3 = { amount = 1 owner = USA } } air_wings = { cv_fighter_equipment_3 = { owner = "USA" amount = 40 } cv_fighter_equipment_3 = { owner = "USA" amount = 10 } } }
+			ship = { name = "USS Carl Vinson" definition = carrier equipment = { carrier_3 = { amount = 1 owner = USA } } }
 			ship = { name = "USS Princeton" definition = heavy_cruiser equipment = { heavy_cruiser_3 = { amount = 1 owner = USA } } }
 			ship = { name = "USS Sterett" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = USA } } }
 			ship = { name = "USS William P. Lawrence" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = USA } } }
@@ -109,7 +109,7 @@ units = {
 			name = "Ударная группа «Нимиц»"
 			location = 7315
 			ship = { name = "USS Nimitz" definition = carrier equipment = { carrier_3 = { amount = 1 owner = USA } } }
-			ship = { name = "USS Ronald Reagan" definition = carrier equipment = { carrier_3 = { amount = 1 owner = USA } } air_wings = { cv_fighter_equipment_3 = { owner = "USA" amount = 40 } } }
+			ship = { name = "USS Ronald Reagan" definition = carrier equipment = { carrier_3 = { amount = 1 owner = USA } } }
 			ship = { name = "USS Gridley" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = USA } } }
 			ship = { name = "USS Wayne E. Meyer" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = USA } } }
 			ship = { name = "USS Kidd" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = USA } } }
@@ -129,7 +129,7 @@ units = {
 		task_force = {
 			name = "Десантная группа «Макин-Айленд»"
 			location = 1562
-			ship = { name = "USS Makin Island" definition = carrier equipment = { carrier_2 = { amount = 1 owner = USA } } air_wings = { cv_fighter_equipment_3 = { owner = "USA" amount = 10 } } }
+			ship = { name = "USS Makin Island" definition = carrier equipment = { carrier_2 = { amount = 1 owner = USA } } }
 			ship = { name = "USS Boxer" definition = carrier equipment = { carrier_2 = { amount = 1 owner = USA } } }
 			ship = { name = "USS Essex" definition = carrier equipment = { carrier_2 = { amount = 1 owner = USA } } }
 			ship = { name = "USS Manchester" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = USA } } }
@@ -177,7 +177,7 @@ units = {
 		task_force = {
 			name = "Ударная группа «Авраам Линкольн»"
 			location = 13208
-			ship = { name = "USS Abraham Lincoln" definition = carrier equipment = { carrier_3 = { amount = 1 owner = USA } } air_wings = { cv_fighter_equipment_3 = { owner = "USA" amount = 40 } cv_fighter_equipment_3 = { owner = "USA" amount = 10 } } }
+			ship = { name = "USS Abraham Lincoln" definition = carrier equipment = { carrier_3 = { amount = 1 owner = USA } } }
 			ship = { name = "USS Spruance" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = USA } } }
 			ship = { name = "USS Fitzgerald" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = USA } } }
 			ship = { name = "USS McFaul" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = USA } } }
@@ -186,7 +186,7 @@ units = {
 		task_force = {
 			name = "Ударная группа «Дуайт Эйзенхауэр»"
 			location = 13208
-			ship = { name = "USS Dwight D. Eisenhower" definition = carrier equipment = { carrier_3 = { amount = 1 owner = USA } } air_wings = { cv_fighter_equipment_3 = { owner = "USA" amount = 50 } } }
+			ship = { name = "USS Dwight D. Eisenhower" definition = carrier equipment = { carrier_3 = { amount = 1 owner = USA } } }
 			ship = { name = "USS Nitze" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = USA } } }
 			ship = { name = "USS Oscar Austin" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = USA } } }
 			ship = { name = "USS Roosevelt" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = USA } } }
@@ -205,7 +205,7 @@ units = {
 		task_force = {
 			name = "Ударная группа «Джордж Вашингтон»"
 			location = 9998
-			ship = { name = "USS George Washington" definition = carrier equipment = { carrier_3 = { amount = 1 owner = USA } } air_wings = { cv_fighter_equipment_3 = { owner = "USA" amount = 40 } cv_fighter_equipment_3 = { owner = "USA" amount = 10 } } }
+			ship = { name = "USS George Washington" definition = carrier equipment = { carrier_3 = { amount = 1 owner = USA } } }
 			ship = { name = "USS Robert Smalls" definition = heavy_cruiser equipment = { heavy_cruiser_3 = { amount = 1 owner = USA } } }
 			ship = { name = "USS Higgins" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = USA } } }
 			ship = { name = "USS Shoup" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = USA } } }
@@ -219,8 +219,8 @@ units = {
 		task_force = {
 			name = "Десантная группа «Триполи»"
 			location = 9998
-			ship = { name = "USS Tripoli" definition = carrier equipment = { carrier_2 = { amount = 1 owner = USA } } air_wings = { cv_fighter_equipment_3 = { owner = "USA" amount = 20 } } }
-			ship = { name = "USS America" definition = carrier equipment = { carrier_2 = { amount = 1 owner = USA } } air_wings = { cv_fighter_equipment_3 = { owner = "USA" amount = 20 } } }
+			ship = { name = "USS Tripoli" definition = carrier equipment = { carrier_2 = { amount = 1 owner = USA } } }
+			ship = { name = "USS America" definition = carrier equipment = { carrier_2 = { amount = 1 owner = USA } } }
 		}
 	}
 }

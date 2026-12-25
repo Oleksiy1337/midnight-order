@@ -23,4 +23,8 @@ air_wings = {
 	69 = { # French Polynesia
 		transport_plane_equipment_2 = { owner = "FRA" amount = 4 }
 	}
+	# Палубная авиация: ключ — имя корабля из файла флота
+	"Charles de Gaulle" = {
+		cv_small_plane_airframe_3 = { owner = "FRA" amount = 30 version_name = "Rafale M" }
+	}
 }

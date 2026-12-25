@@ -6,7 +6,7 @@ units = {
 		task_force = {
 			name = "Авианосная группа «Викрамадитья»"
 			location = 1349
-			ship = { name = "INS Vikramaditya" definition = carrier equipment = { carrier_2 = { amount = 1 owner = RAJ } } air_wings = { cv_fighter_equipment_2 = { owner = "RAJ" amount = 24 } } }
+			ship = { name = "INS Vikramaditya" definition = carrier equipment = { carrier_2 = { amount = 1 owner = RAJ } } }
 			ship = { name = "INS Kolkata" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = RAJ } } }
 			ship = { name = "INS Kochi" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = RAJ } } }
 			ship = { name = "INS Chennai" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = RAJ } } }
@@ -44,7 +44,7 @@ units = {
 		task_force = {
 			name = "Авианосная группа «Викрант»"
 			location = 10255
-			ship = { name = "INS Vikrant" definition = carrier equipment = { carrier_2 = { amount = 1 owner = RAJ } } air_wings = { cv_fighter_equipment_2 = { owner = "RAJ" amount = 24 } } }
+			ship = { name = "INS Vikrant" definition = carrier equipment = { carrier_2 = { amount = 1 owner = RAJ } } }
 			ship = { name = "INS Visakhapatnam" definition = destroyer equipment = { destroyer_4 = { amount = 1 owner = RAJ } } }
 			ship = { name = "INS Delhi" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = RAJ } } }
 			ship = { name = "INS Mysore" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = RAJ } } }

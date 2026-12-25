@@ -6,7 +6,7 @@ units = {
 		task_force = {
 			name = "Ударная группа «Джеральд Форд»"
 			location = 788
-			ship = { name = "USS Gerald R. Ford" definition = carrier start_experience_factor = 0.2 equipment = { ship_hull_carrier_3 = { amount = 1 owner = USA version_name = "Тип «Джеральд Форд»" } } air_wings = { cv_small_plane_airframe_3 = { owner = "USA" amount = 40 version_name = "F/A-18E Super Hornet" } cv_small_plane_airframe_4 = { owner = "USA" amount = 10 version_name = "F-35C" } } }
+			ship = { name = "USS Gerald R. Ford" definition = carrier start_experience_factor = 0.2 equipment = { ship_hull_carrier_3 = { amount = 1 owner = USA version_name = "Тип «Джеральд Форд»" } } }
 			ship = { name = "USS Bainbridge" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = USA version_name = "Тип «Арли Бёрк», серия IIA" } } }
 			ship = { name = "USS Mahan" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = USA version_name = "Тип «Арли Бёрк», серия IIA" } } }
 			ship = { name = "USS Winston S. Churchill" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = USA version_name = "Тип «Арли Бёрк», серия IIA" } } }
@@ -15,7 +15,7 @@ units = {
 		task_force = {
 			name = "Ударная группа «Гарри Трумэн»"
 			location = 788
-			ship = { name = "USS Harry S. Truman" definition = carrier start_experience_factor = 0.2 equipment = { ship_hull_carrier_3 = { amount = 1 owner = USA version_name = "Тип «Нимиц»" } } air_wings = { cv_small_plane_airframe_3 = { owner = "USA" amount = 50 version_name = "F/A-18E Super Hornet" } } }
+			ship = { name = "USS Harry S. Truman" definition = carrier start_experience_factor = 0.2 equipment = { ship_hull_carrier_3 = { amount = 1 owner = USA version_name = "Тип «Нимиц»" } } }
 			ship = { name = "USS Gettysburg" definition = heavy_cruiser start_experience_factor = 0.2 equipment = { ship_hull_cruiser_3 = { amount = 1 owner = USA version_name = "Тип «Тикондерога»" } } }
 			ship = { name = "USS Stout" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = USA version_name = "Тип «Арли Бёрк», серия IIA" } } }
 			ship = { name = "USS Jason Dunham" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = USA version_name = "Тип «Арли Бёрк», серия IIA" } } }
@@ -24,7 +24,7 @@ units = {
 		task_force = {
 			name = "Ударная группа «Джордж Буш»"
 			location = 788
-			ship = { name = "USS George H. W. Bush" definition = carrier start_experience_factor = 0.2 equipment = { ship_hull_carrier_3 = { amount = 1 owner = USA version_name = "Тип «Нимиц»" } } air_wings = { cv_small_plane_airframe_3 = { owner = "USA" amount = 50 version_name = "F/A-18E Super Hornet" } } }
+			ship = { name = "USS George H. W. Bush" definition = carrier start_experience_factor = 0.2 equipment = { ship_hull_carrier_3 = { amount = 1 owner = USA version_name = "Тип «Нимиц»" } } }
 			ship = { name = "USS Truxtun" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = USA version_name = "Тип «Арли Бёрк», серия IIA" } } }
 			ship = { name = "USS Farragut" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = USA version_name = "Тип «Арли Бёрк», серия IIA" } } }
 			ship = { name = "USS Forrest Sherman" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = USA version_name = "Тип «Арли Бёрк», серия IIA" } } }
@@ -51,7 +51,7 @@ units = {
 		task_force = {
 			name = "Десантная группа «Иводзима»"
 			location = 788
-			ship = { name = "USS Iwo Jima" definition = carrier start_experience_factor = 0.2 equipment = { ship_hull_carrier_2 = { amount = 1 owner = USA version_name = "Тип «Америка» и «Уосп»" } } air_wings = { cv_small_plane_airframe_4 = { owner = "USA" amount = 10 version_name = "F-35B" } } }
+			ship = { name = "USS Iwo Jima" definition = carrier start_experience_factor = 0.2 equipment = { ship_hull_carrier_2 = { amount = 1 owner = USA version_name = "Тип «Америка» и «Уосп»" } } }
 			ship = { name = "USS Kearsarge" definition = carrier start_experience_factor = 0.2 equipment = { ship_hull_carrier_2 = { amount = 1 owner = USA version_name = "Тип «Америка» и «Уосп»" } } }
 			ship = { name = "USS Bataan" definition = carrier start_experience_factor = 0.2 equipment = { ship_hull_carrier_2 = { amount = 1 owner = USA version_name = "Тип «Америка» и «Уосп»" } } }
 			ship = { name = "USS Wasp" definition = carrier start_experience_factor = 0.2 equipment = { ship_hull_carrier_2 = { amount = 1 owner = USA version_name = "Тип «Америка» и «Уосп»" } } }
@@ -90,7 +90,7 @@ units = {
 		task_force = {
 			name = "Ударная группа «Теодор Рузвельт»"
 			location = 1562
-			ship = { name = "USS Theodore Roosevelt" definition = carrier start_experience_factor = 0.2 equipment = { ship_hull_carrier_3 = { amount = 1 owner = USA version_name = "Тип «Нимиц»" } } air_wings = { cv_small_plane_airframe_3 = { owner = "USA" amount = 50 version_name = "F/A-18E Super Hornet" } } }
+			ship = { name = "USS Theodore Roosevelt" definition = carrier start_experience_factor = 0.2 equipment = { ship_hull_carrier_3 = { amount = 1 owner = USA version_name = "Тип «Нимиц»" } } }
 			ship = { name = "USS Halsey" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = USA version_name = "Тип «Арли Бёрк», серия IIA" } } }
 			ship = { name = "USS Russell" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = USA version_name = "Тип «Арли Бёрк», серия IIA" } } }
 			ship = { name = "USS Daniel Inouye" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = USA version_name = "Тип «Арли Бёрк», серия IIA" } } }
@@ -99,7 +99,7 @@ units = {
 		task_force = {
 			name = "Ударная группа «Карл Винсон»"
 			location = 1562
-			ship = { name = "USS Carl Vinson" definition = carrier start_experience_factor = 0.2 equipment = { ship_hull_carrier_3 = { amount = 1 owner = USA version_name = "Тип «Нимиц»" } } air_wings = { cv_small_plane_airframe_3 = { owner = "USA" amount = 40 version_name = "F/A-18E Super Hornet" } cv_small_plane_airframe_4 = { owner = "USA" amount = 10 version_name = "F-35C" } } }
+			ship = { name = "USS Carl Vinson" definition = carrier start_experience_factor = 0.2 equipment = { ship_hull_carrier_3 = { amount = 1 owner = USA version_name = "Тип «Нимиц»" } } }
 			ship = { name = "USS Princeton" definition = heavy_cruiser start_experience_factor = 0.2 equipment = { ship_hull_cruiser_3 = { amount = 1 owner = USA version_name = "Тип «Тикондерога»" } } }
 			ship = { name = "USS Sterett" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = USA version_name = "Тип «Арли Бёрк», серия IIA" } } }
 			ship = { name = "USS William P. Lawrence" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = USA version_name = "Тип «Арли Бёрк», серия IIA" } } }
@@ -109,7 +109,7 @@ units = {
 			name = "Ударная группа «Нимиц»"
 			location = 7315
 			ship = { name = "USS Nimitz" definition = carrier start_experience_factor = 0.2 equipment = { ship_hull_carrier_3 = { amount = 1 owner = USA version_name = "Тип «Нимиц»" } } }
-			ship = { name = "USS Ronald Reagan" definition = carrier start_experience_factor = 0.2 equipment = { ship_hull_carrier_3 = { amount = 1 owner = USA version_name = "Тип «Нимиц»" } } air_wings = { cv_small_plane_airframe_3 = { owner = "USA" amount = 40 version_name = "F/A-18E Super Hornet" } } }
+			ship = { name = "USS Ronald Reagan" definition = carrier start_experience_factor = 0.2 equipment = { ship_hull_carrier_3 = { amount = 1 owner = USA version_name = "Тип «Нимиц»" } } }
 			ship = { name = "USS Gridley" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = USA version_name = "Тип «Арли Бёрк», серия IIA" } } }
 			ship = { name = "USS Wayne E. Meyer" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = USA version_name = "Тип «Арли Бёрк», серия IIA" } } }
 			ship = { name = "USS Kidd" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = USA version_name = "Тип «Арли Бёрк», серия IIA" } } }
@@ -129,7 +129,7 @@ units = {
 		task_force = {
 			name = "Десантная группа «Макин-Айленд»"
 			location = 1562
-			ship = { name = "USS Makin Island" definition = carrier start_experience_factor = 0.2 equipment = { ship_hull_carrier_2 = { amount = 1 owner = USA version_name = "Тип «Америка» и «Уосп»" } } air_wings = { cv_small_plane_airframe_4 = { owner = "USA" amount = 10 version_name = "F-35B" } } }
+			ship = { name = "USS Makin Island" definition = carrier start_experience_factor = 0.2 equipment = { ship_hull_carrier_2 = { amount = 1 owner = USA version_name = "Тип «Америка» и «Уосп»" } } }
 			ship = { name = "USS Boxer" definition = carrier start_experience_factor = 0.2 equipment = { ship_hull_carrier_2 = { amount = 1 owner = USA version_name = "Тип «Америка» и «Уосп»" } } }
 			ship = { name = "USS Essex" definition = carrier start_experience_factor = 0.2 equipment = { ship_hull_carrier_2 = { amount = 1 owner = USA version_name = "Тип «Америка» и «Уосп»" } } }
 			ship = { name = "USS Manchester" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = USA version_name = "Тип «Фридом» и «Индепенденс»" } } }
@@ -177,7 +177,7 @@ units = {
 		task_force = {
 			name = "Ударная группа «Авраам Линкольн»"
 			location = 13208
-			ship = { name = "USS Abraham Lincoln" definition = carrier start_experience_factor = 0.2 equipment = { ship_hull_carrier_3 = { amount = 1 owner = USA version_name = "Тип «Нимиц»" } } air_wings = { cv_small_plane_airframe_3 = { owner = "USA" amount = 40 version_name = "F/A-18E Super Hornet" } cv_small_plane_airframe_4 = { owner = "USA" amount = 10 version_name = "F-35C" } } }
+			ship = { name = "USS Abraham Lincoln" definition = carrier start_experience_factor = 0.2 equipment = { ship_hull_carrier_3 = { amount = 1 owner = USA version_name = "Тип «Нимиц»" } } }
 			ship = { name = "USS Spruance" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = USA version_name = "Тип «Арли Бёрк», серия IIA" } } }
 			ship = { name = "USS Fitzgerald" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = USA version_name = "Тип «Арли Бёрк», серия IIA" } } }
 			ship = { name = "USS McFaul" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = USA version_name = "Тип «Арли Бёрк», серия IIA" } } }
@@ -186,7 +186,7 @@ units = {
 		task_force = {
 			name = "Ударная группа «Дуайт Эйзенхауэр»"
 			location = 13208
-			ship = { name = "USS Dwight D. Eisenhower" definition = carrier start_experience_factor = 0.2 equipment = { ship_hull_carrier_3 = { amount = 1 owner = USA version_name = "Тип «Нимиц»" } } air_wings = { cv_small_plane_airframe_3 = { owner = "USA" amount = 50 version_name = "F/A-18E Super Hornet" } } }
+			ship = { name = "USS Dwight D. Eisenhower" definition = carrier start_experience_factor = 0.2 equipment = { ship_hull_carrier_3 = { amount = 1 owner = USA version_name = "Тип «Нимиц»" } } }
 			ship = { name = "USS Nitze" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = USA version_name = "Тип «Арли Бёрк», серия IIA" } } }
 			ship = { name = "USS Oscar Austin" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = USA version_name = "Тип «Арли Бёрк», серия IIA" } } }
 			ship = { name = "USS Roosevelt" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = USA version_name = "Тип «Арли Бёрк», серия IIA" } } }
@@ -205,7 +205,7 @@ units = {
 		task_force = {
 			name = "Ударная группа «Джордж Вашингтон»"
 			location = 9998
-			ship = { name = "USS George Washington" definition = carrier start_experience_factor = 0.2 equipment = { ship_hull_carrier_3 = { amount = 1 owner = USA version_name = "Тип «Нимиц»" } } air_wings = { cv_small_plane_airframe_3 = { owner = "USA" amount = 40 version_name = "F/A-18E Super Hornet" } cv_small_plane_airframe_4 = { owner = "USA" amount = 10 version_name = "F-35C" } } }
+			ship = { name = "USS George Washington" definition = carrier start_experience_factor = 0.2 equipment = { ship_hull_carrier_3 = { amount = 1 owner = USA version_name = "Тип «Нимиц»" } } }
 			ship = { name = "USS Robert Smalls" definition = heavy_cruiser start_experience_factor = 0.2 equipment = { ship_hull_cruiser_3 = { amount = 1 owner = USA version_name = "Тип «Тикондерога»" } } }
 			ship = { name = "USS Higgins" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = USA version_name = "Тип «Арли Бёрк», серия IIA" } } }
 			ship = { name = "USS Shoup" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = USA version_name = "Тип «Арли Бёрк», серия IIA" } } }
@@ -219,8 +219,8 @@ units = {
 		task_force = {
 			name = "Десантная группа «Триполи»"
 			location = 9998
-			ship = { name = "USS Tripoli" definition = carrier start_experience_factor = 0.2 equipment = { ship_hull_carrier_2 = { amount = 1 owner = USA version_name = "Тип «Америка» и «Уосп»" } } air_wings = { cv_small_plane_airframe_4 = { owner = "USA" amount = 20 version_name = "F-35B" } } }
-			ship = { name = "USS America" definition = carrier start_experience_factor = 0.2 equipment = { ship_hull_carrier_2 = { amount = 1 owner = USA version_name = "Тип «Америка» и «Уосп»" } } air_wings = { cv_small_plane_airframe_4 = { owner = "USA" amount = 20 version_name = "F-35B" } } }
+			ship = { name = "USS Tripoli" definition = carrier start_experience_factor = 0.2 equipment = { ship_hull_carrier_2 = { amount = 1 owner = USA version_name = "Тип «Америка» и «Уосп»" } } }
+			ship = { name = "USS America" definition = carrier start_experience_factor = 0.2 equipment = { ship_hull_carrier_2 = { amount = 1 owner = USA version_name = "Тип «Америка» и «Уосп»" } } }
 		}
 	}
 }

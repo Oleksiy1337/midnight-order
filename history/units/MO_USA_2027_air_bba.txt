@@ -93,4 +93,48 @@ air_wings = {
 		small_plane_airframe_4 = { owner = "USA" amount = 24 version_name = "F-22A" }
 		transport_plane_equipment_2 = { owner = "USA" amount = 12 }
 	}
+	# Палубная авиация: ключ — имя корабля из файла флота
+	"USS Gerald R. Ford" = {
+		cv_small_plane_airframe_3 = { owner = "USA" amount = 40 version_name = "F/A-18E Super Hornet" }
+		cv_small_plane_airframe_4 = { owner = "USA" amount = 10 version_name = "F-35C" }
+	}
+	"USS Harry S. Truman" = {
+		cv_small_plane_airframe_3 = { owner = "USA" amount = 50 version_name = "F/A-18E Super Hornet" }
+	}
+	"USS George H. W. Bush" = {
+		cv_small_plane_airframe_3 = { owner = "USA" amount = 50 version_name = "F/A-18E Super Hornet" }
+	}
+	"USS Iwo Jima" = {
+		cv_small_plane_airframe_4 = { owner = "USA" amount = 10 version_name = "F-35B" }
+	}
+	"USS Theodore Roosevelt" = {
+		cv_small_plane_airframe_3 = { owner = "USA" amount = 50 version_name = "F/A-18E Super Hornet" }
+	}
+	"USS Carl Vinson" = {
+		cv_small_plane_airframe_3 = { owner = "USA" amount = 40 version_name = "F/A-18E Super Hornet" }
+		cv_small_plane_airframe_4 = { owner = "USA" amount = 10 version_name = "F-35C" }
+	}
+	"USS Ronald Reagan" = {
+		cv_small_plane_airframe_3 = { owner = "USA" amount = 40 version_name = "F/A-18E Super Hornet" }
+	}
+	"USS Makin Island" = {
+		cv_small_plane_airframe_4 = { owner = "USA" amount = 10 version_name = "F-35B" }
+	}
+	"USS Abraham Lincoln" = {
+		cv_small_plane_airframe_3 = { owner = "USA" amount = 40 version_name = "F/A-18E Super Hornet" }
+		cv_small_plane_airframe_4 = { owner = "USA" amount = 10 version_name = "F-35C" }
+	}
+	"USS Dwight D. Eisenhower" = {
+		cv_small_plane_airframe_3 = { owner = "USA" amount = 50 version_name = "F/A-18E Super Hornet" }
+	}
+	"USS George Washington" = {
+		cv_small_plane_airframe_3 = { owner = "USA" amount = 40 version_name = "F/A-18E Super Hornet" }
+		cv_small_plane_airframe_4 = { owner = "USA" amount = 10 version_name = "F-35C" }
+	}
+	"USS Tripoli" = {
+		cv_small_plane_airframe_4 = { owner = "USA" amount = 20 version_name = "F-35B" }
+	}
+	"USS America" = {
+		cv_small_plane_airframe_4 = { owner = "USA" amount = 20 version_name = "F-35B" }
+	}
 }

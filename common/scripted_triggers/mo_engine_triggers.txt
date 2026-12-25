@@ -23,3 +23,8 @@ should_activate_active_crypto_bonuses = {
 should_not_activate_active_crypto_bonuses = {
 	always = no
 }
+
+# Музыка из дополнения о Южной Америке: в music/toa_songs.txt игры этот триггер решает, кому её играть.
+should_play_south_american_music = {
+	capital_scope = { is_on_continent = south_america }
+}

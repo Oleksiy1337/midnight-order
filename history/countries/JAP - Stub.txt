@@ -86,15 +86,16 @@ set_technology = {
 
 # --- Армия на 1 января 2027 года: начало ---
 set_oob = "MO_JAP_2027"
-if = {
-	limit = { has_dlc = "By Blood Alone" }
-	set_air_oob = "MO_JAP_2027_air_bba"
-	else = { set_air_oob = "MO_JAP_2027_air_legacy" }
-}
+# Сначала флот, потом авиация: палубные крылья ищут свой корабль по имени
 if = {
 	limit = { has_dlc = "Man the Guns" }
 	set_naval_oob = "MO_JAP_2027_naval_mtg"
 	else = { set_naval_oob = "MO_JAP_2027_naval_legacy" }
+}
+if = {
+	limit = { has_dlc = "By Blood Alone" }
+	set_air_oob = "MO_JAP_2027_air_bba"
+	else = { set_air_oob = "MO_JAP_2027_air_legacy" }
 }
 set_technology = {
 	gw_artillery = 1
