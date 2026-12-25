@@ -1,0 +1,19 @@
+# Италия: военно-воздушные силы на 1 января 2027 года
+air_wings = {
+	957 = { # Puglia
+		fighter_equipment_3 = { owner = "ITA" amount = 36 } # Typhoon
+		jet_fighter_equipment_1 = { owner = "ITA" amount = 24 } # F-35A
+	}
+	81 = { # Lazio
+		fighter_equipment_3 = { owner = "ITA" amount = 36 } # Typhoon
+		transport_plane_equipment_1 = { owner = "ITA" amount = 24 } # C-130H
+	}
+	80 = { # Lombardia
+		jet_fighter_equipment_1 = { owner = "ITA" amount = 24 } # F-35A
+		tac_bomber_equipment_1 = { owner = "ITA" amount = 12 } # Tornado IDS
+	}
+	83 = { # Sicilia
+		fighter_equipment_3 = { owner = "ITA" amount = 24 } # Typhoon
+		strat_bomber_equipment_1 = { owner = "ITA" amount = 6 } # P-3C Orion
+	}
+}

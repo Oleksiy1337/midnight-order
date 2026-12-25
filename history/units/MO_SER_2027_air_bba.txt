@@ -1,0 +1,7 @@
+# Сербия: военно-воздушные силы на 1 января 2027 года
+air_wings = {
+	131 = { # Central Serbia
+		small_plane_airframe_1 = { owner = "SER" amount = 14 version_name = "МиГ-29" }
+		small_plane_cas_airframe_1 = { owner = "SER" amount = 18 version_name = "L-39 / L-159" }
+	}
+}

@@ -1,0 +1,12 @@
+# Колумбия: военно-воздушные силы на 1 января 2027 года
+air_wings = {
+	871 = { # Caribe
+		small_plane_airframe_0 = { owner = "COL" amount = 12 version_name = "Kfir" }
+	}
+	911 = { # Cundinmarca
+		transport_plane_equipment_1 = { owner = "COL" amount = 8 }
+	}
+	914 = { # Orinoquia
+		small_plane_cas_airframe_1 = { owner = "COL" amount = 36 version_name = "Super Tucano" }
+	}
+}

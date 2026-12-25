@@ -1,0 +1,170 @@
+# Йемен: сухопутные силы на 1 января 2027 года. Замысел и источники: docs/ARMIES.md
+division_template = {
+	name = "Бригада народных комитетов"
+
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 0 y = 3 }
+		motorized = { x = 1 y = 0 }
+		artillery_brigade = { x = 2 y = 0 }
+	}
+	support = {
+		recon = { x = 0 y = 0 }
+		anti_tank = { x = 0 y = 1 }
+	}
+}
+
+division_template = {
+	name = "Ракетная бригада"
+
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		mo_mlrs_battalion = { x = 1 y = 0 }
+		mo_mlrs_battalion = { x = 1 y = 1 }
+		mo_drone_battalion = { x = 2 y = 0 }
+		mo_drone_battalion = { x = 2 y = 1 }
+	}
+	support = {
+		recon = { x = 0 y = 0 }
+	}
+}
+
+division_template = {
+	name = "Южная бригада"
+
+	regiments = {
+		motorized = { x = 0 y = 0 }
+		motorized = { x = 0 y = 1 }
+		motorized = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		artillery_brigade = { x = 2 y = 0 }
+	}
+	support = {
+		recon = { x = 0 y = 0 }
+	}
+}
+
+units = {
+	division = {
+		name = "Бригады «Аль-Маскари»: 1-я"
+		location = 10840
+		division_template = "Бригада народных комитетов"
+		force_equipment_variants = { infantry_equipment_0 = { owner = "YEM" } }
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.75
+	}
+	division = {
+		name = "Бригады «Аль-Маскари»: 2-я"
+		location = 10840
+		division_template = "Бригада народных комитетов"
+		force_equipment_variants = { infantry_equipment_0 = { owner = "YEM" } }
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.75
+	}
+	division = {
+		name = "Центральный военный округ"
+		location = 10840
+		division_template = "Бригада народных комитетов"
+		force_equipment_variants = { infantry_equipment_0 = { owner = "YEM" } }
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.75
+	}
+	division = {
+		name = "Пятый округ: 1-я бригада"
+		location = 14548
+		division_template = "Бригада народных комитетов"
+		force_equipment_variants = { infantry_equipment_0 = { owner = "YEM" } }
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.75
+	}
+	division = {
+		name = "Пятый округ: 2-я бригада"
+		location = 14548
+		division_template = "Бригада народных комитетов"
+		force_equipment_variants = { infantry_equipment_0 = { owner = "YEM" } }
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.75
+	}
+	division = {
+		name = "Шестой военный округ"
+		location = 9192
+		division_template = "Бригада народных комитетов"
+		force_equipment_variants = { infantry_equipment_0 = { owner = "YEM" } }
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.75
+	}
+	division = {
+		name = "Третий военный округ"
+		location = 4924
+		division_template = "Бригада народных комитетов"
+		force_equipment_variants = { infantry_equipment_0 = { owner = "YEM" } }
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.75
+	}
+	division = {
+		name = "Четвёртый военный округ"
+		location = 10752
+		division_template = "Бригада народных комитетов"
+		force_equipment_variants = { infantry_equipment_0 = { owner = "YEM" } }
+		start_experience_factor = 0.25
+		start_equipment_factor = 0.75
+	}
+	division = {
+		name = "Бригады береговой обороны: 1-я"
+		location = 14564
+		division_template = "Бригада народных комитетов"
+		force_equipment_variants = { infantry_equipment_0 = { owner = "YEM" } }
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.75
+	}
+	division = {
+		name = "Бригады береговой обороны: 2-я"
+		location = 14564
+		division_template = "Бригада народных комитетов"
+		force_equipment_variants = { infantry_equipment_0 = { owner = "YEM" } }
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.75
+	}
+	division = {
+		name = "Ракетные силы Йемена"
+		location = 10840
+		division_template = "Ракетная бригада"
+		force_equipment_variants = { infantry_equipment_0 = { owner = "YEM" } }
+		start_experience_factor = 0.4
+		start_equipment_factor = 0.75
+	}
+	division = {
+		name = "Беспилотные силы побережья"
+		location = 14564
+		division_template = "Ракетная бригада"
+		force_equipment_variants = { infantry_equipment_0 = { owner = "YEM" } }
+		start_experience_factor = 0.4
+		start_equipment_factor = 0.75
+	}
+	division = {
+		name = "Южные силы: 1-я бригада"
+		location = 5074
+		division_template = "Южная бригада"
+		force_equipment_variants = { infantry_equipment_0 = { owner = "YEM" } }
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.75
+	}
+	division = {
+		name = "Южные силы: 2-я бригада"
+		location = 5074
+		division_template = "Южная бригада"
+		force_equipment_variants = { infantry_equipment_0 = { owner = "YEM" } }
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.75
+	}
+	division = {
+		name = "Силы Хадрамаута"
+		location = 2029
+		division_template = "Южная бригада"
+		force_equipment_variants = { infantry_equipment_0 = { owner = "YEM" } }
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.75
+	}
+}

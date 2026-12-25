@@ -1,0 +1,14 @@
+# Мексика: военно-морской флот на 1 января 2027 года
+units = {
+	fleet = {
+		name = "Военно-морские силы Мексики"
+		naval_base = 12810
+		task_force = {
+			name = "Залив"
+			location = 12810
+			ship = { name = "ARM Benito Juárez" definition = destroyer equipment = { destroyer_4 = { amount = 1 owner = MEX } } }
+			ship = { name = "ARM Allende" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = MEX } } }
+			ship = { name = "ARM Mina" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = MEX } } }
+		}
+	}
+}

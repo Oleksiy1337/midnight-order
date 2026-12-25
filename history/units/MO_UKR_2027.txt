@@ -1072,7 +1072,7 @@ units = {
 	}
 	division = {
 		name = "4-я тяжёлая механизированная бригада"
-		location = 6423
+		location = 11561
 		division_template = "Тяжёлая механизированная бригада"
 		force_equipment_variants = { mo_mbt_2000 = { owner = "UKR" } mechanized_equipment_2 = { owner = "UKR" } infantry_equipment_2 = { owner = "UKR" } }
 		start_experience_factor = 0.35

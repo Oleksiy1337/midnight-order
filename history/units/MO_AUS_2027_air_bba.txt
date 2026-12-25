@@ -1,0 +1,7 @@
+# Австрия: военно-воздушные силы на 1 января 2027 года
+air_wings = {
+	76 = { # Austria Proper
+		small_plane_airframe_3 = { owner = "AUS" amount = 15 version_name = "Typhoon" }
+		transport_plane_equipment_1 = { owner = "AUS" amount = 3 }
+	}
+}

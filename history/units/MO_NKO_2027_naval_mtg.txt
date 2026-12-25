@@ -1,0 +1,47 @@
+# КНДР: военно-морской флот на 1 января 2027 года
+units = {
+	fleet = {
+		name = "Западный флот КНДР"
+		naval_base = 3189
+		task_force = {
+			name = "Западная эскадра"
+			location = 3189
+			ship = { name = "Чхве Хён" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = NKO version_name = "Тип «Чхве Хён»" } } }
+			ship = { name = "Наджин-531" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_1 = { amount = 1 owner = NKO version_name = "Тип «Наджин» и «Амнок»" } } }
+			ship = { name = "Амнок-771" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_1 = { amount = 1 owner = NKO version_name = "Тип «Наджин» и «Амнок»" } } }
+			ship = { name = "№101" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_1 = { amount = 1 owner = NKO version_name = "Проект 633" } } }
+			ship = { name = "№102" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_1 = { amount = 1 owner = NKO version_name = "Проект 633" } } }
+			ship = { name = "№103" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_1 = { amount = 1 owner = NKO version_name = "Проект 633" } } }
+			ship = { name = "№104" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_1 = { amount = 1 owner = NKO version_name = "Проект 633" } } }
+			ship = { name = "№105" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_1 = { amount = 1 owner = NKO version_name = "Проект 633" } } }
+			ship = { name = "№106" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_1 = { amount = 1 owner = NKO version_name = "Проект 633" } } }
+		}
+	}
+	fleet = {
+		name = "Восточный флот КНДР"
+		naval_base = 848
+		task_force = {
+			name = "Восточная эскадра"
+			location = 848
+			ship = { name = "Кан Гон" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = NKO version_name = "Тип «Чхве Хён»" } } }
+			ship = { name = "Наджин-591" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_1 = { amount = 1 owner = NKO version_name = "Тип «Наджин» и «Амнок»" } } }
+			ship = { name = "Туман-772" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_1 = { amount = 1 owner = NKO version_name = "Тип «Наджин» и «Амнок»" } } }
+		}
+		task_force = {
+			name = "Подводные силы"
+			location = 3852
+			ship = { name = "Герой Ким Гунок" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_2 = { amount = 1 owner = NKO version_name = "Тип «Синпхо» и «Герой Ким Гунок»" } } }
+			ship = { name = "8 августа" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_2 = { amount = 1 owner = NKO version_name = "Тип «Синпхо» и «Герой Ким Гунок»" } } }
+			ship = { name = "№201" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_1 = { amount = 1 owner = NKO version_name = "Проект 633" } } }
+			ship = { name = "№202" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_1 = { amount = 1 owner = NKO version_name = "Проект 633" } } }
+			ship = { name = "№203" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_1 = { amount = 1 owner = NKO version_name = "Проект 633" } } }
+			ship = { name = "№204" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_1 = { amount = 1 owner = NKO version_name = "Проект 633" } } }
+			ship = { name = "№205" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_1 = { amount = 1 owner = NKO version_name = "Проект 633" } } }
+			ship = { name = "№206" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_1 = { amount = 1 owner = NKO version_name = "Проект 633" } } }
+			ship = { name = "№207" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_1 = { amount = 1 owner = NKO version_name = "Проект 633" } } }
+			ship = { name = "№208" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_1 = { amount = 1 owner = NKO version_name = "Проект 633" } } }
+			ship = { name = "№209" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_1 = { amount = 1 owner = NKO version_name = "Проект 633" } } }
+			ship = { name = "№210" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_1 = { amount = 1 owner = NKO version_name = "Проект 633" } } }
+		}
+	}
+}

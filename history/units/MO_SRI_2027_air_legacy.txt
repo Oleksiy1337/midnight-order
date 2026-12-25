@@ -1,0 +1,8 @@
+# Шри-Ланка: военно-воздушные силы на 1 января 2027 года
+air_wings = {
+	483 = { # Sinhalese Coast
+		fighter_equipment_0 = { owner = "SRI" amount = 5 } # Kfir
+		fighter_equipment_0 = { owner = "SRI" amount = 6 } # F-7 / МиГ-21
+		transport_plane_equipment_1 = { owner = "SRI" amount = 6 } # Ан-26
+	}
+}

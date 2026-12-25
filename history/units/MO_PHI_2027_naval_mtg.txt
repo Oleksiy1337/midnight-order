@@ -1,0 +1,19 @@
+# Филиппины: военно-морской флот на 1 января 2027 года
+units = {
+	fleet = {
+		name = "Военно-морские силы Филиппин"
+		naval_base = 10265
+		task_force = {
+			name = "Наступательные силы"
+			location = 10265
+			ship = { name = "BRP Miguel Malvar" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_4 = { amount = 1 owner = PHI version_name = "Тип «Мигель Мальвар»" } } }
+			ship = { name = "BRP Diego Silang" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_4 = { amount = 1 owner = PHI version_name = "Тип «Мигель Мальвар»" } } }
+			ship = { name = "BRP Jose Rizal" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = PHI version_name = "Тип «Хосе Рисаль»" } } }
+			ship = { name = "BRP Antonio Luna" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = PHI version_name = "Тип «Хосе Рисаль»" } } }
+			ship = { name = "BRP Gregorio del Pilar" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_1 = { amount = 1 owner = PHI version_name = "Тип «Грегорио дель Пилар»" } } }
+			ship = { name = "BRP Ramon Alcaraz" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_1 = { amount = 1 owner = PHI version_name = "Тип «Грегорио дель Пилар»" } } }
+			ship = { name = "BRP Andres Bonifacio" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_1 = { amount = 1 owner = PHI version_name = "Тип «Грегорио дель Пилар»" } } }
+			ship = { name = "BRP Conrado Yap" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_1 = { amount = 1 owner = PHI version_name = "Тип «Грегорио дель Пилар»" } } }
+		}
+	}
+}

@@ -23,3 +23,66 @@ add_ideas = {
 	export_focus
 	volunteer_only
 }
+
+# --- Армия на 1 января 2027 года: начало ---
+set_oob = "MO_ABK_2027"
+set_technology = {
+	gw_artillery = 1
+	interwar_antitank = 1
+	rocket_artillery = 1
+	basic_fire_control_system = 1
+	mechanical_computing = 1
+	radio = 1
+	infantry_weapons = 1
+	support_weapons = 1
+	tech_trucks = 1
+	mechanised_infantry = 1
+	infantry_weapons1 = 1
+	marines = 1
+	paratroopers = 1
+	tech_mountaineers = 1
+	motorised_infantry = 1
+	support_weapons2 = 1
+	infantry_weapons2 = 1
+	marines2 = 1
+	paratroopers2 = 1
+	tech_mountaineers2 = 1
+	mo_inf_small_arms_1960 = 1
+	mo_arty_towed_1960 = 1
+	mo_apc_1970 = 1
+	mo_inf_small_arms_1980 = 1
+	mo_inf_atgm_1990 = 1
+	mo_inf_small_arms_2000 = 1
+	basic_train = 1
+	tech_support = 1
+	tech_engineers = 1
+	tech_field_hospital = 1
+	tech_logistics_company = 1
+	tech_maintenance_company = 1
+	tech_military_police = 1
+	tech_recon = 1
+	tech_signal_company = 1
+}
+if = {
+	limit = { has_dlc = "No Step Back" }
+	set_technology = {
+		gwtank_chassis = 1
+		armor_tech_1 = 1
+		basic_medium_tank_chassis = 1
+		engine_tech_1 = 1
+	}
+	else = {
+		set_technology = {
+			gwtank = 1
+			basic_medium_tank = 1
+		}
+	}
+}
+give_military_access = RUS
+diplomatic_relation = { country = RUS relation = docking_rights active = yes }
+add_equipment_to_stockpile = { type = artillery_equipment_1 amount = 10 producer = ABK }
+add_equipment_to_stockpile = { type = infantry_equipment_2 amount = 160 producer = ABK }
+add_equipment_to_stockpile = { type = mo_mbt_1980 amount = 8 producer = ABK }
+add_equipment_to_stockpile = { type = motorized_equipment_1 amount = 21 producer = ABK }
+add_equipment_to_stockpile = { type = support_equipment_1 amount = 16 producer = ABK }
+# --- Армия на 1 января 2027 года: конец ---

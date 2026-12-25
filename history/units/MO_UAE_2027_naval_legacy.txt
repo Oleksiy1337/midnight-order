@@ -1,0 +1,19 @@
+# ОАЭ: военно-морской флот на 1 января 2027 года
+units = {
+	fleet = {
+		name = "Военно-морские силы ОАЭ"
+		naval_base = 3689
+		task_force = {
+			name = "Корветы"
+			location = 3689
+			ship = { name = "Байнуна" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = UAE } } }
+			ship = { name = "Аль-Хисн" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = UAE } } }
+			ship = { name = "Ад-Дафра" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = UAE } } }
+			ship = { name = "Мезъяд" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = UAE } } }
+			ship = { name = "Аль-Джахили" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = UAE } } }
+			ship = { name = "Аль-Хили" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = UAE } } }
+			ship = { name = "Бани Яс" definition = destroyer equipment = { destroyer_4 = { amount = 1 owner = UAE } } }
+			ship = { name = "Аль-Эмарат" definition = destroyer equipment = { destroyer_4 = { amount = 1 owner = UAE } } }
+		}
+	}
+}

@@ -1,0 +1,13 @@
+# Бельгия: военно-морской флот на 1 января 2027 года
+units = {
+	fleet = {
+		name = "Военно-морской компонент Бельгии"
+		naval_base = 6598
+		task_force = {
+			name = "Фрегаты"
+			location = 6598
+			ship = { name = "Leopold I" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = BEL } } }
+			ship = { name = "Louise-Marie" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = BEL } } }
+		}
+	}
+}

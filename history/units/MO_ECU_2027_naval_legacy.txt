@@ -1,0 +1,19 @@
+# Эквадор: военно-морской флот на 1 января 2027 года
+units = {
+	fleet = {
+		name = "Военно-морские силы Эквадора"
+		naval_base = 8252
+		task_force = {
+			name = "Главные силы"
+			location = 8252
+			ship = { name = "BAE Esmeraldas" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = ECU } } }
+			ship = { name = "BAE Manabí" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = ECU } } }
+			ship = { name = "BAE Los Ríos" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = ECU } } }
+			ship = { name = "BAE El Oro" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = ECU } } }
+			ship = { name = "BAE Galápagos" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = ECU } } }
+			ship = { name = "BAE Loja" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = ECU } } }
+			ship = { name = "BAE Shyri" definition = submarine equipment = { submarine_1 = { amount = 1 owner = ECU } } }
+			ship = { name = "BAE Huancavilca" definition = submarine equipment = { submarine_1 = { amount = 1 owner = ECU } } }
+		}
+	}
+}

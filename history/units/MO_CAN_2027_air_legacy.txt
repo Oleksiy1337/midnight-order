@@ -1,0 +1,15 @@
+# Канада: военно-воздушные силы на 1 января 2027 года
+air_wings = {
+	755 = { # Alberta
+		fighter_equipment_2 = { owner = "CAN" amount = 36 } # F/A-18C Hornet
+	}
+	762 = { # Eastern Quebec
+		fighter_equipment_2 = { owner = "CAN" amount = 36 } # F/A-18C Hornet
+	}
+	763 = { # Ontario
+		transport_plane_equipment_2 = { owner = "CAN" amount = 24 } # C-17 / C-130J
+	}
+	760 = { # Nova Scotia
+		strat_bomber_equipment_1 = { owner = "CAN" amount = 12 } # P-3C Orion
+	}
+}

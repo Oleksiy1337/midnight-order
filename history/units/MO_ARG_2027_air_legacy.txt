@@ -1,0 +1,12 @@
+# Аргентина: военно-воздушные силы на 1 января 2027 года
+air_wings = {
+	1264 = { # Buenos Aires Interior
+		fighter_equipment_2 = { owner = "ARG" amount = 12 } # F-16AM
+	}
+	450 = { # Cordoba
+		CAS_equipment_1 = { owner = "ARG" amount = 18 } # AMX / A-4
+	}
+	1266 = { # Buenos Aires
+		transport_plane_equipment_1 = { owner = "ARG" amount = 8 } # C-130H
+	}
+}

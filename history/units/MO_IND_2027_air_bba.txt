@@ -1,0 +1,21 @@
+# Индонезия: военно-воздушные силы на 1 января 2027 года
+air_wings = {
+	634 = { # Eastern Java
+		small_plane_airframe_2 = { owner = "IND" amount = 24 version_name = "F-16C" }
+		small_plane_cas_airframe_1 = { owner = "IND" amount = 12 version_name = "Super Tucano" }
+	}
+	639 = { # Sulawesi
+		small_plane_airframe_2 = { owner = "IND" amount = 12 version_name = "Су-30МК" }
+	}
+	623 = { # Northern Sumatra
+		small_plane_airframe_2 = { owner = "IND" amount = 12 version_name = "F-16C" }
+		small_plane_airframe_3 = { owner = "IND" amount = 6 version_name = "Rafale F4" }
+		small_plane_cas_airframe_1 = { owner = "IND" amount = 12 version_name = "Hawk 200" }
+	}
+	640 = { # Kalimantan
+		small_plane_cas_airframe_1 = { owner = "IND" amount = 12 version_name = "Hawk 200" }
+	}
+	631 = { # Western Java
+		transport_plane_equipment_1 = { owner = "IND" amount = 24 }
+	}
+}

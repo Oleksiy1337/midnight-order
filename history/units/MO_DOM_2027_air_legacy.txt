@@ -1,0 +1,6 @@
+# Доминиканская Республика: военно-воздушные силы на 1 января 2027 года
+air_wings = {
+	861 = { # Sur-Est Dominica
+		CAS_equipment_1 = { owner = "DOM" amount = 8 } # Super Tucano
+	}
+}

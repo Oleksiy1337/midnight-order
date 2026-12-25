@@ -1,0 +1,304 @@
+# Италия: сухопутные силы на 1 января 2027 года. Замысел и источники: docs/ARMIES.md
+division_template = {
+	name = "Бронетанковая бригада"
+
+	regiments = {
+		medium_armor = { x = 0 y = 0 }
+		medium_armor = { x = 0 y = 1 }
+		mechanized = { x = 1 y = 0 }
+		mechanized = { x = 1 y = 1 }
+		mo_spg_battalion = { x = 2 y = 0 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+		mo_drone_company = { x = 0 y = 2 }
+		maintenance_company = { x = 0 y = 3 }
+	}
+}
+
+division_template = {
+	name = "Механизированная бригада"
+
+	regiments = {
+		mechanized = { x = 0 y = 0 }
+		mechanized = { x = 0 y = 1 }
+		mechanized = { x = 0 y = 2 }
+		medium_armor = { x = 1 y = 0 }
+		mo_spg_battalion = { x = 2 y = 0 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+		mo_drone_company = { x = 0 y = 2 }
+		logistics_company = { x = 0 y = 3 }
+	}
+}
+
+division_template = {
+	name = "Моторизованная бригада"
+
+	regiments = {
+		mo_apc_infantry = { x = 0 y = 0 }
+		mo_apc_infantry = { x = 0 y = 1 }
+		mo_apc_infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		mo_spg_battalion = { x = 2 y = 0 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+		mo_drone_company = { x = 0 y = 2 }
+		logistics_company = { x = 0 y = 3 }
+	}
+}
+
+division_template = {
+	name = "Лёгкая пехотная бригада"
+
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		mo_mrap_infantry = { x = 1 y = 0 }
+		artillery_brigade = { x = 2 y = 0 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+		mo_drone_company = { x = 0 y = 2 }
+		field_hospital = { x = 0 y = 3 }
+	}
+}
+
+division_template = {
+	name = "Воздушно-десантная бригада"
+
+	regiments = {
+		paratrooper = { x = 0 y = 0 }
+		paratrooper = { x = 0 y = 1 }
+		paratrooper = { x = 0 y = 2 }
+		mo_mrap_infantry = { x = 1 y = 0 }
+		artillery_brigade = { x = 2 y = 0 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+		mo_drone_company = { x = 0 y = 2 }
+	}
+}
+
+division_template = {
+	name = "Горная бригада"
+
+	regiments = {
+		mountaineers = { x = 0 y = 0 }
+		mountaineers = { x = 0 y = 1 }
+		mountaineers = { x = 0 y = 2 }
+		mo_mrap_infantry = { x = 1 y = 0 }
+		artillery_brigade = { x = 2 y = 0 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+		mo_drone_company = { x = 0 y = 2 }
+	}
+}
+
+division_template = {
+	name = "Бригада морской пехоты"
+
+	regiments = {
+		marine = { x = 0 y = 0 }
+		marine = { x = 0 y = 1 }
+		marine = { x = 0 y = 2 }
+		mo_apc_infantry = { x = 1 y = 0 }
+		artillery_brigade = { x = 2 y = 0 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+		mo_drone_company = { x = 0 y = 2 }
+	}
+}
+
+division_template = {
+	name = "Резервная бригада"
+
+	regiments = {
+		mo_territorial = { x = 0 y = 0 }
+		mo_territorial = { x = 0 y = 1 }
+		mo_territorial = { x = 0 y = 2 }
+		mo_territorial = { x = 0 y = 3 }
+		artillery_brigade = { x = 1 y = 0 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+	}
+}
+
+units = {
+	division = {
+		name = "132-я бронетанковая бригада «Ариете»"
+		location = 11584
+		division_template = "Бронетанковая бригада"
+		force_equipment_variants = { infantry_equipment_2 = { owner = "ITA" } mo_mbt_2000 = { owner = "ITA" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 0.95
+	}
+	division = {
+		name = "Берсальерская бригада «Гарибальди»"
+		location = 819
+		division_template = "Механизированная бригада"
+		force_equipment_variants = { infantry_equipment_2 = { owner = "ITA" } mo_mbt_2000 = { owner = "ITA" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 0.95
+	}
+	division = {
+		name = "Бригада «Пинероло»"
+		location = 9784
+		division_template = "Моторизованная бригада"
+		force_equipment_variants = { infantry_equipment_2 = { owner = "ITA" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 0.95
+	}
+	division = {
+		name = "Бригада «Аоста»"
+		location = 4159
+		division_template = "Моторизованная бригада"
+		force_equipment_variants = { infantry_equipment_2 = { owner = "ITA" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 0.95
+	}
+	division = {
+		name = "Бригада «Сассари»"
+		location = 9772
+		division_template = "Механизированная бригада"
+		force_equipment_variants = { infantry_equipment_2 = { owner = "ITA" } mo_mbt_2000 = { owner = "ITA" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 0.95
+	}
+	division = {
+		name = "Бригада «Гренадеры Сардинии»"
+		location = 9904
+		division_template = "Механизированная бригада"
+		force_equipment_variants = { infantry_equipment_2 = { owner = "ITA" } mo_mbt_2000 = { owner = "ITA" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 0.95
+	}
+	division = {
+		name = "Кавалерийская бригада «Поццуоло дель Фриули»"
+		location = 6626
+		division_template = "Моторизованная бригада"
+		force_equipment_variants = { infantry_equipment_2 = { owner = "ITA" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 0.95
+	}
+	division = {
+		name = "Аэромобильная бригада «Фриули»"
+		location = 304
+		division_template = "Лёгкая пехотная бригада"
+		force_equipment_variants = { infantry_equipment_2 = { owner = "ITA" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 0.95
+	}
+	division = {
+		name = "Парашютная бригада «Фольгоре»"
+		location = 11833
+		division_template = "Воздушно-десантная бригада"
+		force_equipment_variants = { infantry_equipment_2 = { owner = "ITA" } }
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.95
+	}
+	division = {
+		name = "Альпийская бригада «Юлия»"
+		location = 6626
+		division_template = "Горная бригада"
+		force_equipment_variants = { infantry_equipment_2 = { owner = "ITA" } }
+		start_experience_factor = 0.25
+		start_equipment_factor = 0.95
+	}
+	division = {
+		name = "Альпийская бригада «Тауриненсе»"
+		location = 6780
+		division_template = "Горная бригада"
+		force_equipment_variants = { infantry_equipment_2 = { owner = "ITA" } }
+		start_experience_factor = 0.25
+		start_equipment_factor = 0.95
+	}
+	division = {
+		name = "Бригада морской пехоты «Сан-Марко»"
+		location = 9784
+		division_template = "Бригада морской пехоты"
+		force_equipment_variants = { infantry_equipment_2 = { owner = "ITA" } }
+		start_experience_factor = 0.25
+		start_equipment_factor = 0.95
+	}
+}
+
+# Заводы, которые уже работают на армию
+instant_effect = {
+	add_equipment_production = {
+		equipment = {
+			type = mechanized_equipment_2
+			creator = "ITA"
+		}
+		requested_factories = 2
+		progress = 0.2
+		efficiency = 60
+	}
+	add_equipment_production = {
+		equipment = {
+			type = mo_mbt_2000
+			creator = "ITA"
+		}
+		requested_factories = 2
+		progress = 0.2
+		efficiency = 60
+	}
+	add_equipment_production = {
+		equipment = {
+			type = infantry_equipment_3
+			creator = "ITA"
+		}
+		requested_factories = 1
+		progress = 0.2
+		efficiency = 60
+	}
+	add_equipment_production = {
+		equipment = {
+			type = mo_apc_eq_2015
+			creator = "ITA"
+		}
+		requested_factories = 1
+		progress = 0.2
+		efficiency = 60
+	}
+	add_equipment_production = {
+		equipment = {
+			type = support_equipment_1
+			creator = "ITA"
+		}
+		requested_factories = 1
+		progress = 0.2
+		efficiency = 60
+	}
+	add_equipment_production = {
+		equipment = {
+			type = mo_drone_fpv_2024
+			creator = "ITA"
+		}
+		requested_factories = 1
+		progress = 0.2
+		efficiency = 60
+	}
+	add_equipment_production = {
+		equipment = {
+			type = mo_arty_2024_gmlrs
+			creator = "ITA"
+		}
+		requested_factories = 1
+		progress = 0.2
+		efficiency = 60
+	}
+}

@@ -1,0 +1,38 @@
+# Греция: военно-морской флот на 1 января 2027 года
+units = {
+	fleet = {
+		name = "Военно-морские силы Греции"
+		naval_base = 4109
+		task_force = {
+			name = "Главные силы"
+			location = 4109
+			ship = { name = "Кимон" definition = destroyer equipment = { destroyer_4 = { amount = 1 owner = GRE } } }
+			ship = { name = "Неархос" definition = destroyer equipment = { destroyer_4 = { amount = 1 owner = GRE } } }
+			ship = { name = "Идра" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = GRE } } }
+			ship = { name = "Спеце" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = GRE } } }
+			ship = { name = "Псара" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = GRE } } }
+			ship = { name = "Саламин" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = GRE } } }
+			ship = { name = "Элли" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = GRE } } }
+			ship = { name = "Лимнос" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = GRE } } }
+			ship = { name = "Адриас" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = GRE } } }
+			ship = { name = "Эгейон" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = GRE } } }
+			ship = { name = "Наваринон" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = GRE } } }
+			ship = { name = "Кунтуриотис" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = GRE } } }
+			ship = { name = "Русен" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = GRE } } }
+			ship = { name = "Даниолос" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = GRE } } }
+			ship = { name = "Кристаллидис" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = GRE } } }
+			ship = { name = "Григоропулос" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = GRE } } }
+			ship = { name = "Ритсос" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = GRE } } }
+			ship = { name = "Карафанасис" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = GRE } } }
+			ship = { name = "Влахакос" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = GRE } } }
+			ship = { name = "Папаниколис" definition = submarine equipment = { submarine_4 = { amount = 1 owner = GRE } } }
+			ship = { name = "Пипинос" definition = submarine equipment = { submarine_4 = { amount = 1 owner = GRE } } }
+			ship = { name = "Матрозос" definition = submarine equipment = { submarine_4 = { amount = 1 owner = GRE } } }
+			ship = { name = "Кацонис" definition = submarine equipment = { submarine_4 = { amount = 1 owner = GRE } } }
+			ship = { name = "Океанос" definition = submarine equipment = { submarine_4 = { amount = 1 owner = GRE } } }
+			ship = { name = "Посейдон" definition = submarine equipment = { submarine_2 = { amount = 1 owner = GRE } } }
+			ship = { name = "Амфитрити" definition = submarine equipment = { submarine_2 = { amount = 1 owner = GRE } } }
+			ship = { name = "Понтос" definition = submarine equipment = { submarine_2 = { amount = 1 owner = GRE } } }
+		}
+	}
+}

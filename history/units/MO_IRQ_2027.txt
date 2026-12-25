@@ -1,0 +1,264 @@
+# Ирак: сухопутные силы на 1 января 2027 года. Замысел и источники: docs/ARMIES.md
+division_template = {
+	name = "Бронетанковая бригада"
+
+	regiments = {
+		medium_armor = { x = 0 y = 0 }
+		medium_armor = { x = 0 y = 1 }
+		medium_armor = { x = 0 y = 2 }
+		mechanized = { x = 1 y = 0 }
+		mechanized = { x = 1 y = 1 }
+		mo_spg_battalion = { x = 2 y = 0 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+		maintenance_company = { x = 0 y = 2 }
+	}
+}
+
+division_template = {
+	name = "Пехотная дивизия"
+
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 0 y = 3 }
+		infantry = { x = 0 y = 4 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		mo_mrap_infantry = { x = 2 y = 0 }
+		artillery_brigade = { x = 3 y = 0 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+	}
+}
+
+division_template = {
+	name = "Бригада спецназа"
+
+	regiments = {
+		paratrooper = { x = 0 y = 0 }
+		paratrooper = { x = 0 y = 1 }
+		paratrooper = { x = 0 y = 2 }
+		mo_mrap_infantry = { x = 1 y = 0 }
+		mo_mrap_infantry = { x = 1 y = 1 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+		mo_drone_company = { x = 0 y = 2 }
+	}
+}
+
+division_template = {
+	name = "Бригада народного ополчения"
+
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		motorized = { x = 1 y = 0 }
+		motorized = { x = 1 y = 1 }
+		artillery_brigade = { x = 2 y = 0 }
+	}
+	support = {
+		recon = { x = 0 y = 0 }
+	}
+}
+
+units = {
+	division = {
+		name = "9-я бронетанковая дивизия: 34-я бригада"
+		location = 2097
+		division_template = "Бронетанковая бригада"
+		force_equipment_variants = { mo_mbt_2000 = { owner = "IRQ" } infantry_equipment_1 = { owner = "IRQ" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "9-я бронетанковая дивизия: 35-я бригада"
+		location = 2097
+		division_template = "Бронетанковая бригада"
+		force_equipment_variants = { mo_mbt_2000 = { owner = "IRQ" } infantry_equipment_1 = { owner = "IRQ" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "6-я пехотная дивизия"
+		location = 2097
+		division_template = "Пехотная дивизия"
+		force_equipment_variants = { infantry_equipment_1 = { owner = "IRQ" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "11-я пехотная дивизия"
+		location = 2097
+		division_template = "Пехотная дивизия"
+		force_equipment_variants = { infantry_equipment_1 = { owner = "IRQ" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "17-я пехотная дивизия"
+		location = 2097
+		division_template = "Пехотная дивизия"
+		force_equipment_variants = { infantry_equipment_1 = { owner = "IRQ" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "1-я пехотная дивизия"
+		location = 11275
+		division_template = "Пехотная дивизия"
+		force_equipment_variants = { infantry_equipment_1 = { owner = "IRQ" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "10-я пехотная дивизия"
+		location = 11275
+		division_template = "Пехотная дивизия"
+		force_equipment_variants = { infantry_equipment_1 = { owner = "IRQ" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "14-я пехотная дивизия"
+		location = 8123
+		division_template = "Пехотная дивизия"
+		force_equipment_variants = { infantry_equipment_1 = { owner = "IRQ" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "5-я пехотная дивизия"
+		location = 10793
+		division_template = "Пехотная дивизия"
+		force_equipment_variants = { infantry_equipment_1 = { owner = "IRQ" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "15-я пехотная дивизия"
+		location = 11498
+		division_template = "Пехотная дивизия"
+		force_equipment_variants = { infantry_equipment_1 = { owner = "IRQ" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "16-я пехотная дивизия"
+		location = 11498
+		division_template = "Пехотная дивизия"
+		force_equipment_variants = { infantry_equipment_1 = { owner = "IRQ" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "20-я пехотная дивизия"
+		location = 11498
+		division_template = "Пехотная дивизия"
+		force_equipment_variants = { infantry_equipment_1 = { owner = "IRQ" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "8-я пехотная дивизия"
+		location = 6826
+		division_template = "Пехотная дивизия"
+		force_equipment_variants = { infantry_equipment_1 = { owner = "IRQ" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "Командование Среднего Евфрата"
+		location = 11187
+		division_template = "Пехотная дивизия"
+		force_equipment_variants = { infantry_equipment_1 = { owner = "IRQ" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "Командование операций Басры"
+		location = 2089
+		division_template = "Пехотная дивизия"
+		force_equipment_variants = { infantry_equipment_1 = { owner = "IRQ" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "Служба по борьбе с терроризмом: 1-я бригада"
+		location = 2097
+		division_template = "Бригада спецназа"
+		force_equipment_variants = { infantry_equipment_1 = { owner = "IRQ" } }
+		start_experience_factor = 0.45
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "Служба по борьбе с терроризмом: 2-я бригада"
+		location = 2097
+		division_template = "Бригада спецназа"
+		force_equipment_variants = { infantry_equipment_1 = { owner = "IRQ" } }
+		start_experience_factor = 0.45
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "Народное ополчение: «Бадр»"
+		location = 78
+		division_template = "Бригада народного ополчения"
+		force_equipment_variants = { infantry_equipment_0 = { owner = "IRQ" } }
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "Народное ополчение: бригада Кербелы"
+		location = 7994
+		division_template = "Бригада народного ополчения"
+		force_equipment_variants = { infantry_equipment_0 = { owner = "IRQ" } }
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "Народное ополчение: «Асаиб»"
+		location = 8123
+		division_template = "Бригада народного ополчения"
+		force_equipment_variants = { infantry_equipment_0 = { owner = "IRQ" } }
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "Народное ополчение: Ниневия"
+		location = 10804
+		division_template = "Бригада народного ополчения"
+		force_equipment_variants = { infantry_equipment_0 = { owner = "IRQ" } }
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.85
+	}
+}
+
+# Заводы, которые уже работают на армию
+instant_effect = {
+	add_equipment_production = {
+		equipment = {
+			type = infantry_equipment_2
+			creator = "IRQ"
+		}
+		requested_factories = 1
+		progress = 0.2
+		efficiency = 60
+	}
+	add_equipment_production = {
+		equipment = {
+			type = mo_mbt_2000
+			creator = "IRQ"
+		}
+		requested_factories = 1
+		progress = 0.2
+		efficiency = 60
+	}
+}

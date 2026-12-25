@@ -1,0 +1,47 @@
+# КНДР: военно-морской флот на 1 января 2027 года
+units = {
+	fleet = {
+		name = "Западный флот КНДР"
+		naval_base = 3189
+		task_force = {
+			name = "Западная эскадра"
+			location = 3189
+			ship = { name = "Чхве Хён" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = NKO } } }
+			ship = { name = "Наджин-531" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = NKO } } }
+			ship = { name = "Амнок-771" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = NKO } } }
+			ship = { name = "№101" definition = submarine equipment = { submarine_1 = { amount = 1 owner = NKO } } }
+			ship = { name = "№102" definition = submarine equipment = { submarine_1 = { amount = 1 owner = NKO } } }
+			ship = { name = "№103" definition = submarine equipment = { submarine_1 = { amount = 1 owner = NKO } } }
+			ship = { name = "№104" definition = submarine equipment = { submarine_1 = { amount = 1 owner = NKO } } }
+			ship = { name = "№105" definition = submarine equipment = { submarine_1 = { amount = 1 owner = NKO } } }
+			ship = { name = "№106" definition = submarine equipment = { submarine_1 = { amount = 1 owner = NKO } } }
+		}
+	}
+	fleet = {
+		name = "Восточный флот КНДР"
+		naval_base = 848
+		task_force = {
+			name = "Восточная эскадра"
+			location = 848
+			ship = { name = "Кан Гон" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = NKO } } }
+			ship = { name = "Наджин-591" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = NKO } } }
+			ship = { name = "Туман-772" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = NKO } } }
+		}
+		task_force = {
+			name = "Подводные силы"
+			location = 3852
+			ship = { name = "Герой Ким Гунок" definition = submarine equipment = { submarine_2 = { amount = 1 owner = NKO } } }
+			ship = { name = "8 августа" definition = submarine equipment = { submarine_2 = { amount = 1 owner = NKO } } }
+			ship = { name = "№201" definition = submarine equipment = { submarine_1 = { amount = 1 owner = NKO } } }
+			ship = { name = "№202" definition = submarine equipment = { submarine_1 = { amount = 1 owner = NKO } } }
+			ship = { name = "№203" definition = submarine equipment = { submarine_1 = { amount = 1 owner = NKO } } }
+			ship = { name = "№204" definition = submarine equipment = { submarine_1 = { amount = 1 owner = NKO } } }
+			ship = { name = "№205" definition = submarine equipment = { submarine_1 = { amount = 1 owner = NKO } } }
+			ship = { name = "№206" definition = submarine equipment = { submarine_1 = { amount = 1 owner = NKO } } }
+			ship = { name = "№207" definition = submarine equipment = { submarine_1 = { amount = 1 owner = NKO } } }
+			ship = { name = "№208" definition = submarine equipment = { submarine_1 = { amount = 1 owner = NKO } } }
+			ship = { name = "№209" definition = submarine equipment = { submarine_1 = { amount = 1 owner = NKO } } }
+			ship = { name = "№210" definition = submarine equipment = { submarine_1 = { amount = 1 owner = NKO } } }
+		}
+	}
+}

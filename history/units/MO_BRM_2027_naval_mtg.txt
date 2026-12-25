@@ -1,0 +1,19 @@
+# Мьянма: военно-морской флот на 1 января 2027 года
+units = {
+	fleet = {
+		name = "Военно-морские силы Мьянмы"
+		naval_base = 1330
+		task_force = {
+			name = "Главные силы"
+			location = 1330
+			ship = { name = "Чанситта" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = BRM version_name = "Тип «Чанситта»" } } }
+			ship = { name = "Синпьюшин" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = BRM version_name = "Тип «Чанситта»" } } }
+			ship = { name = "Аун Зея" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = BRM version_name = "Тип «Чанситта»" } } }
+			ship = { name = "Таманда" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = BRM version_name = "Тип «Чанситта»" } } }
+			ship = { name = "Маха Бандула" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = BRM version_name = "Тип «Чанситта»" } } }
+			ship = { name = "Маха Тири Тудхамма" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = BRM version_name = "Тип «Чанситта»" } } }
+			ship = { name = "Минье Тейнкхатху" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_2 = { amount = 1 owner = BRM version_name = "Тип «Минье Тейнкхатху»" } } }
+			ship = { name = "Минье Чо Тхин" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_2 = { amount = 1 owner = BRM version_name = "Тип «Минье Тейнкхатху»" } } }
+		}
+	}
+}

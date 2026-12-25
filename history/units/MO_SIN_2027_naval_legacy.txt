@@ -1,0 +1,24 @@
+# Сингапур: военно-морской флот на 1 января 2027 года
+units = {
+	fleet = {
+		name = "Военно-морские силы Сингапура"
+		naval_base = 12299
+		task_force = {
+			name = "Эскадра"
+			location = 12299
+			ship = { name = "RSS Formidable" definition = destroyer equipment = { destroyer_4 = { amount = 1 owner = SIN } } }
+			ship = { name = "RSS Intrepid" definition = destroyer equipment = { destroyer_4 = { amount = 1 owner = SIN } } }
+			ship = { name = "RSS Steadfast" definition = destroyer equipment = { destroyer_4 = { amount = 1 owner = SIN } } }
+			ship = { name = "RSS Tenacious" definition = destroyer equipment = { destroyer_4 = { amount = 1 owner = SIN } } }
+			ship = { name = "RSS Stalwart" definition = destroyer equipment = { destroyer_4 = { amount = 1 owner = SIN } } }
+			ship = { name = "RSS Supreme" definition = destroyer equipment = { destroyer_4 = { amount = 1 owner = SIN } } }
+			ship = { name = "RSS Victory" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = SIN } } }
+			ship = { name = "RSS Valour" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = SIN } } }
+			ship = { name = "RSS Vigilance" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = SIN } } }
+			ship = { name = "RSS Invincible" definition = submarine equipment = { submarine_4 = { amount = 1 owner = SIN } } }
+			ship = { name = "RSS Impeccable" definition = submarine equipment = { submarine_4 = { amount = 1 owner = SIN } } }
+			ship = { name = "RSS Illustrious" definition = submarine equipment = { submarine_4 = { amount = 1 owner = SIN } } }
+			ship = { name = "RSS Inimitable" definition = submarine equipment = { submarine_4 = { amount = 1 owner = SIN } } }
+		}
+	}
+}

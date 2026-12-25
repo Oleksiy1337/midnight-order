@@ -1,0 +1,47 @@
+# Италия: военно-морской флот на 1 января 2027 года
+units = {
+	fleet = {
+		name = "Военно-морские силы Италии"
+		naval_base = 11837
+		task_force = {
+			name = "Авианосная группа"
+			location = 11837
+			ship = { name = "Cavour" definition = carrier equipment = { carrier_2 = { amount = 1 owner = ITA } } air_wings = { cv_fighter_equipment_3 = { owner = "ITA" amount = 12 } } }
+			ship = { name = "Trieste" definition = carrier equipment = { carrier_2 = { amount = 1 owner = ITA } } air_wings = { cv_fighter_equipment_3 = { owner = "ITA" amount = 6 } } }
+			ship = { name = "Andrea Doria" definition = destroyer equipment = { destroyer_4 = { amount = 1 owner = ITA } } }
+			ship = { name = "Caio Duilio" definition = destroyer equipment = { destroyer_4 = { amount = 1 owner = ITA } } }
+			ship = { name = "Carlo Bergamini" definition = destroyer equipment = { destroyer_4 = { amount = 1 owner = ITA } } }
+			ship = { name = "Virginio Fasan" definition = destroyer equipment = { destroyer_4 = { amount = 1 owner = ITA } } }
+			ship = { name = "Carlo Margottini" definition = destroyer equipment = { destroyer_4 = { amount = 1 owner = ITA } } }
+			ship = { name = "Carabiniere" definition = destroyer equipment = { destroyer_4 = { amount = 1 owner = ITA } } }
+			ship = { name = "Alpino" definition = destroyer equipment = { destroyer_4 = { amount = 1 owner = ITA } } }
+			ship = { name = "Paolo Thaon di Revel" definition = destroyer equipment = { destroyer_4 = { amount = 1 owner = ITA } } }
+			ship = { name = "Francesco Morosini" definition = destroyer equipment = { destroyer_4 = { amount = 1 owner = ITA } } }
+			ship = { name = "Raimondo Montecuccoli" definition = destroyer equipment = { destroyer_4 = { amount = 1 owner = ITA } } }
+			ship = { name = "Marcantonio Colonna" definition = destroyer equipment = { destroyer_4 = { amount = 1 owner = ITA } } }
+		}
+		task_force = {
+			name = "Северная эскадра"
+			location = 6788
+			ship = { name = "Luigi Rizzo" definition = destroyer equipment = { destroyer_4 = { amount = 1 owner = ITA } } }
+			ship = { name = "Federico Martinengo" definition = destroyer equipment = { destroyer_4 = { amount = 1 owner = ITA } } }
+			ship = { name = "Antonio Marceglia" definition = destroyer equipment = { destroyer_4 = { amount = 1 owner = ITA } } }
+			ship = { name = "Spartaco Schergat" definition = destroyer equipment = { destroyer_4 = { amount = 1 owner = ITA } } }
+			ship = { name = "Emilio Bianchi" definition = destroyer equipment = { destroyer_4 = { amount = 1 owner = ITA } } }
+			ship = { name = "Grecale" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = ITA } } }
+			ship = { name = "Libeccio" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = ITA } } }
+		}
+		task_force = {
+			name = "Подводные силы"
+			location = 11837
+			ship = { name = "Salvatore Todaro" definition = submarine equipment = { submarine_4 = { amount = 1 owner = ITA } } }
+			ship = { name = "Scirè" definition = submarine equipment = { submarine_4 = { amount = 1 owner = ITA } } }
+			ship = { name = "Pietro Venuti" definition = submarine equipment = { submarine_4 = { amount = 1 owner = ITA } } }
+			ship = { name = "Romeo Romei" definition = submarine equipment = { submarine_4 = { amount = 1 owner = ITA } } }
+			ship = { name = "Salvatore Pelosi" definition = submarine equipment = { submarine_2 = { amount = 1 owner = ITA } } }
+			ship = { name = "Giuliano Prini" definition = submarine equipment = { submarine_2 = { amount = 1 owner = ITA } } }
+			ship = { name = "Primo Longobardo" definition = submarine equipment = { submarine_2 = { amount = 1 owner = ITA } } }
+			ship = { name = "Gianfranco Gazzana Priaroggia" definition = submarine equipment = { submarine_2 = { amount = 1 owner = ITA } } }
+		}
+	}
+}

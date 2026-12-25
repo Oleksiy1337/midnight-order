@@ -1,0 +1,24 @@
+# Иран: военно-морской флот на 1 января 2027 года
+units = {
+	fleet = {
+		name = "Остатки флота Ирана"
+		naval_base = 7982
+		task_force = {
+			name = "Катера стражей"
+			location = 7982
+			ship = { name = "1-я катерная бригада" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = PER } } }
+			ship = { name = "2-я катерная бригада" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = PER } } }
+			ship = { name = "3-я катерная бригада" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = PER } } }
+			ship = { name = "4-я катерная бригада" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = PER } } }
+		}
+		task_force = {
+			name = "Малые подводные лодки"
+			location = 7982
+			ship = { name = "Гадир-942" definition = submarine equipment = { submarine_1 = { amount = 1 owner = PER } } }
+			ship = { name = "Гадир-945" definition = submarine equipment = { submarine_1 = { amount = 1 owner = PER } } }
+			ship = { name = "Гадир-948" definition = submarine equipment = { submarine_1 = { amount = 1 owner = PER } } }
+			ship = { name = "Гадир-950" definition = submarine equipment = { submarine_1 = { amount = 1 owner = PER } } }
+			ship = { name = "Гадир-955" definition = submarine equipment = { submarine_1 = { amount = 1 owner = PER } } }
+		}
+	}
+}

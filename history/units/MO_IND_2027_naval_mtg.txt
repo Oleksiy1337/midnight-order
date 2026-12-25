@@ -1,0 +1,38 @@
+# Индонезия: военно-морской флот на 1 января 2027 года
+units = {
+	fleet = {
+		name = "1-й флот Индонезии"
+		naval_base = 7381
+		task_force = {
+			name = "Западная эскадра"
+			location = 7381
+			ship = { name = "KRI Brawijaya" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_4 = { amount = 1 owner = IND version_name = "Тип «Бравиджая»" } } }
+			ship = { name = "KRI Raden Eddy Martadinata" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = IND version_name = "Тип «Мартадината»" } } }
+			ship = { name = "KRI Diponegoro" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = IND version_name = "Тип «Дипонегоро»" } } }
+			ship = { name = "KRI Sultan Hasanuddin" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = IND version_name = "Тип «Дипонегоро»" } } }
+			ship = { name = "KRI Bung Tomo" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = IND version_name = "Тип «Бунг Томо»" } } }
+			ship = { name = "KRI John Lie" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = IND version_name = "Тип «Бунг Томо»" } } }
+			ship = { name = "KRI Usman-Harun" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = IND version_name = "Тип «Бунг Томо»" } } }
+		}
+	}
+	fleet = {
+		name = "2-й флот Индонезии"
+		naval_base = 4608
+		task_force = {
+			name = "Центральная эскадра"
+			location = 4608
+			ship = { name = "KRI Prabu Siliwangi" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_4 = { amount = 1 owner = IND version_name = "Тип «Бравиджая»" } } }
+			ship = { name = "KRI I Gusti Ngurah Rai" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = IND version_name = "Тип «Мартадината»" } } }
+			ship = { name = "KRI Sultan Iskandar Muda" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = IND version_name = "Тип «Дипонегоро»" } } }
+			ship = { name = "KRI Frans Kaisiepo" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = IND version_name = "Тип «Дипонегоро»" } } }
+			ship = { name = "KRI Yos Sudarso" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_1 = { amount = 1 owner = IND version_name = "Тип «Ахмад Яни»" } } }
+			ship = { name = "KRI Oswald Siahaan" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_1 = { amount = 1 owner = IND version_name = "Тип «Ахмад Яни»" } } }
+			ship = { name = "KRI Abdul Halim Perdanakusuma" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_1 = { amount = 1 owner = IND version_name = "Тип «Ахмад Яни»" } } }
+			ship = { name = "KRI Karel Satsuitubun" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_1 = { amount = 1 owner = IND version_name = "Тип «Ахмад Яни»" } } }
+			ship = { name = "KRI Nagapasa" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_3 = { amount = 1 owner = IND version_name = "Тип «Нагапаса»" } } }
+			ship = { name = "KRI Ardadedali" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_3 = { amount = 1 owner = IND version_name = "Тип «Нагапаса»" } } }
+			ship = { name = "KRI Alugoro" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_3 = { amount = 1 owner = IND version_name = "Тип «Нагапаса»" } } }
+			ship = { name = "KRI Cakra" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_1 = { amount = 1 owner = IND version_name = "Тип «Чакра»" } } }
+		}
+	}
+}

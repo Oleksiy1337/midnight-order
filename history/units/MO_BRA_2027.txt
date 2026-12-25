@@ -1,0 +1,340 @@
+# Бразилия: сухопутные силы на 1 января 2027 года. Замысел и источники: docs/ARMIES.md
+division_template = {
+	name = "Бронетанковая бригада"
+
+	regiments = {
+		medium_armor = { x = 0 y = 0 }
+		medium_armor = { x = 0 y = 1 }
+		mechanized = { x = 1 y = 0 }
+		mechanized = { x = 1 y = 1 }
+		mo_spg_battalion = { x = 2 y = 0 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+		mo_drone_company = { x = 0 y = 2 }
+		maintenance_company = { x = 0 y = 3 }
+	}
+}
+
+division_template = {
+	name = "Моторизованная бригада"
+
+	regiments = {
+		mo_apc_infantry = { x = 0 y = 0 }
+		mo_apc_infantry = { x = 0 y = 1 }
+		mo_apc_infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		mo_spg_battalion = { x = 2 y = 0 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+		mo_drone_company = { x = 0 y = 2 }
+		logistics_company = { x = 0 y = 3 }
+	}
+}
+
+division_template = {
+	name = "Лёгкая пехотная бригада"
+
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		mo_mrap_infantry = { x = 1 y = 0 }
+		artillery_brigade = { x = 2 y = 0 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+		mo_drone_company = { x = 0 y = 2 }
+		field_hospital = { x = 0 y = 3 }
+	}
+}
+
+division_template = {
+	name = "Воздушно-десантная бригада"
+
+	regiments = {
+		paratrooper = { x = 0 y = 0 }
+		paratrooper = { x = 0 y = 1 }
+		paratrooper = { x = 0 y = 2 }
+		mo_mrap_infantry = { x = 1 y = 0 }
+		artillery_brigade = { x = 2 y = 0 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+		mo_drone_company = { x = 0 y = 2 }
+	}
+}
+
+division_template = {
+	name = "Бригада морской пехоты"
+
+	regiments = {
+		marine = { x = 0 y = 0 }
+		marine = { x = 0 y = 1 }
+		marine = { x = 0 y = 2 }
+		mo_apc_infantry = { x = 1 y = 0 }
+		artillery_brigade = { x = 2 y = 0 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+		mo_drone_company = { x = 0 y = 2 }
+	}
+}
+
+division_template = {
+	name = "Резервная бригада"
+
+	regiments = {
+		mo_territorial = { x = 0 y = 0 }
+		mo_territorial = { x = 0 y = 1 }
+		mo_territorial = { x = 0 y = 2 }
+		mo_territorial = { x = 0 y = 3 }
+		artillery_brigade = { x = 1 y = 0 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+	}
+}
+
+division_template = {
+	name = "Бригада лесной пехоты"
+
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 0 y = 3 }
+		infantry = { x = 0 y = 4 }
+	}
+	support = {
+		recon = { x = 0 y = 0 }
+		field_hospital = { x = 0 y = 1 }
+	}
+}
+
+units = {
+	division = {
+		name = "5-я бронекавалерийская бригада"
+		location = 2150
+		division_template = "Бронетанковая бригада"
+		force_equipment_variants = { mo_mbt_1980 = { owner = "BRA" } infantry_equipment_2 = { owner = "BRA" } mechanized_equipment_1 = { owner = "BRA" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 0.9
+	}
+	division = {
+		name = "6-я бронепехотная бригада"
+		location = 1598
+		division_template = "Бронетанковая бригада"
+		force_equipment_variants = { mo_mbt_1980 = { owner = "BRA" } infantry_equipment_2 = { owner = "BRA" } mechanized_equipment_1 = { owner = "BRA" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 0.9
+	}
+	division = {
+		name = "8-я моторизованная бригада"
+		location = 7638
+		division_template = "Моторизованная бригада"
+		force_equipment_variants = { infantry_equipment_2 = { owner = "BRA" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 0.9
+	}
+	division = {
+		name = "3-я механизированная кавалерийская бригада"
+		location = 10447
+		division_template = "Моторизованная бригада"
+		force_equipment_variants = { infantry_equipment_2 = { owner = "BRA" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 0.9
+	}
+	division = {
+		name = "15-я механизированная пехотная бригада"
+		location = 8181
+		division_template = "Моторизованная бригада"
+		force_equipment_variants = { infantry_equipment_2 = { owner = "BRA" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 0.9
+	}
+	division = {
+		name = "Парашютная бригада"
+		location = 10980
+		division_template = "Воздушно-десантная бригада"
+		force_equipment_variants = { infantry_equipment_2 = { owner = "BRA" } }
+		start_experience_factor = 0.25
+		start_equipment_factor = 0.9
+	}
+	division = {
+		name = "Дивизия морской пехоты"
+		location = 10980
+		division_template = "Бригада морской пехоты"
+		force_equipment_variants = { infantry_equipment_2 = { owner = "BRA" } }
+		start_experience_factor = 0.25
+		start_equipment_factor = 0.9
+	}
+	division = {
+		name = "9-я моторизованная бригада"
+		location = 10980
+		division_template = "Моторизованная бригада"
+		force_equipment_variants = { infantry_equipment_2 = { owner = "BRA" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 0.9
+	}
+	division = {
+		name = "12-я аэромобильная бригада"
+		location = 10513
+		division_template = "Лёгкая пехотная бригада"
+		force_equipment_variants = { infantry_equipment_2 = { owner = "BRA" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 0.9
+	}
+	division = {
+		name = "11-я лёгкая пехотная бригада"
+		location = 10513
+		division_template = "Лёгкая пехотная бригада"
+		force_equipment_variants = { infantry_equipment_2 = { owner = "BRA" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 0.9
+	}
+	division = {
+		name = "4-я горная бригада"
+		location = 12938
+		division_template = "Лёгкая пехотная бригада"
+		force_equipment_variants = { infantry_equipment_2 = { owner = "BRA" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 0.9
+	}
+	division = {
+		name = "3-я моторизованная бригада"
+		location = 1616
+		division_template = "Лёгкая пехотная бригада"
+		force_equipment_variants = { infantry_equipment_2 = { owner = "BRA" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 0.9
+	}
+	division = {
+		name = "Командование специальных операций"
+		location = 920
+		division_template = "Воздушно-десантная бригада"
+		force_equipment_variants = { infantry_equipment_2 = { owner = "BRA" } }
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.9
+	}
+	division = {
+		name = "7-я моторизованная бригада"
+		location = 5168
+		division_template = "Лёгкая пехотная бригада"
+		force_equipment_variants = { infantry_equipment_2 = { owner = "BRA" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 0.9
+	}
+	division = {
+		name = "10-я моторизованная бригада"
+		location = 5107
+		division_template = "Лёгкая пехотная бригада"
+		force_equipment_variants = { infantry_equipment_2 = { owner = "BRA" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 0.9
+	}
+	division = {
+		name = "1-я бригада лесной пехоты"
+		location = 10934
+		division_template = "Бригада лесной пехоты"
+		force_equipment_variants = { infantry_equipment_2 = { owner = "BRA" } }
+		start_experience_factor = 0.25
+		start_equipment_factor = 0.9
+	}
+	division = {
+		name = "2-я бригада лесной пехоты"
+		location = 10934
+		division_template = "Бригада лесной пехоты"
+		force_equipment_variants = { infantry_equipment_2 = { owner = "BRA" } }
+		start_experience_factor = 0.25
+		start_equipment_factor = 0.9
+	}
+	division = {
+		name = "22-я бригада лесной пехоты"
+		location = 12853
+		division_template = "Бригада лесной пехоты"
+		force_equipment_variants = { infantry_equipment_2 = { owner = "BRA" } }
+		start_experience_factor = 0.25
+		start_equipment_factor = 0.9
+	}
+	division = {
+		name = "23-я бригада лесной пехоты"
+		location = 12853
+		division_template = "Бригада лесной пехоты"
+		force_equipment_variants = { infantry_equipment_2 = { owner = "BRA" } }
+		start_experience_factor = 0.25
+		start_equipment_factor = 0.9
+	}
+	division = {
+		name = "4-я механизированная кавалерийская бригада"
+		location = 12951
+		division_template = "Бригада лесной пехоты"
+		force_equipment_variants = { infantry_equipment_2 = { owner = "BRA" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 0.9
+	}
+}
+
+# Заводы, которые уже работают на армию
+instant_effect = {
+	add_equipment_production = {
+		equipment = {
+			type = infantry_equipment_3
+			creator = "BRA"
+		}
+		requested_factories = 2
+		progress = 0.2
+		efficiency = 60
+	}
+	add_equipment_production = {
+		equipment = {
+			type = support_equipment_1
+			creator = "BRA"
+		}
+		requested_factories = 1
+		progress = 0.2
+		efficiency = 60
+	}
+	add_equipment_production = {
+		equipment = {
+			type = mo_apc_eq_1990
+			creator = "BRA"
+		}
+		requested_factories = 1
+		progress = 0.2
+		efficiency = 60
+	}
+	add_equipment_production = {
+		equipment = {
+			type = mo_mbt_2000
+			creator = "BRA"
+		}
+		requested_factories = 1
+		progress = 0.2
+		efficiency = 60
+	}
+	add_equipment_production = {
+		equipment = {
+			type = mo_drone_recon_2010
+			creator = "BRA"
+		}
+		requested_factories = 1
+		progress = 0.2
+		efficiency = 60
+	}
+	add_equipment_production = {
+		equipment = {
+			type = mechanized_equipment_2
+			creator = "BRA"
+		}
+		requested_factories = 1
+		progress = 0.2
+		efficiency = 60
+	}
+}

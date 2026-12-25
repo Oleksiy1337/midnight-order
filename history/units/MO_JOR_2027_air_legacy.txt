@@ -1,0 +1,10 @@
+# Иордания: военно-воздушные силы на 1 января 2027 года
+air_wings = {
+	211 = { # Zarqa
+		fighter_equipment_2 = { owner = "JOR" amount = 48 } # F-16AM
+	}
+	210 = { # Amman
+		transport_plane_equipment_1 = { owner = "JOR" amount = 8 } # C-130H
+		CAS_equipment_1 = { owner = "JOR" amount = 12 } # Super Tucano
+	}
+}

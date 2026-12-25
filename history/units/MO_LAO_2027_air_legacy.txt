@@ -1,0 +1,6 @@
+# Лаос: военно-воздушные силы на 1 января 2027 года
+air_wings = {
+	516 = { # Mekong Valley
+		CAS_equipment_1 = { owner = "LAO" amount = 10 } # Yak-130
+	}
+}

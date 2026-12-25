@@ -1,0 +1,15 @@
+# Шри-Ланка: военно-морской флот на 1 января 2027 года
+units = {
+	fleet = {
+		name = "Военно-морские силы Шри-Ланки"
+		naval_base = 7260
+		task_force = {
+			name = "Сторожевые корабли"
+			location = 7260
+			ship = { name = "SLNS Gajabahu" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_1 = { amount = 1 owner = SRI version_name = "Сторожевые корабли" } } }
+			ship = { name = "SLNS Vijayabahu" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_1 = { amount = 1 owner = SRI version_name = "Сторожевые корабли" } } }
+			ship = { name = "SLNS Sayurala" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_1 = { amount = 1 owner = SRI version_name = "Сторожевые корабли" } } }
+			ship = { name = "SLNS Sindurala" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_1 = { amount = 1 owner = SRI version_name = "Сторожевые корабли" } } }
+		}
+	}
+}

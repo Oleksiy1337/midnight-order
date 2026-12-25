@@ -1,0 +1,10 @@
+# Венесуэла: военно-воздушные силы на 1 января 2027 года
+air_wings = {
+	875 = { # Coastal Venezuela
+		small_plane_airframe_2 = { owner = "VEN" amount = 18 version_name = "Су-30МК" }
+		small_plane_airframe_1 = { owner = "VEN" amount = 6 version_name = "F-16A" }
+	}
+	874 = { # Maracaibo
+		transport_plane_equipment_1 = { owner = "VEN" amount = 6 }
+	}
+}

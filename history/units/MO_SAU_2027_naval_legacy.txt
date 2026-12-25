@@ -1,0 +1,31 @@
+# Саудовская Аравия: военно-морской флот на 1 января 2027 года
+units = {
+	fleet = {
+		name = "Западный флот Саудовской Аравии"
+		naval_base = 12883
+		task_force = {
+			name = "Западная эскадра"
+			location = 12883
+			ship = { name = "Эр-Рияд" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = SAU } } }
+			ship = { name = "Мекка" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = SAU } } }
+			ship = { name = "Эд-Даммам" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = SAU } } }
+			ship = { name = "Эль-Джубайль" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = SAU } } }
+			ship = { name = "Ад-Диръия" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = SAU } } }
+			ship = { name = "Хаиль" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = SAU } } }
+		}
+	}
+	fleet = {
+		name = "Восточный флот Саудовской Аравии"
+		naval_base = 12702
+		task_force = {
+			name = "Восточная эскадра"
+			location = 12702
+			ship = { name = "Джазан" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = SAU } } }
+			ship = { name = "Унайза" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = SAU } } }
+			ship = { name = "Бадр" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = SAU } } }
+			ship = { name = "Аль-Ярмук" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = SAU } } }
+			ship = { name = "Хиттин" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = SAU } } }
+			ship = { name = "Табук" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = SAU } } }
+		}
+	}
+}

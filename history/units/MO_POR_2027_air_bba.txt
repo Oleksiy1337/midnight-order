@@ -1,0 +1,10 @@
+# Португалия: военно-воздушные силы на 1 января 2027 года
+air_wings = {
+	97 = { # Central Portgual
+		small_plane_airframe_2 = { owner = "POR" amount = 28 version_name = "F-16AM" }
+	}
+	96 = { # Lisboa
+		transport_plane_equipment_1 = { owner = "POR" amount = 8 }
+		large_plane_maritime_patrol_plane_airframe_1 = { owner = "POR" amount = 5 version_name = "P-3C Orion" }
+	}
+}

@@ -1,0 +1,8 @@
+# Азербайджан: военно-воздушные силы на 1 января 2027 года
+air_wings = {
+	713 = { # Baku
+		fighter_equipment_1 = { owner = "AZE" amount = 12 } # МиГ-29
+		fighter_equipment_2 = { owner = "AZE" amount = 12 } # JF-17
+		CAS_equipment_1 = { owner = "AZE" amount = 24 } # Су-25
+	}
+}

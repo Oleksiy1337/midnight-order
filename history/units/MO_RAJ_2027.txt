@@ -1,0 +1,509 @@
+# Индия: сухопутные силы на 1 января 2027 года. Замысел и источники: docs/ARMIES.md
+division_template = {
+	name = "Бронетанковая дивизия"
+
+	regiments = {
+		medium_armor = { x = 0 y = 0 }
+		medium_armor = { x = 0 y = 1 }
+		medium_armor = { x = 0 y = 2 }
+		medium_armor = { x = 0 y = 3 }
+		medium_armor = { x = 0 y = 4 }
+		mechanized = { x = 1 y = 0 }
+		mechanized = { x = 1 y = 1 }
+		mechanized = { x = 1 y = 2 }
+		mo_spg_battalion = { x = 2 y = 0 }
+		mo_spg_battalion = { x = 2 y = 1 }
+		mo_spg_battalion = { x = 2 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+		mo_drone_company = { x = 0 y = 2 }
+		maintenance_company = { x = 0 y = 3 }
+		logistics_company = { x = 0 y = 4 }
+	}
+}
+
+division_template = {
+	name = "Дивизия РАПИД"
+
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 0 y = 3 }
+		infantry = { x = 0 y = 4 }
+		medium_armor = { x = 1 y = 0 }
+		medium_armor = { x = 1 y = 1 }
+		mechanized = { x = 2 y = 0 }
+		mechanized = { x = 2 y = 1 }
+		artillery_brigade = { x = 3 y = 0 }
+		artillery_brigade = { x = 3 y = 1 }
+		artillery_brigade = { x = 3 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+		mo_drone_company = { x = 0 y = 2 }
+		logistics_company = { x = 0 y = 3 }
+	}
+}
+
+division_template = {
+	name = "Пехотная дивизия"
+
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 0 y = 3 }
+		infantry = { x = 0 y = 4 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+		infantry = { x = 1 y = 3 }
+		medium_armor = { x = 2 y = 0 }
+		artillery_brigade = { x = 3 y = 0 }
+		artillery_brigade = { x = 3 y = 1 }
+		artillery_brigade = { x = 3 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+		mo_drone_company = { x = 0 y = 2 }
+		logistics_company = { x = 0 y = 3 }
+	}
+}
+
+division_template = {
+	name = "Горнопехотная дивизия"
+
+	regiments = {
+		mountaineers = { x = 0 y = 0 }
+		mountaineers = { x = 0 y = 1 }
+		mountaineers = { x = 0 y = 2 }
+		mountaineers = { x = 0 y = 3 }
+		mountaineers = { x = 0 y = 4 }
+		mountaineers = { x = 1 y = 0 }
+		mountaineers = { x = 1 y = 1 }
+		mountaineers = { x = 1 y = 2 }
+		mountaineers = { x = 1 y = 3 }
+		artillery_brigade = { x = 2 y = 0 }
+		artillery_brigade = { x = 2 y = 1 }
+		artillery_brigade = { x = 2 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+		mo_drone_company = { x = 0 y = 2 }
+		logistics_company = { x = 0 y = 3 }
+	}
+}
+
+division_template = {
+	name = "Воздушно-десантная бригада"
+
+	regiments = {
+		paratrooper = { x = 0 y = 0 }
+		paratrooper = { x = 0 y = 1 }
+		paratrooper = { x = 0 y = 2 }
+		paratrooper = { x = 0 y = 3 }
+		artillery_brigade = { x = 1 y = 0 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+		mo_drone_company = { x = 0 y = 2 }
+	}
+}
+
+units = {
+	division = {
+		name = "1-я бронетанковая дивизия"
+		location = 10729
+		division_template = "Бронетанковая дивизия"
+		force_equipment_variants = { mo_mbt_2024 = { owner = "RAJ" } infantry_equipment_2 = { owner = "RAJ" } mechanized_equipment_1 = { owner = "RAJ" } }
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.95
+	}
+	division = {
+		name = "33-я бронетанковая дивизия"
+		location = 79
+		division_template = "Бронетанковая дивизия"
+		force_equipment_variants = { mo_mbt_2024 = { owner = "RAJ" } infantry_equipment_2 = { owner = "RAJ" } mechanized_equipment_1 = { owner = "RAJ" } }
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.95
+	}
+	division = {
+		name = "31-я бронетанковая дивизия"
+		location = 2036
+		division_template = "Бронетанковая дивизия"
+		force_equipment_variants = { mo_mbt_2024 = { owner = "RAJ" } infantry_equipment_2 = { owner = "RAJ" } mechanized_equipment_1 = { owner = "RAJ" } }
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.95
+	}
+	division = {
+		name = "18-я дивизия РАПИД"
+		location = 2092
+		division_template = "Дивизия РАПИД"
+		force_equipment_variants = { mo_mbt_2000 = { owner = "RAJ" } infantry_equipment_2 = { owner = "RAJ" } mechanized_equipment_1 = { owner = "RAJ" } artillery_equipment_2 = { owner = "RAJ" } }
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.95
+	}
+	division = {
+		name = "16-я дивизия РАПИД"
+		location = 12876
+		division_template = "Дивизия РАПИД"
+		force_equipment_variants = { mo_mbt_2000 = { owner = "RAJ" } infantry_equipment_2 = { owner = "RAJ" } mechanized_equipment_1 = { owner = "RAJ" } artillery_equipment_2 = { owner = "RAJ" } }
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.95
+	}
+	division = {
+		name = "24-я дивизия РАПИД"
+		location = 12876
+		division_template = "Дивизия РАПИД"
+		force_equipment_variants = { mo_mbt_2000 = { owner = "RAJ" } infantry_equipment_2 = { owner = "RAJ" } mechanized_equipment_1 = { owner = "RAJ" } artillery_equipment_2 = { owner = "RAJ" } }
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.95
+	}
+	division = {
+		name = "36-я дивизия РАПИД"
+		location = 2105
+		division_template = "Дивизия РАПИД"
+		force_equipment_variants = { mo_mbt_2000 = { owner = "RAJ" } infantry_equipment_2 = { owner = "RAJ" } mechanized_equipment_1 = { owner = "RAJ" } artillery_equipment_2 = { owner = "RAJ" } }
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.95
+	}
+	division = {
+		name = "54-я пехотная дивизия"
+		location = 8087
+		division_template = "Дивизия РАПИД"
+		force_equipment_variants = { mo_mbt_2000 = { owner = "RAJ" } infantry_equipment_2 = { owner = "RAJ" } mechanized_equipment_1 = { owner = "RAJ" } artillery_equipment_2 = { owner = "RAJ" } }
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.95
+	}
+	division = {
+		name = "14-я дивизия РАПИД"
+		location = 5157
+		division_template = "Дивизия РАПИД"
+		force_equipment_variants = { mo_mbt_2000 = { owner = "RAJ" } infantry_equipment_2 = { owner = "RAJ" } mechanized_equipment_1 = { owner = "RAJ" } artillery_equipment_2 = { owner = "RAJ" } }
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.95
+	}
+	division = {
+		name = "12-я пехотная дивизия"
+		location = 4984
+		division_template = "Пехотная дивизия"
+		force_equipment_variants = { mo_mbt_1980 = { owner = "RAJ" } infantry_equipment_1 = { owner = "RAJ" } artillery_equipment_2 = { owner = "RAJ" } }
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.95
+	}
+	division = {
+		name = "11-я пехотная дивизия"
+		location = 9975
+		division_template = "Пехотная дивизия"
+		force_equipment_variants = { mo_mbt_1980 = { owner = "RAJ" } infantry_equipment_1 = { owner = "RAJ" } artillery_equipment_2 = { owner = "RAJ" } }
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.95
+	}
+	division = {
+		name = "15-я пехотная дивизия"
+		location = 12822
+		division_template = "Пехотная дивизия"
+		force_equipment_variants = { mo_mbt_1980 = { owner = "RAJ" } infantry_equipment_1 = { owner = "RAJ" } artillery_equipment_2 = { owner = "RAJ" } }
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.95
+	}
+	division = {
+		name = "7-я пехотная дивизия"
+		location = 12822
+		division_template = "Пехотная дивизия"
+		force_equipment_variants = { mo_mbt_1980 = { owner = "RAJ" } infantry_equipment_1 = { owner = "RAJ" } artillery_equipment_2 = { owner = "RAJ" } }
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.95
+	}
+	division = {
+		name = "9-я пехотная дивизия"
+		location = 89
+		division_template = "Пехотная дивизия"
+		force_equipment_variants = { mo_mbt_1980 = { owner = "RAJ" } infantry_equipment_1 = { owner = "RAJ" } artillery_equipment_2 = { owner = "RAJ" } }
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.95
+	}
+	division = {
+		name = "29-я пехотная дивизия"
+		location = 89
+		division_template = "Пехотная дивизия"
+		force_equipment_variants = { mo_mbt_1980 = { owner = "RAJ" } infantry_equipment_1 = { owner = "RAJ" } artillery_equipment_2 = { owner = "RAJ" } }
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.95
+	}
+	division = {
+		name = "10-я пехотная дивизия"
+		location = 12754
+		division_template = "Пехотная дивизия"
+		force_equipment_variants = { mo_mbt_1980 = { owner = "RAJ" } infantry_equipment_1 = { owner = "RAJ" } artillery_equipment_2 = { owner = "RAJ" } }
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.95
+	}
+	division = {
+		name = "26-я пехотная дивизия"
+		location = 12754
+		division_template = "Пехотная дивизия"
+		force_equipment_variants = { mo_mbt_1980 = { owner = "RAJ" } infantry_equipment_1 = { owner = "RAJ" } artillery_equipment_2 = { owner = "RAJ" } }
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.95
+	}
+	division = {
+		name = "39-я горнопехотная дивизия"
+		location = 12754
+		division_template = "Пехотная дивизия"
+		force_equipment_variants = { mo_mbt_1980 = { owner = "RAJ" } infantry_equipment_1 = { owner = "RAJ" } artillery_equipment_2 = { owner = "RAJ" } }
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.95
+	}
+	division = {
+		name = "25-я пехотная дивизия"
+		location = 12754
+		division_template = "Пехотная дивизия"
+		force_equipment_variants = { mo_mbt_1980 = { owner = "RAJ" } infantry_equipment_1 = { owner = "RAJ" } artillery_equipment_2 = { owner = "RAJ" } }
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.95
+	}
+	division = {
+		name = "19-я пехотная дивизия"
+		location = 2041
+		division_template = "Горнопехотная дивизия"
+		force_equipment_variants = { infantry_equipment_2 = { owner = "RAJ" } artillery_equipment_2 = { owner = "RAJ" } }
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.95
+	}
+	division = {
+		name = "28-я горнопехотная дивизия"
+		location = 2041
+		division_template = "Горнопехотная дивизия"
+		force_equipment_variants = { infantry_equipment_2 = { owner = "RAJ" } artillery_equipment_2 = { owner = "RAJ" } }
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.95
+	}
+	division = {
+		name = "8-я горнопехотная дивизия"
+		location = 107
+		division_template = "Горнопехотная дивизия"
+		force_equipment_variants = { infantry_equipment_2 = { owner = "RAJ" } artillery_equipment_2 = { owner = "RAJ" } }
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.95
+	}
+	division = {
+		name = "3-я пехотная дивизия"
+		location = 7273
+		division_template = "Горнопехотная дивизия"
+		force_equipment_variants = { infantry_equipment_2 = { owner = "RAJ" } artillery_equipment_2 = { owner = "RAJ" } }
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.95
+	}
+	division = {
+		name = "72-я пехотная дивизия"
+		location = 7273
+		division_template = "Горнопехотная дивизия"
+		force_equipment_variants = { infantry_equipment_2 = { owner = "RAJ" } artillery_equipment_2 = { owner = "RAJ" } }
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.95
+	}
+	division = {
+		name = "6-я горнопехотная дивизия"
+		location = 8114
+		division_template = "Горнопехотная дивизия"
+		force_equipment_variants = { infantry_equipment_2 = { owner = "RAJ" } artillery_equipment_2 = { owner = "RAJ" } }
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.95
+	}
+	division = {
+		name = "22-я пехотная дивизия"
+		location = 11955
+		division_template = "Пехотная дивизия"
+		force_equipment_variants = { mo_mbt_1980 = { owner = "RAJ" } infantry_equipment_1 = { owner = "RAJ" } artillery_equipment_2 = { owner = "RAJ" } }
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.95
+	}
+	division = {
+		name = "4-я пехотная дивизия"
+		location = 5055
+		division_template = "Пехотная дивизия"
+		force_equipment_variants = { mo_mbt_1980 = { owner = "RAJ" } infantry_equipment_1 = { owner = "RAJ" } artillery_equipment_2 = { owner = "RAJ" } }
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.95
+	}
+	division = {
+		name = "23-я пехотная дивизия"
+		location = 12035
+		division_template = "Пехотная дивизия"
+		force_equipment_variants = { mo_mbt_1980 = { owner = "RAJ" } infantry_equipment_1 = { owner = "RAJ" } artillery_equipment_2 = { owner = "RAJ" } }
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.95
+	}
+	division = {
+		name = "59-я пехотная дивизия"
+		location = 4204
+		division_template = "Горнопехотная дивизия"
+		force_equipment_variants = { infantry_equipment_2 = { owner = "RAJ" } artillery_equipment_2 = { owner = "RAJ" } }
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.95
+	}
+	division = {
+		name = "20-я горнопехотная дивизия"
+		location = 12338
+		division_template = "Горнопехотная дивизия"
+		force_equipment_variants = { infantry_equipment_2 = { owner = "RAJ" } artillery_equipment_2 = { owner = "RAJ" } }
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.95
+	}
+	division = {
+		name = "27-я горнопехотная дивизия"
+		location = 12338
+		division_template = "Горнопехотная дивизия"
+		force_equipment_variants = { infantry_equipment_2 = { owner = "RAJ" } artillery_equipment_2 = { owner = "RAJ" } }
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.95
+	}
+	division = {
+		name = "17-я горнопехотная дивизия"
+		location = 4435
+		division_template = "Горнопехотная дивизия"
+		force_equipment_variants = { infantry_equipment_2 = { owner = "RAJ" } artillery_equipment_2 = { owner = "RAJ" } }
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.95
+	}
+	division = {
+		name = "21-я горнопехотная дивизия"
+		location = 12395
+		division_template = "Горнопехотная дивизия"
+		force_equipment_variants = { infantry_equipment_2 = { owner = "RAJ" } artillery_equipment_2 = { owner = "RAJ" } }
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.95
+	}
+	division = {
+		name = "5-я горнопехотная дивизия"
+		location = 12730
+		division_template = "Горнопехотная дивизия"
+		force_equipment_variants = { infantry_equipment_2 = { owner = "RAJ" } artillery_equipment_2 = { owner = "RAJ" } }
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.95
+	}
+	division = {
+		name = "71-я горнопехотная дивизия"
+		location = 12730
+		division_template = "Горнопехотная дивизия"
+		force_equipment_variants = { infantry_equipment_2 = { owner = "RAJ" } artillery_equipment_2 = { owner = "RAJ" } }
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.95
+	}
+	division = {
+		name = "2-я горнопехотная дивизия"
+		location = 12322
+		division_template = "Горнопехотная дивизия"
+		force_equipment_variants = { infantry_equipment_2 = { owner = "RAJ" } artillery_equipment_2 = { owner = "RAJ" } }
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.95
+	}
+	division = {
+		name = "56-я горнопехотная дивизия"
+		location = 12322
+		division_template = "Горнопехотная дивизия"
+		force_equipment_variants = { infantry_equipment_2 = { owner = "RAJ" } artillery_equipment_2 = { owner = "RAJ" } }
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.95
+	}
+	division = {
+		name = "57-я горнопехотная дивизия"
+		location = 1553
+		division_template = "Горнопехотная дивизия"
+		force_equipment_variants = { infantry_equipment_2 = { owner = "RAJ" } artillery_equipment_2 = { owner = "RAJ" } }
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.95
+	}
+	division = {
+		name = "50-я воздушно-десантная бригада"
+		location = 4915
+		division_template = "Воздушно-десантная бригада"
+		force_equipment_variants = { infantry_equipment_2 = { owner = "RAJ" } artillery_equipment_2 = { owner = "RAJ" } }
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.95
+	}
+}
+
+# Заводы, которые уже работают на армию
+instant_effect = {
+	add_equipment_production = {
+		equipment = {
+			type = mo_infantry_eq_2027
+			creator = "RAJ"
+		}
+		requested_factories = 6
+		progress = 0.2
+		efficiency = 60
+	}
+	add_equipment_production = {
+		equipment = {
+			type = mo_mbt_2024
+			creator = "RAJ"
+		}
+		requested_factories = 6
+		progress = 0.2
+		efficiency = 60
+	}
+	add_equipment_production = {
+		equipment = {
+			type = artillery_equipment_3
+			creator = "RAJ"
+		}
+		requested_factories = 3
+		progress = 0.2
+		efficiency = 60
+	}
+	add_equipment_production = {
+		equipment = {
+			type = support_equipment_1
+			creator = "RAJ"
+		}
+		requested_factories = 2
+		progress = 0.2
+		efficiency = 60
+	}
+	add_equipment_production = {
+		equipment = {
+			type = mechanized_equipment_3
+			creator = "RAJ"
+		}
+		requested_factories = 2
+		progress = 0.2
+		efficiency = 60
+	}
+	add_equipment_production = {
+		equipment = {
+			type = mo_drone_recon_2010
+			creator = "RAJ"
+		}
+		requested_factories = 2
+		progress = 0.2
+		efficiency = 60
+	}
+	add_equipment_production = {
+		equipment = {
+			type = motorized_equipment_1
+			creator = "RAJ"
+		}
+		requested_factories = 1
+		progress = 0.2
+		efficiency = 60
+	}
+	add_equipment_production = {
+		equipment = {
+			type = mo_arty_2024_gmlrs
+			creator = "RAJ"
+		}
+		requested_factories = 1
+		progress = 0.2
+		efficiency = 60
+	}
+}

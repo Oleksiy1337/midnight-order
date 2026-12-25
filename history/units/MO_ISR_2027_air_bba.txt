@@ -1,0 +1,16 @@
+# Израиль: военно-воздушные силы на 1 января 2027 года
+air_wings = {
+	206 = { # Southern Israel
+		small_plane_airframe_4 = { owner = "ISR" amount = 48 version_name = "F-35I Adir" }
+		small_plane_airframe_2 = { owner = "ISR" amount = 72 version_name = "F-16V" }
+		small_plane_airframe_3 = { owner = "ISR" amount = 24 version_name = "F-15I Ra’am" }
+	}
+	204 = { # Central Israel
+		small_plane_airframe_2 = { owner = "ISR" amount = 48 version_name = "F-15C / F-15J" }
+		small_plane_airframe_2 = { owner = "ISR" amount = 48 version_name = "F-16C" }
+		transport_plane_equipment_2 = { owner = "ISR" amount = 12 }
+	}
+	205 = { # Galilee
+		small_plane_airframe_2 = { owner = "ISR" amount = 48 version_name = "F-16V" }
+	}
+}

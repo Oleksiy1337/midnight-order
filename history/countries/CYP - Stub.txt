@@ -25,3 +25,113 @@ add_ideas = {
 }
 
 recruit_character = CYP_nikos_christodoulides
+
+# --- Армия на 1 января 2027 года: начало ---
+set_oob = "MO_CYP_2027"
+set_technology = {
+	gw_artillery = 1
+	interwar_antitank = 1
+	rocket_artillery = 1
+	interwar_artillery = 1
+	rocket_artillery2 = 1
+	antitank1 = 1
+	interwar_antiair = 1
+	antiair1 = 1
+	basic_fire_control_system = 1
+	mechanical_computing = 1
+	radio = 1
+	radio_detection = 1
+	basic_fortification_tech = 1
+	coastal_fort_tech_1 = 1
+	electronic_mechanical_engineering = 1
+	basic_decryption = 1
+	basic_encryption = 1
+	cavity_magnatron = 1
+	computing_machine = 1
+	improved_fire_control_system = 1
+	improved_radio = 1
+	land_fort_tech_1 = 1
+	advanced_fire_control_system = 1
+	advanced_radio = 1
+	atomic_research = 1
+	centimetric_radar = 1
+	coastal_fort_tech_2 = 1
+	improved_computing_machine = 1
+	improved_decryption = 1
+	improved_encryption = 1
+	land_fort_tech_2 = 1
+	infantry_weapons = 1
+	support_weapons = 1
+	tech_trucks = 1
+	mechanised_infantry = 1
+	infantry_weapons1 = 1
+	marines = 1
+	paratroopers = 1
+	tech_mountaineers = 1
+	motorised_infantry = 1
+	support_weapons2 = 1
+	infantry_weapons2 = 1
+	marines2 = 1
+	paratroopers2 = 1
+	tech_mountaineers2 = 1
+	mechanised_infantry2 = 1
+	support_weapons3 = 1
+	mo_inf_small_arms_1960 = 1
+	mo_arty_towed_1960 = 1
+	mo_manpads_shorad_2020 = 1
+	mo_apc_1970 = 1
+	mo_inf_small_arms_1980 = 1
+	mo_sam_long_range_2024 = 1
+	mo_apc_1990 = 1
+	mo_arty_spg_1990 = 1
+	mo_inf_atgm_1990 = 1
+	mo_mrap_1990 = 1
+	mo_precision_mlrs_2021 = 1
+	mo_inf_small_arms_2000 = 1
+	mo_inf_manpads_2010 = 1
+	mo_uav_recon_2020 = 1
+	basic_train = 1
+	tech_support = 1
+	tech_engineers = 1
+	tech_field_hospital = 1
+	tech_logistics_company = 1
+	tech_maintenance_company = 1
+	tech_military_police = 1
+	tech_recon = 1
+	tech_signal_company = 1
+	tech_engineers2 = 1
+	tech_field_hospital2 = 1
+	tech_logistics_company2 = 1
+	tech_maintenance_company2 = 1
+	tech_military_police2 = 1
+	tech_recon2 = 1
+	tech_signal_company2 = 1
+	wartime_train = 1
+}
+if = {
+	limit = { has_dlc = "No Step Back" }
+	set_technology = {
+		gwtank_chassis = 1
+		armor_tech_1 = 1
+		basic_medium_tank_chassis = 1
+		engine_tech_1 = 1
+		armor_tech_2 = 1
+		engine_tech_2 = 1
+		armor_tech_3 = 1
+		engine_tech_3 = 1
+		improved_medium_tank_chassis = 1
+	}
+	else = {
+		set_technology = {
+			gwtank = 1
+			basic_medium_tank = 1
+			improved_medium_tank = 1
+		}
+	}
+}
+add_equipment_to_stockpile = { type = artillery_equipment_2 amount = 14 producer = CYP }
+add_equipment_to_stockpile = { type = infantry_equipment_2 amount = 340 producer = CYP }
+add_equipment_to_stockpile = { type = mo_mbt_2000 amount = 8 producer = CYP }
+add_equipment_to_stockpile = { type = motorized_equipment_1 amount = 21 producer = CYP }
+add_equipment_to_stockpile = { type = support_equipment_1 amount = 26 producer = CYP }
+# --- Армия на 1 января 2027 года: конец ---

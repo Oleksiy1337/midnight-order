@@ -1,0 +1,404 @@
+# Пакистан: сухопутные силы на 1 января 2027 года. Замысел и источники: docs/ARMIES.md
+division_template = {
+	name = "Бронетанковая дивизия"
+
+	regiments = {
+		medium_armor = { x = 0 y = 0 }
+		medium_armor = { x = 0 y = 1 }
+		medium_armor = { x = 0 y = 2 }
+		medium_armor = { x = 0 y = 3 }
+		medium_armor = { x = 0 y = 4 }
+		mechanized = { x = 1 y = 0 }
+		mechanized = { x = 1 y = 1 }
+		mechanized = { x = 1 y = 2 }
+		mo_spg_battalion = { x = 2 y = 0 }
+		mo_spg_battalion = { x = 2 y = 1 }
+		mo_spg_battalion = { x = 2 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+		mo_drone_company = { x = 0 y = 2 }
+		maintenance_company = { x = 0 y = 3 }
+		logistics_company = { x = 0 y = 4 }
+	}
+}
+
+division_template = {
+	name = "Механизированная дивизия"
+
+	regiments = {
+		mechanized = { x = 0 y = 0 }
+		mechanized = { x = 0 y = 1 }
+		mechanized = { x = 0 y = 2 }
+		mechanized = { x = 0 y = 3 }
+		medium_armor = { x = 1 y = 0 }
+		medium_armor = { x = 1 y = 1 }
+		infantry = { x = 2 y = 0 }
+		infantry = { x = 2 y = 1 }
+		mo_spg_battalion = { x = 3 y = 0 }
+		mo_spg_battalion = { x = 3 y = 1 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+		mo_drone_company = { x = 0 y = 2 }
+		logistics_company = { x = 0 y = 3 }
+	}
+}
+
+division_template = {
+	name = "Пехотная дивизия"
+
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 0 y = 3 }
+		infantry = { x = 0 y = 4 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+		infantry = { x = 1 y = 3 }
+		medium_armor = { x = 2 y = 0 }
+		artillery_brigade = { x = 3 y = 0 }
+		artillery_brigade = { x = 3 y = 1 }
+		artillery_brigade = { x = 3 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+		mo_drone_company = { x = 0 y = 2 }
+		logistics_company = { x = 0 y = 3 }
+	}
+}
+
+division_template = {
+	name = "Горнопехотная дивизия"
+
+	regiments = {
+		mountaineers = { x = 0 y = 0 }
+		mountaineers = { x = 0 y = 1 }
+		mountaineers = { x = 0 y = 2 }
+		mountaineers = { x = 0 y = 3 }
+		mountaineers = { x = 0 y = 4 }
+		artillery_brigade = { x = 1 y = 0 }
+		artillery_brigade = { x = 1 y = 1 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+		logistics_company = { x = 0 y = 2 }
+	}
+}
+
+division_template = {
+	name = "Бригада специальных операций"
+
+	regiments = {
+		paratrooper = { x = 0 y = 0 }
+		paratrooper = { x = 0 y = 1 }
+		paratrooper = { x = 0 y = 2 }
+		paratrooper = { x = 0 y = 3 }
+		artillery_brigade = { x = 1 y = 0 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+		mo_drone_company = { x = 0 y = 2 }
+	}
+}
+
+units = {
+	division = {
+		name = "1-я бронетанковая дивизия"
+		location = 8007
+		division_template = "Бронетанковая дивизия"
+		force_equipment_variants = { mo_mbt_2024 = { owner = "PAK" } infantry_equipment_1 = { owner = "PAK" } mechanized_equipment_1 = { owner = "PAK" } }
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.9
+	}
+	division = {
+		name = "6-я бронетанковая дивизия"
+		location = 10887
+		division_template = "Бронетанковая дивизия"
+		force_equipment_variants = { mo_mbt_2024 = { owner = "PAK" } infantry_equipment_1 = { owner = "PAK" } mechanized_equipment_1 = { owner = "PAK" } }
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.9
+	}
+	division = {
+		name = "26-я механизированная дивизия"
+		location = 10843
+		division_template = "Механизированная дивизия"
+		force_equipment_variants = { mo_mbt_2000 = { owner = "PAK" } infantry_equipment_1 = { owner = "PAK" } mechanized_equipment_1 = { owner = "PAK" } }
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.9
+	}
+	division = {
+		name = "25-я механизированная дивизия"
+		location = 3456
+		division_template = "Механизированная дивизия"
+		force_equipment_variants = { mo_mbt_2000 = { owner = "PAK" } infantry_equipment_1 = { owner = "PAK" } mechanized_equipment_1 = { owner = "PAK" } }
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.9
+	}
+	division = {
+		name = "10-я пехотная дивизия"
+		location = 6197
+		division_template = "Пехотная дивизия"
+		force_equipment_variants = { mo_mbt_1980 = { owner = "PAK" } infantry_equipment_1 = { owner = "PAK" } artillery_equipment_2 = { owner = "PAK" } }
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.9
+	}
+	division = {
+		name = "11-я пехотная дивизия"
+		location = 6197
+		division_template = "Пехотная дивизия"
+		force_equipment_variants = { mo_mbt_1980 = { owner = "PAK" } infantry_equipment_1 = { owner = "PAK" } artillery_equipment_2 = { owner = "PAK" } }
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.9
+	}
+	division = {
+		name = "Гарнизон Лахора"
+		location = 6197
+		division_template = "Пехотная дивизия"
+		force_equipment_variants = { mo_mbt_1980 = { owner = "PAK" } infantry_equipment_1 = { owner = "PAK" } artillery_equipment_2 = { owner = "PAK" } }
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.9
+	}
+	division = {
+		name = "8-я пехотная дивизия"
+		location = 10887
+		division_template = "Пехотная дивизия"
+		force_equipment_variants = { mo_mbt_1980 = { owner = "PAK" } infantry_equipment_1 = { owner = "PAK" } artillery_equipment_2 = { owner = "PAK" } }
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.9
+	}
+	division = {
+		name = "15-я пехотная дивизия"
+		location = 10887
+		division_template = "Пехотная дивизия"
+		force_equipment_variants = { mo_mbt_1980 = { owner = "PAK" } infantry_equipment_1 = { owner = "PAK" } artillery_equipment_2 = { owner = "PAK" } }
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.9
+	}
+	division = {
+		name = "17-я пехотная дивизия"
+		location = 10887
+		division_template = "Пехотная дивизия"
+		force_equipment_variants = { mo_mbt_1980 = { owner = "PAK" } infantry_equipment_1 = { owner = "PAK" } artillery_equipment_2 = { owner = "PAK" } }
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.9
+	}
+	division = {
+		name = "37-я пехотная дивизия"
+		location = 10887
+		division_template = "Пехотная дивизия"
+		force_equipment_variants = { mo_mbt_1980 = { owner = "PAK" } infantry_equipment_1 = { owner = "PAK" } artillery_equipment_2 = { owner = "PAK" } }
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.9
+	}
+	division = {
+		name = "14-я пехотная дивизия"
+		location = 9084
+		division_template = "Пехотная дивизия"
+		force_equipment_variants = { mo_mbt_1980 = { owner = "PAK" } infantry_equipment_1 = { owner = "PAK" } artillery_equipment_2 = { owner = "PAK" } }
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.9
+	}
+	division = {
+		name = "40-я пехотная дивизия"
+		location = 9084
+		division_template = "Пехотная дивизия"
+		force_equipment_variants = { mo_mbt_1980 = { owner = "PAK" } infantry_equipment_1 = { owner = "PAK" } artillery_equipment_2 = { owner = "PAK" } }
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.9
+	}
+	division = {
+		name = "35-я пехотная дивизия"
+		location = 10843
+		division_template = "Пехотная дивизия"
+		force_equipment_variants = { mo_mbt_1980 = { owner = "PAK" } infantry_equipment_1 = { owner = "PAK" } artillery_equipment_2 = { owner = "PAK" } }
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.9
+	}
+	division = {
+		name = "16-я пехотная дивизия"
+		location = 1971
+		division_template = "Пехотная дивизия"
+		force_equipment_variants = { mo_mbt_1980 = { owner = "PAK" } infantry_equipment_1 = { owner = "PAK" } artillery_equipment_2 = { owner = "PAK" } }
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.9
+	}
+	division = {
+		name = "18-я пехотная дивизия"
+		location = 4110
+		division_template = "Пехотная дивизия"
+		force_equipment_variants = { mo_mbt_1980 = { owner = "PAK" } infantry_equipment_1 = { owner = "PAK" } artillery_equipment_2 = { owner = "PAK" } }
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.9
+	}
+	division = {
+		name = "19-я пехотная дивизия"
+		location = 14589
+		division_template = "Пехотная дивизия"
+		force_equipment_variants = { mo_mbt_1980 = { owner = "PAK" } infantry_equipment_1 = { owner = "PAK" } artillery_equipment_2 = { owner = "PAK" } }
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.9
+	}
+	division = {
+		name = "23-я пехотная дивизия"
+		location = 14589
+		division_template = "Пехотная дивизия"
+		force_equipment_variants = { mo_mbt_1980 = { owner = "PAK" } infantry_equipment_1 = { owner = "PAK" } artillery_equipment_2 = { owner = "PAK" } }
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.9
+	}
+	division = {
+		name = "111-я пехотная бригада"
+		location = 14589
+		division_template = "Пехотная дивизия"
+		force_equipment_variants = { mo_mbt_1980 = { owner = "PAK" } infantry_equipment_1 = { owner = "PAK" } artillery_equipment_2 = { owner = "PAK" } }
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.9
+	}
+	division = {
+		name = "12-я пехотная дивизия"
+		location = 1910
+		division_template = "Пехотная дивизия"
+		force_equipment_variants = { mo_mbt_1980 = { owner = "PAK" } infantry_equipment_1 = { owner = "PAK" } artillery_equipment_2 = { owner = "PAK" } }
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.9
+	}
+	division = {
+		name = "Командование северных районов"
+		location = 2084
+		division_template = "Горнопехотная дивизия"
+		force_equipment_variants = { infantry_equipment_1 = { owner = "PAK" } artillery_equipment_2 = { owner = "PAK" } }
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.9
+	}
+	division = {
+		name = "80-я бригада северных районов"
+		location = 6832
+		division_template = "Горнопехотная дивизия"
+		force_equipment_variants = { infantry_equipment_1 = { owner = "PAK" } artillery_equipment_2 = { owner = "PAK" } }
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.9
+	}
+	division = {
+		name = "7-я пехотная дивизия"
+		location = 12763
+		division_template = "Пехотная дивизия"
+		force_equipment_variants = { mo_mbt_1980 = { owner = "PAK" } infantry_equipment_1 = { owner = "PAK" } artillery_equipment_2 = { owner = "PAK" } }
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.9
+	}
+	division = {
+		name = "9-я пехотная дивизия"
+		location = 12763
+		division_template = "Пехотная дивизия"
+		force_equipment_variants = { mo_mbt_1980 = { owner = "PAK" } infantry_equipment_1 = { owner = "PAK" } artillery_equipment_2 = { owner = "PAK" } }
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.9
+	}
+	division = {
+		name = "33-я пехотная дивизия"
+		location = 5105
+		division_template = "Пехотная дивизия"
+		force_equipment_variants = { mo_mbt_1980 = { owner = "PAK" } infantry_equipment_1 = { owner = "PAK" } artillery_equipment_2 = { owner = "PAK" } }
+		start_experience_factor = 0.25
+		start_equipment_factor = 0.9
+	}
+	division = {
+		name = "41-я пехотная дивизия"
+		location = 5105
+		division_template = "Пехотная дивизия"
+		force_equipment_variants = { mo_mbt_1980 = { owner = "PAK" } infantry_equipment_1 = { owner = "PAK" } artillery_equipment_2 = { owner = "PAK" } }
+		start_experience_factor = 0.25
+		start_equipment_factor = 0.9
+	}
+	division = {
+		name = "44-я лёгкая пехотная дивизия"
+		location = 12774
+		division_template = "Пехотная дивизия"
+		force_equipment_variants = { mo_mbt_1980 = { owner = "PAK" } infantry_equipment_1 = { owner = "PAK" } artillery_equipment_2 = { owner = "PAK" } }
+		start_experience_factor = 0.25
+		start_equipment_factor = 0.9
+	}
+	division = {
+		name = "Группа специальных операций"
+		location = 12763
+		division_template = "Бригада специальных операций"
+		force_equipment_variants = { infantry_equipment_1 = { owner = "PAK" } artillery_equipment_2 = { owner = "PAK" } }
+		start_experience_factor = 0.4
+		start_equipment_factor = 0.9
+	}
+}
+
+# Заводы, которые уже работают на армию
+instant_effect = {
+	add_equipment_production = {
+		equipment = {
+			type = mo_mbt_2024
+			creator = "PAK"
+		}
+		requested_factories = 2
+		progress = 0.2
+		efficiency = 60
+	}
+	add_equipment_production = {
+		equipment = {
+			type = infantry_equipment_3
+			creator = "PAK"
+		}
+		requested_factories = 1
+		progress = 0.2
+		efficiency = 60
+	}
+	add_equipment_production = {
+		equipment = {
+			type = support_equipment_1
+			creator = "PAK"
+		}
+		requested_factories = 1
+		progress = 0.2
+		efficiency = 60
+	}
+	add_equipment_production = {
+		equipment = {
+			type = artillery_equipment_3
+			creator = "PAK"
+		}
+		requested_factories = 1
+		progress = 0.2
+		efficiency = 60
+	}
+	add_equipment_production = {
+		equipment = {
+			type = mechanized_equipment_3
+			creator = "PAK"
+		}
+		requested_factories = 1
+		progress = 0.2
+		efficiency = 60
+	}
+	add_equipment_production = {
+		equipment = {
+			type = mo_drone_fpv_2024
+			creator = "PAK"
+		}
+		requested_factories = 1
+		progress = 0.2
+		efficiency = 60
+	}
+	add_equipment_production = {
+		equipment = {
+			type = motorized_equipment_1
+			creator = "PAK"
+		}
+		requested_factories = 1
+		progress = 0.2
+		efficiency = 60
+	}
+}

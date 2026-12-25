@@ -1,0 +1,487 @@
+# Иран: сухопутные силы на 1 января 2027 года. Замысел и источники: docs/ARMIES.md
+division_template = {
+	name = "Бронетанковая дивизия"
+
+	regiments = {
+		medium_armor = { x = 0 y = 0 }
+		medium_armor = { x = 0 y = 1 }
+		medium_armor = { x = 0 y = 2 }
+		medium_armor = { x = 0 y = 3 }
+		mechanized = { x = 1 y = 0 }
+		mechanized = { x = 1 y = 1 }
+		mechanized = { x = 1 y = 2 }
+		mo_spg_battalion = { x = 2 y = 0 }
+		mo_spg_battalion = { x = 2 y = 1 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+		maintenance_company = { x = 0 y = 2 }
+	}
+}
+
+division_template = {
+	name = "Пехотная дивизия"
+
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 0 y = 3 }
+		infantry = { x = 0 y = 4 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		mechanized = { x = 2 y = 0 }
+		medium_armor = { x = 3 y = 0 }
+		artillery_brigade = { x = 4 y = 0 }
+		artillery_brigade = { x = 4 y = 1 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+		artillery = { x = 0 y = 2 }
+	}
+}
+
+division_template = {
+	name = "Корпус стражей"
+
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 0 y = 3 }
+		infantry = { x = 0 y = 4 }
+		motorized = { x = 1 y = 0 }
+		motorized = { x = 1 y = 1 }
+		mo_drone_battalion = { x = 1 y = 2 }
+		artillery_brigade = { x = 2 y = 0 }
+		artillery_brigade = { x = 2 y = 1 }
+		mo_mlrs_battalion = { x = 3 y = 0 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+		mo_drone_company = { x = 0 y = 2 }
+	}
+}
+
+division_template = {
+	name = "Бригада специальных сил"
+
+	regiments = {
+		paratrooper = { x = 0 y = 0 }
+		paratrooper = { x = 0 y = 1 }
+		paratrooper = { x = 0 y = 2 }
+		paratrooper = { x = 0 y = 3 }
+		artillery_brigade = { x = 1 y = 0 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+		mo_drone_company = { x = 0 y = 2 }
+	}
+}
+
+division_template = {
+	name = "Бригада морской пехоты"
+
+	regiments = {
+		marine = { x = 0 y = 0 }
+		marine = { x = 0 y = 1 }
+		marine = { x = 0 y = 2 }
+		marine = { x = 0 y = 3 }
+		artillery_brigade = { x = 1 y = 0 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+		mo_drone_company = { x = 0 y = 2 }
+		mo_usv_company = { x = 0 y = 3 }
+	}
+}
+
+division_template = {
+	name = "Бригада беспилотников"
+
+	regiments = {
+		mo_drone_battalion = { x = 0 y = 0 }
+		mo_drone_battalion = { x = 0 y = 1 }
+		mo_drone_battalion = { x = 0 y = 2 }
+		mo_drone_battalion = { x = 0 y = 3 }
+		mo_mrap_infantry = { x = 0 y = 4 }
+	}
+	support = {
+		recon = { x = 0 y = 0 }
+	}
+}
+
+units = {
+	division = {
+		name = "16-я бронетанковая дивизия"
+		location = 7969
+		division_template = "Бронетанковая дивизия"
+		force_equipment_variants = { mo_mbt_1980 = { owner = "PER" } infantry_equipment_1 = { owner = "PER" } mechanized_equipment_1 = { owner = "PER" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "81-я бронетанковая дивизия"
+		location = 5098
+		division_template = "Бронетанковая дивизия"
+		force_equipment_variants = { mo_mbt_1980 = { owner = "PER" } infantry_equipment_1 = { owner = "PER" } mechanized_equipment_1 = { owner = "PER" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "88-я бронетанковая дивизия"
+		location = 12895
+		division_template = "Бронетанковая дивизия"
+		force_equipment_variants = { mo_mbt_1980 = { owner = "PER" } infantry_equipment_1 = { owner = "PER" } mechanized_equipment_1 = { owner = "PER" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "92-я бронетанковая дивизия"
+		location = 9555
+		division_template = "Бронетанковая дивизия"
+		force_equipment_variants = { mo_mbt_1980 = { owner = "PER" } infantry_equipment_1 = { owner = "PER" } mechanized_equipment_1 = { owner = "PER" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "21-я пехотная дивизия «Хамзе»"
+		location = 10837
+		division_template = "Пехотная дивизия"
+		force_equipment_variants = { mo_mbt_1980 = { owner = "PER" } infantry_equipment_1 = { owner = "PER" } mechanized_equipment_1 = { owner = "PER" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "28-я пехотная дивизия"
+		location = 16216
+		division_template = "Пехотная дивизия"
+		force_equipment_variants = { mo_mbt_1980 = { owner = "PER" } infantry_equipment_1 = { owner = "PER" } mechanized_equipment_1 = { owner = "PER" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "30-я пехотная дивизия"
+		location = 14614
+		division_template = "Пехотная дивизия"
+		force_equipment_variants = { mo_mbt_1980 = { owner = "PER" } infantry_equipment_1 = { owner = "PER" } mechanized_equipment_1 = { owner = "PER" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "58-я пехотная дивизия «Зульфикар»"
+		location = 8093
+		division_template = "Пехотная дивизия"
+		force_equipment_variants = { mo_mbt_1980 = { owner = "PER" } infantry_equipment_1 = { owner = "PER" } mechanized_equipment_1 = { owner = "PER" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "64-я пехотная дивизия"
+		location = 7604
+		division_template = "Пехотная дивизия"
+		force_equipment_variants = { mo_mbt_1980 = { owner = "PER" } infantry_equipment_1 = { owner = "PER" } mechanized_equipment_1 = { owner = "PER" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "77-я пехотная дивизия «Самен аль-Аимме»"
+		location = 4599
+		division_template = "Пехотная дивизия"
+		force_equipment_variants = { mo_mbt_1980 = { owner = "PER" } infantry_equipment_1 = { owner = "PER" } mechanized_equipment_1 = { owner = "PER" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "84-я пехотная дивизия"
+		location = 15483
+		division_template = "Пехотная дивизия"
+		force_equipment_variants = { mo_mbt_1980 = { owner = "PER" } infantry_equipment_1 = { owner = "PER" } mechanized_equipment_1 = { owner = "PER" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "65-я бригада специальных сил"
+		location = 10837
+		division_template = "Бригада специальных сил"
+		force_equipment_variants = { infantry_equipment_1 = { owner = "PER" } }
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "23-я бригада коммандос"
+		location = 10837
+		division_template = "Бригада специальных сил"
+		force_equipment_variants = { infantry_equipment_1 = { owner = "PER" } }
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "55-я воздушно-десантная бригада"
+		location = 8117
+		division_template = "Бригада специальных сил"
+		force_equipment_variants = { infantry_equipment_1 = { owner = "PER" } }
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "27-й корпус стражей «Мохаммад Расулулла»"
+		location = 10837
+		division_template = "Корпус стражей"
+		force_equipment_variants = { infantry_equipment_1 = { owner = "PER" } }
+		start_experience_factor = 0.25
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "10-я дивизия стражей «Сейед аш-Шохада»"
+		location = 10837
+		division_template = "Корпус стражей"
+		force_equipment_variants = { infantry_equipment_1 = { owner = "PER" } }
+		start_experience_factor = 0.25
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "31-й корпус стражей «Ашура»"
+		location = 1896
+		division_template = "Корпус стражей"
+		force_equipment_variants = { infantry_equipment_1 = { owner = "PER" } }
+		start_experience_factor = 0.25
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "14-й корпус стражей «Имам Хусейн»"
+		location = 2026
+		division_template = "Корпус стражей"
+		force_equipment_variants = { infantry_equipment_1 = { owner = "PER" } }
+		start_experience_factor = 0.25
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "8-я бронетанковая дивизия стражей «Наджаф Ашраф»"
+		location = 2026
+		division_template = "Корпус стражей"
+		force_equipment_variants = { infantry_equipment_1 = { owner = "PER" } }
+		start_experience_factor = 0.25
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "25-й корпус стражей «Кербела»"
+		location = 10385
+		division_template = "Корпус стражей"
+		force_equipment_variants = { infantry_equipment_1 = { owner = "PER" } }
+		start_experience_factor = 0.25
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "17-й корпус стражей «Али ибн Аби Талиб»"
+		location = 14664
+		division_template = "Корпус стражей"
+		force_equipment_variants = { infantry_equipment_1 = { owner = "PER" } }
+		start_experience_factor = 0.25
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "41-й корпус стражей «Сараллах»"
+		location = 14271
+		division_template = "Корпус стражей"
+		force_equipment_variants = { infantry_equipment_1 = { owner = "PER" } }
+		start_experience_factor = 0.25
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "19-й корпус стражей «Фаджр»"
+		location = 8117
+		division_template = "Корпус стражей"
+		force_equipment_variants = { infantry_equipment_1 = { owner = "PER" } }
+		start_experience_factor = 0.25
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "7-й корпус стражей «Вали-Аср»"
+		location = 9555
+		division_template = "Корпус стражей"
+		force_equipment_variants = { infantry_equipment_1 = { owner = "PER" } }
+		start_experience_factor = 0.25
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "5-й корпус стражей «Наср»"
+		location = 4599
+		division_template = "Корпус стражей"
+		force_equipment_variants = { infantry_equipment_1 = { owner = "PER" } }
+		start_experience_factor = 0.25
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "29-й корпус стражей «Наби Акрам»"
+		location = 5098
+		division_template = "Корпус стражей"
+		force_equipment_variants = { infantry_equipment_1 = { owner = "PER" } }
+		start_experience_factor = 0.25
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "32-й корпус стражей «Ансар аль-Хусейн»"
+		location = 7215
+		division_template = "Корпус стражей"
+		force_equipment_variants = { infantry_equipment_1 = { owner = "PER" } }
+		start_experience_factor = 0.25
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "1-я бригада морской пехоты «Имам Хусейн»"
+		location = 7982
+		division_template = "Бригада морской пехоты"
+		force_equipment_variants = { infantry_equipment_1 = { owner = "PER" } }
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "Морская пехота стражей «Мохаммад Расулулла»"
+		location = 7982
+		division_template = "Бригада морской пехоты"
+		force_equipment_variants = { infantry_equipment_1 = { owner = "PER" } }
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "2-я бригада морской пехоты «Хазрат-е Расул»"
+		location = 10797
+		division_template = "Бригада морской пехоты"
+		force_equipment_variants = { infantry_equipment_1 = { owner = "PER" } }
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "3-я бригада морской пехоты «Хамзе»"
+		location = 14944
+		division_template = "Бригада морской пехоты"
+		force_equipment_variants = { infantry_equipment_1 = { owner = "PER" } }
+		start_experience_factor = 0.25
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "Беспилотные силы стражей: запад"
+		location = 5098
+		division_template = "Бригада беспилотников"
+		force_equipment_variants = { infantry_equipment_1 = { owner = "PER" } }
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "Беспилотные силы стражей: юг"
+		location = 7982
+		division_template = "Бригада беспилотников"
+		force_equipment_variants = { infantry_equipment_1 = { owner = "PER" } }
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.85
+	}
+}
+
+# Заводы, которые уже работают на армию
+instant_effect = {
+	add_equipment_production = {
+		equipment = {
+			type = mo_mbt_2000
+			creator = "PER"
+		}
+		requested_factories = 2
+		progress = 0.2
+		efficiency = 60
+	}
+	add_equipment_production = {
+		equipment = {
+			type = infantry_equipment_3
+			creator = "PER"
+		}
+		requested_factories = 2
+		progress = 0.2
+		efficiency = 60
+	}
+	add_equipment_production = {
+		equipment = {
+			type = mo_drone_fpv_2024
+			creator = "PER"
+		}
+		requested_factories = 2
+		progress = 0.2
+		efficiency = 60
+	}
+	add_equipment_production = {
+		equipment = {
+			type = mechanized_equipment_2
+			creator = "PER"
+		}
+		requested_factories = 1
+		progress = 0.2
+		efficiency = 60
+	}
+	add_equipment_production = {
+		equipment = {
+			type = support_equipment_1
+			creator = "PER"
+		}
+		requested_factories = 1
+		progress = 0.2
+		efficiency = 60
+	}
+	add_equipment_production = {
+		equipment = {
+			type = artillery_equipment_3
+			creator = "PER"
+		}
+		requested_factories = 1
+		progress = 0.2
+		efficiency = 60
+	}
+	add_equipment_production = {
+		equipment = {
+			type = motorized_equipment_1
+			creator = "PER"
+		}
+		requested_factories = 1
+		progress = 0.2
+		efficiency = 60
+	}
+	add_equipment_production = {
+		equipment = {
+			type = mo_mlrs_2027
+			creator = "PER"
+		}
+		requested_factories = 1
+		progress = 0.2
+		efficiency = 60
+	}
+	add_equipment_production = {
+		equipment = {
+			type = mo_arty_1990
+			creator = "PER"
+		}
+		requested_factories = 1
+		progress = 0.2
+		efficiency = 60
+	}
+	add_equipment_production = {
+		equipment = {
+			type = mo_mrap_eq_1990
+			creator = "PER"
+		}
+		requested_factories = 1
+		progress = 0.2
+		efficiency = 60
+	}
+	add_equipment_production = {
+		equipment = {
+			type = mo_usv_2018
+			creator = "PER"
+		}
+		requested_factories = 1
+		progress = 0.2
+		efficiency = 60
+	}
+}

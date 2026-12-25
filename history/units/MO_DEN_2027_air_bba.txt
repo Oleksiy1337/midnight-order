@@ -1,0 +1,7 @@
+# Дания: военно-воздушные силы на 1 января 2027 года
+air_wings = {
+	6 = { # Jylland
+		small_plane_airframe_4 = { owner = "DEN" amount = 27 version_name = "F-35A" }
+		transport_plane_equipment_1 = { owner = "DEN" amount = 4 }
+	}
+}

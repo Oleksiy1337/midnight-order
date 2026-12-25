@@ -1,0 +1,20 @@
+# Швеция: военно-морской флот на 1 января 2027 года
+units = {
+	fleet = {
+		name = "Военно-морские силы Швеции"
+		naval_base = 11215
+		task_force = {
+			name = "Корветы"
+			location = 11215
+			ship = { name = "HSwMS Visby" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = SWE } } }
+			ship = { name = "HSwMS Helsingborg" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = SWE } } }
+			ship = { name = "HSwMS Härnösand" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = SWE } } }
+			ship = { name = "HSwMS Nyköping" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = SWE } } }
+			ship = { name = "HSwMS Karlstad" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = SWE } } }
+			ship = { name = "HSwMS Gotland" definition = submarine equipment = { submarine_3 = { amount = 1 owner = SWE } } }
+			ship = { name = "HSwMS Uppland" definition = submarine equipment = { submarine_3 = { amount = 1 owner = SWE } } }
+			ship = { name = "HSwMS Halland" definition = submarine equipment = { submarine_3 = { amount = 1 owner = SWE } } }
+			ship = { name = "HSwMS Södermanland" definition = submarine equipment = { submarine_3 = { amount = 1 owner = SWE } } }
+		}
+	}
+}

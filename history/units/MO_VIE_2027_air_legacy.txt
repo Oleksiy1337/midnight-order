@@ -1,0 +1,15 @@
+# Вьетнам: военно-воздушные силы на 1 января 2027 года
+air_wings = {
+	522 = { # Red River Delta
+		fighter_equipment_2 = { owner = "VIE" amount = 12 } # Су-30МК
+		fighter_equipment_1 = { owner = "VIE" amount = 12 } # Су-27
+		transport_plane_equipment_1 = { owner = "VIE" amount = 8 } # Ан-26
+	}
+	519 = { # Southern Vietnam
+		fighter_equipment_2 = { owner = "VIE" amount = 24 } # Су-30МК
+		tac_bomber_equipment_0 = { owner = "VIE" amount = 36 } # Су-22 / Су-24
+	}
+	521 = { # Central Vietnam
+		CAS_equipment_1 = { owner = "VIE" amount = 12 } # Yak-130
+	}
+}

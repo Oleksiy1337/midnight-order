@@ -1,0 +1,52 @@
+# Турция: военно-морской флот на 1 января 2027 года
+units = {
+	fleet = {
+		name = "Военно-морские силы Турции"
+		naval_base = 11811
+		task_force = {
+			name = "Северная группа"
+			location = 11811
+			ship = { name = "TCG Anadolu" definition = carrier start_experience_factor = 0.2 equipment = { ship_hull_carrier_1 = { amount = 1 owner = TUR version_name = "Тип «Анадолу»" } } }
+			ship = { name = "TCG İstanbul" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_4 = { amount = 1 owner = TUR version_name = "Тип «Стамбул»" } } }
+			ship = { name = "TCG Gaziantep" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = TUR version_name = "Тип G «Газиантеп»" } } }
+			ship = { name = "TCG Giresun" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = TUR version_name = "Тип G «Газиантеп»" } } }
+			ship = { name = "TCG Gemlik" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = TUR version_name = "Тип G «Газиантеп»" } } }
+			ship = { name = "TCG Gelibolu" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = TUR version_name = "Тип G «Газиантеп»" } } }
+			ship = { name = "TCG Gökçeada" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = TUR version_name = "Тип G «Газиантеп»" } } }
+			ship = { name = "TCG Göksu" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = TUR version_name = "Тип G «Газиантеп»" } } }
+			ship = { name = "TCG Gediz" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = TUR version_name = "Тип G «Газиантеп»" } } }
+			ship = { name = "TCG Gökova" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = TUR version_name = "Тип G «Газиантеп»" } } }
+		}
+		task_force = {
+			name = "Южная группа"
+			location = 4112
+			ship = { name = "TCG Barbaros" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = TUR version_name = "Тип «Барбарос» и «Явуз»" } } }
+			ship = { name = "TCG Oruçreis" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = TUR version_name = "Тип «Барбарос» и «Явуз»" } } }
+			ship = { name = "TCG Salihreis" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = TUR version_name = "Тип «Барбарос» и «Явуз»" } } }
+			ship = { name = "TCG Kemalreis" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = TUR version_name = "Тип «Барбарос» и «Явуз»" } } }
+			ship = { name = "TCG Yavuz" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = TUR version_name = "Тип «Барбарос» и «Явуз»" } } }
+			ship = { name = "TCG Turgutreis" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = TUR version_name = "Тип «Барбарос» и «Явуз»" } } }
+			ship = { name = "TCG Fatih" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = TUR version_name = "Тип «Барбарос» и «Явуз»" } } }
+			ship = { name = "TCG Yıldırım" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = TUR version_name = "Тип «Барбарос» и «Явуз»" } } }
+			ship = { name = "TCG Heybeliada" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = TUR version_name = "Тип «Ада»" } } }
+			ship = { name = "TCG Büyükada" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = TUR version_name = "Тип «Ада»" } } }
+			ship = { name = "TCG Burgazada" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = TUR version_name = "Тип «Ада»" } } }
+			ship = { name = "TCG Kınalıada" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = TUR version_name = "Тип «Ада»" } } }
+		}
+		task_force = {
+			name = "Подводные силы"
+			location = 11811
+			ship = { name = "TCG Pirireis" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_4 = { amount = 1 owner = TUR version_name = "Тип «Рейс»" } } }
+			ship = { name = "TCG Hızırreis" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_4 = { amount = 1 owner = TUR version_name = "Тип «Рейс»" } } }
+			ship = { name = "TCG Muratreis" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_4 = { amount = 1 owner = TUR version_name = "Тип «Рейс»" } } }
+			ship = { name = "TCG Gür" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_3 = { amount = 1 owner = TUR version_name = "Тип «Гюр» и «Превезе»" } } }
+			ship = { name = "TCG Çanakkale" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_3 = { amount = 1 owner = TUR version_name = "Тип «Гюр» и «Превезе»" } } }
+			ship = { name = "TCG Burakreis" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_3 = { amount = 1 owner = TUR version_name = "Тип «Гюр» и «Превезе»" } } }
+			ship = { name = "TCG Birinci İnönü" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_3 = { amount = 1 owner = TUR version_name = "Тип «Гюр» и «Превезе»" } } }
+			ship = { name = "TCG Preveze" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_3 = { amount = 1 owner = TUR version_name = "Тип «Гюр» и «Превезе»" } } }
+			ship = { name = "TCG Sakarya" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_3 = { amount = 1 owner = TUR version_name = "Тип «Гюр» и «Превезе»" } } }
+			ship = { name = "TCG 18 Mart" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_3 = { amount = 1 owner = TUR version_name = "Тип «Гюр» и «Превезе»" } } }
+			ship = { name = "TCG Anafartalar" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_3 = { amount = 1 owner = TUR version_name = "Тип «Гюр» и «Превезе»" } } }
+		}
+	}
+}

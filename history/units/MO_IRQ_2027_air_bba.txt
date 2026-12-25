@@ -1,0 +1,11 @@
+# Ирак: военно-воздушные силы на 1 января 2027 года
+air_wings = {
+	557 = { # Babylon
+		small_plane_airframe_2 = { owner = "IRQ" amount = 24 version_name = "F-16C" }
+		transport_plane_equipment_1 = { owner = "IRQ" amount = 8 }
+	}
+	1124 = { # Maysan
+		small_plane_cas_airframe_1 = { owner = "IRQ" amount = 12 version_name = "Су-25" }
+		small_plane_airframe_1 = { owner = "IRQ" amount = 12 version_name = "FA-50" }
+	}
+}

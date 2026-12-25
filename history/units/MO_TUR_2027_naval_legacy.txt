@@ -1,0 +1,52 @@
+# Турция: военно-морской флот на 1 января 2027 года
+units = {
+	fleet = {
+		name = "Военно-морские силы Турции"
+		naval_base = 11811
+		task_force = {
+			name = "Северная группа"
+			location = 11811
+			ship = { name = "TCG Anadolu" definition = carrier equipment = { carrier_1 = { amount = 1 owner = TUR } } }
+			ship = { name = "TCG İstanbul" definition = destroyer equipment = { destroyer_4 = { amount = 1 owner = TUR } } }
+			ship = { name = "TCG Gaziantep" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = TUR } } }
+			ship = { name = "TCG Giresun" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = TUR } } }
+			ship = { name = "TCG Gemlik" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = TUR } } }
+			ship = { name = "TCG Gelibolu" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = TUR } } }
+			ship = { name = "TCG Gökçeada" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = TUR } } }
+			ship = { name = "TCG Göksu" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = TUR } } }
+			ship = { name = "TCG Gediz" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = TUR } } }
+			ship = { name = "TCG Gökova" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = TUR } } }
+		}
+		task_force = {
+			name = "Южная группа"
+			location = 4112
+			ship = { name = "TCG Barbaros" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = TUR } } }
+			ship = { name = "TCG Oruçreis" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = TUR } } }
+			ship = { name = "TCG Salihreis" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = TUR } } }
+			ship = { name = "TCG Kemalreis" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = TUR } } }
+			ship = { name = "TCG Yavuz" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = TUR } } }
+			ship = { name = "TCG Turgutreis" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = TUR } } }
+			ship = { name = "TCG Fatih" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = TUR } } }
+			ship = { name = "TCG Yıldırım" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = TUR } } }
+			ship = { name = "TCG Heybeliada" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = TUR } } }
+			ship = { name = "TCG Büyükada" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = TUR } } }
+			ship = { name = "TCG Burgazada" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = TUR } } }
+			ship = { name = "TCG Kınalıada" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = TUR } } }
+		}
+		task_force = {
+			name = "Подводные силы"
+			location = 11811
+			ship = { name = "TCG Pirireis" definition = submarine equipment = { submarine_4 = { amount = 1 owner = TUR } } }
+			ship = { name = "TCG Hızırreis" definition = submarine equipment = { submarine_4 = { amount = 1 owner = TUR } } }
+			ship = { name = "TCG Muratreis" definition = submarine equipment = { submarine_4 = { amount = 1 owner = TUR } } }
+			ship = { name = "TCG Gür" definition = submarine equipment = { submarine_3 = { amount = 1 owner = TUR } } }
+			ship = { name = "TCG Çanakkale" definition = submarine equipment = { submarine_3 = { amount = 1 owner = TUR } } }
+			ship = { name = "TCG Burakreis" definition = submarine equipment = { submarine_3 = { amount = 1 owner = TUR } } }
+			ship = { name = "TCG Birinci İnönü" definition = submarine equipment = { submarine_3 = { amount = 1 owner = TUR } } }
+			ship = { name = "TCG Preveze" definition = submarine equipment = { submarine_3 = { amount = 1 owner = TUR } } }
+			ship = { name = "TCG Sakarya" definition = submarine equipment = { submarine_3 = { amount = 1 owner = TUR } } }
+			ship = { name = "TCG 18 Mart" definition = submarine equipment = { submarine_3 = { amount = 1 owner = TUR } } }
+			ship = { name = "TCG Anafartalar" definition = submarine equipment = { submarine_3 = { amount = 1 owner = TUR } } }
+		}
+	}
+}

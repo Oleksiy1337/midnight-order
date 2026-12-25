@@ -1,0 +1,8 @@
+# Туркмения: военно-воздушные силы на 1 января 2027 года
+air_wings = {
+	729 = { # Western Turkmenistan
+		fighter_equipment_1 = { owner = "TRK" amount = 18 } # МиГ-29
+		CAS_equipment_1 = { owner = "TRK" amount = 12 } # Су-25
+		CAS_equipment_1 = { owner = "TRK" amount = 6 } # Super Tucano
+	}
+}

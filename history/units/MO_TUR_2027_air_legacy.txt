@@ -1,0 +1,23 @@
+# Турция: военно-воздушные силы на 1 января 2027 года
+air_wings = {
+	159 = { # Ankara
+		fighter_equipment_2 = { owner = "TUR" amount = 48 } # F-16C
+		fighter_equipment_0 = { owner = "TUR" amount = 24 } # F-4E Phantom II
+	}
+	1245 = { # Balikesir
+		fighter_equipment_2 = { owner = "TUR" amount = 48 } # F-16C
+	}
+	162 = { # Turkish Kurdistan
+		fighter_equipment_2 = { owner = "TUR" amount = 48 } # F-16C
+	}
+	1032 = { # Sivas
+		fighter_equipment_2 = { owner = "TUR" amount = 36 } # F-16C
+	}
+	1246 = { # Konya
+		fighter_equipment_2 = { owner = "TUR" amount = 24 } # F-16C
+		transport_plane_equipment_2 = { owner = "TUR" amount = 36 } # A400M
+	}
+	156 = { # Izmir
+		fighter_equipment_0 = { owner = "TUR" amount = 24 } # F-5E
+	}
+}

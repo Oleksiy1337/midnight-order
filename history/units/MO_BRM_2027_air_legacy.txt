@@ -1,0 +1,13 @@
+# Мьянма: военно-воздушные силы на 1 января 2027 года
+air_wings = {
+	505 = { # Upper Burma
+		fighter_equipment_2 = { owner = "BRM" amount = 6 } # Су-30МК
+		fighter_equipment_1 = { owner = "BRM" amount = 24 } # МиГ-29
+		fighter_equipment_0 = { owner = "BRM" amount = 12 } # F-7 / МиГ-21
+		CAS_equipment_1 = { owner = "BRM" amount = 24 } # Yak-130
+	}
+	504 = { # Lower Burma
+		fighter_equipment_2 = { owner = "BRM" amount = 6 } # JF-17
+		CAS_equipment_1 = { owner = "BRM" amount = 12 } # Q-5 / Су-25
+	}
+}

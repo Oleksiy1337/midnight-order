@@ -1,0 +1,164 @@
+# Куба: сухопутные силы на 1 января 2027 года. Замысел и источники: docs/ARMIES.md
+division_template = {
+	name = "Танковая бригада"
+
+	regiments = {
+		medium_armor = { x = 0 y = 0 }
+		medium_armor = { x = 0 y = 1 }
+		medium_armor = { x = 0 y = 2 }
+		mo_apc_infantry = { x = 1 y = 0 }
+		artillery_brigade = { x = 2 y = 0 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+	}
+}
+
+division_template = {
+	name = "Пехотная бригада"
+
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 0 y = 3 }
+		motorized = { x = 1 y = 0 }
+		artillery_brigade = { x = 2 y = 0 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+	}
+}
+
+division_template = {
+	name = "Пограничная бригада"
+
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 0 y = 3 }
+		artillery_brigade = { x = 1 y = 0 }
+		artillery_brigade = { x = 1 y = 1 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+	}
+}
+
+division_template = {
+	name = "Бригада специального назначения"
+
+	regiments = {
+		paratrooper = { x = 0 y = 0 }
+		paratrooper = { x = 0 y = 1 }
+		paratrooper = { x = 0 y = 2 }
+	}
+	support = {
+		recon = { x = 0 y = 0 }
+	}
+}
+
+division_template = {
+	name = "Территориальное ополчение"
+
+	regiments = {
+		mo_territorial = { x = 0 y = 0 }
+		mo_territorial = { x = 0 y = 1 }
+		mo_territorial = { x = 0 y = 2 }
+		mo_territorial = { x = 0 y = 3 }
+		mo_territorial = { x = 0 y = 4 }
+	}
+}
+
+units = {
+	division = {
+		name = "Западная армия: танковая бригада"
+		location = 7622
+		division_template = "Танковая бригада"
+		force_equipment_variants = { mo_mbt_1960 = { owner = "CUB" } infantry_equipment_0 = { owner = "CUB" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 0.65
+	}
+	division = {
+		name = "Западная армия: 1-я бригада"
+		location = 7622
+		division_template = "Пехотная бригада"
+		force_equipment_variants = { infantry_equipment_0 = { owner = "CUB" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 0.65
+	}
+	division = {
+		name = "Западная армия: 2-я бригада"
+		location = 7622
+		division_template = "Пехотная бригада"
+		force_equipment_variants = { infantry_equipment_0 = { owner = "CUB" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 0.65
+	}
+	division = {
+		name = "Центральная армия: 1-я бригада"
+		location = 9613
+		division_template = "Пехотная бригада"
+		force_equipment_variants = { infantry_equipment_0 = { owner = "CUB" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 0.65
+	}
+	division = {
+		name = "Центральная армия: 2-я бригада"
+		location = 7451
+		division_template = "Пехотная бригада"
+		force_equipment_variants = { infantry_equipment_0 = { owner = "CUB" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 0.65
+	}
+	division = {
+		name = "Восточная армия: 1-я бригада"
+		location = 12347
+		division_template = "Пехотная бригада"
+		force_equipment_variants = { infantry_equipment_0 = { owner = "CUB" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 0.65
+	}
+	division = {
+		name = "Восточная армия: 2-я бригада"
+		location = 9603
+		division_template = "Пехотная бригада"
+		force_equipment_variants = { infantry_equipment_0 = { owner = "CUB" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 0.65
+	}
+	division = {
+		name = "Пограничная бригада"
+		location = 7590
+		division_template = "Пограничная бригада"
+		force_equipment_variants = { infantry_equipment_0 = { owner = "CUB" } }
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.65
+	}
+	division = {
+		name = "«Чёрные осы»"
+		location = 7622
+		division_template = "Бригада специального назначения"
+		force_equipment_variants = { infantry_equipment_0 = { owner = "CUB" } }
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.65
+	}
+	division = {
+		name = "Войска территориального ополчения: Запад"
+		location = 7622
+		division_template = "Территориальное ополчение"
+		force_equipment_variants = { infantry_equipment_0 = { owner = "CUB" } }
+		start_experience_factor = 0.05
+		start_equipment_factor = 0.65
+	}
+	division = {
+		name = "Войска территориального ополчения: Восток"
+		location = 4476
+		division_template = "Территориальное ополчение"
+		force_equipment_variants = { infantry_equipment_0 = { owner = "CUB" } }
+		start_experience_factor = 0.05
+		start_equipment_factor = 0.65
+	}
+}

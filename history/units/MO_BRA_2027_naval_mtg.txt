@@ -1,0 +1,29 @@
+# Бразилия: военно-морской флот на 1 января 2027 года
+units = {
+	fleet = {
+		name = "Военно-морские силы Бразилии"
+		naval_base = 10980
+		task_force = {
+			name = "Главные силы"
+			location = 10980
+			ship = { name = "Atlântico" definition = carrier start_experience_factor = 0.2 equipment = { ship_hull_carrier_1 = { amount = 1 owner = BRA version_name = "Тип «Атлантико»" } } }
+			ship = { name = "Tamandaré" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_4 = { amount = 1 owner = BRA version_name = "Тип «Тамандаре»" } } }
+			ship = { name = "Jerônimo de Albuquerque" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_4 = { amount = 1 owner = BRA version_name = "Тип «Тамандаре»" } } }
+			ship = { name = "Defensora" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_1 = { amount = 1 owner = BRA version_name = "Тип «Нитерой»" } } }
+			ship = { name = "Constituição" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_1 = { amount = 1 owner = BRA version_name = "Тип «Нитерой»" } } }
+			ship = { name = "Liberal" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_1 = { amount = 1 owner = BRA version_name = "Тип «Нитерой»" } } }
+			ship = { name = "Independência" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_1 = { amount = 1 owner = BRA version_name = "Тип «Нитерой»" } } }
+			ship = { name = "União" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_1 = { amount = 1 owner = BRA version_name = "Тип «Нитерой»" } } }
+		}
+		task_force = {
+			name = "Подводные силы"
+			location = 10980
+			ship = { name = "Riachuelo" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_4 = { amount = 1 owner = BRA version_name = "Тип «Риашуэло»" } } }
+			ship = { name = "Humaitá" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_4 = { amount = 1 owner = BRA version_name = "Тип «Риашуэло»" } } }
+			ship = { name = "Tonelero" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_4 = { amount = 1 owner = BRA version_name = "Тип «Риашуэло»" } } }
+			ship = { name = "Almirante Karam" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_4 = { amount = 1 owner = BRA version_name = "Тип «Риашуэло»" } } }
+			ship = { name = "Tupi" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_2 = { amount = 1 owner = BRA version_name = "Тип «Тупи»" } } }
+			ship = { name = "Tikuna" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_2 = { amount = 1 owner = BRA version_name = "Тип «Тупи»" } } }
+		}
+	}
+}

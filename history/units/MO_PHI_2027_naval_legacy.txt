@@ -1,0 +1,19 @@
+# Филиппины: военно-морской флот на 1 января 2027 года
+units = {
+	fleet = {
+		name = "Военно-морские силы Филиппин"
+		naval_base = 10265
+		task_force = {
+			name = "Наступательные силы"
+			location = 10265
+			ship = { name = "BRP Miguel Malvar" definition = destroyer equipment = { destroyer_4 = { amount = 1 owner = PHI } } }
+			ship = { name = "BRP Diego Silang" definition = destroyer equipment = { destroyer_4 = { amount = 1 owner = PHI } } }
+			ship = { name = "BRP Jose Rizal" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = PHI } } }
+			ship = { name = "BRP Antonio Luna" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = PHI } } }
+			ship = { name = "BRP Gregorio del Pilar" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = PHI } } }
+			ship = { name = "BRP Ramon Alcaraz" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = PHI } } }
+			ship = { name = "BRP Andres Bonifacio" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = PHI } } }
+			ship = { name = "BRP Conrado Yap" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = PHI } } }
+		}
+	}
+}

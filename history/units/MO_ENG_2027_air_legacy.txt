@@ -1,0 +1,19 @@
+# Великобритания: военно-воздушные силы на 1 января 2027 года
+air_wings = {
+	1191 = { # East Midlands
+		fighter_equipment_3 = { owner = "ENG" amount = 60 } # Typhoon
+	}
+	1195 = { # Aberdenshire
+		fighter_equipment_3 = { owner = "ENG" amount = 48 } # Typhoon
+		strat_bomber_equipment_2 = { owner = "ENG" amount = 9 } # P-8A Poseidon
+	}
+	12 = { # West Midlands
+		transport_plane_equipment_2 = { owner = "ENG" amount = 30 } # A400M
+	}
+	812 = { # Cyprus British Territory
+		fighter_equipment_3 = { owner = "ENG" amount = 12 } # Typhoon
+	}
+	26 = { # Falkland Islands
+		fighter_equipment_3 = { owner = "ENG" amount = 4 } # Typhoon
+	}
+}

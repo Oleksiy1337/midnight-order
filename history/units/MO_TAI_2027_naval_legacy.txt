@@ -1,0 +1,46 @@
+# Тайвань: военно-морской флот на 1 января 2027 года
+units = {
+	fleet = {
+		name = "Флот Китайской Республики"
+		naval_base = 11914
+		task_force = {
+			name = "Главные силы флота"
+			location = 11914
+			ship = { name = "ROCS Цзилун" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = TAI } } }
+			ship = { name = "ROCS Суао" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = TAI } } }
+			ship = { name = "ROCS Цзоин" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = TAI } } }
+			ship = { name = "ROCS Магун" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = TAI } } }
+			ship = { name = "ROCS Чэнгун" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = TAI } } }
+			ship = { name = "ROCS Чжэнхэ" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = TAI } } }
+			ship = { name = "ROCS Цзигуан" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = TAI } } }
+			ship = { name = "ROCS Юэфэй" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = TAI } } }
+			ship = { name = "ROCS Цзыи" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = TAI } } }
+			ship = { name = "ROCS Баньчао" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = TAI } } }
+			ship = { name = "ROCS Чжанцянь" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = TAI } } }
+			ship = { name = "ROCS Тяньдань" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = TAI } } }
+			ship = { name = "ROCS Кандин" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = TAI } } }
+			ship = { name = "ROCS Синин" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = TAI } } }
+			ship = { name = "ROCS Куньмин" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = TAI } } }
+			ship = { name = "ROCS Дихуа" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = TAI } } }
+			ship = { name = "ROCS Учан" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = TAI } } }
+			ship = { name = "ROCS Чэндэ" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = TAI } } }
+		}
+		task_force = {
+			name = "Корветы"
+			location = 14701
+			ship = { name = "ROCS Тоцзян" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = TAI } } }
+			ship = { name = "ROCS Тацзян" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = TAI } } }
+			ship = { name = "ROCS Фуцзян" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = TAI } } }
+			ship = { name = "ROCS Сюйцзян" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = TAI } } }
+			ship = { name = "ROCS Уцзян" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = TAI } } }
+			ship = { name = "ROCS Аньцзян" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = TAI } } }
+		}
+		task_force = {
+			name = "Подводные силы"
+			location = 11914
+			ship = { name = "ROCS Хайкунь" definition = submarine equipment = { submarine_4 = { amount = 1 owner = TAI } } }
+			ship = { name = "ROCS Хайлун" definition = submarine equipment = { submarine_2 = { amount = 1 owner = TAI } } }
+			ship = { name = "ROCS Хайху" definition = submarine equipment = { submarine_2 = { amount = 1 owner = TAI } } }
+		}
+	}
+}

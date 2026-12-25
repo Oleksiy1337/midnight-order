@@ -1,0 +1,23 @@
+# КНДР: военно-воздушные силы на 1 января 2027 года
+air_wings = {
+	602 = { # Pyongyang
+		fighter_equipment_1 = { owner = "NKO" amount = 36 } # МиГ-29
+		CAS_equipment_1 = { owner = "NKO" amount = 36 } # Су-25
+		fighter_equipment_0 = { owner = "NKO" amount = 72 } # МиГ-21
+	}
+	1199 = { # Kangwon
+		fighter_equipment_0 = { owner = "NKO" amount = 72 } # МиГ-21
+		fighter_equipment_0 = { owner = "NKO" amount = 48 } # F-7 / МиГ-21
+	}
+	603 = { # Hwanghae
+		fighter_equipment_0 = { owner = "NKO" amount = 72 } # F-7 / МиГ-21
+	}
+	1200 = { # North Pyongan
+		tac_bomber_equipment_0 = { owner = "NKO" amount = 48 } # Ил-28 / H-5
+		fighter_equipment_0 = { owner = "NKO" amount = 48 } # F-7 / МиГ-21
+	}
+	601 = { # Hamgyong
+		fighter_equipment_0 = { owner = "NKO" amount = 48 } # F-7 / МиГ-21
+		transport_plane_equipment_1 = { owner = "NKO" amount = 48 } # Ан-26
+	}
+}

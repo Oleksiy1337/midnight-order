@@ -1,0 +1,10 @@
+# Чехия: военно-воздушные силы на 1 января 2027 года
+air_wings = {
+	117 = { # Bohemia
+		fighter_equipment_2 = { owner = "CZE" amount = 14 } # Gripen C
+		transport_plane_equipment_1 = { owner = "CZE" amount = 4 } # C-130H
+	}
+	118 = { # Morovia
+		CAS_equipment_1 = { owner = "CZE" amount = 16 } # L-39 / L-159
+	}
+}

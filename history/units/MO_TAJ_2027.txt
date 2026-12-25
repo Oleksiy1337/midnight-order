@@ -1,0 +1,70 @@
+# Таджикистан: сухопутные силы на 1 января 2027 года. Замысел и источники: docs/ARMIES.md
+division_template = {
+	name = "Мотострелковая бригада"
+
+	regiments = {
+		motorized = { x = 0 y = 0 }
+		motorized = { x = 0 y = 1 }
+		motorized = { x = 0 y = 2 }
+		medium_armor = { x = 1 y = 0 }
+		artillery_brigade = { x = 2 y = 0 }
+	}
+	support = {
+		recon = { x = 0 y = 0 }
+	}
+}
+
+division_template = {
+	name = "Горнострелковая бригада"
+
+	regiments = {
+		mountaineers = { x = 0 y = 0 }
+		mountaineers = { x = 0 y = 1 }
+		mountaineers = { x = 0 y = 2 }
+		artillery_brigade = { x = 1 y = 0 }
+	}
+	support = {
+		recon = { x = 0 y = 0 }
+	}
+}
+
+division_template = {
+	name = "Десантно-штурмовая бригада"
+
+	regiments = {
+		paratrooper = { x = 0 y = 0 }
+		paratrooper = { x = 0 y = 1 }
+		paratrooper = { x = 0 y = 2 }
+		artillery_brigade = { x = 1 y = 0 }
+	}
+	support = {
+		recon = { x = 0 y = 0 }
+	}
+}
+
+units = {
+	division = {
+		name = "1-я мотострелковая бригада"
+		location = 1384
+		division_template = "Мотострелковая бригада"
+		force_equipment_variants = { mo_mbt_1960 = { owner = "TAJ" } infantry_equipment_0 = { owner = "TAJ" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "Горная бригада Хорога"
+		location = 10417
+		division_template = "Горнострелковая бригада"
+		force_equipment_variants = { infantry_equipment_0 = { owner = "TAJ" } }
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "Десантно-штурмовая бригада"
+		location = 1384
+		division_template = "Десантно-штурмовая бригада"
+		force_equipment_variants = { infantry_equipment_0 = { owner = "TAJ" } }
+		start_experience_factor = 0.25
+		start_equipment_factor = 0.7
+	}
+}

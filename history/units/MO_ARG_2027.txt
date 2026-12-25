@@ -1,0 +1,214 @@
+# Аргентина: сухопутные силы на 1 января 2027 года. Замысел и источники: docs/ARMIES.md
+division_template = {
+	name = "Пехотная бригада"
+
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 0 y = 3 }
+		motorized = { x = 1 y = 0 }
+		artillery_brigade = { x = 2 y = 0 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+	}
+}
+
+division_template = {
+	name = "Механизированная бригада"
+
+	regiments = {
+		mo_apc_infantry = { x = 0 y = 0 }
+		mo_apc_infantry = { x = 0 y = 1 }
+		mo_apc_infantry = { x = 0 y = 2 }
+		medium_armor = { x = 1 y = 0 }
+		artillery_brigade = { x = 2 y = 0 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+	}
+}
+
+division_template = {
+	name = "Парашютная бригада"
+
+	regiments = {
+		paratrooper = { x = 0 y = 0 }
+		paratrooper = { x = 0 y = 1 }
+		paratrooper = { x = 0 y = 2 }
+		artillery_brigade = { x = 1 y = 0 }
+	}
+	support = {
+		recon = { x = 0 y = 0 }
+	}
+}
+
+division_template = {
+	name = "Бригада морской пехоты"
+
+	regiments = {
+		marine = { x = 0 y = 0 }
+		marine = { x = 0 y = 1 }
+		marine = { x = 0 y = 2 }
+		marine = { x = 0 y = 3 }
+		artillery_brigade = { x = 1 y = 0 }
+	}
+	support = {
+		recon = { x = 0 y = 0 }
+	}
+}
+
+division_template = {
+	name = "Бригада лесной пехоты"
+
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 0 y = 3 }
+		infantry = { x = 0 y = 4 }
+	}
+	support = {
+		recon = { x = 0 y = 0 }
+		field_hospital = { x = 0 y = 1 }
+	}
+}
+
+division_template = {
+	name = "Территориальная бригада"
+
+	regiments = {
+		mo_territorial = { x = 0 y = 0 }
+		mo_territorial = { x = 0 y = 1 }
+		mo_territorial = { x = 0 y = 2 }
+		mo_territorial = { x = 0 y = 3 }
+		mo_territorial = { x = 0 y = 4 }
+	}
+	support = {
+		military_police = { x = 0 y = 0 }
+	}
+}
+
+division_template = {
+	name = "Горная бригада"
+
+	regiments = {
+		mountaineers = { x = 0 y = 0 }
+		mountaineers = { x = 0 y = 1 }
+		mountaineers = { x = 0 y = 2 }
+		mountaineers = { x = 0 y = 3 }
+		artillery_brigade = { x = 1 y = 0 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+	}
+}
+
+units = {
+	division = {
+		name = "1-я бронетанковая бригада"
+		location = 1568
+		division_template = "Механизированная бригада"
+		force_equipment_variants = { mo_mbt_1980 = { owner = "ARG" } infantry_equipment_0 = { owner = "ARG" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 0.8
+	}
+	division = {
+		name = "2-я бронетанковая бригада"
+		location = 1449
+		division_template = "Механизированная бригада"
+		force_equipment_variants = { mo_mbt_1980 = { owner = "ARG" } infantry_equipment_0 = { owner = "ARG" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 0.8
+	}
+	division = {
+		name = "3-я бригада лесной пехоты"
+		location = 2106
+		division_template = "Бригада лесной пехоты"
+		force_equipment_variants = { infantry_equipment_0 = { owner = "ARG" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 0.8
+	}
+	division = {
+		name = "4-я воздушно-десантная бригада"
+		location = 12942
+		division_template = "Парашютная бригада"
+		force_equipment_variants = { infantry_equipment_0 = { owner = "ARG" } }
+		start_experience_factor = 0.25
+		start_equipment_factor = 0.8
+	}
+	division = {
+		name = "5-я горная бригада"
+		location = 8216
+		division_template = "Горная бригада"
+		force_equipment_variants = { infantry_equipment_0 = { owner = "ARG" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 0.8
+	}
+	division = {
+		name = "6-я горная бригада"
+		location = 8192
+		division_template = "Горная бригада"
+		force_equipment_variants = { infantry_equipment_0 = { owner = "ARG" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 0.8
+	}
+	division = {
+		name = "8-я горная бригада"
+		location = 8215
+		division_template = "Горная бригада"
+		force_equipment_variants = { infantry_equipment_0 = { owner = "ARG" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 0.8
+	}
+	division = {
+		name = "11-я механизированная бригада"
+		location = 5173
+		division_template = "Механизированная бригада"
+		force_equipment_variants = { mo_mbt_1980 = { owner = "ARG" } infantry_equipment_0 = { owner = "ARG" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 0.8
+	}
+	division = {
+		name = "10-я механизированная бригада"
+		location = 12364
+		division_template = "Пехотная бригада"
+		force_equipment_variants = { infantry_equipment_0 = { owner = "ARG" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 0.8
+	}
+	division = {
+		name = "Морская пехота Аргентины"
+		location = 1639
+		division_template = "Бригада морской пехоты"
+		force_equipment_variants = { infantry_equipment_0 = { owner = "ARG" } }
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.8
+	}
+}
+
+# Заводы, которые уже работают на армию
+instant_effect = {
+	add_equipment_production = {
+		equipment = {
+			type = infantry_equipment_2
+			creator = "ARG"
+		}
+		requested_factories = 1
+		progress = 0.2
+		efficiency = 60
+	}
+	add_equipment_production = {
+		equipment = {
+			type = mo_apc_eq_1990
+			creator = "ARG"
+		}
+		requested_factories = 1
+		progress = 0.2
+		efficiency = 60
+	}
+}

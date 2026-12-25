@@ -1,0 +1,49 @@
+# Гондурас: сухопутные силы на 1 января 2027 года. Замысел и источники: docs/ARMIES.md
+division_template = {
+	name = "Пехотная бригада"
+
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 0 y = 3 }
+		artillery_brigade = { x = 1 y = 0 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+	}
+}
+
+division_template = {
+	name = "Территориальная бригада"
+
+	regiments = {
+		mo_territorial = { x = 0 y = 0 }
+		mo_territorial = { x = 0 y = 1 }
+		mo_territorial = { x = 0 y = 2 }
+		mo_territorial = { x = 0 y = 3 }
+	}
+	support = {
+		military_police = { x = 0 y = 0 }
+	}
+}
+
+units = {
+	division = {
+		name = "101-я бригада"
+		location = 12865
+		division_template = "Пехотная бригада"
+		force_equipment_variants = { infantry_equipment_1 = { owner = "HON" } }
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.8
+	}
+	division = {
+		name = "105-я бригада"
+		location = 9870
+		division_template = "Пехотная бригада"
+		force_equipment_variants = { infantry_equipment_1 = { owner = "HON" } }
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.8
+	}
+}

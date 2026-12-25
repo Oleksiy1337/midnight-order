@@ -25,3 +25,200 @@ add_ideas = {
 }
 
 recruit_character = UZB_shavkat_mirziyoyev
+
+# --- Армия на 1 января 2027 года: начало ---
+set_oob = "MO_UZB_2027"
+if = {
+	limit = { has_dlc = "By Blood Alone" }
+	set_air_oob = "MO_UZB_2027_air_bba"
+	else = { set_air_oob = "MO_UZB_2027_air_legacy" }
+}
+set_technology = {
+	gw_artillery = 1
+	interwar_antitank = 1
+	rocket_artillery = 1
+	interwar_artillery = 1
+	rocket_artillery2 = 1
+	antitank1 = 1
+	interwar_antiair = 1
+	antitank2 = 1
+	artillery1 = 1
+	basic_fire_control_system = 1
+	mechanical_computing = 1
+	radio = 1
+	radio_detection = 1
+	basic_fortification_tech = 1
+	coastal_fort_tech_1 = 1
+	electronic_mechanical_engineering = 1
+	basic_decryption = 1
+	basic_encryption = 1
+	cavity_magnatron = 1
+	computing_machine = 1
+	improved_fire_control_system = 1
+	improved_radio = 1
+	land_fort_tech_1 = 1
+	advanced_fire_control_system = 1
+	advanced_radio = 1
+	atomic_research = 1
+	centimetric_radar = 1
+	coastal_fort_tech_2 = 1
+	improved_computing_machine = 1
+	improved_decryption = 1
+	improved_encryption = 1
+	land_fort_tech_2 = 1
+	concentrated_industry = 1
+	excavation1 = 1
+	infantry_weapons = 1
+	support_weapons = 1
+	tech_trucks = 1
+	mechanised_infantry = 1
+	infantry_weapons1 = 1
+	marines = 1
+	paratroopers = 1
+	tech_mountaineers = 1
+	motorised_infantry = 1
+	support_weapons2 = 1
+	infantry_weapons2 = 1
+	marines2 = 1
+	paratroopers2 = 1
+	tech_mountaineers2 = 1
+	mechanised_infantry2 = 1
+	support_weapons3 = 1
+	mo_heli_util_1960 = 1
+	mo_inf_small_arms_1960 = 1
+	mo_heli_atk_1967 = 1
+	mo_arty_towed_1960 = 1
+	mo_manpads_shorad_2020 = 1
+	mo_apc_1970 = 1
+	mo_heli_util_1978 = 1
+	mo_heli_atk_1980 = 1
+	mo_inf_small_arms_1980 = 1
+	mo_sam_long_range_2024 = 1
+	mo_apc_1990 = 1
+	mo_arty_spg_1990 = 1
+	mo_inf_atgm_1990 = 1
+	mo_mrap_1990 = 1
+	mo_precision_mlrs_2021 = 1
+	mo_heli_atk_1995 = 1
+	mo_heli_util_1995 = 1
+	mo_inf_small_arms_2000 = 1
+	mo_inf_manpads_2010 = 1
+	mo_uav_recon_2020 = 1
+	basic_train = 1
+	tech_support = 1
+	tech_engineers = 1
+	tech_field_hospital = 1
+	tech_logistics_company = 1
+	tech_maintenance_company = 1
+	tech_military_police = 1
+	tech_recon = 1
+	tech_signal_company = 1
+	tech_engineers2 = 1
+	tech_field_hospital2 = 1
+	tech_logistics_company2 = 1
+	tech_maintenance_company2 = 1
+	tech_military_police2 = 1
+	tech_recon2 = 1
+	tech_signal_company2 = 1
+	wartime_train = 1
+}
+if = {
+	limit = { has_dlc = "No Step Back" }
+	set_technology = {
+		gwtank_chassis = 1
+		armor_tech_1 = 1
+		basic_medium_tank_chassis = 1
+		engine_tech_1 = 1
+		armor_tech_2 = 1
+		engine_tech_2 = 1
+		armor_tech_3 = 1
+		engine_tech_3 = 1
+		improved_medium_tank_chassis = 1
+	}
+	else = {
+		set_technology = {
+			gwtank = 1
+			basic_medium_tank = 1
+			improved_medium_tank = 1
+		}
+	}
+}
+if = {
+	limit = { has_dlc = "By Blood Alone" }
+	set_technology = {
+		aa_lmg = 1
+		engines_1 = 1
+		iw_large_airframe = 1
+		iw_medium_airframe = 1
+		iw_small_airframe = 1
+		bba_early_transport_plane = 1
+		engines_2 = 1
+		photo_reconnaisance = 1
+		early_bombs = 1
+		basic_medium_airframe = 1
+		basic_small_airframe = 1
+		aa_hmg = 1
+		basic_large_airframe = 1
+		air_torpedoe_1 = 1
+		engines_3 = 1
+		aircraft_construction = 1
+		armor_piercing_bombs = 1
+		range_improvements = 1
+	}
+	else = {
+		set_technology = {
+			early_fighter = 1
+			strategic_bomber1 = 1
+			CAS1 = 1
+			fighter1 = 1
+			tactical_bomber1 = 1
+			CAS2 = 1
+			early_bomber = 1
+			early_transport_plane = 1
+			strategic_bomber2 = 1
+			heavy_fighter1 = 1
+			naval_bomber1 = 1
+			scout_plane1 = 1
+		}
+	}
+}
+if = {
+	limit = { has_dlc = "By Blood Alone" }
+	create_equipment_variant = {
+		name = "МиГ-29"
+		type = small_plane_airframe_1
+		parent_version = 0
+		modules = {
+			fixed_main_weapon_slot = mo_aam_bvr_1
+			fixed_auxiliary_weapon_slot_1 = mo_aam_ir_2
+			engine_type_slot = mo_jet_engine_3_2x
+		}
+	}
+	create_equipment_variant = {
+		name = "Су-25"
+		type = small_plane_cas_airframe_1
+		parent_version = 0
+		modules = {
+			fixed_main_weapon_slot = mo_agm_2
+			fixed_auxiliary_weapon_slot_1 = mo_kab_1
+			engine_type_slot = mo_jet_engine_2_2x
+		}
+	}
+	create_equipment_variant = {
+		name = "Су-27"
+		type = small_plane_airframe_1
+		parent_version = 0
+		modules = {
+			fixed_main_weapon_slot = mo_aam_bvr_1
+			fixed_auxiliary_weapon_slot_1 = mo_aam_ir_2
+			engine_type_slot = mo_jet_engine_3_2x
+		}
+	}
+}
+add_equipment_to_stockpile = { type = artillery_equipment_3 amount = 86 producer = UZB }
+add_equipment_to_stockpile = { type = infantry_equipment_2 amount = 1700 producer = UZB }
+add_equipment_to_stockpile = { type = mechanized_equipment_2 amount = 96 producer = UZB }
+add_equipment_to_stockpile = { type = mo_apc_eq_1990 amount = 190 producer = UZB }
+add_equipment_to_stockpile = { type = mo_mbt_2000 amount = 96 producer = UZB }
+add_equipment_to_stockpile = { type = support_equipment_1 amount = 120 producer = UZB }
+# --- Армия на 1 января 2027 года: конец ---

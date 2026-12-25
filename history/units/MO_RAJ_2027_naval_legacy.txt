@@ -1,0 +1,76 @@
+# Индия: военно-морской флот на 1 января 2027 года
+units = {
+	fleet = {
+		name = "Западное командование ВМС"
+		naval_base = 1349
+		task_force = {
+			name = "Авианосная группа «Викрамадитья»"
+			location = 1349
+			ship = { name = "INS Vikramaditya" definition = carrier equipment = { carrier_2 = { amount = 1 owner = RAJ } } air_wings = { cv_fighter_equipment_2 = { owner = "RAJ" amount = 24 } } }
+			ship = { name = "INS Kolkata" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = RAJ } } }
+			ship = { name = "INS Kochi" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = RAJ } } }
+			ship = { name = "INS Chennai" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = RAJ } } }
+			ship = { name = "INS Mormugao" definition = destroyer equipment = { destroyer_4 = { amount = 1 owner = RAJ } } }
+			ship = { name = "INS Imphal" definition = destroyer equipment = { destroyer_4 = { amount = 1 owner = RAJ } } }
+			ship = { name = "INS Surat" definition = destroyer equipment = { destroyer_4 = { amount = 1 owner = RAJ } } }
+			ship = { name = "INS Talwar" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = RAJ } } }
+			ship = { name = "INS Trishul" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = RAJ } } }
+			ship = { name = "INS Tabar" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = RAJ } } }
+			ship = { name = "INS Teg" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = RAJ } } }
+			ship = { name = "INS Tarkash" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = RAJ } } }
+			ship = { name = "INS Trikand" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = RAJ } } }
+			ship = { name = "INS Tushil" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = RAJ } } }
+			ship = { name = "INS Tamal" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = RAJ } } }
+			ship = { name = "INS Nilgiri" definition = destroyer equipment = { destroyer_4 = { amount = 1 owner = RAJ } } }
+			ship = { name = "INS Udaygiri" definition = destroyer equipment = { destroyer_4 = { amount = 1 owner = RAJ } } }
+		}
+		task_force = {
+			name = "Подводные силы Запада"
+			location = 1349
+			ship = { name = "INS Kalvari" definition = submarine equipment = { submarine_4 = { amount = 1 owner = RAJ } } }
+			ship = { name = "INS Khanderi" definition = submarine equipment = { submarine_4 = { amount = 1 owner = RAJ } } }
+			ship = { name = "INS Karanj" definition = submarine equipment = { submarine_4 = { amount = 1 owner = RAJ } } }
+			ship = { name = "INS Vela" definition = submarine equipment = { submarine_4 = { amount = 1 owner = RAJ } } }
+			ship = { name = "INS Vagir" definition = submarine equipment = { submarine_4 = { amount = 1 owner = RAJ } } }
+			ship = { name = "INS Vagsheer" definition = submarine equipment = { submarine_4 = { amount = 1 owner = RAJ } } }
+			ship = { name = "INS Sindhukesari" definition = submarine equipment = { submarine_2 = { amount = 1 owner = RAJ } } }
+			ship = { name = "INS Sindhuratna" definition = submarine equipment = { submarine_2 = { amount = 1 owner = RAJ } } }
+			ship = { name = "INS Sindhurashtra" definition = submarine equipment = { submarine_2 = { amount = 1 owner = RAJ } } }
+		}
+	}
+	fleet = {
+		name = "Восточное командование ВМС"
+		naval_base = 10255
+		task_force = {
+			name = "Авианосная группа «Викрант»"
+			location = 10255
+			ship = { name = "INS Vikrant" definition = carrier equipment = { carrier_2 = { amount = 1 owner = RAJ } } air_wings = { cv_fighter_equipment_2 = { owner = "RAJ" amount = 24 } } }
+			ship = { name = "INS Visakhapatnam" definition = destroyer equipment = { destroyer_4 = { amount = 1 owner = RAJ } } }
+			ship = { name = "INS Delhi" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = RAJ } } }
+			ship = { name = "INS Mysore" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = RAJ } } }
+			ship = { name = "INS Mumbai" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = RAJ } } }
+			ship = { name = "INS Ranvir" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = RAJ } } }
+			ship = { name = "INS Ranvijay" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = RAJ } } }
+			ship = { name = "INS Shivalik" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = RAJ } } }
+			ship = { name = "INS Satpura" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = RAJ } } }
+			ship = { name = "INS Sahyadri" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = RAJ } } }
+			ship = { name = "INS Himgiri" definition = destroyer equipment = { destroyer_4 = { amount = 1 owner = RAJ } } }
+			ship = { name = "INS Taragiri" definition = destroyer equipment = { destroyer_4 = { amount = 1 owner = RAJ } } }
+			ship = { name = "INS Kamorta" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = RAJ } } }
+			ship = { name = "INS Kadmatt" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = RAJ } } }
+			ship = { name = "INS Kiltan" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = RAJ } } }
+			ship = { name = "INS Kavaratti" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = RAJ } } }
+		}
+		task_force = {
+			name = "Подводные силы Востока"
+			location = 10255
+			ship = { name = "INS Arihant" definition = submarine equipment = { submarine_3 = { amount = 1 owner = RAJ } } }
+			ship = { name = "INS Arighaat" definition = submarine equipment = { submarine_3 = { amount = 1 owner = RAJ } } }
+			ship = { name = "INS Aridhaman" definition = submarine equipment = { submarine_3 = { amount = 1 owner = RAJ } } }
+			ship = { name = "INS Sindhughosh" definition = submarine equipment = { submarine_2 = { amount = 1 owner = RAJ } } }
+			ship = { name = "INS Sindhukirti" definition = submarine equipment = { submarine_2 = { amount = 1 owner = RAJ } } }
+			ship = { name = "INS Sindhuvijay" definition = submarine equipment = { submarine_2 = { amount = 1 owner = RAJ } } }
+			ship = { name = "INS Sindhushastra" definition = submarine equipment = { submarine_2 = { amount = 1 owner = RAJ } } }
+		}
+	}
+}

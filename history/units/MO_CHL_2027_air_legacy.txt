@@ -1,0 +1,16 @@
+# Чили: военно-воздушные силы на 1 января 2027 года
+air_wings = {
+	949 = { # Antofagasta
+		fighter_equipment_2 = { owner = "CHL" amount = 24 } # F-16AM
+	}
+	950 = { # Arica
+		fighter_equipment_2 = { owner = "CHL" amount = 12 } # F-16C
+	}
+	463 = { # Southern Chile
+		fighter_equipment_0 = { owner = "CHL" amount = 12 } # F-5E
+	}
+	468 = { # Central Chile
+		transport_plane_equipment_1 = { owner = "CHL" amount = 6 } # C-130H
+		CAS_equipment_1 = { owner = "CHL" amount = 12 } # Super Tucano
+	}
+}

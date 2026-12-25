@@ -23,3 +23,66 @@ add_ideas = {
 	export_focus
 	volunteer_only
 }
+
+# --- Армия на 1 января 2027 года: начало ---
+set_oob = "MO_HEZ_2027"
+set_technology = {
+	gw_artillery = 1
+	interwar_antitank = 1
+	rocket_artillery = 1
+	basic_fire_control_system = 1
+	mechanical_computing = 1
+	radio = 1
+	radio_detection = 1
+	basic_fortification_tech = 1
+	coastal_fort_tech_1 = 1
+	electronic_mechanical_engineering = 1
+	infantry_weapons = 1
+	support_weapons = 1
+	tech_trucks = 1
+	infantry_weapons1 = 1
+	marines = 1
+	paratroopers = 1
+	tech_mountaineers = 1
+	motorised_infantry = 1
+	support_weapons2 = 1
+	infantry_weapons2 = 1
+	marines2 = 1
+	paratroopers2 = 1
+	tech_mountaineers2 = 1
+	support_weapons3 = 1
+	mo_inf_small_arms_1960 = 1
+	mo_arty_towed_1960 = 1
+	mo_manpads_shorad_2020 = 1
+	mo_inf_small_arms_1980 = 1
+	mo_inf_atgm_1990 = 1
+	mo_inf_small_arms_2000 = 1
+	mo_inf_manpads_2010 = 1
+	mo_uav_recon_2020 = 1
+	mo_fpv_drones_2023 = 1
+	basic_train = 1
+	tech_support = 1
+	tech_engineers = 1
+	tech_field_hospital = 1
+	tech_logistics_company = 1
+	tech_maintenance_company = 1
+	tech_military_police = 1
+	tech_recon = 1
+	tech_signal_company = 1
+	tech_engineers2 = 1
+	tech_field_hospital2 = 1
+	tech_logistics_company2 = 1
+	tech_maintenance_company2 = 1
+	tech_military_police2 = 1
+	tech_recon2 = 1
+	tech_signal_company2 = 1
+	wartime_train = 1
+}
+add_equipment_to_stockpile = { type = anti_tank_equipment_1 amount = 86 producer = HEZ }
+add_equipment_to_stockpile = { type = artillery_equipment_1 amount = 58 producer = HEZ }
+add_equipment_to_stockpile = { type = infantry_equipment_2 amount = 1800 producer = HEZ }
+add_equipment_to_stockpile = { type = mo_drone_fpv_2024 amount = 340 producer = HEZ }
+add_equipment_to_stockpile = { type = mo_mlrs_1970 amount = 14 producer = HEZ }
+add_equipment_to_stockpile = { type = motorized_equipment_1 amount = 55 producer = HEZ }
+add_equipment_to_stockpile = { type = support_equipment_1 amount = 66 producer = HEZ }
+# --- Армия на 1 января 2027 года: конец ---

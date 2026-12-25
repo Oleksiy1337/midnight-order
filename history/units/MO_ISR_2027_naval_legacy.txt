@@ -1,0 +1,28 @@
+# Израиль: военно-морской флот на 1 января 2027 года
+units = {
+	fleet = {
+		name = "Военно-морские силы Израиля"
+		naval_base = 1065
+		task_force = {
+			name = "Ракетная флотилия"
+			location = 1065
+			ship = { name = "INS Маген" definition = destroyer equipment = { destroyer_4 = { amount = 1 owner = ISR } } }
+			ship = { name = "INS Оз" definition = destroyer equipment = { destroyer_4 = { amount = 1 owner = ISR } } }
+			ship = { name = "INS Ацмаут" definition = destroyer equipment = { destroyer_4 = { amount = 1 owner = ISR } } }
+			ship = { name = "INS Ницахон" definition = destroyer equipment = { destroyer_4 = { amount = 1 owner = ISR } } }
+			ship = { name = "INS Эйлат" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = ISR } } }
+			ship = { name = "INS Лахав" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = ISR } } }
+			ship = { name = "INS Ханит" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = ISR } } }
+		}
+		task_force = {
+			name = "Подводная флотилия"
+			location = 1065
+			ship = { name = "INS Дольфин" definition = submarine equipment = { submarine_3 = { amount = 1 owner = ISR } } }
+			ship = { name = "INS Левиафан" definition = submarine equipment = { submarine_3 = { amount = 1 owner = ISR } } }
+			ship = { name = "INS Текума" definition = submarine equipment = { submarine_3 = { amount = 1 owner = ISR } } }
+			ship = { name = "INS Танин" definition = submarine equipment = { submarine_3 = { amount = 1 owner = ISR } } }
+			ship = { name = "INS Рахав" definition = submarine equipment = { submarine_3 = { amount = 1 owner = ISR } } }
+			ship = { name = "INS Дракон" definition = submarine equipment = { submarine_3 = { amount = 1 owner = ISR } } }
+		}
+	}
+}

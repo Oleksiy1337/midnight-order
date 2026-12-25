@@ -1,0 +1,10 @@
+# Филиппины: военно-воздушные силы на 1 января 2027 года
+air_wings = {
+	1230 = { # Metro Manila
+		fighter_equipment_1 = { owner = "PHI" amount = 12 } # FA-50
+		transport_plane_equipment_1 = { owner = "PHI" amount = 6 } # C-130H
+	}
+	739 = { # Mindanao
+		CAS_equipment_1 = { owner = "PHI" amount = 6 } # Super Tucano
+	}
+}

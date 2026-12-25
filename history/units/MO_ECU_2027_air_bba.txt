@@ -1,0 +1,7 @@
+# Эквадор: военно-воздушные силы на 1 января 2027 года
+air_wings = {
+	905 = { # Coastal Ecuador
+		small_plane_cas_airframe_1 = { owner = "ECU" amount = 18 version_name = "Super Tucano" }
+		small_plane_airframe_0 = { owner = "ECU" amount = 6 version_name = "Kfir" }
+	}
+}

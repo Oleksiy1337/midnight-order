@@ -1,0 +1,16 @@
+# Австралия: военно-воздушные силы на 1 января 2027 года
+air_wings = {
+	1221 = { # New South Wales
+		small_plane_airframe_4 = { owner = "AST" amount = 48 version_name = "F-35A" }
+		transport_plane_equipment_2 = { owner = "AST" amount = 24 }
+	}
+	747 = { # Northern Territory
+		small_plane_airframe_4 = { owner = "AST" amount = 24 version_name = "F-35A" }
+	}
+	741 = { # Queensland
+		small_plane_airframe_3 = { owner = "AST" amount = 36 version_name = "F/A-18F Super Hornet" }
+	}
+	745 = { # South Australia
+		large_plane_maritime_patrol_plane_airframe_2 = { owner = "AST" amount = 12 version_name = "P-8A Poseidon" }
+	}
+}

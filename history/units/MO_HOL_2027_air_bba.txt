@@ -1,0 +1,10 @@
+# Нидерланды: военно-воздушные силы на 1 января 2027 года
+air_wings = {
+	1169 = { # Noord-Nederland
+		small_plane_airframe_4 = { owner = "HOL" amount = 24 version_name = "F-35A" }
+	}
+	47 = { # Zuid-Nederland
+		small_plane_airframe_4 = { owner = "HOL" amount = 24 version_name = "F-35A" }
+		transport_plane_equipment_1 = { owner = "HOL" amount = 5 }
+	}
+}

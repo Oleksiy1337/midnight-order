@@ -1,0 +1,44 @@
+# Великобритания: военно-морской флот на 1 января 2027 года
+units = {
+	fleet = {
+		name = "Королевский флот"
+		naval_base = 9458
+		task_force = {
+			name = "Авианосная группа «Принс оф Уэйлс»"
+			location = 9458
+			ship = { name = "HMS Prince of Wales" definition = carrier equipment = { carrier_3 = { amount = 1 owner = ENG } } air_wings = { cv_fighter_equipment_3 = { owner = "ENG" amount = 24 } } }
+			ship = { name = "HMS Queen Elizabeth" definition = carrier equipment = { carrier_3 = { amount = 1 owner = ENG } } air_wings = { cv_fighter_equipment_3 = { owner = "ENG" amount = 12 } } }
+			ship = { name = "HMS Daring" definition = destroyer equipment = { destroyer_4 = { amount = 1 owner = ENG } } }
+			ship = { name = "HMS Dauntless" definition = destroyer equipment = { destroyer_4 = { amount = 1 owner = ENG } } }
+			ship = { name = "HMS Diamond" definition = destroyer equipment = { destroyer_4 = { amount = 1 owner = ENG } } }
+			ship = { name = "HMS Dragon" definition = destroyer equipment = { destroyer_4 = { amount = 1 owner = ENG } } }
+			ship = { name = "HMS Defender" definition = destroyer equipment = { destroyer_4 = { amount = 1 owner = ENG } } }
+			ship = { name = "HMS Duncan" definition = destroyer equipment = { destroyer_4 = { amount = 1 owner = ENG } } }
+		}
+		task_force = {
+			name = "Фрегаты"
+			location = 540
+			ship = { name = "HMS Iron Duke" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = ENG } } }
+			ship = { name = "HMS Kent" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = ENG } } }
+			ship = { name = "HMS Portland" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = ENG } } }
+			ship = { name = "HMS Richmond" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = ENG } } }
+			ship = { name = "HMS St Albans" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = ENG } } }
+			ship = { name = "HMS Somerset" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = ENG } } }
+			ship = { name = "HMS Sutherland" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = ENG } } }
+		}
+		task_force = {
+			name = "Подводные силы"
+			location = 6395
+			ship = { name = "HMS Astute" definition = submarine equipment = { submarine_4 = { amount = 1 owner = ENG } } }
+			ship = { name = "HMS Ambush" definition = submarine equipment = { submarine_4 = { amount = 1 owner = ENG } } }
+			ship = { name = "HMS Artful" definition = submarine equipment = { submarine_4 = { amount = 1 owner = ENG } } }
+			ship = { name = "HMS Audacious" definition = submarine equipment = { submarine_4 = { amount = 1 owner = ENG } } }
+			ship = { name = "HMS Anson" definition = submarine equipment = { submarine_4 = { amount = 1 owner = ENG } } }
+			ship = { name = "HMS Agamemnon" definition = submarine equipment = { submarine_4 = { amount = 1 owner = ENG } } }
+			ship = { name = "HMS Vanguard" definition = submarine equipment = { submarine_3 = { amount = 1 owner = ENG } } }
+			ship = { name = "HMS Victorious" definition = submarine equipment = { submarine_3 = { amount = 1 owner = ENG } } }
+			ship = { name = "HMS Vigilant" definition = submarine equipment = { submarine_3 = { amount = 1 owner = ENG } } }
+			ship = { name = "HMS Vengeance" definition = submarine equipment = { submarine_3 = { amount = 1 owner = ENG } } }
+		}
+	}
+}

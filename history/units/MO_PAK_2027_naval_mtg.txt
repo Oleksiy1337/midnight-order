@@ -1,0 +1,36 @@
+# Пакистан: военно-морской флот на 1 января 2027 года
+units = {
+	fleet = {
+		name = "Военно-морские силы Пакистана"
+		naval_base = 3866
+		task_force = {
+			name = "Надводные силы"
+			location = 3866
+			ship = { name = "PNS Tughril" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = PAK version_name = "Тип 054A/P «Тугрил»" } } }
+			ship = { name = "PNS Taimur" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = PAK version_name = "Тип 054A/P «Тугрил»" } } }
+			ship = { name = "PNS Tippu Sultan" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = PAK version_name = "Тип 054A/P «Тугрил»" } } }
+			ship = { name = "PNS Shah Jahan" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = PAK version_name = "Тип 054A/P «Тугрил»" } } }
+			ship = { name = "PNS Babur" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_4 = { amount = 1 owner = PAK version_name = "Тип «Бабур»" } } }
+			ship = { name = "PNS Khaibar" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_4 = { amount = 1 owner = PAK version_name = "Тип «Бабур»" } } }
+			ship = { name = "PNS Zulfiquar" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = PAK version_name = "Тип F-22P «Зульфикар»" } } }
+			ship = { name = "PNS Shamsheer" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = PAK version_name = "Тип F-22P «Зульфикар»" } } }
+			ship = { name = "PNS Saif" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = PAK version_name = "Тип F-22P «Зульфикар»" } } }
+			ship = { name = "PNS Aslat" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = PAK version_name = "Тип F-22P «Зульфикар»" } } }
+			ship = { name = "PNS Yarmook" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = PAK version_name = "Тип «Ярмук»" } } }
+			ship = { name = "PNS Tabuk" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = PAK version_name = "Тип «Ярмук»" } } }
+			ship = { name = "PNS Hunain" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = PAK version_name = "Тип «Ярмук»" } } }
+			ship = { name = "PNS Yamama" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = PAK version_name = "Тип «Ярмук»" } } }
+		}
+		task_force = {
+			name = "Подводные силы"
+			location = 3866
+			ship = { name = "PNS Hangor" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_3 = { amount = 1 owner = PAK version_name = "Тип 039B «Хангор»" } } }
+			ship = { name = "PNS Shushuk" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_3 = { amount = 1 owner = PAK version_name = "Тип 039B «Хангор»" } } }
+			ship = { name = "PNS Mangro" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_3 = { amount = 1 owner = PAK version_name = "Тип 039B «Хангор»" } } }
+			ship = { name = "PNS Ghazi" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_3 = { amount = 1 owner = PAK version_name = "Тип 039B «Хангор»" } } }
+			ship = { name = "PNS Khalid" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_2 = { amount = 1 owner = PAK version_name = "Тип «Агоста»" } } }
+			ship = { name = "PNS Saad" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_2 = { amount = 1 owner = PAK version_name = "Тип «Агоста»" } } }
+			ship = { name = "PNS Hamza" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_2 = { amount = 1 owner = PAK version_name = "Тип «Агоста»" } } }
+		}
+	}
+}

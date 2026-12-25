@@ -1,0 +1,67 @@
+# Качин: сухопутные силы на 1 января 2027 года. Замысел и источники: docs/ARMIES.md
+division_template = {
+	name = "Повстанческая бригада"
+
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 0 y = 3 }
+		artillery_brigade = { x = 1 y = 0 }
+	}
+	support = {
+		recon = { x = 0 y = 0 }
+		mo_drone_company = { x = 0 y = 1 }
+	}
+}
+
+units = {
+	division = {
+		name = "Армия независимости Качина: 1-я бригада"
+		location = 4425
+		division_template = "Повстанческая бригада"
+		force_equipment_variants = { infantry_equipment_0 = { owner = "KAC" } }
+		start_experience_factor = 0.4
+		start_equipment_factor = 0.75
+	}
+	division = {
+		name = "Армия независимости Качина: 5-я бригада"
+		location = 4425
+		division_template = "Повстанческая бригада"
+		force_equipment_variants = { infantry_equipment_0 = { owner = "KAC" } }
+		start_experience_factor = 0.4
+		start_equipment_factor = 0.75
+	}
+	division = {
+		name = "Армия независимости Качина: 2-я бригада"
+		location = 1934
+		division_template = "Повстанческая бригада"
+		force_equipment_variants = { infantry_equipment_0 = { owner = "KAC" } }
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.75
+	}
+	division = {
+		name = "Армия независимости Качина: 3-я бригада"
+		location = 10920
+		division_template = "Повстанческая бригада"
+		force_equipment_variants = { infantry_equipment_0 = { owner = "KAC" } }
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.75
+	}
+	division = {
+		name = "Армия независимости Качина: 10-я бригада"
+		location = 10920
+		division_template = "Повстанческая бригада"
+		force_equipment_variants = { infantry_equipment_0 = { owner = "KAC" } }
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.75
+	}
+	division = {
+		name = "Армия независимости Качина: 9-я бригада"
+		location = 8063
+		division_template = "Повстанческая бригада"
+		force_equipment_variants = { infantry_equipment_0 = { owner = "KAC" } }
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.75
+	}
+}

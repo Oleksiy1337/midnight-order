@@ -1,0 +1,22 @@
+# Перу: военно-морской флот на 1 января 2027 года
+units = {
+	fleet = {
+		name = "Военно-морские силы Перу"
+		naval_base = 12997
+		task_force = {
+			name = "Главные силы"
+			location = 12997
+			ship = { name = "BAP Villavisencio" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_1 = { amount = 1 owner = PRU version_name = "Тип «Карвахаль»" } } }
+			ship = { name = "BAP Almirante Grau" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_1 = { amount = 1 owner = PRU version_name = "Тип «Карвахаль»" } } }
+			ship = { name = "BAP Aguirre" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_1 = { amount = 1 owner = PRU version_name = "Тип «Карвахаль»" } } }
+			ship = { name = "BAP Bolognesi" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_1 = { amount = 1 owner = PRU version_name = "Тип «Карвахаль»" } } }
+			ship = { name = "BAP Quiñones" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_1 = { amount = 1 owner = PRU version_name = "Тип «Карвахаль»" } } }
+			ship = { name = "BAP Angamos" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_2 = { amount = 1 owner = PRU version_name = "Тип «Ангамос»" } } }
+			ship = { name = "BAP Antofagasta" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_2 = { amount = 1 owner = PRU version_name = "Тип «Ангамос»" } } }
+			ship = { name = "BAP Pisagua" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_2 = { amount = 1 owner = PRU version_name = "Тип «Ангамос»" } } }
+			ship = { name = "BAP Chipana" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_2 = { amount = 1 owner = PRU version_name = "Тип «Ангамос»" } } }
+			ship = { name = "BAP Islay" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_2 = { amount = 1 owner = PRU version_name = "Тип «Ангамос»" } } }
+			ship = { name = "BAP Arica" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_2 = { amount = 1 owner = PRU version_name = "Тип «Ангамос»" } } }
+		}
+	}
+}

@@ -1,0 +1,59 @@
+# Иракский Курдистан: сухопутные силы на 1 января 2027 года. Замысел и источники: docs/ARMIES.md
+division_template = {
+	name = "Бригада пешмерги"
+
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 0 y = 3 }
+		artillery_brigade = { x = 1 y = 0 }
+	}
+	support = {
+		recon = { x = 0 y = 0 }
+		anti_tank = { x = 0 y = 1 }
+	}
+}
+
+units = {
+	division = {
+		name = "Пешмерга: 1-я бригада"
+		location = 3916
+		division_template = "Бригада пешмерги"
+		force_equipment_variants = { infantry_equipment_1 = { owner = "KUR" } }
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.75
+	}
+	division = {
+		name = "Пешмерга: 2-я бригада"
+		location = 3916
+		division_template = "Бригада пешмерги"
+		force_equipment_variants = { infantry_equipment_1 = { owner = "KUR" } }
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.75
+	}
+	division = {
+		name = "Пешмерга: 3-я бригада"
+		location = 3916
+		division_template = "Бригада пешмерги"
+		force_equipment_variants = { infantry_equipment_1 = { owner = "KUR" } }
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.75
+	}
+	division = {
+		name = "Пешмерга: 4-я бригада"
+		location = 3302
+		division_template = "Бригада пешмерги"
+		force_equipment_variants = { infantry_equipment_1 = { owner = "KUR" } }
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.75
+	}
+	division = {
+		name = "Пешмерга: 5-я бригада"
+		location = 3302
+		division_template = "Бригада пешмерги"
+		force_equipment_variants = { infantry_equipment_1 = { owner = "KUR" } }
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.75
+	}
+}

@@ -1,0 +1,19 @@
+# Нидерланды: военно-морской флот на 1 января 2027 года
+units = {
+	fleet = {
+		name = "Королевские ВМС Нидерландов"
+		naval_base = 14945
+		task_force = {
+			name = "Фрегаты"
+			location = 14945
+			ship = { name = "HNLMS De Zeven Provinciën" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_4 = { amount = 1 owner = HOL version_name = "Тип «Де Зевен Провинсиен»" } } }
+			ship = { name = "HNLMS Tromp" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_4 = { amount = 1 owner = HOL version_name = "Тип «Де Зевен Провинсиен»" } } }
+			ship = { name = "HNLMS De Ruyter" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_4 = { amount = 1 owner = HOL version_name = "Тип «Де Зевен Провинсиен»" } } }
+			ship = { name = "HNLMS Evertsen" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_4 = { amount = 1 owner = HOL version_name = "Тип «Де Зевен Провинсиен»" } } }
+			ship = { name = "HNLMS Van Amstel" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = HOL version_name = "Тип «Карел Дорман»" } } }
+			ship = { name = "HNLMS Zeeleeuw" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_3 = { amount = 1 owner = HOL version_name = "Тип «Валрюс»" } } }
+			ship = { name = "HNLMS Dolfijn" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_3 = { amount = 1 owner = HOL version_name = "Тип «Валрюс»" } } }
+			ship = { name = "HNLMS Bruinvis" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_3 = { amount = 1 owner = HOL version_name = "Тип «Валрюс»" } } }
+		}
+	}
+}

@@ -1,0 +1,76 @@
+# Индия: военно-морской флот на 1 января 2027 года
+units = {
+	fleet = {
+		name = "Западное командование ВМС"
+		naval_base = 1349
+		task_force = {
+			name = "Авианосная группа «Викрамадитья»"
+			location = 1349
+			ship = { name = "INS Vikramaditya" definition = carrier start_experience_factor = 0.2 equipment = { ship_hull_carrier_2 = { amount = 1 owner = RAJ version_name = "Тип «Викрант» и «Викрамадитья»" } } air_wings = { cv_small_plane_airframe_2 = { owner = "RAJ" amount = 24 version_name = "МиГ-29К / Rafale M" } } }
+			ship = { name = "INS Kolkata" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = RAJ version_name = "Тип «Калькутта»" } } }
+			ship = { name = "INS Kochi" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = RAJ version_name = "Тип «Калькутта»" } } }
+			ship = { name = "INS Chennai" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = RAJ version_name = "Тип «Калькутта»" } } }
+			ship = { name = "INS Mormugao" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_4 = { amount = 1 owner = RAJ version_name = "Тип «Вишакхапатнам»" } } }
+			ship = { name = "INS Imphal" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_4 = { amount = 1 owner = RAJ version_name = "Тип «Вишакхапатнам»" } } }
+			ship = { name = "INS Surat" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_4 = { amount = 1 owner = RAJ version_name = "Тип «Вишакхапатнам»" } } }
+			ship = { name = "INS Talwar" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = RAJ version_name = "Тип «Шивалик» и «Талвар»" } } }
+			ship = { name = "INS Trishul" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = RAJ version_name = "Тип «Шивалик» и «Талвар»" } } }
+			ship = { name = "INS Tabar" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = RAJ version_name = "Тип «Шивалик» и «Талвар»" } } }
+			ship = { name = "INS Teg" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = RAJ version_name = "Тип «Шивалик» и «Талвар»" } } }
+			ship = { name = "INS Tarkash" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = RAJ version_name = "Тип «Шивалик» и «Талвар»" } } }
+			ship = { name = "INS Trikand" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = RAJ version_name = "Тип «Шивалик» и «Талвар»" } } }
+			ship = { name = "INS Tushil" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = RAJ version_name = "Тип «Шивалик» и «Талвар»" } } }
+			ship = { name = "INS Tamal" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = RAJ version_name = "Тип «Шивалик» и «Талвар»" } } }
+			ship = { name = "INS Nilgiri" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_4 = { amount = 1 owner = RAJ version_name = "Тип «Нилгири»" } } }
+			ship = { name = "INS Udaygiri" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_4 = { amount = 1 owner = RAJ version_name = "Тип «Нилгири»" } } }
+		}
+		task_force = {
+			name = "Подводные силы Запада"
+			location = 1349
+			ship = { name = "INS Kalvari" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_4 = { amount = 1 owner = RAJ version_name = "Тип «Кальвари»" } } }
+			ship = { name = "INS Khanderi" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_4 = { amount = 1 owner = RAJ version_name = "Тип «Кальвари»" } } }
+			ship = { name = "INS Karanj" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_4 = { amount = 1 owner = RAJ version_name = "Тип «Кальвари»" } } }
+			ship = { name = "INS Vela" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_4 = { amount = 1 owner = RAJ version_name = "Тип «Кальвари»" } } }
+			ship = { name = "INS Vagir" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_4 = { amount = 1 owner = RAJ version_name = "Тип «Кальвари»" } } }
+			ship = { name = "INS Vagsheer" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_4 = { amount = 1 owner = RAJ version_name = "Тип «Кальвари»" } } }
+			ship = { name = "INS Sindhukesari" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_2 = { amount = 1 owner = RAJ version_name = "Тип «Синдхугхош»" } } }
+			ship = { name = "INS Sindhuratna" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_2 = { amount = 1 owner = RAJ version_name = "Тип «Синдхугхош»" } } }
+			ship = { name = "INS Sindhurashtra" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_2 = { amount = 1 owner = RAJ version_name = "Тип «Синдхугхош»" } } }
+		}
+	}
+	fleet = {
+		name = "Восточное командование ВМС"
+		naval_base = 10255
+		task_force = {
+			name = "Авианосная группа «Викрант»"
+			location = 10255
+			ship = { name = "INS Vikrant" definition = carrier start_experience_factor = 0.2 equipment = { ship_hull_carrier_2 = { amount = 1 owner = RAJ version_name = "Тип «Викрант» и «Викрамадитья»" } } air_wings = { cv_small_plane_airframe_2 = { owner = "RAJ" amount = 24 version_name = "МиГ-29К / Rafale M" } } }
+			ship = { name = "INS Visakhapatnam" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_4 = { amount = 1 owner = RAJ version_name = "Тип «Вишакхапатнам»" } } }
+			ship = { name = "INS Delhi" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = RAJ version_name = "Тип «Дели»" } } }
+			ship = { name = "INS Mysore" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = RAJ version_name = "Тип «Дели»" } } }
+			ship = { name = "INS Mumbai" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = RAJ version_name = "Тип «Дели»" } } }
+			ship = { name = "INS Ranvir" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = RAJ version_name = "Тип «Дели»" } } }
+			ship = { name = "INS Ranvijay" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = RAJ version_name = "Тип «Дели»" } } }
+			ship = { name = "INS Shivalik" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = RAJ version_name = "Тип «Шивалик» и «Талвар»" } } }
+			ship = { name = "INS Satpura" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = RAJ version_name = "Тип «Шивалик» и «Талвар»" } } }
+			ship = { name = "INS Sahyadri" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = RAJ version_name = "Тип «Шивалик» и «Талвар»" } } }
+			ship = { name = "INS Himgiri" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_4 = { amount = 1 owner = RAJ version_name = "Тип «Нилгири»" } } }
+			ship = { name = "INS Taragiri" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_4 = { amount = 1 owner = RAJ version_name = "Тип «Нилгири»" } } }
+			ship = { name = "INS Kamorta" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = RAJ version_name = "Тип «Каморта»" } } }
+			ship = { name = "INS Kadmatt" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = RAJ version_name = "Тип «Каморта»" } } }
+			ship = { name = "INS Kiltan" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = RAJ version_name = "Тип «Каморта»" } } }
+			ship = { name = "INS Kavaratti" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = RAJ version_name = "Тип «Каморта»" } } }
+		}
+		task_force = {
+			name = "Подводные силы Востока"
+			location = 10255
+			ship = { name = "INS Arihant" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_3 = { amount = 1 owner = RAJ version_name = "Тип «Арихант»" } } }
+			ship = { name = "INS Arighaat" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_3 = { amount = 1 owner = RAJ version_name = "Тип «Арихант»" } } }
+			ship = { name = "INS Aridhaman" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_3 = { amount = 1 owner = RAJ version_name = "Тип «Арихант»" } } }
+			ship = { name = "INS Sindhughosh" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_2 = { amount = 1 owner = RAJ version_name = "Тип «Синдхугхош»" } } }
+			ship = { name = "INS Sindhukirti" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_2 = { amount = 1 owner = RAJ version_name = "Тип «Синдхугхош»" } } }
+			ship = { name = "INS Sindhuvijay" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_2 = { amount = 1 owner = RAJ version_name = "Тип «Синдхугхош»" } } }
+			ship = { name = "INS Sindhushastra" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_2 = { amount = 1 owner = RAJ version_name = "Тип «Синдхугхош»" } } }
+		}
+	}
+}

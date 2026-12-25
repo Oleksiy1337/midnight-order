@@ -1,0 +1,9 @@
+# ОАЭ: военно-воздушные силы на 1 января 2027 года
+air_wings = {
+	180 = { # Abu Dhabi
+		fighter_equipment_2 = { owner = "UAE" amount = 72 } # F-16V
+		fighter_equipment_1 = { owner = "UAE" amount = 48 } # Mirage 2000
+		fighter_equipment_3 = { owner = "UAE" amount = 6 } # Rafale F4
+		transport_plane_equipment_2 = { owner = "UAE" amount = 12 } # C-17 / C-130J
+	}
+}

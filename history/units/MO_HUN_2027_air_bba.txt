@@ -1,0 +1,7 @@
+# Венгрия: военно-воздушные силы на 1 января 2027 года
+air_wings = {
+	999 = { # Southern Great Plain
+		small_plane_airframe_2 = { owner = "HUN" amount = 18 version_name = "Gripen C" }
+		transport_plane_equipment_1 = { owner = "HUN" amount = 2 }
+	}
+}

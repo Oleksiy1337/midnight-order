@@ -1,0 +1,179 @@
+# Китай: военно-морской флот на 1 января 2027 года
+units = {
+	fleet = {
+		name = "Восточный флот"
+		naval_base = 9974
+		task_force = {
+			name = "Ударная группа Восточного флота"
+			location = 9974
+			ship = { name = "Наньчан" definition = heavy_cruiser start_experience_factor = 0.2 equipment = { ship_hull_cruiser_4 = { amount = 1 owner = CHI version_name = "Тип 055" } } }
+			ship = { name = "Ухань" definition = heavy_cruiser start_experience_factor = 0.2 equipment = { ship_hull_cruiser_4 = { amount = 1 owner = CHI version_name = "Тип 055" } } }
+			ship = { name = "Нанкин" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_4 = { amount = 1 owner = CHI version_name = "Тип 052D" } } }
+			ship = { name = "Цзыбо" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_4 = { amount = 1 owner = CHI version_name = "Тип 052D" } } }
+			ship = { name = "Хуайнань" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_4 = { amount = 1 owner = CHI version_name = "Тип 052D" } } }
+			ship = { name = "Сямынь" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_4 = { amount = 1 owner = CHI version_name = "Тип 052D" } } }
+			ship = { name = "Тайюань" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_4 = { amount = 1 owner = CHI version_name = "Тип 052D" } } }
+			ship = { name = "Лишуй" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_4 = { amount = 1 owner = CHI version_name = "Тип 052D" } } }
+			ship = { name = "Сучжоу" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = CHI version_name = "Тип 054A" } } }
+			ship = { name = "Жичжао" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = CHI version_name = "Тип 054A" } } }
+			ship = { name = "Аньян" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = CHI version_name = "Тип 054A" } } }
+			ship = { name = "Биньчжоу" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = CHI version_name = "Тип 054A" } } }
+			ship = { name = "Наньтун" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = CHI version_name = "Тип 054A" } } }
+			ship = { name = "Сюйчжоу" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = CHI version_name = "Тип 054A" } } }
+			ship = { name = "Яньтай" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = CHI version_name = "Тип 054A" } } }
+			ship = { name = "Цзинчжоу" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = CHI version_name = "Тип 054A" } } }
+			ship = { name = "Циньчжоу" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_4 = { amount = 1 owner = CHI version_name = "Тип 054B" } } }
+		}
+		task_force = {
+			name = "Амфибийная группа"
+			location = 9974
+			ship = { name = "Гуанси" definition = carrier start_experience_factor = 0.2 equipment = { ship_hull_carrier_2 = { amount = 1 owner = CHI version_name = "Тип 075 и 076" } } }
+			ship = { name = "Сычуань" definition = carrier start_experience_factor = 0.2 equipment = { ship_hull_carrier_2 = { amount = 1 owner = CHI version_name = "Тип 075 и 076" } } }
+			ship = { name = "Аньхой" definition = carrier start_experience_factor = 0.2 equipment = { ship_hull_carrier_2 = { amount = 1 owner = CHI version_name = "Тип 075 и 076" } } }
+			ship = { name = "Чанчунь" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = CHI version_name = "Тип 052C и 052B" } } }
+			ship = { name = "Чжэнчжоу" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = CHI version_name = "Тип 052C и 052B" } } }
+			ship = { name = "Цзинань" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = CHI version_name = "Тип 052C и 052B" } } }
+			ship = { name = "Сиань" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = CHI version_name = "Тип 052C и 052B" } } }
+		}
+		task_force = {
+			name = "Корветы Восточного флота"
+			location = 4196
+			ship = { name = "Баодин" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = CHI version_name = "Тип 056A" } } }
+			ship = { name = "Хэцзэ" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = CHI version_name = "Тип 056A" } } }
+			ship = { name = "Чжоукоу" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = CHI version_name = "Тип 056A" } } }
+			ship = { name = "Синьюй" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = CHI version_name = "Тип 056A" } } }
+			ship = { name = "Лоян-2" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = CHI version_name = "Тип 056A" } } }
+			ship = { name = "Дэян" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = CHI version_name = "Тип 056A" } } }
+			ship = { name = "Наньянь" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = CHI version_name = "Тип 056A" } } }
+			ship = { name = "Ибинь" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = CHI version_name = "Тип 056A" } } }
+		}
+		task_force = {
+			name = "Подводные силы Восточного флота"
+			location = 9974
+			ship = { name = "Чанчэн-226" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_3 = { amount = 1 owner = CHI version_name = "Тип 039B" } } }
+			ship = { name = "Чанчэн-227" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_3 = { amount = 1 owner = CHI version_name = "Тип 039B" } } }
+			ship = { name = "Чанчэн-228" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_3 = { amount = 1 owner = CHI version_name = "Тип 039B" } } }
+			ship = { name = "Чанчэн-229" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_3 = { amount = 1 owner = CHI version_name = "Тип 039B" } } }
+			ship = { name = "Чанчэн-230" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_3 = { amount = 1 owner = CHI version_name = "Тип 039B" } } }
+			ship = { name = "Чанчэн-231" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_3 = { amount = 1 owner = CHI version_name = "Тип 039B" } } }
+			ship = { name = "Чанчэн-332" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_3 = { amount = 1 owner = CHI version_name = "Тип 039B" } } }
+			ship = { name = "Чанчэн-333" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_3 = { amount = 1 owner = CHI version_name = "Тип 039B" } } }
+			ship = { name = "Юаньчжэн-66" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_2 = { amount = 1 owner = CHI version_name = "Проект 636 «Кило»" } } }
+			ship = { name = "Юаньчжэн-67" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_2 = { amount = 1 owner = CHI version_name = "Проект 636 «Кило»" } } }
+			ship = { name = "Юаньчжэн-68" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_2 = { amount = 1 owner = CHI version_name = "Проект 636 «Кило»" } } }
+			ship = { name = "Юаньчжэн-69" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_2 = { amount = 1 owner = CHI version_name = "Проект 636 «Кило»" } } }
+		}
+	}
+	fleet = {
+		name = "Южный флот"
+		naval_base = 11981
+		task_force = {
+			name = "Ударная группа «Шаньдун»"
+			location = 11981
+			ship = { name = "Шаньдун" definition = carrier start_experience_factor = 0.2 equipment = { ship_hull_carrier_2 = { amount = 1 owner = CHI version_name = "Тип 001 и 002 «Ляонин»" } } air_wings = { cv_small_plane_airframe_2 = { owner = "CHI" amount = 30 version_name = "J-15T" } } }
+			ship = { name = "Далянь" definition = heavy_cruiser start_experience_factor = 0.2 equipment = { ship_hull_cruiser_4 = { amount = 1 owner = CHI version_name = "Тип 055" } } }
+			ship = { name = "Яньань" definition = heavy_cruiser start_experience_factor = 0.2 equipment = { ship_hull_cruiser_4 = { amount = 1 owner = CHI version_name = "Тип 055" } } }
+			ship = { name = "Цзуньи" definition = heavy_cruiser start_experience_factor = 0.2 equipment = { ship_hull_cruiser_4 = { amount = 1 owner = CHI version_name = "Тип 055" } } }
+			ship = { name = "Сяньян" definition = heavy_cruiser start_experience_factor = 0.2 equipment = { ship_hull_cruiser_4 = { amount = 1 owner = CHI version_name = "Тип 055" } } }
+			ship = { name = "Куньмин" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_4 = { amount = 1 owner = CHI version_name = "Тип 052D" } } }
+			ship = { name = "Чанша" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_4 = { amount = 1 owner = CHI version_name = "Тип 052D" } } }
+			ship = { name = "Хэфэй" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_4 = { amount = 1 owner = CHI version_name = "Тип 052D" } } }
+			ship = { name = "Гуйян" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_4 = { amount = 1 owner = CHI version_name = "Тип 052D" } } }
+			ship = { name = "Наньнин" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_4 = { amount = 1 owner = CHI version_name = "Тип 052D" } } }
+			ship = { name = "Гуйлинь" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_4 = { amount = 1 owner = CHI version_name = "Тип 052D" } } }
+			ship = { name = "Хуаншань" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = CHI version_name = "Тип 054A" } } }
+			ship = { name = "Юньчэн" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = CHI version_name = "Тип 054A" } } }
+			ship = { name = "Юйлинь" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = CHI version_name = "Тип 054A" } } }
+			ship = { name = "Хэншуй" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = CHI version_name = "Тип 054A" } } }
+			ship = { name = "Лючжоу" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = CHI version_name = "Тип 054A" } } }
+			ship = { name = "Саньмэнься" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = CHI version_name = "Тип 054A" } } }
+		}
+		task_force = {
+			name = "Ударная группа «Фуцзянь»"
+			location = 11981
+			ship = { name = "Фуцзянь" definition = carrier start_experience_factor = 0.2 equipment = { ship_hull_carrier_3 = { amount = 1 owner = CHI version_name = "Тип 003 «Фуцзянь»" } } air_wings = { cv_small_plane_airframe_2 = { owner = "CHI" amount = 40 version_name = "J-15T" } } }
+			ship = { name = "Чжаньцзян" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_4 = { amount = 1 owner = CHI version_name = "Тип 052D" } } }
+			ship = { name = "Баотоу" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_4 = { amount = 1 owner = CHI version_name = "Тип 052D" } } }
+			ship = { name = "Шаосин" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_4 = { amount = 1 owner = CHI version_name = "Тип 052D" } } }
+			ship = { name = "Чэнду" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_4 = { amount = 1 owner = CHI version_name = "Тип 052D" } } }
+			ship = { name = "Лохэ" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_4 = { amount = 1 owner = CHI version_name = "Тип 054B" } } }
+			ship = { name = "Хайнань" definition = carrier start_experience_factor = 0.2 equipment = { ship_hull_carrier_2 = { amount = 1 owner = CHI version_name = "Тип 075 и 076" } } }
+			ship = { name = "Хубэй" definition = carrier start_experience_factor = 0.2 equipment = { ship_hull_carrier_2 = { amount = 1 owner = CHI version_name = "Тип 075 и 076" } } }
+		}
+		task_force = {
+			name = "Корветы Южного флота"
+			location = 11981
+			ship = { name = "Хуэйчжоу" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = CHI version_name = "Тип 056A" } } }
+			ship = { name = "Мэйчжоу" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = CHI version_name = "Тип 056A" } } }
+			ship = { name = "Байсэ" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = CHI version_name = "Тип 056A" } } }
+			ship = { name = "Цзеян" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = CHI version_name = "Тип 056A" } } }
+			ship = { name = "Цинъюань" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = CHI version_name = "Тип 056A" } } }
+			ship = { name = "Чаочжоу" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = CHI version_name = "Тип 056A" } } }
+			ship = { name = "Лючжоу-2" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = CHI version_name = "Тип 056A" } } }
+		}
+		task_force = {
+			name = "Подводные силы Южного флота"
+			location = 11981
+			ship = { name = "Чанчжэн-9" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_3 = { amount = 1 owner = CHI version_name = "Тип 094" } } }
+			ship = { name = "Чанчжэн-10" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_3 = { amount = 1 owner = CHI version_name = "Тип 094" } } }
+			ship = { name = "Чанчжэн-11" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_3 = { amount = 1 owner = CHI version_name = "Тип 094" } } }
+			ship = { name = "Чанчжэн-12" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_3 = { amount = 1 owner = CHI version_name = "Тип 094" } } }
+			ship = { name = "Чанчжэн-18" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_3 = { amount = 1 owner = CHI version_name = "Тип 094" } } }
+			ship = { name = "Чанчжэн-21" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_3 = { amount = 1 owner = CHI version_name = "Тип 094" } } }
+			ship = { name = "Чанчжэн-14" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_4 = { amount = 1 owner = CHI version_name = "Тип 093B" } } }
+			ship = { name = "Чанчжэн-15" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_4 = { amount = 1 owner = CHI version_name = "Тип 093B" } } }
+			ship = { name = "Чанчжэн-16" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_4 = { amount = 1 owner = CHI version_name = "Тип 093B" } } }
+			ship = { name = "Чанчжэн-22" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_4 = { amount = 1 owner = CHI version_name = "Тип 093B" } } }
+			ship = { name = "Чанчжэн-23" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_4 = { amount = 1 owner = CHI version_name = "Тип 093B" } } }
+			ship = { name = "Чанчэн-334" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_3 = { amount = 1 owner = CHI version_name = "Тип 039B" } } }
+			ship = { name = "Чанчэн-335" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_3 = { amount = 1 owner = CHI version_name = "Тип 039B" } } }
+			ship = { name = "Чанчэн-336" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_3 = { amount = 1 owner = CHI version_name = "Тип 039B" } } }
+			ship = { name = "Чанчэн-337" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_3 = { amount = 1 owner = CHI version_name = "Тип 039B" } } }
+		}
+	}
+	fleet = {
+		name = "Северный флот"
+		naval_base = 10000
+		task_force = {
+			name = "Ударная группа «Ляонин»"
+			location = 10000
+			ship = { name = "Ляонин" definition = carrier start_experience_factor = 0.2 equipment = { ship_hull_carrier_2 = { amount = 1 owner = CHI version_name = "Тип 001 и 002 «Ляонин»" } } air_wings = { cv_small_plane_airframe_2 = { owner = "CHI" amount = 24 version_name = "J-15T" } } }
+			ship = { name = "Лхаса" definition = heavy_cruiser start_experience_factor = 0.2 equipment = { ship_hull_cruiser_4 = { amount = 1 owner = CHI version_name = "Тип 055" } } }
+			ship = { name = "Аньшань" definition = heavy_cruiser start_experience_factor = 0.2 equipment = { ship_hull_cruiser_4 = { amount = 1 owner = CHI version_name = "Тип 055" } } }
+			ship = { name = "Синин" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_4 = { amount = 1 owner = CHI version_name = "Тип 052D" } } }
+			ship = { name = "Урумчи" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_4 = { amount = 1 owner = CHI version_name = "Тип 052D" } } }
+			ship = { name = "Циндао" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_4 = { amount = 1 owner = CHI version_name = "Тип 052D" } } }
+			ship = { name = "Цицикар" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_4 = { amount = 1 owner = CHI version_name = "Тип 052D" } } }
+			ship = { name = "Таншань" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_4 = { amount = 1 owner = CHI version_name = "Тип 052D" } } }
+			ship = { name = "Кайфэн" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_4 = { amount = 1 owner = CHI version_name = "Тип 052D" } } }
+			ship = { name = "Харбин" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = CHI version_name = "Тип 052C и 052B" } } }
+			ship = { name = "Гуанчжоу" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = CHI version_name = "Тип 052C и 052B" } } }
+			ship = { name = "Вэйфан" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = CHI version_name = "Тип 054A" } } }
+			ship = { name = "Линьи" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = CHI version_name = "Тип 054A" } } }
+			ship = { name = "Жичжао-2" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = CHI version_name = "Тип 054A" } } }
+			ship = { name = "Хандань" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = CHI version_name = "Тип 054A" } } }
+			ship = { name = "Даньдун" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = CHI version_name = "Тип 054A" } } }
+		}
+		task_force = {
+			name = "Корветы Северного флота"
+			location = 1150
+			ship = { name = "Датун" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = CHI version_name = "Тип 056A" } } }
+			ship = { name = "Инкоу" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = CHI version_name = "Тип 056A" } } }
+			ship = { name = "Чаоян" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = CHI version_name = "Тип 056A" } } }
+			ship = { name = "Удалянчи" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = CHI version_name = "Тип 056A" } } }
+			ship = { name = "Дунъин" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = CHI version_name = "Тип 056A" } } }
+		}
+		task_force = {
+			name = "Подводные силы Северного флота"
+			location = 10000
+			ship = { name = "Чанчжэн-7" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_4 = { amount = 1 owner = CHI version_name = "Тип 093B" } } }
+			ship = { name = "Чанчжэн-8" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_4 = { amount = 1 owner = CHI version_name = "Тип 093B" } } }
+			ship = { name = "Чанчжэн-13" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_4 = { amount = 1 owner = CHI version_name = "Тип 093B" } } }
+			ship = { name = "Чанчэн-338" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_3 = { amount = 1 owner = CHI version_name = "Тип 039B" } } }
+			ship = { name = "Чанчэн-339" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_3 = { amount = 1 owner = CHI version_name = "Тип 039B" } } }
+			ship = { name = "Чанчэн-340" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_3 = { amount = 1 owner = CHI version_name = "Тип 039B" } } }
+			ship = { name = "Юаньчжэн-70" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_2 = { amount = 1 owner = CHI version_name = "Проект 636 «Кило»" } } }
+			ship = { name = "Юаньчжэн-71" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_2 = { amount = 1 owner = CHI version_name = "Проект 636 «Кило»" } } }
+		}
+	}
+}

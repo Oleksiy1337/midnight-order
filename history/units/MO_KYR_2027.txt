@@ -1,0 +1,79 @@
+# Киргизия: сухопутные силы на 1 января 2027 года. Замысел и источники: docs/ARMIES.md
+division_template = {
+	name = "Мотострелковая бригада"
+
+	regiments = {
+		motorized = { x = 0 y = 0 }
+		motorized = { x = 0 y = 1 }
+		motorized = { x = 0 y = 2 }
+		medium_armor = { x = 1 y = 0 }
+		artillery_brigade = { x = 2 y = 0 }
+	}
+	support = {
+		recon = { x = 0 y = 0 }
+	}
+}
+
+division_template = {
+	name = "Горнострелковая бригада"
+
+	regiments = {
+		mountaineers = { x = 0 y = 0 }
+		mountaineers = { x = 0 y = 1 }
+		mountaineers = { x = 0 y = 2 }
+		artillery_brigade = { x = 1 y = 0 }
+	}
+	support = {
+		recon = { x = 0 y = 0 }
+		mo_drone_company = { x = 0 y = 1 }
+	}
+}
+
+division_template = {
+	name = "Бригада специального назначения"
+
+	regiments = {
+		paratrooper = { x = 0 y = 0 }
+		paratrooper = { x = 0 y = 1 }
+		paratrooper = { x = 0 y = 2 }
+	}
+	support = {
+		recon = { x = 0 y = 0 }
+		mo_drone_company = { x = 0 y = 1 }
+	}
+}
+
+units = {
+	division = {
+		name = "1-я горнострелковая бригада"
+		location = 12370
+		division_template = "Горнострелковая бригада"
+		force_equipment_variants = { infantry_equipment_0 = { owner = "KYR" } }
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "2-я горнострелковая бригада"
+		location = 12370
+		division_template = "Горнострелковая бригада"
+		force_equipment_variants = { infantry_equipment_0 = { owner = "KYR" } }
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "3-я мотострелковая бригада"
+		location = 12583
+		division_template = "Мотострелковая бригада"
+		force_equipment_variants = { mo_mbt_1960 = { owner = "KYR" } infantry_equipment_0 = { owner = "KYR" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "Бригада специального назначения «Скорпион»"
+		location = 12583
+		division_template = "Бригада специального назначения"
+		force_equipment_variants = { infantry_equipment_0 = { owner = "KYR" } }
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.7
+	}
+}

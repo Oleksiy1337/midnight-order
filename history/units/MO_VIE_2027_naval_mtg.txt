@@ -1,0 +1,27 @@
+# Вьетнам: военно-морской флот на 1 января 2027 года
+units = {
+	fleet = {
+		name = "Военно-морские силы Вьетнама"
+		naval_base = 4401
+		task_force = {
+			name = "Главные силы"
+			location = 4401
+			ship = { name = "Динь Тьен Хоанг" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = VIE version_name = "Проект 11661 «Гепард»" } } }
+			ship = { name = "Ли Тхай То" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = VIE version_name = "Проект 11661 «Гепард»" } } }
+			ship = { name = "Чан Хынг Дао" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = VIE version_name = "Проект 11661 «Гепард»" } } }
+			ship = { name = "Куанг Чунг" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = VIE version_name = "Проект 11661 «Гепард»" } } }
+			ship = { name = "№377" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = VIE version_name = "Проект 1241 «Молния»" } } }
+			ship = { name = "№378" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = VIE version_name = "Проект 1241 «Молния»" } } }
+			ship = { name = "№379" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = VIE version_name = "Проект 1241 «Молния»" } } }
+			ship = { name = "№380" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = VIE version_name = "Проект 1241 «Молния»" } } }
+			ship = { name = "№382" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = VIE version_name = "Проект 1241 «Молния»" } } }
+			ship = { name = "№383" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = VIE version_name = "Проект 1241 «Молния»" } } }
+			ship = { name = "Ханой" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_3 = { amount = 1 owner = VIE version_name = "Проект 636 «Кило»" } } }
+			ship = { name = "Хошимин" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_3 = { amount = 1 owner = VIE version_name = "Проект 636 «Кило»" } } }
+			ship = { name = "Хайфон" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_3 = { amount = 1 owner = VIE version_name = "Проект 636 «Кило»" } } }
+			ship = { name = "Дананг" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_3 = { amount = 1 owner = VIE version_name = "Проект 636 «Кило»" } } }
+			ship = { name = "Кханьхоа" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_3 = { amount = 1 owner = VIE version_name = "Проект 636 «Кило»" } } }
+			ship = { name = "Бариа-Вунгтау" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_3 = { amount = 1 owner = VIE version_name = "Проект 636 «Кило»" } } }
+		}
+	}
+}

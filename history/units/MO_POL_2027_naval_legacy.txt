@@ -1,0 +1,18 @@
+# Польша: военно-морской флот на 1 января 2027 года
+units = {
+	fleet = {
+		name = "Военно-морские силы Польши"
+		naval_base = 362
+		task_force = {
+			name = "Надводные силы"
+			location = 362
+			ship = { name = "ORP Generał Kazimierz Pułaski" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = POL } } }
+			ship = { name = "ORP Generał Tadeusz Kościuszko" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = POL } } }
+			ship = { name = "ORP Orkan" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = POL } } }
+			ship = { name = "ORP Piorun" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = POL } } }
+			ship = { name = "ORP Grom" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = POL } } }
+			ship = { name = "ORP Ślązak" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = POL } } }
+			ship = { name = "ORP Orzeł" definition = submarine equipment = { submarine_2 = { amount = 1 owner = POL } } }
+		}
+	}
+}

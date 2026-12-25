@@ -39,3 +39,35 @@ set_technology = {
 }
 
 recruit_character = MRT_navin_ramgoolam
+
+# --- Армия на 1 января 2027 года: начало ---
+set_oob = "MO_MRT_2027"
+set_technology = {
+	interwar_antitank = 1
+	rocket_artillery = 1
+	basic_fire_control_system = 1
+	mechanical_computing = 1
+	radio = 1
+	support_weapons = 1
+	marines = 1
+	paratroopers = 1
+	tech_mountaineers = 1
+	motorised_infantry = 1
+	support_weapons2 = 1
+	infantry_weapons2 = 1
+	marines2 = 1
+	paratroopers2 = 1
+	tech_mountaineers2 = 1
+	mo_inf_atgm_1990 = 1
+	mo_inf_small_arms_2000 = 1
+	basic_train = 1
+	tech_field_hospital = 1
+	tech_logistics_company = 1
+	tech_maintenance_company = 1
+	tech_military_police = 1
+	tech_recon = 1
+	tech_signal_company = 1
+}
+add_equipment_to_stockpile = { type = infantry_equipment_2 amount = 68 producer = MRT }
+add_equipment_to_stockpile = { type = support_equipment_1 amount = 2 producer = MRT }
+# --- Армия на 1 января 2027 года: конец ---

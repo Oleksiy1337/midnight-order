@@ -1,0 +1,21 @@
+# Чили: военно-морской флот на 1 января 2027 года
+units = {
+	fleet = {
+		name = "Военно-морские силы Чили"
+		naval_base = 4493
+		task_force = {
+			name = "Эскадра"
+			location = 4493
+			ship = { name = "Almirante Cochrane" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = CHL } } }
+			ship = { name = "Almirante Condell" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = CHL } } }
+			ship = { name = "Almirante Lynch" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = CHL } } }
+			ship = { name = "Almirante Williams" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = CHL } } }
+			ship = { name = "Almirante Latorre" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = CHL } } }
+			ship = { name = "Capitán Prat" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = CHL } } }
+			ship = { name = "O'Higgins" definition = submarine equipment = { submarine_3 = { amount = 1 owner = CHL } } }
+			ship = { name = "Carrera" definition = submarine equipment = { submarine_3 = { amount = 1 owner = CHL } } }
+			ship = { name = "Thomson" definition = submarine equipment = { submarine_2 = { amount = 1 owner = CHL } } }
+			ship = { name = "Simpson" definition = submarine equipment = { submarine_2 = { amount = 1 owner = CHL } } }
+		}
+	}
+}

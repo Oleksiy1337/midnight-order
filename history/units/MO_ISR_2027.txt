@@ -1,0 +1,385 @@
+# Израиль: сухопутные силы на 1 января 2027 года. Замысел и источники: docs/ARMIES.md
+division_template = {
+	name = "Механизированная бригада"
+
+	regiments = {
+		mechanized = { x = 0 y = 0 }
+		mechanized = { x = 0 y = 1 }
+		mechanized = { x = 0 y = 2 }
+		medium_armor = { x = 1 y = 0 }
+		mo_spg_battalion = { x = 2 y = 0 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+		mo_drone_company = { x = 0 y = 2 }
+		logistics_company = { x = 0 y = 3 }
+	}
+}
+
+division_template = {
+	name = "Лёгкая пехотная бригада"
+
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		mo_mrap_infantry = { x = 1 y = 0 }
+		artillery_brigade = { x = 2 y = 0 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+		mo_drone_company = { x = 0 y = 2 }
+		field_hospital = { x = 0 y = 3 }
+	}
+}
+
+division_template = {
+	name = "Резервная бригада"
+
+	regiments = {
+		mo_territorial = { x = 0 y = 0 }
+		mo_territorial = { x = 0 y = 1 }
+		mo_territorial = { x = 0 y = 2 }
+		mo_territorial = { x = 0 y = 3 }
+		artillery_brigade = { x = 1 y = 0 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+	}
+}
+
+division_template = {
+	name = "Воздушно-десантная бригада"
+
+	regiments = {
+		paratrooper = { x = 0 y = 0 }
+		paratrooper = { x = 0 y = 1 }
+		paratrooper = { x = 0 y = 2 }
+		mo_mrap_infantry = { x = 1 y = 0 }
+		artillery_brigade = { x = 2 y = 0 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+		mo_drone_company = { x = 0 y = 2 }
+	}
+}
+
+division_template = {
+	name = "Бронетанковая бригада"
+
+	regiments = {
+		medium_armor = { x = 0 y = 0 }
+		medium_armor = { x = 0 y = 1 }
+		medium_armor = { x = 0 y = 2 }
+		mechanized = { x = 1 y = 0 }
+		mechanized = { x = 1 y = 1 }
+		mo_spg_battalion = { x = 2 y = 0 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+		mo_drone_company = { x = 0 y = 2 }
+		mo_ew_company = { x = 0 y = 3 }
+		maintenance_company = { x = 0 y = 4 }
+	}
+}
+
+division_template = {
+	name = "Резервная бронетанковая бригада"
+
+	regiments = {
+		medium_armor = { x = 0 y = 0 }
+		medium_armor = { x = 0 y = 1 }
+		medium_armor = { x = 0 y = 2 }
+		mechanized = { x = 1 y = 0 }
+		mo_spg_battalion = { x = 2 y = 0 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+		mo_drone_company = { x = 0 y = 2 }
+	}
+}
+
+division_template = {
+	name = "Резервная пехотная бригада"
+
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 0 y = 3 }
+		mechanized = { x = 1 y = 0 }
+		artillery_brigade = { x = 2 y = 0 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+		mo_drone_company = { x = 0 y = 2 }
+	}
+}
+
+units = {
+	division = {
+		name = "401-я бронетанковая бригада «Железные следы»"
+		location = 11970
+		division_template = "Бронетанковая бригада"
+		force_equipment_variants = { mo_mbt_2024 = { owner = "ISR" } infantry_equipment_2 = { owner = "ISR" } }
+		start_experience_factor = 0.45
+		start_equipment_factor = 0.95
+	}
+	division = {
+		name = "188-я бронетанковая бригада «Молния»"
+		location = 11970
+		division_template = "Бронетанковая бригада"
+		force_equipment_variants = { mo_mbt_2024 = { owner = "ISR" } infantry_equipment_2 = { owner = "ISR" } }
+		start_experience_factor = 0.45
+		start_equipment_factor = 0.95
+	}
+	division = {
+		name = "7-я бронетанковая бригада «Саар ми-Голан»"
+		location = 1201
+		division_template = "Бронетанковая бригада"
+		force_equipment_variants = { mo_mbt_2024 = { owner = "ISR" } infantry_equipment_2 = { owner = "ISR" } }
+		start_experience_factor = 0.45
+		start_equipment_factor = 0.95
+	}
+	division = {
+		name = "84-я бригада «Гивати»"
+		location = 4088
+		division_template = "Механизированная бригада"
+		force_equipment_variants = { mo_mbt_2024 = { owner = "ISR" } infantry_equipment_2 = { owner = "ISR" } }
+		start_experience_factor = 0.45
+		start_equipment_factor = 0.95
+	}
+	division = {
+		name = "933-я бригада «Нахаль»"
+		location = 4088
+		division_template = "Механизированная бригада"
+		force_equipment_variants = { mo_mbt_2024 = { owner = "ISR" } infantry_equipment_2 = { owner = "ISR" } }
+		start_experience_factor = 0.45
+		start_equipment_factor = 0.95
+	}
+	division = {
+		name = "1-я бригада «Голани»"
+		location = 1201
+		division_template = "Механизированная бригада"
+		force_equipment_variants = { mo_mbt_2024 = { owner = "ISR" } infantry_equipment_2 = { owner = "ISR" } }
+		start_experience_factor = 0.45
+		start_equipment_factor = 0.95
+	}
+	division = {
+		name = "900-я бригада «Кфир»"
+		location = 1086
+		division_template = "Лёгкая пехотная бригада"
+		force_equipment_variants = { infantry_equipment_2 = { owner = "ISR" } }
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.95
+	}
+	division = {
+		name = "35-я парашютно-десантная бригада"
+		location = 4206
+		division_template = "Воздушно-десантная бригада"
+		force_equipment_variants = { infantry_equipment_2 = { owner = "ISR" } }
+		start_experience_factor = 0.45
+		start_equipment_factor = 0.95
+	}
+	division = {
+		name = "89-я бригада коммандос"
+		location = 4206
+		division_template = "Воздушно-десантная бригада"
+		force_equipment_variants = { infantry_equipment_2 = { owner = "ISR" } }
+		start_experience_factor = 0.45
+		start_equipment_factor = 0.95
+	}
+	division = {
+		name = "91-я территориальная дивизия «Галилея»"
+		location = 1065
+		division_template = "Резервная бригада"
+		force_equipment_variants = { infantry_equipment_1 = { owner = "ISR" } }
+		start_experience_factor = 0.25
+		start_equipment_factor = 0.95
+	}
+	division = {
+		name = "210-я территориальная дивизия «Башан»"
+		location = 13205
+		division_template = "Резервная бригада"
+		force_equipment_variants = { infantry_equipment_1 = { owner = "ISR" } }
+		start_experience_factor = 0.25
+		start_equipment_factor = 0.95
+	}
+	division = {
+		name = "143-я территориальная дивизия «Газа»"
+		location = 4088
+		division_template = "Резервная бригада"
+		force_equipment_variants = { infantry_equipment_1 = { owner = "ISR" } }
+		start_experience_factor = 0.25
+		start_equipment_factor = 0.95
+	}
+	division = {
+		name = "877-я территориальная дивизия «Иудея и Самария»"
+		location = 1086
+		division_template = "Резервная бригада"
+		force_equipment_variants = { infantry_equipment_1 = { owner = "ISR" } }
+		start_experience_factor = 0.25
+		start_equipment_factor = 0.95
+	}
+	division = {
+		name = "80-я территориальная дивизия «Эдом»"
+		location = 11970
+		division_template = "Резервная бригада"
+		force_equipment_variants = { infantry_equipment_1 = { owner = "ISR" } }
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.95
+	}
+	division = {
+		name = "14-я резервная бронетанковая бригада"
+		location = 11970
+		division_template = "Резервная бронетанковая бригада"
+		force_equipment_variants = { mo_mbt_2000 = { owner = "ISR" } infantry_equipment_2 = { owner = "ISR" } }
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.95
+	}
+	division = {
+		name = "10-я резервная бронетанковая бригада"
+		location = 11970
+		division_template = "Резервная бронетанковая бригада"
+		force_equipment_variants = { mo_mbt_2000 = { owner = "ISR" } infantry_equipment_2 = { owner = "ISR" } }
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.95
+	}
+	division = {
+		name = "4-я резервная бронетанковая бригада"
+		location = 1201
+		division_template = "Резервная бронетанковая бригада"
+		force_equipment_variants = { mo_mbt_2000 = { owner = "ISR" } infantry_equipment_2 = { owner = "ISR" } }
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.95
+	}
+	division = {
+		name = "8-я резервная бронетанковая бригада"
+		location = 1201
+		division_template = "Резервная бронетанковая бригада"
+		force_equipment_variants = { mo_mbt_2000 = { owner = "ISR" } infantry_equipment_2 = { owner = "ISR" } }
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.95
+	}
+	division = {
+		name = "179-я резервная бронетанковая бригада"
+		location = 1201
+		division_template = "Резервная бронетанковая бригада"
+		force_equipment_variants = { mo_mbt_2000 = { owner = "ISR" } infantry_equipment_2 = { owner = "ISR" } }
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.95
+	}
+	division = {
+		name = "2-я резервная пехотная бригада"
+		location = 1065
+		division_template = "Резервная пехотная бригада"
+		force_equipment_variants = { infantry_equipment_2 = { owner = "ISR" } }
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.95
+	}
+	division = {
+		name = "226-я резервная парашютная бригада"
+		location = 1065
+		division_template = "Резервная пехотная бригада"
+		force_equipment_variants = { infantry_equipment_2 = { owner = "ISR" } }
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.95
+	}
+	division = {
+		name = "228-я резервная пехотная бригада"
+		location = 1065
+		division_template = "Резервная пехотная бригада"
+		force_equipment_variants = { infantry_equipment_2 = { owner = "ISR" } }
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.95
+	}
+	division = {
+		name = "5-я резервная пехотная бригада"
+		location = 4206
+		division_template = "Резервная пехотная бригада"
+		force_equipment_variants = { infantry_equipment_2 = { owner = "ISR" } }
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.95
+	}
+	division = {
+		name = "55-я резервная парашютная бригада"
+		location = 4206
+		division_template = "Резервная пехотная бригада"
+		force_equipment_variants = { infantry_equipment_2 = { owner = "ISR" } }
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.95
+	}
+}
+
+# Заводы, которые уже работают на армию
+instant_effect = {
+	add_equipment_production = {
+		equipment = {
+			type = mo_mbt_2024
+			creator = "ISR"
+		}
+		requested_factories = 2
+		progress = 0.2
+		efficiency = 60
+	}
+	add_equipment_production = {
+		equipment = {
+			type = mechanized_equipment_3
+			creator = "ISR"
+		}
+		requested_factories = 2
+		progress = 0.2
+		efficiency = 60
+	}
+	add_equipment_production = {
+		equipment = {
+			type = mo_infantry_eq_2027
+			creator = "ISR"
+		}
+		requested_factories = 1
+		progress = 0.2
+		efficiency = 60
+	}
+	add_equipment_production = {
+		equipment = {
+			type = support_equipment_1
+			creator = "ISR"
+		}
+		requested_factories = 1
+		progress = 0.2
+		efficiency = 60
+	}
+	add_equipment_production = {
+		equipment = {
+			type = mo_drone_fpv_2024
+			creator = "ISR"
+		}
+		requested_factories = 1
+		progress = 0.2
+		efficiency = 60
+	}
+	add_equipment_production = {
+		equipment = {
+			type = mo_arty_2024_gmlrs
+			creator = "ISR"
+		}
+		requested_factories = 1
+		progress = 0.2
+		efficiency = 60
+	}
+	add_equipment_production = {
+		equipment = {
+			type = artillery_equipment_3
+			creator = "ISR"
+		}
+		requested_factories = 1
+		progress = 0.2
+		efficiency = 60
+	}
+}

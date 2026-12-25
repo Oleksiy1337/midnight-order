@@ -1,0 +1,36 @@
+# Пакистан: военно-морской флот на 1 января 2027 года
+units = {
+	fleet = {
+		name = "Военно-морские силы Пакистана"
+		naval_base = 3866
+		task_force = {
+			name = "Надводные силы"
+			location = 3866
+			ship = { name = "PNS Tughril" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = PAK } } }
+			ship = { name = "PNS Taimur" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = PAK } } }
+			ship = { name = "PNS Tippu Sultan" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = PAK } } }
+			ship = { name = "PNS Shah Jahan" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = PAK } } }
+			ship = { name = "PNS Babur" definition = destroyer equipment = { destroyer_4 = { amount = 1 owner = PAK } } }
+			ship = { name = "PNS Khaibar" definition = destroyer equipment = { destroyer_4 = { amount = 1 owner = PAK } } }
+			ship = { name = "PNS Zulfiquar" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = PAK } } }
+			ship = { name = "PNS Shamsheer" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = PAK } } }
+			ship = { name = "PNS Saif" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = PAK } } }
+			ship = { name = "PNS Aslat" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = PAK } } }
+			ship = { name = "PNS Yarmook" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = PAK } } }
+			ship = { name = "PNS Tabuk" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = PAK } } }
+			ship = { name = "PNS Hunain" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = PAK } } }
+			ship = { name = "PNS Yamama" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = PAK } } }
+		}
+		task_force = {
+			name = "Подводные силы"
+			location = 3866
+			ship = { name = "PNS Hangor" definition = submarine equipment = { submarine_3 = { amount = 1 owner = PAK } } }
+			ship = { name = "PNS Shushuk" definition = submarine equipment = { submarine_3 = { amount = 1 owner = PAK } } }
+			ship = { name = "PNS Mangro" definition = submarine equipment = { submarine_3 = { amount = 1 owner = PAK } } }
+			ship = { name = "PNS Ghazi" definition = submarine equipment = { submarine_3 = { amount = 1 owner = PAK } } }
+			ship = { name = "PNS Khalid" definition = submarine equipment = { submarine_2 = { amount = 1 owner = PAK } } }
+			ship = { name = "PNS Saad" definition = submarine equipment = { submarine_2 = { amount = 1 owner = PAK } } }
+			ship = { name = "PNS Hamza" definition = submarine equipment = { submarine_2 = { amount = 1 owner = PAK } } }
+		}
+	}
+}

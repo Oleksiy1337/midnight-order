@@ -1,0 +1,6 @@
+# Ливан: военно-воздушные силы на 1 января 2027 года
+air_wings = {
+	202 = { # Mount Lebanon
+		CAS_equipment_1 = { owner = "LEB" amount = 6 } # Super Tucano
+	}
+}

@@ -1,0 +1,72 @@
+# Южная Корея: военно-морской флот на 1 января 2027 года
+units = {
+	fleet = {
+		name = "Флот Республики Корея"
+		naval_base = 4056
+		task_force = {
+			name = "Мобильный флот"
+			location = 1177
+			ship = { name = "ROKS Седжон Великий" definition = heavy_cruiser start_experience_factor = 0.2 equipment = { ship_hull_cruiser_4 = { amount = 1 owner = KOR version_name = "Тип «Седжон Великий»" } } }
+			ship = { name = "ROKS Юльгок Ли И" definition = heavy_cruiser start_experience_factor = 0.2 equipment = { ship_hull_cruiser_4 = { amount = 1 owner = KOR version_name = "Тип «Седжон Великий»" } } }
+			ship = { name = "ROKS Соэ Ю Соннён" definition = heavy_cruiser start_experience_factor = 0.2 equipment = { ship_hull_cruiser_4 = { amount = 1 owner = KOR version_name = "Тип «Седжон Великий»" } } }
+			ship = { name = "ROKS Чонджо Великий" definition = heavy_cruiser start_experience_factor = 0.2 equipment = { ship_hull_cruiser_4 = { amount = 1 owner = KOR version_name = "Тип «Седжон Великий»" } } }
+			ship = { name = "ROKS Тасан Чон Ягён" definition = heavy_cruiser start_experience_factor = 0.2 equipment = { ship_hull_cruiser_4 = { amount = 1 owner = KOR version_name = "Тип «Седжон Великий»" } } }
+			ship = { name = "ROKS Чхунмугон Ли Сунсин" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = KOR version_name = "Тип «Чхунмугон Ли Сунсин»" } } }
+			ship = { name = "ROKS Мунму Великий" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = KOR version_name = "Тип «Чхунмугон Ли Сунсин»" } } }
+			ship = { name = "ROKS Тэ Чоён" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = KOR version_name = "Тип «Чхунмугон Ли Сунсин»" } } }
+			ship = { name = "ROKS Ван Гон" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = KOR version_name = "Тип «Чхунмугон Ли Сунсин»" } } }
+			ship = { name = "ROKS Кан Гамчхан" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = KOR version_name = "Тип «Чхунмугон Ли Сунсин»" } } }
+			ship = { name = "ROKS Чхве Ён" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = KOR version_name = "Тип «Чхунмугон Ли Сунсин»" } } }
+			ship = { name = "ROKS Токто" definition = carrier start_experience_factor = 0.2 equipment = { ship_hull_carrier_1 = { amount = 1 owner = KOR version_name = "Тип «Токто»" } } }
+			ship = { name = "ROKS Марадо" definition = carrier start_experience_factor = 0.2 equipment = { ship_hull_carrier_1 = { amount = 1 owner = KOR version_name = "Тип «Токто»" } } }
+		}
+		task_force = {
+			name = "2-й флот"
+			location = 3308
+			ship = { name = "ROKS Ыльчи Мундок" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = KOR version_name = "Тип «Квангэтхо Великий»" } } }
+			ship = { name = "ROKS Ян Манчхун" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = KOR version_name = "Тип «Квангэтхо Великий»" } } }
+			ship = { name = "ROKS Инчхон" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = KOR version_name = "Тип «Тэгу» и «Инчхон»" } } }
+			ship = { name = "ROKS Кёнгидо" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = KOR version_name = "Тип «Тэгу» и «Инчхон»" } } }
+			ship = { name = "ROKS Канвон" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = KOR version_name = "Тип «Тэгу» и «Инчхон»" } } }
+			ship = { name = "ROKS Чхунбук" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = KOR version_name = "Тип «Тэгу» и «Инчхон»" } } }
+			ship = { name = "ROKS Кванджу" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = KOR version_name = "Тип «Тэгу» и «Инчхон»" } } }
+			ship = { name = "ROKS Тэгу" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = KOR version_name = "Тип «Тэгу» и «Инчхон»" } } }
+			ship = { name = "ROKS Чхуннам" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_4 = { amount = 1 owner = KOR version_name = "Тип «Чхуннам»" } } }
+			ship = { name = "ROKS Кёнбук" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_4 = { amount = 1 owner = KOR version_name = "Тип «Чхуннам»" } } }
+		}
+		task_force = {
+			name = "1-й флот"
+			location = 4056
+			ship = { name = "ROKS Квангэтхо Великий" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = KOR version_name = "Тип «Квангэтхо Великий»" } } }
+			ship = { name = "ROKS Кённам" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = KOR version_name = "Тип «Тэгу» и «Инчхон»" } } }
+			ship = { name = "ROKS Сеул" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = KOR version_name = "Тип «Тэгу» и «Инчхон»" } } }
+			ship = { name = "ROKS Тонхэ" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = KOR version_name = "Тип «Тэгу» и «Инчхон»" } } }
+			ship = { name = "ROKS Тэджон" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = KOR version_name = "Тип «Тэгу» и «Инчхон»" } } }
+			ship = { name = "ROKS Пхохан" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = KOR version_name = "Тип «Тэгу» и «Инчхон»" } } }
+			ship = { name = "ROKS Чхонан" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = KOR version_name = "Тип «Тэгу» и «Инчхон»" } } }
+			ship = { name = "ROKS Чхунчхон" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = KOR version_name = "Тип «Тэгу» и «Инчхон»" } } }
+		}
+		task_force = {
+			name = "Подводные силы"
+			location = 4056
+			ship = { name = "ROKS Тосан Ан Чханхо" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_4 = { amount = 1 owner = KOR version_name = "Тип «Тосан Ан Чханхо»" } } }
+			ship = { name = "ROKS Ан Му" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_4 = { amount = 1 owner = KOR version_name = "Тип «Тосан Ан Чханхо»" } } }
+			ship = { name = "ROKS Син Чхэхо" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_4 = { amount = 1 owner = KOR version_name = "Тип «Тосан Ан Чханхо»" } } }
+			ship = { name = "ROKS Сон Вониль" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_3 = { amount = 1 owner = KOR version_name = "Тип «Сон Вониль»" } } }
+			ship = { name = "ROKS Чон Джи" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_3 = { amount = 1 owner = KOR version_name = "Тип «Сон Вониль»" } } }
+			ship = { name = "ROKS Ан Джунгын" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_3 = { amount = 1 owner = KOR version_name = "Тип «Сон Вониль»" } } }
+			ship = { name = "ROKS Ким Джваджин" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_3 = { amount = 1 owner = KOR version_name = "Тип «Сон Вониль»" } } }
+			ship = { name = "ROKS Юн Бонгиль" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_3 = { amount = 1 owner = KOR version_name = "Тип «Сон Вониль»" } } }
+			ship = { name = "ROKS Ю Гвансун" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_3 = { amount = 1 owner = KOR version_name = "Тип «Сон Вониль»" } } }
+			ship = { name = "ROKS Хон Помдо" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_3 = { amount = 1 owner = KOR version_name = "Тип «Сон Вониль»" } } }
+			ship = { name = "ROKS Ли Помсок" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_3 = { amount = 1 owner = KOR version_name = "Тип «Сон Вониль»" } } }
+			ship = { name = "ROKS Син Дольсок" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_3 = { amount = 1 owner = KOR version_name = "Тип «Сон Вониль»" } } }
+			ship = { name = "ROKS Чан Бого" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_2 = { amount = 1 owner = KOR version_name = "Тип «Чан Бого»" } } }
+			ship = { name = "ROKS Ли Чхон" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_2 = { amount = 1 owner = KOR version_name = "Тип «Чан Бого»" } } }
+			ship = { name = "ROKS Чхве Мусон" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_2 = { amount = 1 owner = KOR version_name = "Тип «Чан Бого»" } } }
+			ship = { name = "ROKS Пак Ви" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_2 = { amount = 1 owner = KOR version_name = "Тип «Чан Бого»" } } }
+			ship = { name = "ROKS Ли Джонму" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_2 = { amount = 1 owner = KOR version_name = "Тип «Чан Бого»" } } }
+			ship = { name = "ROKS Чон Ун" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_2 = { amount = 1 owner = KOR version_name = "Тип «Чан Бого»" } } }
+		}
+	}
+}

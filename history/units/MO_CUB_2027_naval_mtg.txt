@@ -1,0 +1,13 @@
+# Куба: военно-морской флот на 1 января 2027 года
+units = {
+	fleet = {
+		name = "Революционный флот Кубы"
+		naval_base = 7622
+		task_force = {
+			name = "Главные силы"
+			location = 7622
+			ship = { name = "Рио-Дамухи" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_1 = { amount = 1 owner = CUB version_name = "Тип «Рио-Дамухи»" } } }
+			ship = { name = "Рио-Хатибонико" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_1 = { amount = 1 owner = CUB version_name = "Тип «Рио-Дамухи»" } } }
+		}
+	}
+}

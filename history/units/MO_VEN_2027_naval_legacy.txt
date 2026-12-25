@@ -1,0 +1,15 @@
+# Венесуэла: военно-морской флот на 1 января 2027 года
+units = {
+	fleet = {
+		name = "Военно-морские силы Венесуэлы"
+		naval_base = 8113
+		task_force = {
+			name = "Главные силы"
+			location = 8113
+			ship = { name = "Almirante Brión" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = VEN } } }
+			ship = { name = "Guaiquerí" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = VEN } } }
+			ship = { name = "Warao" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = VEN } } }
+			ship = { name = "Yekuana" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = VEN } } }
+		}
+	}
+}

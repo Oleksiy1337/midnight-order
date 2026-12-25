@@ -1,0 +1,27 @@
+# Малайзия: военно-морской флот на 1 января 2027 года
+units = {
+	fleet = {
+		name = "Королевский флот Малайзии"
+		naval_base = 3382
+		task_force = {
+			name = "Главные силы"
+			location = 3382
+			ship = { name = "KD Lekiu" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = MAY version_name = "Тип «Лекиу»" } } }
+			ship = { name = "KD Jebat" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = MAY version_name = "Тип «Лекиу»" } } }
+			ship = { name = "KD Kasturi" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = MAY version_name = "Тип «Лекиу»" } } }
+			ship = { name = "KD Lekir" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = MAY version_name = "Тип «Лекиу»" } } }
+			ship = { name = "KD Kedah" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = MAY version_name = "Тип «Кедах»" } } }
+			ship = { name = "KD Pahang" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = MAY version_name = "Тип «Кедах»" } } }
+			ship = { name = "KD Perak" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = MAY version_name = "Тип «Кедах»" } } }
+			ship = { name = "KD Terengganu" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = MAY version_name = "Тип «Кедах»" } } }
+			ship = { name = "KD Kelantan" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = MAY version_name = "Тип «Кедах»" } } }
+			ship = { name = "KD Selangor" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = MAY version_name = "Тип «Кедах»" } } }
+		}
+		task_force = {
+			name = "Подводные силы"
+			location = 10212
+			ship = { name = "KD Tunku Abdul Rahman" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_3 = { amount = 1 owner = MAY version_name = "Тип «Скорпен»" } } }
+			ship = { name = "KD Tun Abdul Razak" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_3 = { amount = 1 owner = MAY version_name = "Тип «Скорпен»" } } }
+		}
+	}
+}

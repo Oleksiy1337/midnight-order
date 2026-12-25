@@ -1,0 +1,26 @@
+# Норвегия: военно-морской флот на 1 января 2027 года
+units = {
+	fleet = {
+		name = "Военно-морские силы Норвегии"
+		naval_base = 122
+		task_force = {
+			name = "Главные силы"
+			location = 122
+			ship = { name = "KNM Fridtjof Nansen" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_4 = { amount = 1 owner = NRY version_name = "Тип «Фритьоф Нансен»" } } }
+			ship = { name = "KNM Roald Amundsen" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_4 = { amount = 1 owner = NRY version_name = "Тип «Фритьоф Нансен»" } } }
+			ship = { name = "KNM Otto Sverdrup" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_4 = { amount = 1 owner = NRY version_name = "Тип «Фритьоф Нансен»" } } }
+			ship = { name = "KNM Thor Heyerdahl" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_4 = { amount = 1 owner = NRY version_name = "Тип «Фритьоф Нансен»" } } }
+			ship = { name = "KNM Skjold" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = NRY version_name = "Тип «Шёльд»" } } }
+			ship = { name = "KNM Storm" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = NRY version_name = "Тип «Шёльд»" } } }
+			ship = { name = "KNM Skudd" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = NRY version_name = "Тип «Шёльд»" } } }
+			ship = { name = "KNM Steil" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = NRY version_name = "Тип «Шёльд»" } } }
+			ship = { name = "KNM Glimt" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = NRY version_name = "Тип «Шёльд»" } } }
+			ship = { name = "KNM Gnist" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = NRY version_name = "Тип «Шёльд»" } } }
+			ship = { name = "KNM Ula" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_3 = { amount = 1 owner = NRY version_name = "Тип «Ула»" } } }
+			ship = { name = "KNM Utsira" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_3 = { amount = 1 owner = NRY version_name = "Тип «Ула»" } } }
+			ship = { name = "KNM Utstein" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_3 = { amount = 1 owner = NRY version_name = "Тип «Ула»" } } }
+			ship = { name = "KNM Utvær" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_3 = { amount = 1 owner = NRY version_name = "Тип «Ула»" } } }
+			ship = { name = "KNM Uthaug" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_3 = { amount = 1 owner = NRY version_name = "Тип «Ула»" } } }
+		}
+	}
+}

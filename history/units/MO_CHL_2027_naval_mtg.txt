@@ -1,0 +1,21 @@
+# Чили: военно-морской флот на 1 января 2027 года
+units = {
+	fleet = {
+		name = "Военно-морские силы Чили"
+		naval_base = 4493
+		task_force = {
+			name = "Эскадра"
+			location = 4493
+			ship = { name = "Almirante Cochrane" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = CHL version_name = "Тип «Адмирал Кокрейн»" } } }
+			ship = { name = "Almirante Condell" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = CHL version_name = "Тип «Адмирал Кокрейн»" } } }
+			ship = { name = "Almirante Lynch" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = CHL version_name = "Тип «Адмирал Кокрейн»" } } }
+			ship = { name = "Almirante Williams" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = CHL version_name = "Тип «Адмирал Кокрейн»" } } }
+			ship = { name = "Almirante Latorre" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = CHL version_name = "Тип «Капитан Прат»" } } }
+			ship = { name = "Capitán Prat" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = CHL version_name = "Тип «Капитан Прат»" } } }
+			ship = { name = "O'Higgins" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_3 = { amount = 1 owner = CHL version_name = "Тип «О’Хиггинс»" } } }
+			ship = { name = "Carrera" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_3 = { amount = 1 owner = CHL version_name = "Тип «О’Хиггинс»" } } }
+			ship = { name = "Thomson" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_2 = { amount = 1 owner = CHL version_name = "Тип «Томсон»" } } }
+			ship = { name = "Simpson" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_2 = { amount = 1 owner = CHL version_name = "Тип «Томсон»" } } }
+		}
+	}
+}

@@ -1,0 +1,300 @@
+# Греция: сухопутные силы на 1 января 2027 года. Замысел и источники: docs/ARMIES.md
+division_template = {
+	name = "Бронетанковая бригада"
+
+	regiments = {
+		medium_armor = { x = 0 y = 0 }
+		medium_armor = { x = 0 y = 1 }
+		mechanized = { x = 1 y = 0 }
+		mechanized = { x = 1 y = 1 }
+		mo_spg_battalion = { x = 2 y = 0 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+		mo_drone_company = { x = 0 y = 2 }
+		maintenance_company = { x = 0 y = 3 }
+	}
+}
+
+division_template = {
+	name = "Механизированная бригада"
+
+	regiments = {
+		mechanized = { x = 0 y = 0 }
+		mechanized = { x = 0 y = 1 }
+		mechanized = { x = 0 y = 2 }
+		medium_armor = { x = 1 y = 0 }
+		mo_spg_battalion = { x = 2 y = 0 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+		mo_drone_company = { x = 0 y = 2 }
+		logistics_company = { x = 0 y = 3 }
+	}
+}
+
+division_template = {
+	name = "Моторизованная бригада"
+
+	regiments = {
+		mo_apc_infantry = { x = 0 y = 0 }
+		mo_apc_infantry = { x = 0 y = 1 }
+		mo_apc_infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		mo_spg_battalion = { x = 2 y = 0 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+		mo_drone_company = { x = 0 y = 2 }
+		logistics_company = { x = 0 y = 3 }
+	}
+}
+
+division_template = {
+	name = "Лёгкая пехотная бригада"
+
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		mo_mrap_infantry = { x = 1 y = 0 }
+		artillery_brigade = { x = 2 y = 0 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+		mo_drone_company = { x = 0 y = 2 }
+		field_hospital = { x = 0 y = 3 }
+	}
+}
+
+division_template = {
+	name = "Воздушно-десантная бригада"
+
+	regiments = {
+		paratrooper = { x = 0 y = 0 }
+		paratrooper = { x = 0 y = 1 }
+		paratrooper = { x = 0 y = 2 }
+		mo_mrap_infantry = { x = 1 y = 0 }
+		artillery_brigade = { x = 2 y = 0 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+		mo_drone_company = { x = 0 y = 2 }
+	}
+}
+
+division_template = {
+	name = "Горная бригада"
+
+	regiments = {
+		mountaineers = { x = 0 y = 0 }
+		mountaineers = { x = 0 y = 1 }
+		mountaineers = { x = 0 y = 2 }
+		mo_mrap_infantry = { x = 1 y = 0 }
+		artillery_brigade = { x = 2 y = 0 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+		mo_drone_company = { x = 0 y = 2 }
+	}
+}
+
+division_template = {
+	name = "Бригада морской пехоты"
+
+	regiments = {
+		marine = { x = 0 y = 0 }
+		marine = { x = 0 y = 1 }
+		marine = { x = 0 y = 2 }
+		mo_apc_infantry = { x = 1 y = 0 }
+		artillery_brigade = { x = 2 y = 0 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+		mo_drone_company = { x = 0 y = 2 }
+	}
+}
+
+division_template = {
+	name = "Резервная бригада"
+
+	regiments = {
+		mo_territorial = { x = 0 y = 0 }
+		mo_territorial = { x = 0 y = 1 }
+		mo_territorial = { x = 0 y = 2 }
+		mo_territorial = { x = 0 y = 3 }
+		artillery_brigade = { x = 1 y = 0 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+	}
+}
+
+units = {
+	division = {
+		name = "21-я бронетанковая бригада"
+		location = 11774
+		division_template = "Бронетанковая бригада"
+		force_equipment_variants = { mo_mbt_2000 = { owner = "GRE" } infantry_equipment_1 = { owner = "GRE" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 0.95
+	}
+	division = {
+		name = "23-я бронетанковая бригада"
+		location = 11774
+		division_template = "Бронетанковая бригада"
+		force_equipment_variants = { mo_mbt_2000 = { owner = "GRE" } infantry_equipment_1 = { owner = "GRE" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 0.95
+	}
+	division = {
+		name = "7-я механизированная бригада"
+		location = 11774
+		division_template = "Механизированная бригада"
+		force_equipment_variants = { mo_mbt_2000 = { owner = "GRE" } infantry_equipment_1 = { owner = "GRE" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 0.95
+	}
+	division = {
+		name = "31-я механизированная бригада"
+		location = 11774
+		division_template = "Механизированная бригада"
+		force_equipment_variants = { mo_mbt_2000 = { owner = "GRE" } infantry_equipment_1 = { owner = "GRE" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 0.95
+	}
+	division = {
+		name = "30-я механизированная бригада"
+		location = 11774
+		division_template = "Механизированная бригада"
+		force_equipment_variants = { mo_mbt_2000 = { owner = "GRE" } infantry_equipment_1 = { owner = "GRE" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 0.95
+	}
+	division = {
+		name = "24-я бронетанковая бригада"
+		location = 11818
+		division_template = "Бронетанковая бригада"
+		force_equipment_variants = { mo_mbt_2000 = { owner = "GRE" } infantry_equipment_1 = { owner = "GRE" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 0.95
+	}
+	division = {
+		name = "25-я бронетанковая бригада"
+		location = 11818
+		division_template = "Бронетанковая бригада"
+		force_equipment_variants = { mo_mbt_2000 = { owner = "GRE" } infantry_equipment_1 = { owner = "GRE" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 0.95
+	}
+	division = {
+		name = "33-я механизированная бригада"
+		location = 11818
+		division_template = "Механизированная бригада"
+		force_equipment_variants = { mo_mbt_2000 = { owner = "GRE" } infantry_equipment_1 = { owner = "GRE" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 0.95
+	}
+	division = {
+		name = "34-я механизированная бригада"
+		location = 11818
+		division_template = "Механизированная бригада"
+		force_equipment_variants = { mo_mbt_2000 = { owner = "GRE" } infantry_equipment_1 = { owner = "GRE" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 0.95
+	}
+	division = {
+		name = "8-я горнопехотная бригада"
+		location = 863
+		division_template = "Горная бригада"
+		force_equipment_variants = { infantry_equipment_1 = { owner = "GRE" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 0.95
+	}
+	division = {
+		name = "71-я аэромобильная бригада"
+		location = 11818
+		division_template = "Лёгкая пехотная бригада"
+		force_equipment_variants = { infantry_equipment_1 = { owner = "GRE" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 0.95
+	}
+	division = {
+		name = "1-я бригада коммандос и десанта"
+		location = 4109
+		division_template = "Воздушно-десантная бригада"
+		force_equipment_variants = { infantry_equipment_1 = { owner = "GRE" } }
+		start_experience_factor = 0.25
+		start_equipment_factor = 0.95
+	}
+	division = {
+		name = "32-я бригада морской пехоты"
+		location = 3973
+		division_template = "Бригада морской пехоты"
+		force_equipment_variants = { infantry_equipment_1 = { owner = "GRE" } }
+		start_experience_factor = 0.25
+		start_equipment_factor = 0.95
+	}
+	division = {
+		name = "95-е командование национальной гвардии"
+		location = 10007
+		division_template = "Механизированная бригада"
+		force_equipment_variants = { mo_mbt_2000 = { owner = "GRE" } infantry_equipment_1 = { owner = "GRE" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 0.95
+	}
+	division = {
+		name = "5-я пехотная бригада"
+		location = 9940
+		division_template = "Механизированная бригада"
+		force_equipment_variants = { mo_mbt_2000 = { owner = "GRE" } infantry_equipment_1 = { owner = "GRE" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 0.95
+	}
+	division = {
+		name = "Гарнизон Афин"
+		location = 4109
+		division_template = "Резервная бригада"
+		force_equipment_variants = { infantry_equipment_1 = { owner = "GRE" } }
+		start_experience_factor = 0.05
+		start_equipment_factor = 0.95
+	}
+}
+
+# Заводы, которые уже работают на армию
+instant_effect = {
+	add_equipment_production = {
+		equipment = {
+			type = mechanized_equipment_2
+			creator = "GRE"
+		}
+		requested_factories = 1
+		progress = 0.2
+		efficiency = 60
+	}
+	add_equipment_production = {
+		equipment = {
+			type = mo_mbt_2000
+			creator = "GRE"
+		}
+		requested_factories = 1
+		progress = 0.2
+		efficiency = 60
+	}
+	add_equipment_production = {
+		equipment = {
+			type = support_equipment_1
+			creator = "GRE"
+		}
+		requested_factories = 1
+		progress = 0.2
+		efficiency = 60
+	}
+}

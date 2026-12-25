@@ -1,0 +1,22 @@
+# Германия: военно-воздушные силы на 1 января 2027 года
+air_wings = {
+	43 = { # Bayern
+		fighter_equipment_3 = { owner = "GER" amount = 48 } # Typhoon
+		tac_bomber_equipment_1 = { owner = "GER" amount = 24 } # Tornado IDS
+	}
+	966 = { # Koln-Bonn
+		fighter_equipment_3 = { owner = "GER" amount = 48 } # Typhoon
+		jet_fighter_equipment_1 = { owner = "GER" amount = 8 } # F-35A
+		tac_bomber_equipment_1 = { owner = "GER" amount = 24 } # Tornado IDS
+	}
+	539 = { # Mecklenburg
+		fighter_equipment_3 = { owner = "GER" amount = 24 } # Typhoon
+	}
+	37 = { # Schleswig-Holstein
+		strat_bomber_equipment_2 = { owner = "GER" amount = 8 } # P-8A Poseidon
+		tac_bomber_equipment_1 = { owner = "GER" amount = 24 } # Tornado IDS
+	}
+	38 = { # Niedersachsen
+		transport_plane_equipment_2 = { owner = "GER" amount = 36 } # A400M
+	}
+}

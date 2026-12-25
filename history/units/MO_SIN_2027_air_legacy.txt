@@ -1,0 +1,8 @@
+# Сингапур: военно-воздушные силы на 1 января 2027 года
+air_wings = {
+	530 = { # Singapore
+		fighter_equipment_2 = { owner = "SIN" amount = 36 } # F-15K / F-15SA
+		fighter_equipment_2 = { owner = "SIN" amount = 60 } # F-16V
+		transport_plane_equipment_1 = { owner = "SIN" amount = 12 } # C-130H
+	}
+}

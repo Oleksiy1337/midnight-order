@@ -1,0 +1,31 @@
+# Саудовская Аравия: военно-морской флот на 1 января 2027 года
+units = {
+	fleet = {
+		name = "Западный флот Саудовской Аравии"
+		naval_base = 12883
+		task_force = {
+			name = "Западная эскадра"
+			location = 12883
+			ship = { name = "Эр-Рияд" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = SAU version_name = "Тип «Эр-Рияд»" } } }
+			ship = { name = "Мекка" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = SAU version_name = "Тип «Эр-Рияд»" } } }
+			ship = { name = "Эд-Даммам" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = SAU version_name = "Тип «Эр-Рияд»" } } }
+			ship = { name = "Эль-Джубайль" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = SAU version_name = "Тип «Эль-Джубайль»" } } }
+			ship = { name = "Ад-Диръия" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = SAU version_name = "Тип «Эль-Джубайль»" } } }
+			ship = { name = "Хаиль" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = SAU version_name = "Тип «Эль-Джубайль»" } } }
+		}
+	}
+	fleet = {
+		name = "Восточный флот Саудовской Аравии"
+		naval_base = 12702
+		task_force = {
+			name = "Восточная эскадра"
+			location = 12702
+			ship = { name = "Джазан" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = SAU version_name = "Тип «Эль-Джубайль»" } } }
+			ship = { name = "Унайза" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = SAU version_name = "Тип «Эль-Джубайль»" } } }
+			ship = { name = "Бадр" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_1 = { amount = 1 owner = SAU version_name = "Тип «Бадр»" } } }
+			ship = { name = "Аль-Ярмук" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_1 = { amount = 1 owner = SAU version_name = "Тип «Бадр»" } } }
+			ship = { name = "Хиттин" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_1 = { amount = 1 owner = SAU version_name = "Тип «Бадр»" } } }
+			ship = { name = "Табук" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_1 = { amount = 1 owner = SAU version_name = "Тип «Бадр»" } } }
+		}
+	}
+}

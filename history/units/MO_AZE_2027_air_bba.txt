@@ -1,0 +1,8 @@
+# Азербайджан: военно-воздушные силы на 1 января 2027 года
+air_wings = {
+	713 = { # Baku
+		small_plane_airframe_1 = { owner = "AZE" amount = 12 version_name = "МиГ-29" }
+		small_plane_airframe_2 = { owner = "AZE" amount = 12 version_name = "JF-17" }
+		small_plane_cas_airframe_1 = { owner = "AZE" amount = 24 version_name = "Су-25" }
+	}
+}

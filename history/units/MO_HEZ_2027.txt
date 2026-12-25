@@ -1,0 +1,107 @@
+# Хезболла: сухопутные силы на 1 января 2027 года. Замысел и источники: docs/ARMIES.md
+division_template = {
+	name = "Отряд «Радван»"
+
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		mo_assault_infantry = { x = 0 y = 3 }
+		mo_drone_battalion = { x = 1 y = 0 }
+	}
+	support = {
+		recon = { x = 0 y = 0 }
+		mo_drone_company = { x = 0 y = 1 }
+		anti_tank = { x = 0 y = 2 }
+	}
+}
+
+division_template = {
+	name = "Соединение сопротивления"
+
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 0 y = 3 }
+		artillery_brigade = { x = 1 y = 0 }
+	}
+	support = {
+		recon = { x = 0 y = 0 }
+		anti_tank = { x = 0 y = 1 }
+	}
+}
+
+division_template = {
+	name = "Ракетное соединение"
+
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		mo_mlrs_battalion = { x = 1 y = 0 }
+		mo_mlrs_battalion = { x = 1 y = 1 }
+		mo_drone_battalion = { x = 2 y = 0 }
+	}
+	support = {
+		recon = { x = 0 y = 0 }
+	}
+}
+
+units = {
+	division = {
+		name = "Силы «Радван»: 1-я бригада"
+		location = 11919
+		division_template = "Отряд «Радван»"
+		force_equipment_variants = { infantry_equipment_1 = { owner = "HEZ" } }
+		start_experience_factor = 0.45
+		start_equipment_factor = 0.8
+	}
+	division = {
+		name = "Силы «Радван»: 2-я бригада"
+		location = 11919
+		division_template = "Отряд «Радван»"
+		force_equipment_variants = { infantry_equipment_1 = { owner = "HEZ" } }
+		start_experience_factor = 0.45
+		start_equipment_factor = 0.8
+	}
+	division = {
+		name = "Соединение «Хайдар»"
+		location = 11919
+		division_template = "Соединение сопротивления"
+		force_equipment_variants = { infantry_equipment_1 = { owner = "HEZ" } }
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.8
+	}
+	division = {
+		name = "Соединение «Наср»"
+		location = 11919
+		division_template = "Соединение сопротивления"
+		force_equipment_variants = { infantry_equipment_1 = { owner = "HEZ" } }
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.8
+	}
+	division = {
+		name = "Соединение «Азиз»"
+		location = 11919
+		division_template = "Соединение сопротивления"
+		force_equipment_variants = { infantry_equipment_1 = { owner = "HEZ" } }
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.8
+	}
+	division = {
+		name = "Соединение «Бадр»"
+		location = 11919
+		division_template = "Соединение сопротивления"
+		force_equipment_variants = { infantry_equipment_1 = { owner = "HEZ" } }
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.8
+	}
+	division = {
+		name = "Ракетные силы сопротивления"
+		location = 11919
+		division_template = "Ракетное соединение"
+		force_equipment_variants = { infantry_equipment_1 = { owner = "HEZ" } }
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.8
+	}
+}

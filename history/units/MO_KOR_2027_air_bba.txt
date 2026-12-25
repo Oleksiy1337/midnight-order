@@ -1,0 +1,22 @@
+# Южная Корея: военно-воздушные силы на 1 января 2027 года
+air_wings = {
+	606 = { # Chungcheong
+		small_plane_airframe_4 = { owner = "KOR" amount = 48 version_name = "F-35A" }
+		small_plane_airframe_2 = { owner = "KOR" amount = 48 version_name = "F-16V" }
+	}
+	604 = { # Gyeonggi
+		small_plane_airframe_2 = { owner = "KOR" amount = 48 version_name = "F-16V" }
+		small_plane_airframe_1 = { owner = "KOR" amount = 24 version_name = "FA-50" }
+	}
+	605 = { # Yeongnam
+		small_plane_airframe_2 = { owner = "KOR" amount = 48 version_name = "F-15K / F-15SA" }
+		small_plane_airframe_3 = { owner = "KOR" amount = 24 version_name = "KF-21" }
+		transport_plane_equipment_2 = { owner = "KOR" amount = 24 }
+		large_plane_maritime_patrol_plane_airframe_2 = { owner = "KOR" amount = 12 version_name = "P-8A Poseidon" }
+	}
+	607 = { # Honam
+		small_plane_airframe_1 = { owner = "KOR" amount = 48 version_name = "FA-50" }
+		small_plane_airframe_2 = { owner = "KOR" amount = 24 version_name = "F-16V" }
+		small_plane_airframe_3 = { owner = "KOR" amount = 12 version_name = "KF-21" }
+	}
+}

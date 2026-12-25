@@ -1,0 +1,9 @@
+# Швейцария: военно-воздушные силы на 1 января 2027 года
+air_wings = {
+	74 = { # Swiss Plateau
+		small_plane_airframe_2 = { owner = "SWI" amount = 24 version_name = "F/A-18C Hornet" }
+	}
+	72 = { # Romandie-Alpes
+		small_plane_airframe_0 = { owner = "SWI" amount = 18 version_name = "F-5E" }
+	}
+}

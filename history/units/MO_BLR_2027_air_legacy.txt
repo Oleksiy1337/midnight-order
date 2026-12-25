@@ -1,0 +1,14 @@
+# Белоруссия: военно-воздушные силы на 1 января 2027 года
+air_wings = {
+	1093 = { # Brest
+		fighter_equipment_2 = { owner = "BLR" amount = 12 } # Су-30МК
+		fighter_equipment_1 = { owner = "BLR" amount = 24 } # МиГ-29
+	}
+	702 = { # Grodno
+		CAS_equipment_1 = { owner = "BLR" amount = 24 } # Су-25
+	}
+	703 = { # Minsk
+		CAS_equipment_1 = { owner = "BLR" amount = 12 } # Yak-130
+		transport_plane_equipment_1 = { owner = "BLR" amount = 6 } # Ил-76
+	}
+}

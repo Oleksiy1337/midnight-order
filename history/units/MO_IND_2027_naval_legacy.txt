@@ -1,0 +1,38 @@
+# Индонезия: военно-морской флот на 1 января 2027 года
+units = {
+	fleet = {
+		name = "1-й флот Индонезии"
+		naval_base = 7381
+		task_force = {
+			name = "Западная эскадра"
+			location = 7381
+			ship = { name = "KRI Brawijaya" definition = destroyer equipment = { destroyer_4 = { amount = 1 owner = IND } } }
+			ship = { name = "KRI Raden Eddy Martadinata" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = IND } } }
+			ship = { name = "KRI Diponegoro" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = IND } } }
+			ship = { name = "KRI Sultan Hasanuddin" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = IND } } }
+			ship = { name = "KRI Bung Tomo" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = IND } } }
+			ship = { name = "KRI John Lie" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = IND } } }
+			ship = { name = "KRI Usman-Harun" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = IND } } }
+		}
+	}
+	fleet = {
+		name = "2-й флот Индонезии"
+		naval_base = 4608
+		task_force = {
+			name = "Центральная эскадра"
+			location = 4608
+			ship = { name = "KRI Prabu Siliwangi" definition = destroyer equipment = { destroyer_4 = { amount = 1 owner = IND } } }
+			ship = { name = "KRI I Gusti Ngurah Rai" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = IND } } }
+			ship = { name = "KRI Sultan Iskandar Muda" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = IND } } }
+			ship = { name = "KRI Frans Kaisiepo" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = IND } } }
+			ship = { name = "KRI Yos Sudarso" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = IND } } }
+			ship = { name = "KRI Oswald Siahaan" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = IND } } }
+			ship = { name = "KRI Abdul Halim Perdanakusuma" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = IND } } }
+			ship = { name = "KRI Karel Satsuitubun" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = IND } } }
+			ship = { name = "KRI Nagapasa" definition = submarine equipment = { submarine_3 = { amount = 1 owner = IND } } }
+			ship = { name = "KRI Ardadedali" definition = submarine equipment = { submarine_3 = { amount = 1 owner = IND } } }
+			ship = { name = "KRI Alugoro" definition = submarine equipment = { submarine_3 = { amount = 1 owner = IND } } }
+			ship = { name = "KRI Cakra" definition = submarine equipment = { submarine_1 = { amount = 1 owner = IND } } }
+		}
+	}
+}

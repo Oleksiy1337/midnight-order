@@ -1,0 +1,38 @@
+# Греция: военно-морской флот на 1 января 2027 года
+units = {
+	fleet = {
+		name = "Военно-морские силы Греции"
+		naval_base = 4109
+		task_force = {
+			name = "Главные силы"
+			location = 4109
+			ship = { name = "Кимон" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_4 = { amount = 1 owner = GRE version_name = "Тип «Кимон»" } } }
+			ship = { name = "Неархос" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_4 = { amount = 1 owner = GRE version_name = "Тип «Кимон»" } } }
+			ship = { name = "Идра" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = GRE version_name = "Тип «Идра»" } } }
+			ship = { name = "Спеце" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = GRE version_name = "Тип «Идра»" } } }
+			ship = { name = "Псара" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = GRE version_name = "Тип «Идра»" } } }
+			ship = { name = "Саламин" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = GRE version_name = "Тип «Идра»" } } }
+			ship = { name = "Элли" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = GRE version_name = "Тип «Элли»" } } }
+			ship = { name = "Лимнос" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = GRE version_name = "Тип «Элли»" } } }
+			ship = { name = "Адриас" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = GRE version_name = "Тип «Элли»" } } }
+			ship = { name = "Эгейон" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = GRE version_name = "Тип «Элли»" } } }
+			ship = { name = "Наваринон" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = GRE version_name = "Тип «Элли»" } } }
+			ship = { name = "Кунтуриотис" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = GRE version_name = "Тип «Элли»" } } }
+			ship = { name = "Русен" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = GRE version_name = "Тип «Русен»" } } }
+			ship = { name = "Даниолос" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = GRE version_name = "Тип «Русен»" } } }
+			ship = { name = "Кристаллидис" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = GRE version_name = "Тип «Русен»" } } }
+			ship = { name = "Григоропулос" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = GRE version_name = "Тип «Русен»" } } }
+			ship = { name = "Ритсос" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = GRE version_name = "Тип «Русен»" } } }
+			ship = { name = "Карафанасис" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = GRE version_name = "Тип «Русен»" } } }
+			ship = { name = "Влахакос" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = GRE version_name = "Тип «Русен»" } } }
+			ship = { name = "Папаниколис" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_4 = { amount = 1 owner = GRE version_name = "Тип «Папаниколис»" } } }
+			ship = { name = "Пипинос" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_4 = { amount = 1 owner = GRE version_name = "Тип «Папаниколис»" } } }
+			ship = { name = "Матрозос" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_4 = { amount = 1 owner = GRE version_name = "Тип «Папаниколис»" } } }
+			ship = { name = "Кацонис" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_4 = { amount = 1 owner = GRE version_name = "Тип «Папаниколис»" } } }
+			ship = { name = "Океанос" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_4 = { amount = 1 owner = GRE version_name = "Тип «Папаниколис»" } } }
+			ship = { name = "Посейдон" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_2 = { amount = 1 owner = GRE version_name = "Тип «Посейдон»" } } }
+			ship = { name = "Амфитрити" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_2 = { amount = 1 owner = GRE version_name = "Тип «Посейдон»" } } }
+			ship = { name = "Понтос" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_2 = { amount = 1 owner = GRE version_name = "Тип «Посейдон»" } } }
+		}
+	}
+}

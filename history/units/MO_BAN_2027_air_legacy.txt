@@ -1,0 +1,12 @@
+# Бангладеш: военно-воздушные силы на 1 января 2027 года
+air_wings = {
+	490 = { # Dhaka
+		fighter_equipment_1 = { owner = "BAN" amount = 8 } # МиГ-29
+		fighter_equipment_0 = { owner = "BAN" amount = 24 } # F-7 / МиГ-21
+		transport_plane_equipment_1 = { owner = "BAN" amount = 6 } # C-130H
+	}
+	492 = { # Chittagong
+		CAS_equipment_1 = { owner = "BAN" amount = 12 } # Yak-130
+		fighter_equipment_0 = { owner = "BAN" amount = 12 } # F-7 / МиГ-21
+	}
+}

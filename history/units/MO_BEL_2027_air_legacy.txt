@@ -1,0 +1,10 @@
+# Бельгия: военно-воздушные силы на 1 января 2027 года
+air_wings = {
+	52 = { # Wallonie
+		fighter_equipment_2 = { owner = "BEL" amount = 24 } # F-16AM
+		jet_fighter_equipment_1 = { owner = "BEL" amount = 8 } # F-35A
+	}
+	51 = { # Brussels
+		transport_plane_equipment_2 = { owner = "BEL" amount = 7 } # A400M
+	}
+}

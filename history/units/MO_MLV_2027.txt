@@ -1,0 +1,49 @@
+# Молдавия: сухопутные силы на 1 января 2027 года. Замысел и источники: docs/ARMIES.md
+division_template = {
+	name = "Моторизованная бригада"
+
+	regiments = {
+		motorized = { x = 0 y = 0 }
+		motorized = { x = 0 y = 1 }
+		motorized = { x = 0 y = 2 }
+		medium_armor = { x = 1 y = 0 }
+		artillery_brigade = { x = 2 y = 0 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+	}
+}
+
+division_template = {
+	name = "Территориальная бригада"
+
+	regiments = {
+		mo_territorial = { x = 0 y = 0 }
+		mo_territorial = { x = 0 y = 1 }
+		mo_territorial = { x = 0 y = 2 }
+		mo_territorial = { x = 0 y = 3 }
+	}
+	support = {
+		military_police = { x = 0 y = 0 }
+	}
+}
+
+units = {
+	division = {
+		name = "2-я мотопехотная бригада «Штефан чел Маре»"
+		location = 3707
+		division_template = "Моторизованная бригада"
+		force_equipment_variants = { mo_mbt_1960 = { owner = "MLV" } infantry_equipment_1 = { owner = "MLV" } }
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.8
+	}
+	division = {
+		name = "1-я мотопехотная бригада «Молдова»"
+		location = 6600
+		division_template = "Моторизованная бригада"
+		force_equipment_variants = { mo_mbt_1960 = { owner = "MLV" } infantry_equipment_1 = { owner = "MLV" } }
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.8
+	}
+}

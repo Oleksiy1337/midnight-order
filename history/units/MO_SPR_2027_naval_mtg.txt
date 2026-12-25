@@ -1,0 +1,34 @@
+# Испания: военно-морской флот на 1 января 2027 года
+units = {
+	fleet = {
+		name = "Военно-морские силы Испании"
+		naval_base = 279
+		task_force = {
+			name = "Экспедиционная группа"
+			location = 279
+			ship = { name = "Juan Carlos I" definition = carrier start_experience_factor = 0.2 equipment = { ship_hull_carrier_2 = { amount = 1 owner = SPR version_name = "Тип «Хуан Карлос I»" } } }
+			ship = { name = "Santa María" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = SPR version_name = "Тип «Санта-Мария»" } } }
+			ship = { name = "Victoria" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = SPR version_name = "Тип «Санта-Мария»" } } }
+			ship = { name = "Numancia" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = SPR version_name = "Тип «Санта-Мария»" } } }
+			ship = { name = "Reina Sofía" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = SPR version_name = "Тип «Санта-Мария»" } } }
+			ship = { name = "Navarra" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = SPR version_name = "Тип «Санта-Мария»" } } }
+			ship = { name = "Canarias" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = SPR version_name = "Тип «Санта-Мария»" } } }
+		}
+		task_force = {
+			name = "Эскорт"
+			location = 758
+			ship = { name = "Álvaro de Bazán" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = SPR version_name = "Тип «Альваро де Басан»" } } }
+			ship = { name = "Almirante Juan de Borbón" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = SPR version_name = "Тип «Альваро де Басан»" } } }
+			ship = { name = "Blas de Lezo" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = SPR version_name = "Тип «Альваро де Басан»" } } }
+			ship = { name = "Méndez Núñez" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = SPR version_name = "Тип «Альваро де Басан»" } } }
+			ship = { name = "Cristóbal Colón" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = SPR version_name = "Тип «Альваро де Басан»" } } }
+		}
+		task_force = {
+			name = "Подводные силы"
+			location = 962
+			ship = { name = "Isaac Peral" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_4 = { amount = 1 owner = SPR version_name = "Тип «Исаак Пераль»" } } }
+			ship = { name = "Narciso Monturiol" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_4 = { amount = 1 owner = SPR version_name = "Тип «Исаак Пераль»" } } }
+			ship = { name = "Galerna" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_2 = { amount = 1 owner = SPR version_name = "Тип «Агоста»" } } }
+		}
+	}
+}

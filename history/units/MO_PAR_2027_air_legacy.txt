@@ -1,0 +1,6 @@
+# Парагвай: военно-воздушные силы на 1 января 2027 года
+air_wings = {
+	895 = { # Paraguay
+		CAS_equipment_1 = { owner = "PAR" amount = 6 } # Super Tucano
+	}
+}

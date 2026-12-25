@@ -1,0 +1,13 @@
+# Бахрейн: военно-морской флот на 1 января 2027 года
+units = {
+	fleet = {
+		name = "Военно-морские силы Бахрейна"
+		naval_base = 13208
+		task_force = {
+			name = "Фрегаты"
+			location = 13208
+			ship = { name = "Сабха" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = BHR } } }
+			ship = { name = "Халид бин Али" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = BHR } } }
+		}
+	}
+}

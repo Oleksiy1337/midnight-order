@@ -1,0 +1,222 @@
+# Мексика: сухопутные силы на 1 января 2027 года. Замысел и источники: docs/ARMIES.md
+division_template = {
+	name = "Пехотная бригада"
+
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 0 y = 3 }
+		motorized = { x = 1 y = 0 }
+		artillery_brigade = { x = 2 y = 0 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+	}
+}
+
+division_template = {
+	name = "Механизированная бригада"
+
+	regiments = {
+		mo_apc_infantry = { x = 0 y = 0 }
+		mo_apc_infantry = { x = 0 y = 1 }
+		mo_apc_infantry = { x = 0 y = 2 }
+		medium_armor = { x = 1 y = 0 }
+		artillery_brigade = { x = 2 y = 0 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+	}
+}
+
+division_template = {
+	name = "Парашютная бригада"
+
+	regiments = {
+		paratrooper = { x = 0 y = 0 }
+		paratrooper = { x = 0 y = 1 }
+		paratrooper = { x = 0 y = 2 }
+		artillery_brigade = { x = 1 y = 0 }
+	}
+	support = {
+		recon = { x = 0 y = 0 }
+	}
+}
+
+division_template = {
+	name = "Бригада морской пехоты"
+
+	regiments = {
+		marine = { x = 0 y = 0 }
+		marine = { x = 0 y = 1 }
+		marine = { x = 0 y = 2 }
+		marine = { x = 0 y = 3 }
+		artillery_brigade = { x = 1 y = 0 }
+	}
+	support = {
+		recon = { x = 0 y = 0 }
+	}
+}
+
+division_template = {
+	name = "Бригада лесной пехоты"
+
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 0 y = 3 }
+		infantry = { x = 0 y = 4 }
+	}
+	support = {
+		recon = { x = 0 y = 0 }
+		field_hospital = { x = 0 y = 1 }
+	}
+}
+
+division_template = {
+	name = "Территориальная бригада"
+
+	regiments = {
+		mo_territorial = { x = 0 y = 0 }
+		mo_territorial = { x = 0 y = 1 }
+		mo_territorial = { x = 0 y = 2 }
+		mo_territorial = { x = 0 y = 3 }
+		mo_territorial = { x = 0 y = 4 }
+	}
+	support = {
+		military_police = { x = 0 y = 0 }
+	}
+}
+
+units = {
+	division = {
+		name = "1-я пехотная бригада"
+		location = 1965
+		division_template = "Пехотная бригада"
+		force_equipment_variants = { infantry_equipment_2 = { owner = "MEX" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 0.95
+	}
+	division = {
+		name = "2-я пехотная бригада"
+		location = 1965
+		division_template = "Пехотная бригада"
+		force_equipment_variants = { infantry_equipment_2 = { owner = "MEX" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 0.95
+	}
+	division = {
+		name = "Президентская бригада"
+		location = 1965
+		division_template = "Пехотная бригада"
+		force_equipment_variants = { infantry_equipment_2 = { owner = "MEX" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 0.95
+	}
+	division = {
+		name = "1-я механизированная бригада"
+		location = 1965
+		division_template = "Механизированная бригада"
+		force_equipment_variants = { infantry_equipment_2 = { owner = "MEX" } mo_mbt_1980 = { owner = "MEX" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 0.95
+	}
+	division = {
+		name = "Бригада парашютистов"
+		location = 1965
+		division_template = "Парашютная бригада"
+		force_equipment_variants = { infantry_equipment_2 = { owner = "MEX" } }
+		start_experience_factor = 0.25
+		start_equipment_factor = 0.95
+	}
+	division = {
+		name = "3-я пехотная бригада"
+		location = 13089
+		division_template = "Пехотная бригада"
+		force_equipment_variants = { infantry_equipment_2 = { owner = "MEX" } }
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.95
+	}
+	division = {
+		name = "4-я пехотная бригада"
+		location = 12835
+		division_template = "Пехотная бригада"
+		force_equipment_variants = { infantry_equipment_2 = { owner = "MEX" } }
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.95
+	}
+	division = {
+		name = "9-я пехотная бригада"
+		location = 8057
+		division_template = "Пехотная бригада"
+		force_equipment_variants = { infantry_equipment_2 = { owner = "MEX" } }
+		start_experience_factor = 0.25
+		start_equipment_factor = 0.95
+	}
+	division = {
+		name = "5-я пехотная бригада"
+		location = 8097
+		division_template = "Пехотная бригада"
+		force_equipment_variants = { infantry_equipment_2 = { owner = "MEX" } }
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.95
+	}
+	division = {
+		name = "6-я пехотная бригада"
+		location = 12461
+		division_template = "Пехотная бригада"
+		force_equipment_variants = { infantry_equipment_2 = { owner = "MEX" } }
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.95
+	}
+	division = {
+		name = "7-я пехотная бригада"
+		location = 12753
+		division_template = "Пехотная бригада"
+		force_equipment_variants = { infantry_equipment_2 = { owner = "MEX" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 0.95
+	}
+	division = {
+		name = "8-я пехотная бригада"
+		location = 10730
+		division_template = "Пехотная бригада"
+		force_equipment_variants = { infantry_equipment_2 = { owner = "MEX" } }
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.95
+	}
+	division = {
+		name = "1-я бригада морской пехоты"
+		location = 12810
+		division_template = "Бригада морской пехоты"
+		force_equipment_variants = { infantry_equipment_2 = { owner = "MEX" } }
+		start_experience_factor = 0.25
+		start_equipment_factor = 0.95
+	}
+}
+
+# Заводы, которые уже работают на армию
+instant_effect = {
+	add_equipment_production = {
+		equipment = {
+			type = infantry_equipment_2
+			creator = "MEX"
+		}
+		requested_factories = 1
+		progress = 0.2
+		efficiency = 60
+	}
+	add_equipment_production = {
+		equipment = {
+			type = support_equipment_1
+			creator = "MEX"
+		}
+		requested_factories = 1
+		progress = 0.2
+		efficiency = 60
+	}
+}

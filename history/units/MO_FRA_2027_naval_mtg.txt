@@ -1,0 +1,58 @@
+# Франция: военно-морской флот на 1 января 2027 года
+units = {
+	fleet = {
+		name = "Средиземноморский флот"
+		naval_base = 911
+		task_force = {
+			name = "Авианосная группа"
+			location = 911
+			ship = { name = "Charles de Gaulle" definition = carrier start_experience_factor = 0.2 equipment = { ship_hull_carrier_3 = { amount = 1 owner = FRA version_name = "Тип «Шарль де Голль»" } } air_wings = { cv_small_plane_airframe_3 = { owner = "FRA" amount = 30 version_name = "Rafale M" } } }
+			ship = { name = "Forbin" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_4 = { amount = 1 owner = FRA version_name = "Тип «Форбен»" } } }
+			ship = { name = "Chevalier Paul" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_4 = { amount = 1 owner = FRA version_name = "Тип «Форбен»" } } }
+			ship = { name = "Provence" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_4 = { amount = 1 owner = FRA version_name = "Тип «Аквитания»" } } }
+			ship = { name = "Languedoc" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_4 = { amount = 1 owner = FRA version_name = "Тип «Аквитания»" } } }
+			ship = { name = "Alsace" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_4 = { amount = 1 owner = FRA version_name = "Тип «Аквитания»" } } }
+			ship = { name = "Lorraine" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_4 = { amount = 1 owner = FRA version_name = "Тип «Аквитания»" } } }
+			ship = { name = "Mistral" definition = carrier start_experience_factor = 0.2 equipment = { ship_hull_carrier_1 = { amount = 1 owner = FRA version_name = "Тип «Мистраль»" } } }
+			ship = { name = "Tonnerre" definition = carrier start_experience_factor = 0.2 equipment = { ship_hull_carrier_1 = { amount = 1 owner = FRA version_name = "Тип «Мистраль»" } } }
+			ship = { name = "Dixmude" definition = carrier start_experience_factor = 0.2 equipment = { ship_hull_carrier_1 = { amount = 1 owner = FRA version_name = "Тип «Мистраль»" } } }
+			ship = { name = "La Fayette" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = FRA version_name = "Тип «Лафайет»" } } }
+			ship = { name = "Surcouf" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = FRA version_name = "Тип «Лафайет»" } } }
+			ship = { name = "Courbet" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = FRA version_name = "Тип «Лафайет»" } } }
+			ship = { name = "Aconit" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = FRA version_name = "Тип «Лафайет»" } } }
+			ship = { name = "Guépratte" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = FRA version_name = "Тип «Лафайет»" } } }
+		}
+		task_force = {
+			name = "Подводные силы"
+			location = 911
+			ship = { name = "Suffren" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_4 = { amount = 1 owner = FRA version_name = "Тип «Барракуда»" } } }
+			ship = { name = "Duguay-Trouin" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_4 = { amount = 1 owner = FRA version_name = "Тип «Барракуда»" } } }
+			ship = { name = "Tourville" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_4 = { amount = 1 owner = FRA version_name = "Тип «Барракуда»" } } }
+			ship = { name = "De Grasse" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_4 = { amount = 1 owner = FRA version_name = "Тип «Барракуда»" } } }
+			ship = { name = "Améthyste" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_2 = { amount = 1 owner = FRA version_name = "Тип «Рубин»" } } }
+			ship = { name = "Perle" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_2 = { amount = 1 owner = FRA version_name = "Тип «Рубин»" } } }
+		}
+	}
+	fleet = {
+		name = "Атлантический флот"
+		naval_base = 3552
+		task_force = {
+			name = "Противолодочные силы"
+			location = 3552
+			ship = { name = "Aquitaine" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_4 = { amount = 1 owner = FRA version_name = "Тип «Аквитания»" } } }
+			ship = { name = "Auvergne" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_4 = { amount = 1 owner = FRA version_name = "Тип «Аквитания»" } } }
+			ship = { name = "Bretagne" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_4 = { amount = 1 owner = FRA version_name = "Тип «Аквитания»" } } }
+			ship = { name = "Normandie" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_4 = { amount = 1 owner = FRA version_name = "Тип «Аквитания»" } } }
+			ship = { name = "Amiral Ronarc'h" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_4 = { amount = 1 owner = FRA version_name = "Тип «Адмирал Ронарк»" } } }
+			ship = { name = "Amiral Louzeau" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_4 = { amount = 1 owner = FRA version_name = "Тип «Адмирал Ронарк»" } } }
+		}
+		task_force = {
+			name = "Стратегические подводные силы"
+			location = 3552
+			ship = { name = "Le Triomphant" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_3 = { amount = 1 owner = FRA version_name = "Тип «Триумфан»" } } }
+			ship = { name = "Le Téméraire" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_3 = { amount = 1 owner = FRA version_name = "Тип «Триумфан»" } } }
+			ship = { name = "Le Vigilant" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_3 = { amount = 1 owner = FRA version_name = "Тип «Триумфан»" } } }
+			ship = { name = "Le Terrible" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_3 = { amount = 1 owner = FRA version_name = "Тип «Триумфан»" } } }
+		}
+	}
+}

@@ -1,0 +1,21 @@
+# Аргентина: военно-морской флот на 1 января 2027 года
+units = {
+	fleet = {
+		name = "Военно-морские силы Аргентины"
+		naval_base = 1639
+		task_force = {
+			name = "Главные силы"
+			location = 1639
+			ship = { name = "ARA Almirante Brown" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = ARG version_name = "Тип «Адмирал Браун»" } } }
+			ship = { name = "ARA La Argentina" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = ARG version_name = "Тип «Адмирал Браун»" } } }
+			ship = { name = "ARA Heroína" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = ARG version_name = "Тип «Адмирал Браун»" } } }
+			ship = { name = "ARA Sarandí" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = ARG version_name = "Тип «Адмирал Браун»" } } }
+			ship = { name = "ARA Espora" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = ARG version_name = "Тип «Эспора»" } } }
+			ship = { name = "ARA Rosales" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = ARG version_name = "Тип «Эспора»" } } }
+			ship = { name = "ARA Spiro" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = ARG version_name = "Тип «Эспора»" } } }
+			ship = { name = "ARA Parker" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = ARG version_name = "Тип «Эспора»" } } }
+			ship = { name = "ARA Robinson" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = ARG version_name = "Тип «Эспора»" } } }
+			ship = { name = "ARA Gómez Roca" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = ARG version_name = "Тип «Эспора»" } } }
+		}
+	}
+}

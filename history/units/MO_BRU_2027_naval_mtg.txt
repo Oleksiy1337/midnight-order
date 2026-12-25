@@ -1,0 +1,15 @@
+# Бруней: военно-морской флот на 1 января 2027 года
+units = {
+	fleet = {
+		name = "Военно-морские силы Брунея"
+		naval_base = 6034
+		task_force = {
+			name = "Патрульные силы"
+			location = 6034
+			ship = { name = "KDB Darussalam" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = BRU version_name = "Тип «Даруссалам»" } } }
+			ship = { name = "KDB Darulehsan" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = BRU version_name = "Тип «Даруссалам»" } } }
+			ship = { name = "KDB Darulaman" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = BRU version_name = "Тип «Даруссалам»" } } }
+			ship = { name = "KDB Daruttaqwa" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = BRU version_name = "Тип «Даруссалам»" } } }
+		}
+	}
+}

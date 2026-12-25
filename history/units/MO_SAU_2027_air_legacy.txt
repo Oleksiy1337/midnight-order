@@ -1,0 +1,21 @@
+# Саудовская Аравия: военно-воздушные силы на 1 января 2027 года
+air_wings = {
+	176 = { # Najd
+		fighter_equipment_2 = { owner = "SAU" amount = 48 } # F-15K / F-15SA
+		transport_plane_equipment_1 = { owner = "SAU" amount = 36 } # C-130H
+	}
+	174 = { # Haasa
+		fighter_equipment_2 = { owner = "SAU" amount = 48 } # F-15C / F-15J
+		tac_bomber_equipment_1 = { owner = "SAU" amount = 48 } # Tornado IDS
+	}
+	178 = { # Jizan-Asir
+		fighter_equipment_2 = { owner = "SAU" amount = 72 } # F-15K / F-15SA
+	}
+	932 = { # North Hejaz
+		fighter_equipment_2 = { owner = "SAU" amount = 24 } # F-15K / F-15SA
+		fighter_equipment_3 = { owner = "SAU" amount = 24 } # Typhoon
+	}
+	177 = { # Hejaz
+		fighter_equipment_3 = { owner = "SAU" amount = 48 } # Typhoon
+	}
+}

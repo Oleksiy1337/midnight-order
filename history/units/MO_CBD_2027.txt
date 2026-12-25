@@ -1,0 +1,126 @@
+# Камбоджа: сухопутные силы на 1 января 2027 года. Замысел и источники: docs/ARMIES.md
+division_template = {
+	name = "Пехотная бригада"
+
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 0 y = 3 }
+		artillery_brigade = { x = 1 y = 0 }
+	}
+	support = {
+		recon = { x = 0 y = 0 }
+	}
+}
+
+division_template = {
+	name = "Танковая бригада"
+
+	regiments = {
+		medium_armor = { x = 0 y = 0 }
+		medium_armor = { x = 0 y = 1 }
+		medium_armor = { x = 0 y = 2 }
+		motorized = { x = 1 y = 0 }
+		artillery_brigade = { x = 2 y = 0 }
+	}
+	support = {
+		recon = { x = 0 y = 0 }
+	}
+}
+
+division_template = {
+	name = "Парашютная бригада"
+
+	regiments = {
+		paratrooper = { x = 0 y = 0 }
+		paratrooper = { x = 0 y = 1 }
+		paratrooper = { x = 0 y = 2 }
+	}
+	support = {
+		recon = { x = 0 y = 0 }
+	}
+}
+
+units = {
+	division = {
+		name = "Гвардейский штаб"
+		location = 7376
+		division_template = "Пехотная бригада"
+		force_equipment_variants = { infantry_equipment_0 = { owner = "CBD" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 0.75
+	}
+	division = {
+		name = "70-я бригада"
+		location = 7376
+		division_template = "Пехотная бригада"
+		force_equipment_variants = { infantry_equipment_0 = { owner = "CBD" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 0.75
+	}
+	division = {
+		name = "5-й военный округ: 1-я бригада"
+		location = 10177
+		division_template = "Пехотная бригада"
+		force_equipment_variants = { infantry_equipment_0 = { owner = "CBD" } }
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.75
+	}
+	division = {
+		name = "5-й военный округ: 2-я бригада"
+		location = 10177
+		division_template = "Пехотная бригада"
+		force_equipment_variants = { infantry_equipment_0 = { owner = "CBD" } }
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.75
+	}
+	division = {
+		name = "4-й военный округ: 1-я бригада"
+		location = 4302
+		division_template = "Пехотная бригада"
+		force_equipment_variants = { infantry_equipment_0 = { owner = "CBD" } }
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.75
+	}
+	division = {
+		name = "4-й военный округ: 2-я бригада"
+		location = 4302
+		division_template = "Пехотная бригада"
+		force_equipment_variants = { infantry_equipment_0 = { owner = "CBD" } }
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.75
+	}
+	division = {
+		name = "2-я дивизия быстрого реагирования"
+		location = 4330
+		division_template = "Пехотная бригада"
+		force_equipment_variants = { infantry_equipment_0 = { owner = "CBD" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 0.75
+	}
+	division = {
+		name = "3-я дивизия быстрого реагирования"
+		location = 10317
+		division_template = "Пехотная бригада"
+		force_equipment_variants = { infantry_equipment_0 = { owner = "CBD" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 0.75
+	}
+	division = {
+		name = "Танковое командование"
+		location = 7376
+		division_template = "Танковая бригада"
+		force_equipment_variants = { mo_mbt_1960 = { owner = "CBD" } infantry_equipment_0 = { owner = "CBD" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 0.75
+	}
+	division = {
+		name = "911-я парашютная бригада"
+		location = 7376
+		division_template = "Парашютная бригада"
+		force_equipment_variants = { infantry_equipment_0 = { owner = "CBD" } }
+		start_experience_factor = 0.25
+		start_equipment_factor = 0.75
+	}
+}

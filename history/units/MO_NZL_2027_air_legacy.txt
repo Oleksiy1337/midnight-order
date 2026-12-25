@@ -1,0 +1,7 @@
+# Новая Зеландия: военно-воздушные силы на 1 января 2027 года
+air_wings = {
+	750 = { # North Island
+		strat_bomber_equipment_2 = { owner = "NZL" amount = 4 } # P-8A Poseidon
+		transport_plane_equipment_2 = { owner = "NZL" amount = 5 } # C-17 / C-130J
+	}
+}

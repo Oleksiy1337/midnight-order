@@ -1,0 +1,17 @@
+# Колумбия: военно-морской флот на 1 января 2027 года
+units = {
+	fleet = {
+		name = "Военно-морские силы Колумбии"
+		naval_base = 12703
+		task_force = {
+			name = "Карибские силы"
+			location = 12703
+			ship = { name = "ARC Almirante Padilla" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = COL version_name = "Тип «Адмирал Падилья»" } } }
+			ship = { name = "ARC Caldas" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = COL version_name = "Тип «Адмирал Падилья»" } } }
+			ship = { name = "ARC Antioquia" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = COL version_name = "Тип «Адмирал Падилья»" } } }
+			ship = { name = "ARC Independiente" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = COL version_name = "Тип «Адмирал Падилья»" } } }
+			ship = { name = "ARC Pijao" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_2 = { amount = 1 owner = COL version_name = "Тип «Пихао»" } } }
+			ship = { name = "ARC Tayrona" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_2 = { amount = 1 owner = COL version_name = "Тип «Пихао»" } } }
+		}
+	}
+}

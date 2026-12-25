@@ -1,0 +1,13 @@
+# Финляндия: военно-воздушные силы на 1 января 2027 года
+air_wings = {
+	100 = { # Lappi
+		small_plane_airframe_2 = { owner = "FIN" amount = 24 version_name = "F/A-18C Hornet" }
+		small_plane_airframe_4 = { owner = "FIN" amount = 8 version_name = "F-35A" }
+	}
+	103 = { # Savo-Karjala
+		small_plane_airframe_2 = { owner = "FIN" amount = 24 version_name = "F/A-18C Hornet" }
+	}
+	101 = { # Pohjanmaa
+		small_plane_airframe_2 = { owner = "FIN" amount = 8 version_name = "F/A-18C Hornet" }
+	}
+}

@@ -1,0 +1,11 @@
+# Казахстан: военно-воздушные силы на 1 января 2027 года
+air_wings = {
+	719 = { # Almaty
+		fighter_equipment_2 = { owner = "KAZ" amount = 24 } # Су-30МК
+		fighter_equipment_1 = { owner = "KAZ" amount = 12 } # МиГ-29
+	}
+	717 = { # Kazakh Desert
+		CAS_equipment_1 = { owner = "KAZ" amount = 12 } # Су-25
+		transport_plane_equipment_1 = { owner = "KAZ" amount = 4 } # Ил-76
+	}
+}

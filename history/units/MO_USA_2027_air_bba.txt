@@ -1,0 +1,96 @@
+# США: военно-воздушные силы на 1 января 2027 года
+air_wings = {
+	773 = { # Virginia
+		small_plane_airframe_4 = { owner = "USA" amount = 48 version_name = "F-22A" }
+		small_plane_airframe_4 = { owner = "USA" amount = 48 version_name = "F-35A" }
+	}
+	805 = { # Utah
+		small_plane_airframe_4 = { owner = "USA" amount = 96 version_name = "F-35A" }
+	}
+	814 = { # Alaska
+		small_plane_airframe_4 = { owner = "USA" amount = 48 version_name = "F-22A" }
+		small_plane_airframe_4 = { owner = "USA" amount = 48 version_name = "F-35A" }
+	}
+	795 = { # Florida
+		small_plane_airframe_4 = { owner = "USA" amount = 72 version_name = "F-35A" }
+		small_plane_airframe_3 = { owner = "USA" amount = 36 version_name = "F-15EX Eagle II" }
+		large_plane_maritime_patrol_plane_airframe_2 = { owner = "USA" amount = 48 version_name = "P-8A Poseidon" }
+	}
+	807 = { # Nevada
+		small_plane_airframe_2 = { owner = "USA" amount = 72 version_name = "F-16V" }
+		small_plane_airframe_4 = { owner = "USA" amount = 24 version_name = "F-35A" }
+	}
+	806 = { # Arizona
+		small_plane_airframe_4 = { owner = "USA" amount = 48 version_name = "F-35A" }
+		small_plane_airframe_2 = { owner = "USA" amount = 72 version_name = "F-16V" }
+		small_plane_cas_airframe_2 = { owner = "USA" amount = 48 version_name = "A-10C Thunderbolt II" }
+	}
+	783 = { # Missouri
+		small_plane_airframe_2 = { owner = "USA" amount = 96 version_name = "F-16V" }
+		large_plane_airframe_2 = { owner = "USA" amount = 18 version_name = "B-2A Spirit" }
+	}
+	790 = { # North Carolina
+		medium_plane_airframe_2 = { owner = "USA" amount = 72 version_name = "F-15E Strike Eagle" }
+	}
+	808 = { # Idaho
+		medium_plane_airframe_2 = { owner = "USA" amount = 48 version_name = "F-15E Strike Eagle" }
+	}
+	810 = { # Oregon
+		small_plane_airframe_3 = { owner = "USA" amount = 36 version_name = "F-15EX Eagle II" }
+	}
+	797 = { # Louisiana
+		large_plane_airframe_1 = { owner = "USA" amount = 48 version_name = "B-52H / B-1B" }
+	}
+	786 = { # South Dakota
+		large_plane_airframe_3 = { owner = "USA" amount = 8 version_name = "B-21 Raider" }
+		large_plane_airframe_1 = { owner = "USA" amount = 36 version_name = "B-52H / B-1B" }
+	}
+	811 = { # California
+		small_plane_airframe_3 = { owner = "USA" amount = 72 version_name = "F/A-18F Super Hornet" }
+		large_plane_maritime_patrol_plane_airframe_2 = { owner = "USA" amount = 24 version_name = "P-8A Poseidon" }
+	}
+	800 = { # Texas
+		transport_plane_equipment_2 = { owner = "USA" amount = 48 }
+	}
+	791 = { # South Carolina
+		transport_plane_equipment_2 = { owner = "USA" amount = 48 }
+	}
+	809 = { # Washington
+		transport_plane_equipment_2 = { owner = "USA" amount = 48 }
+	}
+	618 = { # Okinawa
+		small_plane_airframe_3 = { owner = "USA" amount = 36 version_name = "F-15EX Eagle II" }
+		small_plane_airframe_4 = { owner = "USA" amount = 24 version_name = "F-35A" }
+	}
+	615 = { # Kanto
+		small_plane_airframe_2 = { owner = "USA" amount = 48 version_name = "F-16V" }
+		transport_plane_equipment_2 = { owner = "USA" amount = 12 }
+	}
+	604 = { # Gyeonggi
+		small_plane_airframe_2 = { owner = "USA" amount = 72 version_name = "F-16V" }
+		small_plane_cas_airframe_2 = { owner = "USA" amount = 24 version_name = "A-10C Thunderbolt II" }
+	}
+	966 = { # Koln-Bonn
+		small_plane_airframe_2 = { owner = "USA" amount = 72 version_name = "F-16V" }
+		transport_plane_equipment_2 = { owner = "USA" amount = 12 }
+	}
+	14 = { # East of England
+		small_plane_airframe_4 = { owner = "USA" amount = 48 version_name = "F-35A" }
+		medium_plane_airframe_2 = { owner = "USA" amount = 48 version_name = "F-15E Strike Eagle" }
+	}
+	78 = { # Veneto
+		small_plane_airframe_2 = { owner = "USA" amount = 48 version_name = "F-16V" }
+	}
+	181 = { # Qatar
+		medium_plane_airframe_2 = { owner = "USA" amount = 36 version_name = "F-15E Strike Eagle" }
+		transport_plane_equipment_2 = { owner = "USA" amount = 12 }
+	}
+	180 = { # Abu Dhabi
+		small_plane_airframe_4 = { owner = "USA" amount = 24 version_name = "F-35A" }
+		small_plane_airframe_2 = { owner = "USA" amount = 24 version_name = "F-16V" }
+	}
+	817 = { # Hawaii
+		small_plane_airframe_4 = { owner = "USA" amount = 24 version_name = "F-22A" }
+		transport_plane_equipment_2 = { owner = "USA" amount = 12 }
+	}
+}

@@ -1,0 +1,10 @@
+# Мексика: военно-воздушные силы на 1 января 2027 года
+air_wings = {
+	835 = { # Mexico
+		fighter_equipment_0 = { owner = "MEX" amount = 6 } # F-5E
+		transport_plane_equipment_1 = { owner = "MEX" amount = 12 } # C-130H
+	}
+	840 = { # Yucatan
+		CAS_equipment_1 = { owner = "MEX" amount = 24 } # Super Tucano
+	}
+}

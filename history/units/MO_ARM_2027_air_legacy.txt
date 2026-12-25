@@ -1,0 +1,7 @@
+# Армения: военно-воздушные силы на 1 января 2027 года
+air_wings = {
+	709 = { # Yerevan-Gmyri
+		fighter_equipment_2 = { owner = "ARM" amount = 4 } # Су-30МК
+		CAS_equipment_1 = { owner = "ARM" amount = 12 } # Су-25
+	}
+}

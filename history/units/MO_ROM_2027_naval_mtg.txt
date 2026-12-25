@@ -1,0 +1,17 @@
+# Румыния: военно-морской флот на 1 января 2027 года
+units = {
+	fleet = {
+		name = "Военно-морские силы Румынии"
+		naval_base = 657
+		task_force = {
+			name = "Флотилия фрегатов"
+			location = 657
+			ship = { name = "Regele Ferdinand" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = ROM version_name = "Тип «Королева Мария»" } } }
+			ship = { name = "Regina Maria" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = ROM version_name = "Тип «Королева Мария»" } } }
+			ship = { name = "Mărăşeşti" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = ROM version_name = "Тип «Королева Мария»" } } }
+			ship = { name = "Amiral Petre Bărbuneanu" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_1 = { amount = 1 owner = ROM version_name = "Тип «Тетал»" } } }
+			ship = { name = "Eustaţiu Sebastian" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_1 = { amount = 1 owner = ROM version_name = "Тип «Тетал»" } } }
+			ship = { name = "Contraamiral Horia Macellariu" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_1 = { amount = 1 owner = ROM version_name = "Тип «Тетал»" } } }
+		}
+	}
+}

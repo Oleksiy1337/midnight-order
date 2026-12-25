@@ -1,0 +1,13 @@
+# Швеция: военно-воздушные силы на 1 января 2027 года
+air_wings = {
+	34 = { # Svealand
+		small_plane_airframe_3 = { owner = "SWE" amount = 24 version_name = "Gripen E" }
+	}
+	550 = { # Skane
+		small_plane_airframe_2 = { owner = "SWE" amount = 36 version_name = "Gripen C" }
+	}
+	442 = { # Vasterbotten
+		small_plane_airframe_2 = { owner = "SWE" amount = 36 version_name = "Gripen C" }
+		transport_plane_equipment_1 = { owner = "SWE" amount = 6 }
+	}
+}

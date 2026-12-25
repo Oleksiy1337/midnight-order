@@ -1,0 +1,81 @@
+# Китай: военно-воздушные силы на 1 января 2027 года
+air_wings = {
+	564 = { # Anhui
+		small_plane_airframe_4 = { owner = "CHI" amount = 96 version_name = "J-20A" }
+		small_plane_airframe_3 = { owner = "CHI" amount = 48 version_name = "J-16" }
+	}
+	537 = { # Fujian
+		small_plane_airframe_4 = { owner = "CHI" amount = 48 version_name = "J-20A" }
+		small_plane_airframe_3 = { owner = "CHI" amount = 72 version_name = "J-16" }
+		small_plane_airframe_2 = { owner = "CHI" amount = 48 version_name = "J-10C" }
+	}
+	538 = { # Zhejiang
+		small_plane_airframe_3 = { owner = "CHI" amount = 48 version_name = "J-16" }
+		small_plane_airframe_2 = { owner = "CHI" amount = 48 version_name = "J-10C" }
+		large_plane_airframe_1 = { owner = "CHI" amount = 24 version_name = "H-6K / H-6N" }
+	}
+	536 = { # Nanjing
+		small_plane_airframe_2 = { owner = "CHI" amount = 48 version_name = "J-10C" }
+		medium_plane_airframe_1 = { owner = "CHI" amount = 24 version_name = "JH-7A" }
+	}
+	532 = { # Pearl River Delta
+		small_plane_airframe_4 = { owner = "CHI" amount = 48 version_name = "J-20A" }
+		small_plane_airframe_2 = { owner = "CHI" amount = 72 version_name = "J-11B" }
+	}
+	574 = { # Guangxi
+		small_plane_airframe_2 = { owner = "CHI" amount = 48 version_name = "J-10C" }
+		large_plane_airframe_1 = { owner = "CHI" amount = 36 version_name = "H-6K / H-6N" }
+	}
+	531 = { # Hainan
+		small_plane_airframe_2 = { owner = "CHI" amount = 48 version_name = "J-11B" }
+		medium_plane_airframe_1 = { owner = "CHI" amount = 24 version_name = "JH-7A" }
+		large_plane_maritime_patrol_plane_airframe_1 = { owner = "CHI" amount = 24 version_name = "KQ-200" }
+	}
+	578 = { # Yunnan
+		small_plane_airframe_2 = { owner = "CHI" amount = 48 version_name = "J-10C" }
+	}
+	586 = { # Sichuan
+		small_plane_airframe_4 = { owner = "CHI" amount = 48 version_name = "J-20A" }
+		small_plane_airframe_2 = { owner = "CHI" amount = 48 version_name = "J-10C" }
+		transport_plane_equipment_2 = { owner = "CHI" amount = 24 }
+	}
+	592 = { # Xinjiang
+		small_plane_airframe_3 = { owner = "CHI" amount = 48 version_name = "J-16" }
+		small_plane_airframe_2 = { owner = "CHI" amount = 48 version_name = "J-11B" }
+	}
+	589 = { # Xizang
+		small_plane_airframe_2 = { owner = "CHI" amount = 24 version_name = "J-10C" }
+	}
+	560 = { # Gansu
+		small_plane_airframe_2 = { owner = "CHI" amount = 48 version_name = "J-11B" }
+	}
+	559 = { # Shaanxi
+		large_plane_airframe_1 = { owner = "CHI" amount = 72 version_name = "H-6K / H-6N" }
+		transport_plane_equipment_2 = { owner = "CHI" amount = 36 }
+	}
+	547 = { # Beijing
+		small_plane_airframe_4 = { owner = "CHI" amount = 48 version_name = "J-20A" }
+		small_plane_airframe_2 = { owner = "CHI" amount = 48 version_name = "J-10C" }
+	}
+	548 = { # Tianjin
+		small_plane_airframe_2 = { owner = "CHI" amount = 48 version_name = "J-10C" }
+	}
+	552 = { # Liaoning
+		small_plane_airframe_4 = { owner = "CHI" amount = 36 version_name = "J-35A" }
+		small_plane_airframe_3 = { owner = "CHI" amount = 72 version_name = "J-16" }
+		small_plane_airframe_2 = { owner = "CHI" amount = 48 version_name = "J-11B" }
+	}
+	435 = { # Shandong Peninsula
+		small_plane_airframe_3 = { owner = "CHI" amount = 48 version_name = "J-16" }
+		medium_plane_airframe_1 = { owner = "CHI" amount = 48 version_name = "JH-7A" }
+		large_plane_maritime_patrol_plane_airframe_1 = { owner = "CHI" amount = 24 version_name = "KQ-200" }
+	}
+	554 = { # Jilin
+		small_plane_airframe_2 = { owner = "CHI" amount = 48 version_name = "J-10C" }
+	}
+	570 = { # Hubei
+		small_plane_airframe_3 = { owner = "CHI" amount = 24 version_name = "J-16" }
+		large_plane_airframe_1 = { owner = "CHI" amount = 24 version_name = "H-6K / H-6N" }
+		transport_plane_equipment_2 = { owner = "CHI" amount = 24 }
+	}
+}

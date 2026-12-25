@@ -1,0 +1,25 @@
+# Иран: военно-воздушные силы на 1 января 2027 года
+air_wings = {
+	405 = { # Tehran
+		small_plane_airframe_1 = { owner = "PER" amount = 18 version_name = "МиГ-29" }
+	}
+	407 = { # East Azerbaijan
+		small_plane_airframe_0 = { owner = "PER" amount = 24 version_name = "Kowsar / F-5E" }
+		small_plane_airframe_1 = { owner = "PER" amount = 6 version_name = "МиГ-29" }
+	}
+	1148 = { # Hamadan
+		small_plane_airframe_0 = { owner = "PER" amount = 24 version_name = "F-4E Phantom II" }
+	}
+	978 = { # Hormuzgan
+		small_plane_airframe_0 = { owner = "PER" amount = 12 version_name = "F-4E Phantom II" }
+	}
+	400 = { # Fars
+		medium_plane_airframe_0 = { owner = "PER" amount = 12 version_name = "Су-24МК" }
+		transport_plane_equipment_1 = { owner = "PER" amount = 8 }
+		transport_plane_equipment_1 = { owner = "PER" amount = 12 }
+	}
+	976 = { # Isfahan
+		small_plane_airframe_1 = { owner = "PER" amount = 6 version_name = "F-14A Tomcat" }
+		small_plane_airframe_0 = { owner = "PER" amount = 12 version_name = "F-7 / МиГ-21" }
+	}
+}

@@ -1,0 +1,22 @@
+# Перу: военно-морской флот на 1 января 2027 года
+units = {
+	fleet = {
+		name = "Военно-морские силы Перу"
+		naval_base = 12997
+		task_force = {
+			name = "Главные силы"
+			location = 12997
+			ship = { name = "BAP Villavisencio" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = PRU } } }
+			ship = { name = "BAP Almirante Grau" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = PRU } } }
+			ship = { name = "BAP Aguirre" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = PRU } } }
+			ship = { name = "BAP Bolognesi" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = PRU } } }
+			ship = { name = "BAP Quiñones" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = PRU } } }
+			ship = { name = "BAP Angamos" definition = submarine equipment = { submarine_2 = { amount = 1 owner = PRU } } }
+			ship = { name = "BAP Antofagasta" definition = submarine equipment = { submarine_2 = { amount = 1 owner = PRU } } }
+			ship = { name = "BAP Pisagua" definition = submarine equipment = { submarine_2 = { amount = 1 owner = PRU } } }
+			ship = { name = "BAP Chipana" definition = submarine equipment = { submarine_2 = { amount = 1 owner = PRU } } }
+			ship = { name = "BAP Islay" definition = submarine equipment = { submarine_2 = { amount = 1 owner = PRU } } }
+			ship = { name = "BAP Arica" definition = submarine equipment = { submarine_2 = { amount = 1 owner = PRU } } }
+		}
+	}
+}

@@ -1,0 +1,22 @@
+# Германия: военно-воздушные силы на 1 января 2027 года
+air_wings = {
+	43 = { # Bayern
+		small_plane_airframe_3 = { owner = "GER" amount = 48 version_name = "Typhoon" }
+		medium_plane_airframe_1 = { owner = "GER" amount = 24 version_name = "Tornado IDS" }
+	}
+	966 = { # Koln-Bonn
+		small_plane_airframe_3 = { owner = "GER" amount = 48 version_name = "Typhoon" }
+		small_plane_airframe_4 = { owner = "GER" amount = 8 version_name = "F-35A" }
+		medium_plane_airframe_1 = { owner = "GER" amount = 24 version_name = "Tornado IDS" }
+	}
+	539 = { # Mecklenburg
+		small_plane_airframe_3 = { owner = "GER" amount = 24 version_name = "Typhoon" }
+	}
+	37 = { # Schleswig-Holstein
+		large_plane_maritime_patrol_plane_airframe_2 = { owner = "GER" amount = 8 version_name = "P-8A Poseidon" }
+		medium_plane_airframe_1 = { owner = "GER" amount = 24 version_name = "Tornado IDS" }
+	}
+	38 = { # Niedersachsen
+		transport_plane_equipment_2 = { owner = "GER" amount = 36 }
+	}
+}

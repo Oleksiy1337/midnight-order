@@ -1,0 +1,92 @@
+# Япония: военно-морской флот на 1 января 2027 года
+units = {
+	fleet = {
+		name = "Морские силы самообороны"
+		naval_base = 9998
+		task_force = {
+			name = "1-я флотилия эскорта"
+			location = 9998
+			ship = { name = "JS Идзумо" definition = carrier equipment = { carrier_2 = { amount = 1 owner = JAP } } air_wings = { cv_fighter_equipment_3 = { owner = "JAP" amount = 12 } } }
+			ship = { name = "JS Мая" definition = heavy_cruiser equipment = { heavy_cruiser_4 = { amount = 1 owner = JAP } } }
+			ship = { name = "JS Кирисима" definition = heavy_cruiser equipment = { heavy_cruiser_3 = { amount = 1 owner = JAP } } }
+			ship = { name = "JS Асахи" definition = destroyer equipment = { destroyer_4 = { amount = 1 owner = JAP } } }
+			ship = { name = "JS Терудзуки" definition = destroyer equipment = { destroyer_4 = { amount = 1 owner = JAP } } }
+			ship = { name = "JS Мурасаме" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = JAP } } }
+			ship = { name = "JS Икадзути" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = JAP } } }
+			ship = { name = "JS Таканами" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = JAP } } }
+		}
+		task_force = {
+			name = "2-я флотилия эскорта"
+			location = 1025
+			ship = { name = "JS Исэ" definition = carrier equipment = { carrier_1 = { amount = 1 owner = JAP } } }
+			ship = { name = "JS Хагуро" definition = heavy_cruiser equipment = { heavy_cruiser_4 = { amount = 1 owner = JAP } } }
+			ship = { name = "JS Асигара" definition = heavy_cruiser equipment = { heavy_cruiser_4 = { amount = 1 owner = JAP } } }
+			ship = { name = "JS Конго" definition = heavy_cruiser equipment = { heavy_cruiser_3 = { amount = 1 owner = JAP } } }
+			ship = { name = "JS Акидзуки" definition = destroyer equipment = { destroyer_4 = { amount = 1 owner = JAP } } }
+			ship = { name = "JS Сирануи" definition = destroyer equipment = { destroyer_4 = { amount = 1 owner = JAP } } }
+			ship = { name = "JS Харусамэ" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = JAP } } }
+			ship = { name = "JS Ариакэ" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = JAP } } }
+		}
+		task_force = {
+			name = "3-я флотилия эскорта"
+			location = 7072
+			ship = { name = "JS Хюга" definition = carrier equipment = { carrier_1 = { amount = 1 owner = JAP } } }
+			ship = { name = "JS Атаго" definition = heavy_cruiser equipment = { heavy_cruiser_4 = { amount = 1 owner = JAP } } }
+			ship = { name = "JS Мёко" definition = heavy_cruiser equipment = { heavy_cruiser_3 = { amount = 1 owner = JAP } } }
+			ship = { name = "JS Фуюдзуки" definition = destroyer equipment = { destroyer_4 = { amount = 1 owner = JAP } } }
+			ship = { name = "JS Макинами" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = JAP } } }
+			ship = { name = "JS Судзунами" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = JAP } } }
+		}
+		task_force = {
+			name = "4-я флотилия эскорта"
+			location = 1092
+			ship = { name = "JS Кага" definition = carrier equipment = { carrier_2 = { amount = 1 owner = JAP } } air_wings = { cv_fighter_equipment_3 = { owner = "JAP" amount = 12 } } }
+			ship = { name = "JS Тёкай" definition = heavy_cruiser equipment = { heavy_cruiser_3 = { amount = 1 owner = JAP } } }
+			ship = { name = "JS Судзуцуки" definition = destroyer equipment = { destroyer_4 = { amount = 1 owner = JAP } } }
+			ship = { name = "JS Инадзума" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = JAP } } }
+			ship = { name = "JS Самидарэ" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = JAP } } }
+			ship = { name = "JS Садзанами" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = JAP } } }
+		}
+		task_force = {
+			name = "Фрегаты береговой обороны"
+			location = 9998
+			ship = { name = "JS Могами" definition = destroyer equipment = { destroyer_4 = { amount = 1 owner = JAP } } }
+			ship = { name = "JS Кумано" definition = destroyer equipment = { destroyer_4 = { amount = 1 owner = JAP } } }
+			ship = { name = "JS Носиро" definition = destroyer equipment = { destroyer_4 = { amount = 1 owner = JAP } } }
+			ship = { name = "JS Микума" definition = destroyer equipment = { destroyer_4 = { amount = 1 owner = JAP } } }
+			ship = { name = "JS Яхаги" definition = destroyer equipment = { destroyer_4 = { amount = 1 owner = JAP } } }
+			ship = { name = "JS Агано" definition = destroyer equipment = { destroyer_4 = { amount = 1 owner = JAP } } }
+			ship = { name = "JS Ниёдо" definition = destroyer equipment = { destroyer_4 = { amount = 1 owner = JAP } } }
+			ship = { name = "JS Юбэцу" definition = destroyer equipment = { destroyer_4 = { amount = 1 owner = JAP } } }
+			ship = { name = "JS Натори" definition = destroyer equipment = { destroyer_4 = { amount = 1 owner = JAP } } }
+			ship = { name = "JS Нагара" definition = destroyer equipment = { destroyer_4 = { amount = 1 owner = JAP } } }
+		}
+		task_force = {
+			name = "Подводные силы"
+			location = 1092
+			ship = { name = "JS Тайгэй" definition = submarine equipment = { submarine_4 = { amount = 1 owner = JAP } } }
+			ship = { name = "JS Хакугэй" definition = submarine equipment = { submarine_4 = { amount = 1 owner = JAP } } }
+			ship = { name = "JS Дзингэй" definition = submarine equipment = { submarine_4 = { amount = 1 owner = JAP } } }
+			ship = { name = "JS Райгэй" definition = submarine equipment = { submarine_4 = { amount = 1 owner = JAP } } }
+			ship = { name = "JS Тёгэй" definition = submarine equipment = { submarine_4 = { amount = 1 owner = JAP } } }
+			ship = { name = "JS Сорю" definition = submarine equipment = { submarine_3 = { amount = 1 owner = JAP } } }
+			ship = { name = "JS Унрю" definition = submarine equipment = { submarine_3 = { amount = 1 owner = JAP } } }
+			ship = { name = "JS Хакурю" definition = submarine equipment = { submarine_3 = { amount = 1 owner = JAP } } }
+			ship = { name = "JS Кэнрю" definition = submarine equipment = { submarine_3 = { amount = 1 owner = JAP } } }
+			ship = { name = "JS Дзуйрю" definition = submarine equipment = { submarine_3 = { amount = 1 owner = JAP } } }
+			ship = { name = "JS Кокурю" definition = submarine equipment = { submarine_3 = { amount = 1 owner = JAP } } }
+			ship = { name = "JS Дзинрю" definition = submarine equipment = { submarine_3 = { amount = 1 owner = JAP } } }
+			ship = { name = "JS Сэкирю" definition = submarine equipment = { submarine_3 = { amount = 1 owner = JAP } } }
+			ship = { name = "JS Сэйрю" definition = submarine equipment = { submarine_3 = { amount = 1 owner = JAP } } }
+			ship = { name = "JS Сёрю" definition = submarine equipment = { submarine_3 = { amount = 1 owner = JAP } } }
+			ship = { name = "JS Орю" definition = submarine equipment = { submarine_3 = { amount = 1 owner = JAP } } }
+			ship = { name = "JS Торю" definition = submarine equipment = { submarine_3 = { amount = 1 owner = JAP } } }
+			ship = { name = "JS Митисио" definition = submarine equipment = { submarine_2 = { amount = 1 owner = JAP } } }
+			ship = { name = "JS Макисио" definition = submarine equipment = { submarine_2 = { amount = 1 owner = JAP } } }
+			ship = { name = "JS Исосио" definition = submarine equipment = { submarine_2 = { amount = 1 owner = JAP } } }
+			ship = { name = "JS Нарусио" definition = submarine equipment = { submarine_2 = { amount = 1 owner = JAP } } }
+			ship = { name = "JS Куросио" definition = submarine equipment = { submarine_2 = { amount = 1 owner = JAP } } }
+			ship = { name = "JS Такасио" definition = submarine equipment = { submarine_2 = { amount = 1 owner = JAP } } }
+		}
+	}
+}

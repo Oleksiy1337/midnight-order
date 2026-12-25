@@ -1,0 +1,179 @@
+# Китай: военно-морской флот на 1 января 2027 года
+units = {
+	fleet = {
+		name = "Восточный флот"
+		naval_base = 9974
+		task_force = {
+			name = "Ударная группа Восточного флота"
+			location = 9974
+			ship = { name = "Наньчан" definition = heavy_cruiser equipment = { heavy_cruiser_4 = { amount = 1 owner = CHI } } }
+			ship = { name = "Ухань" definition = heavy_cruiser equipment = { heavy_cruiser_4 = { amount = 1 owner = CHI } } }
+			ship = { name = "Нанкин" definition = destroyer equipment = { destroyer_4 = { amount = 1 owner = CHI } } }
+			ship = { name = "Цзыбо" definition = destroyer equipment = { destroyer_4 = { amount = 1 owner = CHI } } }
+			ship = { name = "Хуайнань" definition = destroyer equipment = { destroyer_4 = { amount = 1 owner = CHI } } }
+			ship = { name = "Сямынь" definition = destroyer equipment = { destroyer_4 = { amount = 1 owner = CHI } } }
+			ship = { name = "Тайюань" definition = destroyer equipment = { destroyer_4 = { amount = 1 owner = CHI } } }
+			ship = { name = "Лишуй" definition = destroyer equipment = { destroyer_4 = { amount = 1 owner = CHI } } }
+			ship = { name = "Сучжоу" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = CHI } } }
+			ship = { name = "Жичжао" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = CHI } } }
+			ship = { name = "Аньян" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = CHI } } }
+			ship = { name = "Биньчжоу" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = CHI } } }
+			ship = { name = "Наньтун" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = CHI } } }
+			ship = { name = "Сюйчжоу" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = CHI } } }
+			ship = { name = "Яньтай" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = CHI } } }
+			ship = { name = "Цзинчжоу" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = CHI } } }
+			ship = { name = "Циньчжоу" definition = destroyer equipment = { destroyer_4 = { amount = 1 owner = CHI } } }
+		}
+		task_force = {
+			name = "Амфибийная группа"
+			location = 9974
+			ship = { name = "Гуанси" definition = carrier equipment = { carrier_2 = { amount = 1 owner = CHI } } }
+			ship = { name = "Сычуань" definition = carrier equipment = { carrier_2 = { amount = 1 owner = CHI } } }
+			ship = { name = "Аньхой" definition = carrier equipment = { carrier_2 = { amount = 1 owner = CHI } } }
+			ship = { name = "Чанчунь" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = CHI } } }
+			ship = { name = "Чжэнчжоу" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = CHI } } }
+			ship = { name = "Цзинань" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = CHI } } }
+			ship = { name = "Сиань" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = CHI } } }
+		}
+		task_force = {
+			name = "Корветы Восточного флота"
+			location = 4196
+			ship = { name = "Баодин" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = CHI } } }
+			ship = { name = "Хэцзэ" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = CHI } } }
+			ship = { name = "Чжоукоу" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = CHI } } }
+			ship = { name = "Синьюй" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = CHI } } }
+			ship = { name = "Лоян-2" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = CHI } } }
+			ship = { name = "Дэян" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = CHI } } }
+			ship = { name = "Наньянь" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = CHI } } }
+			ship = { name = "Ибинь" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = CHI } } }
+		}
+		task_force = {
+			name = "Подводные силы Восточного флота"
+			location = 9974
+			ship = { name = "Чанчэн-226" definition = submarine equipment = { submarine_3 = { amount = 1 owner = CHI } } }
+			ship = { name = "Чанчэн-227" definition = submarine equipment = { submarine_3 = { amount = 1 owner = CHI } } }
+			ship = { name = "Чанчэн-228" definition = submarine equipment = { submarine_3 = { amount = 1 owner = CHI } } }
+			ship = { name = "Чанчэн-229" definition = submarine equipment = { submarine_3 = { amount = 1 owner = CHI } } }
+			ship = { name = "Чанчэн-230" definition = submarine equipment = { submarine_3 = { amount = 1 owner = CHI } } }
+			ship = { name = "Чанчэн-231" definition = submarine equipment = { submarine_3 = { amount = 1 owner = CHI } } }
+			ship = { name = "Чанчэн-332" definition = submarine equipment = { submarine_3 = { amount = 1 owner = CHI } } }
+			ship = { name = "Чанчэн-333" definition = submarine equipment = { submarine_3 = { amount = 1 owner = CHI } } }
+			ship = { name = "Юаньчжэн-66" definition = submarine equipment = { submarine_2 = { amount = 1 owner = CHI } } }
+			ship = { name = "Юаньчжэн-67" definition = submarine equipment = { submarine_2 = { amount = 1 owner = CHI } } }
+			ship = { name = "Юаньчжэн-68" definition = submarine equipment = { submarine_2 = { amount = 1 owner = CHI } } }
+			ship = { name = "Юаньчжэн-69" definition = submarine equipment = { submarine_2 = { amount = 1 owner = CHI } } }
+		}
+	}
+	fleet = {
+		name = "Южный флот"
+		naval_base = 11981
+		task_force = {
+			name = "Ударная группа «Шаньдун»"
+			location = 11981
+			ship = { name = "Шаньдун" definition = carrier equipment = { carrier_2 = { amount = 1 owner = CHI } } air_wings = { cv_fighter_equipment_2 = { owner = "CHI" amount = 30 } } }
+			ship = { name = "Далянь" definition = heavy_cruiser equipment = { heavy_cruiser_4 = { amount = 1 owner = CHI } } }
+			ship = { name = "Яньань" definition = heavy_cruiser equipment = { heavy_cruiser_4 = { amount = 1 owner = CHI } } }
+			ship = { name = "Цзуньи" definition = heavy_cruiser equipment = { heavy_cruiser_4 = { amount = 1 owner = CHI } } }
+			ship = { name = "Сяньян" definition = heavy_cruiser equipment = { heavy_cruiser_4 = { amount = 1 owner = CHI } } }
+			ship = { name = "Куньмин" definition = destroyer equipment = { destroyer_4 = { amount = 1 owner = CHI } } }
+			ship = { name = "Чанша" definition = destroyer equipment = { destroyer_4 = { amount = 1 owner = CHI } } }
+			ship = { name = "Хэфэй" definition = destroyer equipment = { destroyer_4 = { amount = 1 owner = CHI } } }
+			ship = { name = "Гуйян" definition = destroyer equipment = { destroyer_4 = { amount = 1 owner = CHI } } }
+			ship = { name = "Наньнин" definition = destroyer equipment = { destroyer_4 = { amount = 1 owner = CHI } } }
+			ship = { name = "Гуйлинь" definition = destroyer equipment = { destroyer_4 = { amount = 1 owner = CHI } } }
+			ship = { name = "Хуаншань" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = CHI } } }
+			ship = { name = "Юньчэн" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = CHI } } }
+			ship = { name = "Юйлинь" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = CHI } } }
+			ship = { name = "Хэншуй" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = CHI } } }
+			ship = { name = "Лючжоу" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = CHI } } }
+			ship = { name = "Саньмэнься" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = CHI } } }
+		}
+		task_force = {
+			name = "Ударная группа «Фуцзянь»"
+			location = 11981
+			ship = { name = "Фуцзянь" definition = carrier equipment = { carrier_3 = { amount = 1 owner = CHI } } air_wings = { cv_fighter_equipment_2 = { owner = "CHI" amount = 40 } } }
+			ship = { name = "Чжаньцзян" definition = destroyer equipment = { destroyer_4 = { amount = 1 owner = CHI } } }
+			ship = { name = "Баотоу" definition = destroyer equipment = { destroyer_4 = { amount = 1 owner = CHI } } }
+			ship = { name = "Шаосин" definition = destroyer equipment = { destroyer_4 = { amount = 1 owner = CHI } } }
+			ship = { name = "Чэнду" definition = destroyer equipment = { destroyer_4 = { amount = 1 owner = CHI } } }
+			ship = { name = "Лохэ" definition = destroyer equipment = { destroyer_4 = { amount = 1 owner = CHI } } }
+			ship = { name = "Хайнань" definition = carrier equipment = { carrier_2 = { amount = 1 owner = CHI } } }
+			ship = { name = "Хубэй" definition = carrier equipment = { carrier_2 = { amount = 1 owner = CHI } } }
+		}
+		task_force = {
+			name = "Корветы Южного флота"
+			location = 11981
+			ship = { name = "Хуэйчжоу" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = CHI } } }
+			ship = { name = "Мэйчжоу" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = CHI } } }
+			ship = { name = "Байсэ" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = CHI } } }
+			ship = { name = "Цзеян" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = CHI } } }
+			ship = { name = "Цинъюань" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = CHI } } }
+			ship = { name = "Чаочжоу" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = CHI } } }
+			ship = { name = "Лючжоу-2" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = CHI } } }
+		}
+		task_force = {
+			name = "Подводные силы Южного флота"
+			location = 11981
+			ship = { name = "Чанчжэн-9" definition = submarine equipment = { submarine_3 = { amount = 1 owner = CHI } } }
+			ship = { name = "Чанчжэн-10" definition = submarine equipment = { submarine_3 = { amount = 1 owner = CHI } } }
+			ship = { name = "Чанчжэн-11" definition = submarine equipment = { submarine_3 = { amount = 1 owner = CHI } } }
+			ship = { name = "Чанчжэн-12" definition = submarine equipment = { submarine_3 = { amount = 1 owner = CHI } } }
+			ship = { name = "Чанчжэн-18" definition = submarine equipment = { submarine_3 = { amount = 1 owner = CHI } } }
+			ship = { name = "Чанчжэн-21" definition = submarine equipment = { submarine_3 = { amount = 1 owner = CHI } } }
+			ship = { name = "Чанчжэн-14" definition = submarine equipment = { submarine_4 = { amount = 1 owner = CHI } } }
+			ship = { name = "Чанчжэн-15" definition = submarine equipment = { submarine_4 = { amount = 1 owner = CHI } } }
+			ship = { name = "Чанчжэн-16" definition = submarine equipment = { submarine_4 = { amount = 1 owner = CHI } } }
+			ship = { name = "Чанчжэн-22" definition = submarine equipment = { submarine_4 = { amount = 1 owner = CHI } } }
+			ship = { name = "Чанчжэн-23" definition = submarine equipment = { submarine_4 = { amount = 1 owner = CHI } } }
+			ship = { name = "Чанчэн-334" definition = submarine equipment = { submarine_3 = { amount = 1 owner = CHI } } }
+			ship = { name = "Чанчэн-335" definition = submarine equipment = { submarine_3 = { amount = 1 owner = CHI } } }
+			ship = { name = "Чанчэн-336" definition = submarine equipment = { submarine_3 = { amount = 1 owner = CHI } } }
+			ship = { name = "Чанчэн-337" definition = submarine equipment = { submarine_3 = { amount = 1 owner = CHI } } }
+		}
+	}
+	fleet = {
+		name = "Северный флот"
+		naval_base = 10000
+		task_force = {
+			name = "Ударная группа «Ляонин»"
+			location = 10000
+			ship = { name = "Ляонин" definition = carrier equipment = { carrier_2 = { amount = 1 owner = CHI } } air_wings = { cv_fighter_equipment_2 = { owner = "CHI" amount = 24 } } }
+			ship = { name = "Лхаса" definition = heavy_cruiser equipment = { heavy_cruiser_4 = { amount = 1 owner = CHI } } }
+			ship = { name = "Аньшань" definition = heavy_cruiser equipment = { heavy_cruiser_4 = { amount = 1 owner = CHI } } }
+			ship = { name = "Синин" definition = destroyer equipment = { destroyer_4 = { amount = 1 owner = CHI } } }
+			ship = { name = "Урумчи" definition = destroyer equipment = { destroyer_4 = { amount = 1 owner = CHI } } }
+			ship = { name = "Циндао" definition = destroyer equipment = { destroyer_4 = { amount = 1 owner = CHI } } }
+			ship = { name = "Цицикар" definition = destroyer equipment = { destroyer_4 = { amount = 1 owner = CHI } } }
+			ship = { name = "Таншань" definition = destroyer equipment = { destroyer_4 = { amount = 1 owner = CHI } } }
+			ship = { name = "Кайфэн" definition = destroyer equipment = { destroyer_4 = { amount = 1 owner = CHI } } }
+			ship = { name = "Харбин" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = CHI } } }
+			ship = { name = "Гуанчжоу" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = CHI } } }
+			ship = { name = "Вэйфан" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = CHI } } }
+			ship = { name = "Линьи" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = CHI } } }
+			ship = { name = "Жичжао-2" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = CHI } } }
+			ship = { name = "Хандань" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = CHI } } }
+			ship = { name = "Даньдун" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = CHI } } }
+		}
+		task_force = {
+			name = "Корветы Северного флота"
+			location = 1150
+			ship = { name = "Датун" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = CHI } } }
+			ship = { name = "Инкоу" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = CHI } } }
+			ship = { name = "Чаоян" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = CHI } } }
+			ship = { name = "Удалянчи" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = CHI } } }
+			ship = { name = "Дунъин" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = CHI } } }
+		}
+		task_force = {
+			name = "Подводные силы Северного флота"
+			location = 10000
+			ship = { name = "Чанчжэн-7" definition = submarine equipment = { submarine_4 = { amount = 1 owner = CHI } } }
+			ship = { name = "Чанчжэн-8" definition = submarine equipment = { submarine_4 = { amount = 1 owner = CHI } } }
+			ship = { name = "Чанчжэн-13" definition = submarine equipment = { submarine_4 = { amount = 1 owner = CHI } } }
+			ship = { name = "Чанчэн-338" definition = submarine equipment = { submarine_3 = { amount = 1 owner = CHI } } }
+			ship = { name = "Чанчэн-339" definition = submarine equipment = { submarine_3 = { amount = 1 owner = CHI } } }
+			ship = { name = "Чанчэн-340" definition = submarine equipment = { submarine_3 = { amount = 1 owner = CHI } } }
+			ship = { name = "Юаньчжэн-70" definition = submarine equipment = { submarine_2 = { amount = 1 owner = CHI } } }
+			ship = { name = "Юаньчжэн-71" definition = submarine equipment = { submarine_2 = { amount = 1 owner = CHI } } }
+		}
+	}
+}

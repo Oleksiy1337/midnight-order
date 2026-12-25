@@ -1,0 +1,19 @@
+# Великобритания: военно-воздушные силы на 1 января 2027 года
+air_wings = {
+	1191 = { # East Midlands
+		small_plane_airframe_3 = { owner = "ENG" amount = 60 version_name = "Typhoon" }
+	}
+	1195 = { # Aberdenshire
+		small_plane_airframe_3 = { owner = "ENG" amount = 48 version_name = "Typhoon" }
+		large_plane_maritime_patrol_plane_airframe_2 = { owner = "ENG" amount = 9 version_name = "P-8A Poseidon" }
+	}
+	12 = { # West Midlands
+		transport_plane_equipment_2 = { owner = "ENG" amount = 30 }
+	}
+	812 = { # Cyprus British Territory
+		small_plane_airframe_3 = { owner = "ENG" amount = 12 version_name = "Typhoon" }
+	}
+	26 = { # Falkland Islands
+		small_plane_airframe_3 = { owner = "ENG" amount = 4 version_name = "Typhoon" }
+	}
+}

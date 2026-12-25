@@ -1,0 +1,151 @@
+# Ливан: сухопутные силы на 1 января 2027 года. Замысел и источники: docs/ARMIES.md
+division_template = {
+	name = "Механизированная бригада"
+
+	regiments = {
+		mo_apc_infantry = { x = 0 y = 0 }
+		mo_apc_infantry = { x = 0 y = 1 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		medium_armor = { x = 2 y = 0 }
+		artillery_brigade = { x = 3 y = 0 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+	}
+}
+
+division_template = {
+	name = "Пехотная бригада"
+
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 0 y = 3 }
+		artillery_brigade = { x = 1 y = 0 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+	}
+}
+
+division_template = {
+	name = "Полк специальных сил"
+
+	regiments = {
+		paratrooper = { x = 0 y = 0 }
+		paratrooper = { x = 0 y = 1 }
+		paratrooper = { x = 0 y = 2 }
+	}
+	support = {
+		recon = { x = 0 y = 0 }
+	}
+}
+
+units = {
+	division = {
+		name = "3-я механизированная бригада"
+		location = 792
+		division_template = "Механизированная бригада"
+		force_equipment_variants = { mo_mbt_1960 = { owner = "LEB" } infantry_equipment_1 = { owner = "LEB" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 0.8
+	}
+	division = {
+		name = "Республиканская гвардия"
+		location = 792
+		division_template = "Механизированная бригада"
+		force_equipment_variants = { mo_mbt_1960 = { owner = "LEB" } infantry_equipment_1 = { owner = "LEB" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 0.8
+	}
+	division = {
+		name = "1-я механизированная бригада"
+		location = 13278
+		division_template = "Механизированная бригада"
+		force_equipment_variants = { mo_mbt_1960 = { owner = "LEB" } infantry_equipment_1 = { owner = "LEB" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 0.8
+	}
+	division = {
+		name = "7-я механизированная бригада"
+		location = 13278
+		division_template = "Механизированная бригада"
+		force_equipment_variants = { mo_mbt_1960 = { owner = "LEB" } infantry_equipment_1 = { owner = "LEB" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 0.8
+	}
+	division = {
+		name = "10-я механизированная бригада"
+		location = 13278
+		division_template = "Механизированная бригада"
+		force_equipment_variants = { mo_mbt_1960 = { owner = "LEB" } infantry_equipment_1 = { owner = "LEB" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 0.8
+	}
+	division = {
+		name = "11-я механизированная бригада"
+		location = 792
+		division_template = "Механизированная бригада"
+		force_equipment_variants = { mo_mbt_1960 = { owner = "LEB" } infantry_equipment_1 = { owner = "LEB" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 0.8
+	}
+	division = {
+		name = "5-я пехотная бригада"
+		location = 13278
+		division_template = "Пехотная бригада"
+		force_equipment_variants = { infantry_equipment_1 = { owner = "LEB" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 0.8
+	}
+	division = {
+		name = "2-я пехотная бригада"
+		location = 792
+		division_template = "Пехотная бригада"
+		force_equipment_variants = { infantry_equipment_1 = { owner = "LEB" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 0.8
+	}
+	division = {
+		name = "9-я пехотная бригада"
+		location = 792
+		division_template = "Пехотная бригада"
+		force_equipment_variants = { infantry_equipment_1 = { owner = "LEB" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 0.8
+	}
+	division = {
+		name = "Полк специальных сил"
+		location = 792
+		division_template = "Полк специальных сил"
+		force_equipment_variants = { infantry_equipment_1 = { owner = "LEB" } }
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.8
+	}
+}
+
+# Заводы, которые уже работают на армию
+instant_effect = {
+	add_equipment_production = {
+		equipment = {
+			type = mo_mbt_1980
+			creator = "LEB"
+		}
+		requested_factories = 1
+		progress = 0.2
+		efficiency = 60
+	}
+	add_equipment_production = {
+		equipment = {
+			type = mo_apc_eq_1978
+			creator = "LEB"
+		}
+		requested_factories = 1
+		progress = 0.2
+		efficiency = 60
+	}
+}

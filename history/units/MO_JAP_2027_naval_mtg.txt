@@ -1,0 +1,92 @@
+# Япония: военно-морской флот на 1 января 2027 года
+units = {
+	fleet = {
+		name = "Морские силы самообороны"
+		naval_base = 9998
+		task_force = {
+			name = "1-я флотилия эскорта"
+			location = 9998
+			ship = { name = "JS Идзумо" definition = carrier start_experience_factor = 0.2 equipment = { ship_hull_carrier_2 = { amount = 1 owner = JAP version_name = "Тип «Идзумо»" } } air_wings = { cv_small_plane_airframe_4 = { owner = "JAP" amount = 12 version_name = "F-35B" } } }
+			ship = { name = "JS Мая" definition = heavy_cruiser start_experience_factor = 0.2 equipment = { ship_hull_cruiser_4 = { amount = 1 owner = JAP version_name = "Тип «Майя» и «Атаго»" } } }
+			ship = { name = "JS Кирисима" definition = heavy_cruiser start_experience_factor = 0.2 equipment = { ship_hull_cruiser_3 = { amount = 1 owner = JAP version_name = "Тип «Конго»" } } }
+			ship = { name = "JS Асахи" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_4 = { amount = 1 owner = JAP version_name = "Тип «Асахи» и «Акидзуки»" } } }
+			ship = { name = "JS Терудзуки" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_4 = { amount = 1 owner = JAP version_name = "Тип «Асахи» и «Акидзуки»" } } }
+			ship = { name = "JS Мурасаме" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = JAP version_name = "Тип «Таканами» и «Мурасаме»" } } }
+			ship = { name = "JS Икадзути" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = JAP version_name = "Тип «Таканами» и «Мурасаме»" } } }
+			ship = { name = "JS Таканами" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = JAP version_name = "Тип «Таканами» и «Мурасаме»" } } }
+		}
+		task_force = {
+			name = "2-я флотилия эскорта"
+			location = 1025
+			ship = { name = "JS Исэ" definition = carrier start_experience_factor = 0.2 equipment = { ship_hull_carrier_1 = { amount = 1 owner = JAP version_name = "Тип «Хюга»" } } }
+			ship = { name = "JS Хагуро" definition = heavy_cruiser start_experience_factor = 0.2 equipment = { ship_hull_cruiser_4 = { amount = 1 owner = JAP version_name = "Тип «Майя» и «Атаго»" } } }
+			ship = { name = "JS Асигара" definition = heavy_cruiser start_experience_factor = 0.2 equipment = { ship_hull_cruiser_4 = { amount = 1 owner = JAP version_name = "Тип «Майя» и «Атаго»" } } }
+			ship = { name = "JS Конго" definition = heavy_cruiser start_experience_factor = 0.2 equipment = { ship_hull_cruiser_3 = { amount = 1 owner = JAP version_name = "Тип «Конго»" } } }
+			ship = { name = "JS Акидзуки" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_4 = { amount = 1 owner = JAP version_name = "Тип «Асахи» и «Акидзуки»" } } }
+			ship = { name = "JS Сирануи" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_4 = { amount = 1 owner = JAP version_name = "Тип «Асахи» и «Акидзуки»" } } }
+			ship = { name = "JS Харусамэ" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = JAP version_name = "Тип «Таканами» и «Мурасаме»" } } }
+			ship = { name = "JS Ариакэ" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = JAP version_name = "Тип «Таканами» и «Мурасаме»" } } }
+		}
+		task_force = {
+			name = "3-я флотилия эскорта"
+			location = 7072
+			ship = { name = "JS Хюга" definition = carrier start_experience_factor = 0.2 equipment = { ship_hull_carrier_1 = { amount = 1 owner = JAP version_name = "Тип «Хюга»" } } }
+			ship = { name = "JS Атаго" definition = heavy_cruiser start_experience_factor = 0.2 equipment = { ship_hull_cruiser_4 = { amount = 1 owner = JAP version_name = "Тип «Майя» и «Атаго»" } } }
+			ship = { name = "JS Мёко" definition = heavy_cruiser start_experience_factor = 0.2 equipment = { ship_hull_cruiser_3 = { amount = 1 owner = JAP version_name = "Тип «Конго»" } } }
+			ship = { name = "JS Фуюдзуки" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_4 = { amount = 1 owner = JAP version_name = "Тип «Асахи» и «Акидзуки»" } } }
+			ship = { name = "JS Макинами" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = JAP version_name = "Тип «Таканами» и «Мурасаме»" } } }
+			ship = { name = "JS Судзунами" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = JAP version_name = "Тип «Таканами» и «Мурасаме»" } } }
+		}
+		task_force = {
+			name = "4-я флотилия эскорта"
+			location = 1092
+			ship = { name = "JS Кага" definition = carrier start_experience_factor = 0.2 equipment = { ship_hull_carrier_2 = { amount = 1 owner = JAP version_name = "Тип «Идзумо»" } } air_wings = { cv_small_plane_airframe_4 = { owner = "JAP" amount = 12 version_name = "F-35B" } } }
+			ship = { name = "JS Тёкай" definition = heavy_cruiser start_experience_factor = 0.2 equipment = { ship_hull_cruiser_3 = { amount = 1 owner = JAP version_name = "Тип «Конго»" } } }
+			ship = { name = "JS Судзуцуки" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_4 = { amount = 1 owner = JAP version_name = "Тип «Асахи» и «Акидзуки»" } } }
+			ship = { name = "JS Инадзума" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = JAP version_name = "Тип «Таканами» и «Мурасаме»" } } }
+			ship = { name = "JS Самидарэ" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = JAP version_name = "Тип «Таканами» и «Мурасаме»" } } }
+			ship = { name = "JS Садзанами" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = JAP version_name = "Тип «Таканами» и «Мурасаме»" } } }
+		}
+		task_force = {
+			name = "Фрегаты береговой обороны"
+			location = 9998
+			ship = { name = "JS Могами" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_4 = { amount = 1 owner = JAP version_name = "Тип «Могами»" } } }
+			ship = { name = "JS Кумано" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_4 = { amount = 1 owner = JAP version_name = "Тип «Могами»" } } }
+			ship = { name = "JS Носиро" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_4 = { amount = 1 owner = JAP version_name = "Тип «Могами»" } } }
+			ship = { name = "JS Микума" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_4 = { amount = 1 owner = JAP version_name = "Тип «Могами»" } } }
+			ship = { name = "JS Яхаги" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_4 = { amount = 1 owner = JAP version_name = "Тип «Могами»" } } }
+			ship = { name = "JS Агано" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_4 = { amount = 1 owner = JAP version_name = "Тип «Могами»" } } }
+			ship = { name = "JS Ниёдо" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_4 = { amount = 1 owner = JAP version_name = "Тип «Могами»" } } }
+			ship = { name = "JS Юбэцу" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_4 = { amount = 1 owner = JAP version_name = "Тип «Могами»" } } }
+			ship = { name = "JS Натори" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_4 = { amount = 1 owner = JAP version_name = "Тип «Могами»" } } }
+			ship = { name = "JS Нагара" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_4 = { amount = 1 owner = JAP version_name = "Тип «Могами»" } } }
+		}
+		task_force = {
+			name = "Подводные силы"
+			location = 1092
+			ship = { name = "JS Тайгэй" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_4 = { amount = 1 owner = JAP version_name = "Тип «Тайгэй»" } } }
+			ship = { name = "JS Хакугэй" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_4 = { amount = 1 owner = JAP version_name = "Тип «Тайгэй»" } } }
+			ship = { name = "JS Дзингэй" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_4 = { amount = 1 owner = JAP version_name = "Тип «Тайгэй»" } } }
+			ship = { name = "JS Райгэй" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_4 = { amount = 1 owner = JAP version_name = "Тип «Тайгэй»" } } }
+			ship = { name = "JS Тёгэй" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_4 = { amount = 1 owner = JAP version_name = "Тип «Тайгэй»" } } }
+			ship = { name = "JS Сорю" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_3 = { amount = 1 owner = JAP version_name = "Тип «Сорю»" } } }
+			ship = { name = "JS Унрю" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_3 = { amount = 1 owner = JAP version_name = "Тип «Сорю»" } } }
+			ship = { name = "JS Хакурю" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_3 = { amount = 1 owner = JAP version_name = "Тип «Сорю»" } } }
+			ship = { name = "JS Кэнрю" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_3 = { amount = 1 owner = JAP version_name = "Тип «Сорю»" } } }
+			ship = { name = "JS Дзуйрю" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_3 = { amount = 1 owner = JAP version_name = "Тип «Сорю»" } } }
+			ship = { name = "JS Кокурю" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_3 = { amount = 1 owner = JAP version_name = "Тип «Сорю»" } } }
+			ship = { name = "JS Дзинрю" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_3 = { amount = 1 owner = JAP version_name = "Тип «Сорю»" } } }
+			ship = { name = "JS Сэкирю" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_3 = { amount = 1 owner = JAP version_name = "Тип «Сорю»" } } }
+			ship = { name = "JS Сэйрю" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_3 = { amount = 1 owner = JAP version_name = "Тип «Сорю»" } } }
+			ship = { name = "JS Сёрю" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_3 = { amount = 1 owner = JAP version_name = "Тип «Сорю»" } } }
+			ship = { name = "JS Орю" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_3 = { amount = 1 owner = JAP version_name = "Тип «Сорю»" } } }
+			ship = { name = "JS Торю" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_3 = { amount = 1 owner = JAP version_name = "Тип «Сорю»" } } }
+			ship = { name = "JS Митисио" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_2 = { amount = 1 owner = JAP version_name = "Тип «Оясио»" } } }
+			ship = { name = "JS Макисио" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_2 = { amount = 1 owner = JAP version_name = "Тип «Оясио»" } } }
+			ship = { name = "JS Исосио" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_2 = { amount = 1 owner = JAP version_name = "Тип «Оясио»" } } }
+			ship = { name = "JS Нарусио" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_2 = { amount = 1 owner = JAP version_name = "Тип «Оясио»" } } }
+			ship = { name = "JS Куросио" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_2 = { amount = 1 owner = JAP version_name = "Тип «Оясио»" } } }
+			ship = { name = "JS Такасио" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_2 = { amount = 1 owner = JAP version_name = "Тип «Оясио»" } } }
+		}
+	}
+}

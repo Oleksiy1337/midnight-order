@@ -1,0 +1,21 @@
+# Аргентина: военно-морской флот на 1 января 2027 года
+units = {
+	fleet = {
+		name = "Военно-морские силы Аргентины"
+		naval_base = 1639
+		task_force = {
+			name = "Главные силы"
+			location = 1639
+			ship = { name = "ARA Almirante Brown" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = ARG } } }
+			ship = { name = "ARA La Argentina" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = ARG } } }
+			ship = { name = "ARA Heroína" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = ARG } } }
+			ship = { name = "ARA Sarandí" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = ARG } } }
+			ship = { name = "ARA Espora" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = ARG } } }
+			ship = { name = "ARA Rosales" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = ARG } } }
+			ship = { name = "ARA Spiro" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = ARG } } }
+			ship = { name = "ARA Parker" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = ARG } } }
+			ship = { name = "ARA Robinson" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = ARG } } }
+			ship = { name = "ARA Gómez Roca" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = ARG } } }
+		}
+	}
+}

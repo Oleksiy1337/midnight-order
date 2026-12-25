@@ -1,0 +1,19 @@
+# Нидерланды: военно-морской флот на 1 января 2027 года
+units = {
+	fleet = {
+		name = "Королевские ВМС Нидерландов"
+		naval_base = 14945
+		task_force = {
+			name = "Фрегаты"
+			location = 14945
+			ship = { name = "HNLMS De Zeven Provinciën" definition = destroyer equipment = { destroyer_4 = { amount = 1 owner = HOL } } }
+			ship = { name = "HNLMS Tromp" definition = destroyer equipment = { destroyer_4 = { amount = 1 owner = HOL } } }
+			ship = { name = "HNLMS De Ruyter" definition = destroyer equipment = { destroyer_4 = { amount = 1 owner = HOL } } }
+			ship = { name = "HNLMS Evertsen" definition = destroyer equipment = { destroyer_4 = { amount = 1 owner = HOL } } }
+			ship = { name = "HNLMS Van Amstel" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = HOL } } }
+			ship = { name = "HNLMS Zeeleeuw" definition = submarine equipment = { submarine_3 = { amount = 1 owner = HOL } } }
+			ship = { name = "HNLMS Dolfijn" definition = submarine equipment = { submarine_3 = { amount = 1 owner = HOL } } }
+			ship = { name = "HNLMS Bruinvis" definition = submarine equipment = { submarine_3 = { amount = 1 owner = HOL } } }
+		}
+	}
+}

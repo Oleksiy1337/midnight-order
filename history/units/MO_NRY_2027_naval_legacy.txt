@@ -1,0 +1,26 @@
+# Норвегия: военно-морской флот на 1 января 2027 года
+units = {
+	fleet = {
+		name = "Военно-морские силы Норвегии"
+		naval_base = 122
+		task_force = {
+			name = "Главные силы"
+			location = 122
+			ship = { name = "KNM Fridtjof Nansen" definition = destroyer equipment = { destroyer_4 = { amount = 1 owner = NRY } } }
+			ship = { name = "KNM Roald Amundsen" definition = destroyer equipment = { destroyer_4 = { amount = 1 owner = NRY } } }
+			ship = { name = "KNM Otto Sverdrup" definition = destroyer equipment = { destroyer_4 = { amount = 1 owner = NRY } } }
+			ship = { name = "KNM Thor Heyerdahl" definition = destroyer equipment = { destroyer_4 = { amount = 1 owner = NRY } } }
+			ship = { name = "KNM Skjold" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = NRY } } }
+			ship = { name = "KNM Storm" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = NRY } } }
+			ship = { name = "KNM Skudd" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = NRY } } }
+			ship = { name = "KNM Steil" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = NRY } } }
+			ship = { name = "KNM Glimt" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = NRY } } }
+			ship = { name = "KNM Gnist" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = NRY } } }
+			ship = { name = "KNM Ula" definition = submarine equipment = { submarine_3 = { amount = 1 owner = NRY } } }
+			ship = { name = "KNM Utsira" definition = submarine equipment = { submarine_3 = { amount = 1 owner = NRY } } }
+			ship = { name = "KNM Utstein" definition = submarine equipment = { submarine_3 = { amount = 1 owner = NRY } } }
+			ship = { name = "KNM Utvær" definition = submarine equipment = { submarine_3 = { amount = 1 owner = NRY } } }
+			ship = { name = "KNM Uthaug" definition = submarine equipment = { submarine_3 = { amount = 1 owner = NRY } } }
+		}
+	}
+}

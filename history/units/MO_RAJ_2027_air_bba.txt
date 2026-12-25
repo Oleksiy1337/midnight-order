@@ -1,0 +1,48 @@
+# Индия: военно-воздушные силы на 1 января 2027 года
+air_wings = {
+	429 = { # Eastern Punjab
+		small_plane_airframe_3 = { owner = "RAJ" amount = 24 version_name = "Rafale F4" }
+		small_plane_airframe_2 = { owner = "RAJ" amount = 48 version_name = "Су-30МКИ" }
+		small_plane_airframe_1 = { owner = "RAJ" amount = 24 version_name = "МиГ-29" }
+	}
+	431 = { # Haryana
+		small_plane_airframe_2 = { owner = "RAJ" amount = 24 version_name = "Су-30МКИ" }
+		transport_plane_equipment_2 = { owner = "RAJ" amount = 24 }
+	}
+	444 = { # Awadh
+		small_plane_airframe_2 = { owner = "RAJ" amount = 48 version_name = "Су-30МКИ" }
+	}
+	984 = { # West-Rajasthan
+		small_plane_airframe_2 = { owner = "RAJ" amount = 36 version_name = "Tejas Mk.1A" }
+		small_plane_airframe_2 = { owner = "RAJ" amount = 36 version_name = "Су-30МКИ" }
+		small_plane_cas_airframe_1 = { owner = "RAJ" amount = 24 version_name = "Jaguar" }
+	}
+	432 = { # East-Rajasthan
+		small_plane_cas_airframe_1 = { owner = "RAJ" amount = 24 version_name = "Jaguar" }
+	}
+	436 = { # East Gujarat
+		small_plane_cas_airframe_1 = { owner = "RAJ" amount = 48 version_name = "Jaguar" }
+		small_plane_airframe_1 = { owner = "RAJ" amount = 24 version_name = "МиГ-29" }
+	}
+	473 = { # Assam
+		small_plane_airframe_2 = { owner = "RAJ" amount = 72 version_name = "Су-30МКИ" }
+	}
+	455 = { # Gorkhaland
+		small_plane_airframe_3 = { owner = "RAJ" amount = 24 version_name = "Rafale F4" }
+	}
+	469 = { # Maharashtra
+		small_plane_airframe_2 = { owner = "RAJ" amount = 48 version_name = "Су-30МКИ" }
+	}
+	438 = { # West-Madhya-Pradesh
+		small_plane_airframe_1 = { owner = "RAJ" amount = 48 version_name = "Mirage 2000" }
+	}
+	464 = { # Kongu Nadu
+		small_plane_airframe_2 = { owner = "RAJ" amount = 24 version_name = "Tejas Mk.1A" }
+	}
+	462 = { # Tamil Nadu
+		large_plane_maritime_patrol_plane_airframe_2 = { owner = "RAJ" amount = 12 version_name = "P-8A Poseidon" }
+	}
+	427 = { # Jammu Kashmir
+		small_plane_airframe_1 = { owner = "RAJ" amount = 24 version_name = "МиГ-29" }
+	}
+}

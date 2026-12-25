@@ -1,0 +1,6 @@
+# Словакия: военно-воздушные силы на 1 января 2027 года
+air_wings = {
+	119 = { # Western Slovakia
+		fighter_equipment_2 = { owner = "SLO" amount = 14 } # F-16V
+	}
+}

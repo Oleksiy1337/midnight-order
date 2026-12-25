@@ -1,0 +1,7 @@
+# Куба: военно-воздушные силы на 1 января 2027 года
+air_wings = {
+	854 = { # Habana
+		fighter_equipment_1 = { owner = "CUB" amount = 4 } # МиГ-29
+		fighter_equipment_0 = { owner = "CUB" amount = 8 } # МиГ-21
+	}
+}

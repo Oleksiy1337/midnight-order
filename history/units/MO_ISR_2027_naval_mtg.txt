@@ -1,0 +1,28 @@
+# Израиль: военно-морской флот на 1 января 2027 года
+units = {
+	fleet = {
+		name = "Военно-морские силы Израиля"
+		naval_base = 1065
+		task_force = {
+			name = "Ракетная флотилия"
+			location = 1065
+			ship = { name = "INS Маген" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_4 = { amount = 1 owner = ISR version_name = "Тип «Саар-6»" } } }
+			ship = { name = "INS Оз" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_4 = { amount = 1 owner = ISR version_name = "Тип «Саар-6»" } } }
+			ship = { name = "INS Ацмаут" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_4 = { amount = 1 owner = ISR version_name = "Тип «Саар-6»" } } }
+			ship = { name = "INS Ницахон" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_4 = { amount = 1 owner = ISR version_name = "Тип «Саар-6»" } } }
+			ship = { name = "INS Эйлат" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = ISR version_name = "Тип «Саар-5»" } } }
+			ship = { name = "INS Лахав" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = ISR version_name = "Тип «Саар-5»" } } }
+			ship = { name = "INS Ханит" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = ISR version_name = "Тип «Саар-5»" } } }
+		}
+		task_force = {
+			name = "Подводная флотилия"
+			location = 1065
+			ship = { name = "INS Дольфин" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_3 = { amount = 1 owner = ISR version_name = "Тип «Дакар» и «Дольфин»" } } }
+			ship = { name = "INS Левиафан" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_3 = { amount = 1 owner = ISR version_name = "Тип «Дакар» и «Дольфин»" } } }
+			ship = { name = "INS Текума" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_3 = { amount = 1 owner = ISR version_name = "Тип «Дакар» и «Дольфин»" } } }
+			ship = { name = "INS Танин" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_3 = { amount = 1 owner = ISR version_name = "Тип «Дакар» и «Дольфин»" } } }
+			ship = { name = "INS Рахав" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_3 = { amount = 1 owner = ISR version_name = "Тип «Дакар» и «Дольфин»" } } }
+			ship = { name = "INS Дракон" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_3 = { amount = 1 owner = ISR version_name = "Тип «Дакар» и «Дольфин»" } } }
+		}
+	}
+}

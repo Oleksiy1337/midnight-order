@@ -1,0 +1,29 @@
+# Бразилия: военно-морской флот на 1 января 2027 года
+units = {
+	fleet = {
+		name = "Военно-морские силы Бразилии"
+		naval_base = 10980
+		task_force = {
+			name = "Главные силы"
+			location = 10980
+			ship = { name = "Atlântico" definition = carrier equipment = { carrier_1 = { amount = 1 owner = BRA } } }
+			ship = { name = "Tamandaré" definition = destroyer equipment = { destroyer_4 = { amount = 1 owner = BRA } } }
+			ship = { name = "Jerônimo de Albuquerque" definition = destroyer equipment = { destroyer_4 = { amount = 1 owner = BRA } } }
+			ship = { name = "Defensora" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = BRA } } }
+			ship = { name = "Constituição" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = BRA } } }
+			ship = { name = "Liberal" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = BRA } } }
+			ship = { name = "Independência" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = BRA } } }
+			ship = { name = "União" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = BRA } } }
+		}
+		task_force = {
+			name = "Подводные силы"
+			location = 10980
+			ship = { name = "Riachuelo" definition = submarine equipment = { submarine_4 = { amount = 1 owner = BRA } } }
+			ship = { name = "Humaitá" definition = submarine equipment = { submarine_4 = { amount = 1 owner = BRA } } }
+			ship = { name = "Tonelero" definition = submarine equipment = { submarine_4 = { amount = 1 owner = BRA } } }
+			ship = { name = "Almirante Karam" definition = submarine equipment = { submarine_4 = { amount = 1 owner = BRA } } }
+			ship = { name = "Tupi" definition = submarine equipment = { submarine_2 = { amount = 1 owner = BRA } } }
+			ship = { name = "Tikuna" definition = submarine equipment = { submarine_2 = { amount = 1 owner = BRA } } }
+		}
+	}
+}

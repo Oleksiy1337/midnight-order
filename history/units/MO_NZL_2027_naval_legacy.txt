@@ -1,0 +1,13 @@
+# Новая Зеландия: военно-морской флот на 1 января 2027 года
+units = {
+	fleet = {
+		name = "Королевский ВМФ Новой Зеландии"
+		naval_base = 4543
+		task_force = {
+			name = "Фрегаты"
+			location = 4543
+			ship = { name = "HMNZS Te Kaha" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = NZL } } }
+			ship = { name = "HMNZS Te Mana" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = NZL } } }
+		}
+	}
+}

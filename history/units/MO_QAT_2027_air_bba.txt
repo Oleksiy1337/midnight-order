@@ -1,0 +1,9 @@
+# Катар: военно-воздушные силы на 1 января 2027 года
+air_wings = {
+	181 = { # Qatar
+		small_plane_airframe_3 = { owner = "QAT" amount = 36 version_name = "Rafale F4" }
+		small_plane_airframe_3 = { owner = "QAT" amount = 36 version_name = "F-15EX Eagle II" }
+		small_plane_airframe_3 = { owner = "QAT" amount = 24 version_name = "Typhoon" }
+		transport_plane_equipment_2 = { owner = "QAT" amount = 12 }
+	}
+}

@@ -1,0 +1,19 @@
+# Финляндия: военно-морской флот на 1 января 2027 года
+units = {
+	fleet = {
+		name = "Военно-морские силы Финляндии"
+		naval_base = 3083
+		task_force = {
+			name = "Береговой флот"
+			location = 3083
+			ship = { name = "Hamina" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = FIN version_name = "Тип «Хамина»" } } }
+			ship = { name = "Tornio" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = FIN version_name = "Тип «Хамина»" } } }
+			ship = { name = "Hanko" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = FIN version_name = "Тип «Хамина»" } } }
+			ship = { name = "Pori" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = FIN version_name = "Тип «Хамина»" } } }
+			ship = { name = "Rauma" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_1 = { amount = 1 owner = FIN version_name = "Тип «Раума»" } } }
+			ship = { name = "Raahe" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_1 = { amount = 1 owner = FIN version_name = "Тип «Раума»" } } }
+			ship = { name = "Porvoo" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_1 = { amount = 1 owner = FIN version_name = "Тип «Раума»" } } }
+			ship = { name = "Naantali" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_1 = { amount = 1 owner = FIN version_name = "Тип «Раума»" } } }
+		}
+	}
+}

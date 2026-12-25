@@ -1,0 +1,27 @@
+# Япония: военно-воздушные силы на 1 января 2027 года
+air_wings = {
+	617 = { # Hokkaido
+		small_plane_airframe_2 = { owner = "JAP" amount = 48 version_name = "F-15C / F-15J" }
+	}
+	616 = { # Tohoku
+		small_plane_airframe_4 = { owner = "JAP" amount = 48 version_name = "F-35A" }
+	}
+	615 = { # Kanto
+		small_plane_airframe_2 = { owner = "JAP" amount = 48 version_name = "F-2" }
+		transport_plane_equipment_2 = { owner = "JAP" amount = 24 }
+	}
+	613 = { # Chubu
+		small_plane_airframe_2 = { owner = "JAP" amount = 48 version_name = "F-15C / F-15J" }
+	}
+	609 = { # Kyushu
+		small_plane_airframe_2 = { owner = "JAP" amount = 36 version_name = "F-15C / F-15J" }
+		small_plane_airframe_2 = { owner = "JAP" amount = 48 version_name = "F-2" }
+	}
+	618 = { # Okinawa
+		small_plane_airframe_2 = { owner = "JAP" amount = 48 version_name = "F-15C / F-15J" }
+		large_plane_maritime_patrol_plane_airframe_1 = { owner = "JAP" amount = 12 version_name = "P-3C Orion" }
+	}
+	612 = { # Kansai
+		large_plane_maritime_patrol_plane_airframe_2 = { owner = "JAP" amount = 24 version_name = "P-8A Poseidon" }
+	}
+}

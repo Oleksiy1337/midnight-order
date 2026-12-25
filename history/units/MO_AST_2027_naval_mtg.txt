@@ -1,0 +1,33 @@
+# Австралия: военно-морской флот на 1 января 2027 года
+units = {
+	fleet = {
+		name = "Королевский ВМФ Австралии"
+		naval_base = 12406
+		task_force = {
+			name = "Амфибийная группа"
+			location = 12406
+			ship = { name = "HMAS Canberra" definition = carrier start_experience_factor = 0.2 equipment = { ship_hull_carrier_1 = { amount = 1 owner = AST version_name = "Тип «Канберра»" } } }
+			ship = { name = "HMAS Adelaide" definition = carrier start_experience_factor = 0.2 equipment = { ship_hull_carrier_1 = { amount = 1 owner = AST version_name = "Тип «Канберра»" } } }
+			ship = { name = "HMAS Hobart" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_4 = { amount = 1 owner = AST version_name = "Тип «Хобарт»" } } }
+			ship = { name = "HMAS Brisbane" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_4 = { amount = 1 owner = AST version_name = "Тип «Хобарт»" } } }
+			ship = { name = "HMAS Sydney" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_4 = { amount = 1 owner = AST version_name = "Тип «Хобарт»" } } }
+			ship = { name = "HMAS Arunta" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = AST version_name = "Тип «Анзак»" } } }
+			ship = { name = "HMAS Parramatta" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = AST version_name = "Тип «Анзак»" } } }
+			ship = { name = "HMAS Warramunga" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = AST version_name = "Тип «Анзак»" } } }
+		}
+		task_force = {
+			name = "Западная эскадра"
+			location = 8228
+			ship = { name = "HMAS Stuart" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = AST version_name = "Тип «Анзак»" } } }
+			ship = { name = "HMAS Ballarat" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = AST version_name = "Тип «Анзак»" } } }
+			ship = { name = "HMAS Toowoomba" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = AST version_name = "Тип «Анзак»" } } }
+			ship = { name = "HMAS Perth" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = AST version_name = "Тип «Анзак»" } } }
+			ship = { name = "HMAS Collins" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_3 = { amount = 1 owner = AST version_name = "Тип «Коллинз»" } } }
+			ship = { name = "HMAS Farncomb" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_3 = { amount = 1 owner = AST version_name = "Тип «Коллинз»" } } }
+			ship = { name = "HMAS Waller" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_3 = { amount = 1 owner = AST version_name = "Тип «Коллинз»" } } }
+			ship = { name = "HMAS Dechaineux" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_3 = { amount = 1 owner = AST version_name = "Тип «Коллинз»" } } }
+			ship = { name = "HMAS Sheean" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_3 = { amount = 1 owner = AST version_name = "Тип «Коллинз»" } } }
+			ship = { name = "HMAS Rankin" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_3 = { amount = 1 owner = AST version_name = "Тип «Коллинз»" } } }
+		}
+	}
+}

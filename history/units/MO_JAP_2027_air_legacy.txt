@@ -1,0 +1,27 @@
+# Япония: военно-воздушные силы на 1 января 2027 года
+air_wings = {
+	617 = { # Hokkaido
+		fighter_equipment_2 = { owner = "JAP" amount = 48 } # F-15C / F-15J
+	}
+	616 = { # Tohoku
+		jet_fighter_equipment_1 = { owner = "JAP" amount = 48 } # F-35A
+	}
+	615 = { # Kanto
+		fighter_equipment_2 = { owner = "JAP" amount = 48 } # F-2
+		transport_plane_equipment_2 = { owner = "JAP" amount = 24 } # C-17 / C-130J
+	}
+	613 = { # Chubu
+		fighter_equipment_2 = { owner = "JAP" amount = 48 } # F-15C / F-15J
+	}
+	609 = { # Kyushu
+		fighter_equipment_2 = { owner = "JAP" amount = 36 } # F-15C / F-15J
+		fighter_equipment_2 = { owner = "JAP" amount = 48 } # F-2
+	}
+	618 = { # Okinawa
+		fighter_equipment_2 = { owner = "JAP" amount = 48 } # F-15C / F-15J
+		strat_bomber_equipment_1 = { owner = "JAP" amount = 12 } # P-3C Orion
+	}
+	612 = { # Kansai
+		strat_bomber_equipment_2 = { owner = "JAP" amount = 24 } # P-8A Poseidon
+	}
+}

@@ -1,0 +1,81 @@
+# Китай: военно-воздушные силы на 1 января 2027 года
+air_wings = {
+	564 = { # Anhui
+		jet_fighter_equipment_1 = { owner = "CHI" amount = 96 } # J-20A
+		fighter_equipment_3 = { owner = "CHI" amount = 48 } # J-16
+	}
+	537 = { # Fujian
+		jet_fighter_equipment_1 = { owner = "CHI" amount = 48 } # J-20A
+		fighter_equipment_3 = { owner = "CHI" amount = 72 } # J-16
+		fighter_equipment_2 = { owner = "CHI" amount = 48 } # J-10C
+	}
+	538 = { # Zhejiang
+		fighter_equipment_3 = { owner = "CHI" amount = 48 } # J-16
+		fighter_equipment_2 = { owner = "CHI" amount = 48 } # J-10C
+		strat_bomber_equipment_1 = { owner = "CHI" amount = 24 } # H-6K / H-6N
+	}
+	536 = { # Nanjing
+		fighter_equipment_2 = { owner = "CHI" amount = 48 } # J-10C
+		tac_bomber_equipment_1 = { owner = "CHI" amount = 24 } # JH-7A
+	}
+	532 = { # Pearl River Delta
+		jet_fighter_equipment_1 = { owner = "CHI" amount = 48 } # J-20A
+		fighter_equipment_2 = { owner = "CHI" amount = 72 } # J-11B
+	}
+	574 = { # Guangxi
+		fighter_equipment_2 = { owner = "CHI" amount = 48 } # J-10C
+		strat_bomber_equipment_1 = { owner = "CHI" amount = 36 } # H-6K / H-6N
+	}
+	531 = { # Hainan
+		fighter_equipment_2 = { owner = "CHI" amount = 48 } # J-11B
+		tac_bomber_equipment_1 = { owner = "CHI" amount = 24 } # JH-7A
+		strat_bomber_equipment_1 = { owner = "CHI" amount = 24 } # KQ-200
+	}
+	578 = { # Yunnan
+		fighter_equipment_2 = { owner = "CHI" amount = 48 } # J-10C
+	}
+	586 = { # Sichuan
+		jet_fighter_equipment_1 = { owner = "CHI" amount = 48 } # J-20A
+		fighter_equipment_2 = { owner = "CHI" amount = 48 } # J-10C
+		transport_plane_equipment_2 = { owner = "CHI" amount = 24 } # Y-20
+	}
+	592 = { # Xinjiang
+		fighter_equipment_3 = { owner = "CHI" amount = 48 } # J-16
+		fighter_equipment_2 = { owner = "CHI" amount = 48 } # J-11B
+	}
+	589 = { # Xizang
+		fighter_equipment_2 = { owner = "CHI" amount = 24 } # J-10C
+	}
+	560 = { # Gansu
+		fighter_equipment_2 = { owner = "CHI" amount = 48 } # J-11B
+	}
+	559 = { # Shaanxi
+		strat_bomber_equipment_1 = { owner = "CHI" amount = 72 } # H-6K / H-6N
+		transport_plane_equipment_2 = { owner = "CHI" amount = 36 } # Y-20
+	}
+	547 = { # Beijing
+		jet_fighter_equipment_1 = { owner = "CHI" amount = 48 } # J-20A
+		fighter_equipment_2 = { owner = "CHI" amount = 48 } # J-10C
+	}
+	548 = { # Tianjin
+		fighter_equipment_2 = { owner = "CHI" amount = 48 } # J-10C
+	}
+	552 = { # Liaoning
+		jet_fighter_equipment_1 = { owner = "CHI" amount = 36 } # J-35A
+		fighter_equipment_3 = { owner = "CHI" amount = 72 } # J-16
+		fighter_equipment_2 = { owner = "CHI" amount = 48 } # J-11B
+	}
+	435 = { # Shandong Peninsula
+		fighter_equipment_3 = { owner = "CHI" amount = 48 } # J-16
+		tac_bomber_equipment_1 = { owner = "CHI" amount = 48 } # JH-7A
+		strat_bomber_equipment_1 = { owner = "CHI" amount = 24 } # KQ-200
+	}
+	554 = { # Jilin
+		fighter_equipment_2 = { owner = "CHI" amount = 48 } # J-10C
+	}
+	570 = { # Hubei
+		fighter_equipment_3 = { owner = "CHI" amount = 24 } # J-16
+		strat_bomber_equipment_1 = { owner = "CHI" amount = 24 } # H-6K / H-6N
+		transport_plane_equipment_2 = { owner = "CHI" amount = 24 } # Y-20
+	}
+}

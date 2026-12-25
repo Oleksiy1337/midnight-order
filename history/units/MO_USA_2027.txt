@@ -1,0 +1,569 @@
+# США: сухопутные силы на 1 января 2027 года. Замысел и источники: docs/ARMIES.md
+division_template = {
+	name = "Бронетанковая дивизия"
+
+	regiments = {
+		medium_armor = { x = 0 y = 0 }
+		medium_armor = { x = 0 y = 1 }
+		medium_armor = { x = 0 y = 2 }
+		medium_armor = { x = 0 y = 3 }
+		mechanized = { x = 1 y = 0 }
+		mechanized = { x = 1 y = 1 }
+		mechanized = { x = 1 y = 2 }
+		mechanized = { x = 1 y = 3 }
+		mechanized = { x = 1 y = 4 }
+		mo_spg_battalion = { x = 2 y = 0 }
+		mo_spg_battalion = { x = 2 y = 1 }
+		mo_mlrs_battalion = { x = 2 y = 2 }
+		mo_sam_battalion = { x = 2 y = 3 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+		mo_drone_company = { x = 0 y = 2 }
+		mo_ew_company = { x = 0 y = 3 }
+		logistics_company = { x = 0 y = 4 }
+	}
+}
+
+division_template = {
+	name = "Пехотная дивизия"
+
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 0 y = 3 }
+		infantry = { x = 0 y = 4 }
+		mo_apc_infantry = { x = 1 y = 0 }
+		mo_apc_infantry = { x = 1 y = 1 }
+		mo_apc_infantry = { x = 1 y = 2 }
+		mo_apc_infantry = { x = 1 y = 3 }
+		mo_spg_battalion = { x = 2 y = 0 }
+		mo_spg_battalion = { x = 2 y = 1 }
+		mo_mlrs_battalion = { x = 2 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+		mo_drone_company = { x = 0 y = 2 }
+		mo_ew_company = { x = 0 y = 3 }
+		mo_heli_attack_company = { x = 0 y = 4 }
+	}
+}
+
+division_template = {
+	name = "Горная дивизия"
+
+	regiments = {
+		mountaineers = { x = 0 y = 0 }
+		mountaineers = { x = 0 y = 1 }
+		mountaineers = { x = 0 y = 2 }
+		mountaineers = { x = 0 y = 3 }
+		mountaineers = { x = 0 y = 4 }
+		mo_mrap_infantry = { x = 1 y = 0 }
+		mo_mrap_infantry = { x = 1 y = 1 }
+		mo_mrap_infantry = { x = 1 y = 2 }
+		artillery_brigade = { x = 2 y = 0 }
+		artillery_brigade = { x = 2 y = 1 }
+		artillery_brigade = { x = 2 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+		mo_drone_company = { x = 0 y = 2 }
+		mo_heli_attack_company = { x = 0 y = 3 }
+		logistics_company = { x = 0 y = 4 }
+	}
+}
+
+division_template = {
+	name = "Воздушно-десантная дивизия"
+
+	regiments = {
+		paratrooper = { x = 0 y = 0 }
+		paratrooper = { x = 0 y = 1 }
+		paratrooper = { x = 0 y = 2 }
+		paratrooper = { x = 0 y = 3 }
+		paratrooper = { x = 0 y = 4 }
+		mo_mrap_infantry = { x = 1 y = 0 }
+		mo_mrap_infantry = { x = 1 y = 1 }
+		mo_mrap_infantry = { x = 1 y = 2 }
+		artillery_brigade = { x = 2 y = 0 }
+		artillery_brigade = { x = 2 y = 1 }
+		artillery_brigade = { x = 2 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+		mo_drone_company = { x = 0 y = 2 }
+		mo_heli_attack_company = { x = 0 y = 3 }
+		field_hospital = { x = 0 y = 4 }
+	}
+}
+
+division_template = {
+	name = "Десантно-штурмовая дивизия"
+
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 0 y = 3 }
+		infantry = { x = 0 y = 4 }
+		mo_mrap_infantry = { x = 1 y = 0 }
+		mo_mrap_infantry = { x = 1 y = 1 }
+		mo_mrap_infantry = { x = 1 y = 2 }
+		artillery_brigade = { x = 2 y = 0 }
+		artillery_brigade = { x = 2 y = 1 }
+		artillery_brigade = { x = 2 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+		mo_drone_company = { x = 0 y = 2 }
+		mo_heli_attack_company = { x = 0 y = 3 }
+		mo_heli_transport_company = { x = 0 y = 4 }
+	}
+}
+
+division_template = {
+	name = "Дивизия морской пехоты"
+
+	regiments = {
+		marine = { x = 0 y = 0 }
+		marine = { x = 0 y = 1 }
+		marine = { x = 0 y = 2 }
+		marine = { x = 0 y = 3 }
+		marine = { x = 0 y = 4 }
+		mo_apc_infantry = { x = 1 y = 0 }
+		mo_apc_infantry = { x = 1 y = 1 }
+		mo_apc_infantry = { x = 1 y = 2 }
+		mo_spg_battalion = { x = 2 y = 0 }
+		mo_spg_battalion = { x = 2 y = 1 }
+		mo_mlrs_battalion = { x = 2 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+		mo_drone_company = { x = 0 y = 2 }
+		mo_heli_transport_company = { x = 0 y = 3 }
+		logistics_company = { x = 0 y = 4 }
+	}
+}
+
+division_template = {
+	name = "Бронекавалерийский полк"
+
+	regiments = {
+		mo_apc_infantry = { x = 0 y = 0 }
+		mo_apc_infantry = { x = 0 y = 1 }
+		mo_apc_infantry = { x = 0 y = 2 }
+		mo_apc_infantry = { x = 0 y = 3 }
+		mo_spg_battalion = { x = 1 y = 0 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+		mo_drone_company = { x = 0 y = 2 }
+		mo_ew_company = { x = 0 y = 3 }
+	}
+}
+
+division_template = {
+	name = "Воздушно-десантная бригада"
+
+	regiments = {
+		paratrooper = { x = 0 y = 0 }
+		paratrooper = { x = 0 y = 1 }
+		paratrooper = { x = 0 y = 2 }
+		mo_mrap_infantry = { x = 1 y = 0 }
+		artillery_brigade = { x = 2 y = 0 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+		mo_drone_company = { x = 0 y = 2 }
+	}
+}
+
+division_template = {
+	name = "Дивизия Национальной гвардии"
+
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 0 y = 3 }
+		infantry = { x = 0 y = 4 }
+		mo_mrap_infantry = { x = 1 y = 0 }
+		mo_mrap_infantry = { x = 1 y = 1 }
+		mo_mrap_infantry = { x = 1 y = 2 }
+		mechanized = { x = 1 y = 3 }
+		mo_spg_battalion = { x = 2 y = 0 }
+		mo_spg_battalion = { x = 2 y = 1 }
+		medium_armor = { x = 3 y = 0 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+		field_hospital = { x = 0 y = 2 }
+	}
+}
+
+units = {
+	division = {
+		name = "1-я бронетанковая дивизия"
+		location = 10740
+		division_template = "Бронетанковая дивизия"
+		force_equipment_variants = { mo_mbt_2024 = { owner = "USA" } infantry_equipment_3 = { owner = "USA" } }
+		start_experience_factor = 0.35
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "1-я кавалерийская дивизия"
+		location = 15368
+		division_template = "Бронетанковая дивизия"
+		force_equipment_variants = { mo_mbt_2024 = { owner = "USA" } infantry_equipment_3 = { owner = "USA" } }
+		start_experience_factor = 0.35
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "1-я пехотная дивизия"
+		location = 7834
+		division_template = "Бронетанковая дивизия"
+		force_equipment_variants = { mo_mbt_2024 = { owner = "USA" } infantry_equipment_3 = { owner = "USA" } }
+		start_experience_factor = 0.35
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "3-я пехотная дивизия"
+		location = 11975
+		division_template = "Бронетанковая дивизия"
+		force_equipment_variants = { mo_mbt_2024 = { owner = "USA" } infantry_equipment_3 = { owner = "USA" } }
+		start_experience_factor = 0.35
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "4-я пехотная дивизия"
+		location = 15234
+		division_template = "Пехотная дивизия"
+		force_equipment_variants = { infantry_equipment_2 = { owner = "USA" } }
+		start_experience_factor = 0.35
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "7-я пехотная дивизия"
+		location = 7386
+		division_template = "Пехотная дивизия"
+		force_equipment_variants = { infantry_equipment_2 = { owner = "USA" } }
+		start_experience_factor = 0.35
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "2-я пехотная дивизия США"
+		location = 7221
+		division_template = "Пехотная дивизия"
+		force_equipment_variants = { infantry_equipment_2 = { owner = "USA" } }
+		start_experience_factor = 0.35
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "25-я пехотная дивизия"
+		location = 4180
+		division_template = "Пехотная дивизия"
+		force_equipment_variants = { infantry_equipment_2 = { owner = "USA" } }
+		start_experience_factor = 0.35
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "10-я горная дивизия"
+		location = 3702
+		division_template = "Горная дивизия"
+		force_equipment_variants = { infantry_equipment_3 = { owner = "USA" } }
+		start_experience_factor = 0.35
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "82-я воздушно-десантная дивизия"
+		location = 15633
+		division_template = "Воздушно-десантная дивизия"
+		force_equipment_variants = { infantry_equipment_3 = { owner = "USA" } }
+		start_experience_factor = 0.45
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "101-я десантно-штурмовая дивизия"
+		location = 12501
+		division_template = "Десантно-штурмовая дивизия"
+		force_equipment_variants = { infantry_equipment_3 = { owner = "USA" } }
+		start_experience_factor = 0.45
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "11-я воздушно-десантная дивизия"
+		location = 1830
+		division_template = "Воздушно-десантная дивизия"
+		force_equipment_variants = { infantry_equipment_3 = { owner = "USA" } }
+		start_experience_factor = 0.35
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "1-я дивизия морской пехоты"
+		location = 1562
+		division_template = "Дивизия морской пехоты"
+		force_equipment_variants = { infantry_equipment_2 = { owner = "USA" } }
+		start_experience_factor = 0.4
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "2-я дивизия морской пехоты"
+		location = 16023
+		division_template = "Дивизия морской пехоты"
+		force_equipment_variants = { infantry_equipment_2 = { owner = "USA" } }
+		start_experience_factor = 0.4
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "3-я дивизия морской пехоты"
+		location = 11932
+		division_template = "Дивизия морской пехоты"
+		force_equipment_variants = { infantry_equipment_2 = { owner = "USA" } }
+		start_experience_factor = 0.4
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "4-я дивизия морской пехоты"
+		location = 7552
+		division_template = "Дивизия морской пехоты"
+		force_equipment_variants = { infantry_equipment_2 = { owner = "USA" } }
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "2-й кавалерийский полк"
+		location = 11544
+		division_template = "Бронекавалерийский полк"
+		force_equipment_variants = { infantry_equipment_2 = { owner = "USA" } }
+		start_experience_factor = 0.35
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "173-я воздушно-десантная бригада"
+		location = 603
+		division_template = "Воздушно-десантная бригада"
+		force_equipment_variants = { infantry_equipment_2 = { owner = "USA" } }
+		start_experience_factor = 0.45
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "Бронетанковая бригада США в Польше"
+		location = 6558
+		division_template = "Бронекавалерийский полк"
+		force_equipment_variants = { infantry_equipment_2 = { owner = "USA" } }
+		start_experience_factor = 0.35
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "Группа армии США в Кувейте"
+		location = 8085
+		division_template = "Бронекавалерийский полк"
+		force_equipment_variants = { infantry_equipment_2 = { owner = "USA" } }
+		start_experience_factor = 0.35
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "28-я пехотная дивизия"
+		location = 16104
+		division_template = "Дивизия Национальной гвардии"
+		force_equipment_variants = { mo_mbt_2000 = { owner = "USA" } infantry_equipment_1 = { owner = "USA" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "29-я пехотная дивизия"
+		location = 3823
+		division_template = "Дивизия Национальной гвардии"
+		force_equipment_variants = { mo_mbt_2000 = { owner = "USA" } infantry_equipment_1 = { owner = "USA" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "34-я пехотная дивизия"
+		location = 15594
+		division_template = "Дивизия Национальной гвардии"
+		force_equipment_variants = { mo_mbt_2000 = { owner = "USA" } infantry_equipment_1 = { owner = "USA" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "35-я пехотная дивизия"
+		location = 10717
+		division_template = "Дивизия Национальной гвардии"
+		force_equipment_variants = { mo_mbt_2000 = { owner = "USA" } infantry_equipment_1 = { owner = "USA" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "36-я пехотная дивизия"
+		location = 805
+		division_template = "Дивизия Национальной гвардии"
+		force_equipment_variants = { mo_mbt_2000 = { owner = "USA" } infantry_equipment_1 = { owner = "USA" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "38-я пехотная дивизия"
+		location = 1595
+		division_template = "Дивизия Национальной гвардии"
+		force_equipment_variants = { mo_mbt_2000 = { owner = "USA" } infantry_equipment_1 = { owner = "USA" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "40-я пехотная дивизия"
+		location = 9814
+		division_template = "Дивизия Национальной гвардии"
+		force_equipment_variants = { mo_mbt_2000 = { owner = "USA" } infantry_equipment_1 = { owner = "USA" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "42-я пехотная дивизия"
+		location = 9693
+		division_template = "Дивизия Национальной гвардии"
+		force_equipment_variants = { mo_mbt_2000 = { owner = "USA" } infantry_equipment_1 = { owner = "USA" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 1.0
+	}
+}
+
+# Заводы, которые уже работают на армию
+instant_effect = {
+	add_equipment_production = {
+		equipment = {
+			type = mo_infantry_eq_2027
+			creator = "USA"
+		}
+		requested_factories = 9
+		progress = 0.2
+		efficiency = 80
+	}
+	add_equipment_production = {
+		equipment = {
+			type = mo_mbt_2024
+			creator = "USA"
+		}
+		requested_factories = 9
+		progress = 0.2
+		efficiency = 80
+	}
+	add_equipment_production = {
+		equipment = {
+			type = mo_apc_eq_2015
+			creator = "USA"
+		}
+		requested_factories = 7
+		progress = 0.2
+		efficiency = 80
+	}
+	add_equipment_production = {
+		equipment = {
+			type = mechanized_equipment_3
+			creator = "USA"
+		}
+		requested_factories = 6
+		progress = 0.2
+		efficiency = 80
+	}
+	add_equipment_production = {
+		equipment = {
+			type = support_equipment_1
+			creator = "USA"
+		}
+		requested_factories = 5
+		progress = 0.2
+		efficiency = 80
+	}
+	add_equipment_production = {
+		equipment = {
+			type = mo_mrap_eq_2015
+			creator = "USA"
+		}
+		requested_factories = 4
+		progress = 0.2
+		efficiency = 80
+	}
+	add_equipment_production = {
+		equipment = {
+			type = mo_arty_2024_gmlrs
+			creator = "USA"
+		}
+		requested_factories = 3
+		progress = 0.2
+		efficiency = 80
+	}
+	add_equipment_production = {
+		equipment = {
+			type = motorized_equipment_1
+			creator = "USA"
+		}
+		requested_factories = 2
+		progress = 0.2
+		efficiency = 80
+	}
+	add_equipment_production = {
+		equipment = {
+			type = mo_drone_fpv_2024
+			creator = "USA"
+		}
+		requested_factories = 2
+		progress = 0.2
+		efficiency = 80
+	}
+	add_equipment_production = {
+		equipment = {
+			type = mo_heli_atk_eq_2024
+			creator = "USA"
+		}
+		requested_factories = 2
+		progress = 0.2
+		efficiency = 80
+	}
+	add_equipment_production = {
+		equipment = {
+			type = artillery_equipment_3
+			creator = "USA"
+		}
+		requested_factories = 2
+		progress = 0.2
+		efficiency = 80
+	}
+	add_equipment_production = {
+		equipment = {
+			type = mo_mlrs_2027
+			creator = "USA"
+		}
+		requested_factories = 2
+		progress = 0.2
+		efficiency = 80
+	}
+	add_equipment_production = {
+		equipment = {
+			type = mo_heli_util_eq_2015
+			creator = "USA"
+		}
+		requested_factories = 1
+		progress = 0.2
+		efficiency = 80
+	}
+	add_equipment_production = {
+		equipment = {
+			type = mo_sam_2027
+			creator = "USA"
+		}
+		requested_factories = 1
+		progress = 0.2
+		efficiency = 80
+	}
+}

@@ -1,0 +1,93 @@
+# Шри-Ланка: сухопутные силы на 1 января 2027 года. Замысел и источники: docs/ARMIES.md
+division_template = {
+	name = "Дивизия"
+
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 0 y = 3 }
+		infantry = { x = 0 y = 4 }
+		artillery_brigade = { x = 1 y = 0 }
+		artillery_brigade = { x = 1 y = 1 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+	}
+}
+
+division_template = {
+	name = "Воздушно-десантная бригада"
+
+	regiments = {
+		paratrooper = { x = 0 y = 0 }
+		paratrooper = { x = 0 y = 1 }
+		paratrooper = { x = 0 y = 2 }
+		paratrooper = { x = 0 y = 3 }
+		artillery_brigade = { x = 1 y = 0 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+	}
+}
+
+units = {
+	division = {
+		name = "51-я дивизия"
+		location = 10201
+		division_template = "Дивизия"
+		force_equipment_variants = { infantry_equipment_0 = { owner = "SRI" } }
+		start_experience_factor = 0.25
+		start_equipment_factor = 0.8
+	}
+	division = {
+		name = "52-я дивизия"
+		location = 10201
+		division_template = "Дивизия"
+		force_equipment_variants = { infantry_equipment_0 = { owner = "SRI" } }
+		start_experience_factor = 0.25
+		start_equipment_factor = 0.8
+	}
+	division = {
+		name = "55-я дивизия"
+		location = 10201
+		division_template = "Дивизия"
+		force_equipment_variants = { infantry_equipment_0 = { owner = "SRI" } }
+		start_experience_factor = 0.25
+		start_equipment_factor = 0.8
+	}
+	division = {
+		name = "14-я дивизия"
+		location = 6927
+		division_template = "Дивизия"
+		force_equipment_variants = { infantry_equipment_0 = { owner = "SRI" } }
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.8
+	}
+	division = {
+		name = "58-я дивизия"
+		location = 6927
+		division_template = "Дивизия"
+		force_equipment_variants = { infantry_equipment_0 = { owner = "SRI" } }
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.8
+	}
+	division = {
+		name = "11-я дивизия"
+		location = 10287
+		division_template = "Дивизия"
+		force_equipment_variants = { infantry_equipment_0 = { owner = "SRI" } }
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.8
+	}
+	division = {
+		name = "Полк коммандос"
+		location = 6927
+		division_template = "Воздушно-десантная бригада"
+		force_equipment_variants = { infantry_equipment_0 = { owner = "SRI" } }
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.8
+	}
+}

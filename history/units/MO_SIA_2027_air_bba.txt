@@ -1,0 +1,16 @@
+# Таиланд: военно-воздушные силы на 1 января 2027 года
+air_wings = {
+	506 = { # Isaan
+		small_plane_airframe_2 = { owner = "SIA" amount = 36 version_name = "F-16AM" }
+		small_plane_airframe_0 = { owner = "SIA" amount = 24 version_name = "F-5E" }
+	}
+	509 = { # Southern Thailand
+		small_plane_airframe_2 = { owner = "SIA" amount = 12 version_name = "Gripen C" }
+	}
+	507 = { # Northern Thailand
+		small_plane_cas_airframe_1 = { owner = "SIA" amount = 24 version_name = "L-39 / L-159" }
+	}
+	508 = { # Central Thailand
+		transport_plane_equipment_1 = { owner = "SIA" amount = 12 }
+	}
+}

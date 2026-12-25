@@ -1,0 +1,14 @@
+# Оман: военно-морской флот на 1 января 2027 года
+units = {
+	fleet = {
+		name = "Королевский флот Омана"
+		naval_base = 10760
+		task_force = {
+			name = "Корветы"
+			location = 10760
+			ship = { name = "Аш-Шамих" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = OMA version_name = "Тип «Аш-Шамих»" } } }
+			ship = { name = "Ар-Рахмани" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = OMA version_name = "Тип «Аш-Шамих»" } } }
+			ship = { name = "Ар-Расих" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = OMA version_name = "Тип «Аш-Шамих»" } } }
+		}
+	}
+}

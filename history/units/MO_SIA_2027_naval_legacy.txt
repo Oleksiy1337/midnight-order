@@ -1,0 +1,20 @@
+# Таиланд: военно-морской флот на 1 января 2027 года
+units = {
+	fleet = {
+		name = "Королевский флот Таиланда"
+		naval_base = 4433
+		task_force = {
+			name = "Главные силы"
+			location = 4433
+			ship = { name = "Чакри Нарубет" definition = carrier equipment = { carrier_1 = { amount = 1 owner = SIA } } }
+			ship = { name = "Пхумипон Адульядет" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = SIA } } }
+			ship = { name = "Наресуан" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = SIA } } }
+			ship = { name = "Таксин" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = SIA } } }
+			ship = { name = "Чао Прайя" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = SIA } } }
+			ship = { name = "Банг Паконг" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = SIA } } }
+			ship = { name = "Крабури" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = SIA } } }
+			ship = { name = "Сайбури" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = SIA } } }
+			ship = { name = "Раттанакосин" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = SIA } } }
+		}
+	}
+}

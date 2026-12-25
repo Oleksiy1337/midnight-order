@@ -1,0 +1,51 @@
+# Ва: сухопутные силы на 1 января 2027 года. Замысел и источники: docs/ARMIES.md
+division_template = {
+	name = "Пехотная бригада"
+
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 0 y = 3 }
+		motorized = { x = 1 y = 0 }
+		artillery_brigade = { x = 2 y = 0 }
+	}
+	support = {
+		recon = { x = 0 y = 0 }
+	}
+}
+
+units = {
+	division = {
+		name = "Объединённая армия Ва: 318-я дивизия"
+		location = 138
+		division_template = "Пехотная бригада"
+		force_equipment_variants = { infantry_equipment_1 = { owner = "WAA" } }
+		start_experience_factor = 0.25
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "Объединённая армия Ва: 468-я дивизия"
+		location = 138
+		division_template = "Пехотная бригада"
+		force_equipment_variants = { infantry_equipment_1 = { owner = "WAA" } }
+		start_experience_factor = 0.25
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "Армия национального демократического альянса"
+		location = 14519
+		division_template = "Пехотная бригада"
+		force_equipment_variants = { infantry_equipment_1 = { owner = "WAA" } }
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "Восточная армия Шан"
+		location = 7400
+		division_template = "Пехотная бригада"
+		force_equipment_variants = { infantry_equipment_1 = { owner = "WAA" } }
+		start_experience_factor = 0.25
+		start_equipment_factor = 0.85
+	}
+}

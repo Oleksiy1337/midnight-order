@@ -1,0 +1,7 @@
+# Оман: военно-воздушные силы на 1 января 2027 года
+air_wings = {
+	486 = { # RAFO Masirah
+		small_plane_airframe_2 = { owner = "OMA" amount = 24 version_name = "F-16C" }
+		small_plane_airframe_3 = { owner = "OMA" amount = 12 version_name = "Typhoon" }
+	}
+}

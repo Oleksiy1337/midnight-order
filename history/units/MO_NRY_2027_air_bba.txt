@@ -1,0 +1,11 @@
+# Норвегия: военно-воздушные силы на 1 января 2027 года
+air_wings = {
+	542 = { # Trondelag
+		small_plane_airframe_4 = { owner = "NRY" amount = 36 version_name = "F-35A" }
+		large_plane_maritime_patrol_plane_airframe_2 = { owner = "NRY" amount = 5 version_name = "P-8A Poseidon" }
+	}
+	31 = { # Nord-Norge
+		small_plane_airframe_4 = { owner = "NRY" amount = 12 version_name = "F-35A" }
+		transport_plane_equipment_1 = { owner = "NRY" amount = 4 }
+	}
+}

@@ -1,0 +1,19 @@
+# Мьянма: военно-морской флот на 1 января 2027 года
+units = {
+	fleet = {
+		name = "Военно-морские силы Мьянмы"
+		naval_base = 1330
+		task_force = {
+			name = "Главные силы"
+			location = 1330
+			ship = { name = "Чанситта" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = BRM } } }
+			ship = { name = "Синпьюшин" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = BRM } } }
+			ship = { name = "Аун Зея" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = BRM } } }
+			ship = { name = "Таманда" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = BRM } } }
+			ship = { name = "Маха Бандула" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = BRM } } }
+			ship = { name = "Маха Тири Тудхамма" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = BRM } } }
+			ship = { name = "Минье Тейнкхатху" definition = submarine equipment = { submarine_2 = { amount = 1 owner = BRM } } }
+			ship = { name = "Минье Чо Тхин" definition = submarine equipment = { submarine_2 = { amount = 1 owner = BRM } } }
+		}
+	}
+}

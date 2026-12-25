@@ -31,3 +31,52 @@ set_technology = {
 	mo_inf_small_arms_1960 = 1
 	mo_inf_small_arms_1980 = 1
 }
+
+# --- Армия на 1 января 2027 года: начало ---
+set_oob = "MO_TAL_2027"
+set_technology = {
+	gw_artillery = 1
+	interwar_antitank = 1
+	rocket_artillery = 1
+	basic_fire_control_system = 1
+	mechanical_computing = 1
+	radio = 1
+	infantry_weapons = 1
+	support_weapons = 1
+	tech_trucks = 1
+	infantry_weapons1 = 1
+	marines = 1
+	paratroopers = 1
+	tech_mountaineers = 1
+	motorised_infantry = 1
+	support_weapons2 = 1
+	mo_heli_util_1960 = 1
+	mo_heli_atk_1967 = 1
+	mo_heli_util_1978 = 1
+	mo_uav_recon_2020 = 1
+	basic_train = 1
+	tech_support = 1
+	tech_engineers = 1
+	tech_field_hospital = 1
+	tech_logistics_company = 1
+	tech_maintenance_company = 1
+	tech_military_police = 1
+	tech_recon = 1
+	tech_signal_company = 1
+}
+if = {
+	limit = { has_dlc = "No Step Back" }
+	set_technology = {
+		gwtank_chassis = 1
+	}
+	else = {
+		set_technology = {
+			gwtank = 1
+		}
+	}
+}
+add_equipment_to_stockpile = { type = artillery_equipment_1 amount = 240 producer = TAL }
+add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 5500 producer = TAL }
+add_equipment_to_stockpile = { type = motorized_equipment_1 amount = 360 producer = TAL }
+add_equipment_to_stockpile = { type = support_equipment_1 amount = 100 producer = TAL }
+# --- Армия на 1 января 2027 года: конец ---

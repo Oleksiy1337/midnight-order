@@ -1,0 +1,40 @@
+# Германия: военно-морской флот на 1 января 2027 года
+units = {
+	fleet = {
+		name = "Флот ФРГ"
+		naval_base = 9347
+		task_force = {
+			name = "Фрегаты"
+			location = 9347
+			ship = { name = "Баден-Вюртемберг" definition = destroyer equipment = { destroyer_4 = { amount = 1 owner = GER } } }
+			ship = { name = "Северный Рейн-Вестфалия" definition = destroyer equipment = { destroyer_4 = { amount = 1 owner = GER } } }
+			ship = { name = "Саксония-Анхальт" definition = destroyer equipment = { destroyer_4 = { amount = 1 owner = GER } } }
+			ship = { name = "Рейнланд-Пфальц" definition = destroyer equipment = { destroyer_4 = { amount = 1 owner = GER } } }
+			ship = { name = "Саксония" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = GER } } }
+			ship = { name = "Гамбург" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = GER } } }
+			ship = { name = "Гессен" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = GER } } }
+			ship = { name = "Бранденбург" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = GER } } }
+			ship = { name = "Шлезвиг-Гольштейн" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = GER } } }
+			ship = { name = "Бавария" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = GER } } }
+			ship = { name = "Мекленбург-Передняя Померания" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = GER } } }
+		}
+		task_force = {
+			name = "Корветы и подводные лодки"
+			location = 321
+			ship = { name = "Брауншвейг" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = GER } } }
+			ship = { name = "Магдебург" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = GER } } }
+			ship = { name = "Эрфурт" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = GER } } }
+			ship = { name = "Ольденбург" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = GER } } }
+			ship = { name = "Людвигсхафен" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = GER } } }
+			ship = { name = "Кёльн" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = GER } } }
+			ship = { name = "Эмден" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = GER } } }
+			ship = { name = "Карлсруэ" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = GER } } }
+			ship = { name = "U-31" definition = submarine equipment = { submarine_4 = { amount = 1 owner = GER } } }
+			ship = { name = "U-32" definition = submarine equipment = { submarine_4 = { amount = 1 owner = GER } } }
+			ship = { name = "U-33" definition = submarine equipment = { submarine_4 = { amount = 1 owner = GER } } }
+			ship = { name = "U-34" definition = submarine equipment = { submarine_4 = { amount = 1 owner = GER } } }
+			ship = { name = "U-35" definition = submarine equipment = { submarine_4 = { amount = 1 owner = GER } } }
+			ship = { name = "U-36" definition = submarine equipment = { submarine_4 = { amount = 1 owner = GER } } }
+		}
+	}
+}

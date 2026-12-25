@@ -1,0 +1,6 @@
+# Гондурас: военно-воздушные силы на 1 января 2027 года
+air_wings = {
+	847 = { # Honduran Caribbean
+		fighter_equipment_0 = { owner = "HON" amount = 6 } # F-5E
+	}
+}

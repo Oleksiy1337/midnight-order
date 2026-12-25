@@ -1,0 +1,16 @@
+# Дания: военно-морской флот на 1 января 2027 года
+units = {
+	fleet = {
+		name = "Королевский флот Дании"
+		naval_base = 6287
+		task_force = {
+			name = "Фрегаты"
+			location = 6287
+			ship = { name = "HDMS Iver Huitfeldt" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_4 = { amount = 1 owner = DEN version_name = "Тип «Ивер Витфельдт»" } } }
+			ship = { name = "HDMS Peter Willemoes" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_4 = { amount = 1 owner = DEN version_name = "Тип «Ивер Витфельдт»" } } }
+			ship = { name = "HDMS Niels Juel" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_4 = { amount = 1 owner = DEN version_name = "Тип «Ивер Витфельдт»" } } }
+			ship = { name = "HDMS Absalon" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = DEN version_name = "Тип «Абсалон»" } } }
+			ship = { name = "HDMS Esbern Snare" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = DEN version_name = "Тип «Абсалон»" } } }
+		}
+	}
+}

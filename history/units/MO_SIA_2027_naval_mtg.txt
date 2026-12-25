@@ -1,0 +1,20 @@
+# Таиланд: военно-морской флот на 1 января 2027 года
+units = {
+	fleet = {
+		name = "Королевский флот Таиланда"
+		naval_base = 4433
+		task_force = {
+			name = "Главные силы"
+			location = 4433
+			ship = { name = "Чакри Нарубет" definition = carrier start_experience_factor = 0.2 equipment = { ship_hull_carrier_1 = { amount = 1 owner = SIA version_name = "Тип «Чакри Нарубет»" } } }
+			ship = { name = "Пхумипон Адульядет" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = SIA version_name = "Тип «Пхумипон Адульядет»" } } }
+			ship = { name = "Наресуан" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = SIA version_name = "Тип «Наресуан»" } } }
+			ship = { name = "Таксин" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = SIA version_name = "Тип «Наресуан»" } } }
+			ship = { name = "Чао Прайя" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = SIA version_name = "Тип «Наресуан»" } } }
+			ship = { name = "Банг Паконг" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = SIA version_name = "Тип «Наресуан»" } } }
+			ship = { name = "Крабури" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = SIA version_name = "Тип «Наресуан»" } } }
+			ship = { name = "Сайбури" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = SIA version_name = "Тип «Наресуан»" } } }
+			ship = { name = "Раттанакосин" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = SIA version_name = "Тип «Наресуан»" } } }
+		}
+	}
+}

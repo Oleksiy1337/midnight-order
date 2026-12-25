@@ -1,0 +1,44 @@
+# Великобритания: военно-морской флот на 1 января 2027 года
+units = {
+	fleet = {
+		name = "Королевский флот"
+		naval_base = 9458
+		task_force = {
+			name = "Авианосная группа «Принс оф Уэйлс»"
+			location = 9458
+			ship = { name = "HMS Prince of Wales" definition = carrier start_experience_factor = 0.2 equipment = { ship_hull_carrier_3 = { amount = 1 owner = ENG version_name = "Тип «Куин Элизабет»" } } air_wings = { cv_small_plane_airframe_4 = { owner = "ENG" amount = 24 version_name = "F-35B" } } }
+			ship = { name = "HMS Queen Elizabeth" definition = carrier start_experience_factor = 0.2 equipment = { ship_hull_carrier_3 = { amount = 1 owner = ENG version_name = "Тип «Куин Элизабет»" } } air_wings = { cv_small_plane_airframe_4 = { owner = "ENG" amount = 12 version_name = "F-35B" } } }
+			ship = { name = "HMS Daring" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_4 = { amount = 1 owner = ENG version_name = "Тип 45 «Дэринг»" } } }
+			ship = { name = "HMS Dauntless" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_4 = { amount = 1 owner = ENG version_name = "Тип 45 «Дэринг»" } } }
+			ship = { name = "HMS Diamond" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_4 = { amount = 1 owner = ENG version_name = "Тип 45 «Дэринг»" } } }
+			ship = { name = "HMS Dragon" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_4 = { amount = 1 owner = ENG version_name = "Тип 45 «Дэринг»" } } }
+			ship = { name = "HMS Defender" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_4 = { amount = 1 owner = ENG version_name = "Тип 45 «Дэринг»" } } }
+			ship = { name = "HMS Duncan" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_4 = { amount = 1 owner = ENG version_name = "Тип 45 «Дэринг»" } } }
+		}
+		task_force = {
+			name = "Фрегаты"
+			location = 540
+			ship = { name = "HMS Iron Duke" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = ENG version_name = "Тип 23 «Дюк»" } } }
+			ship = { name = "HMS Kent" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = ENG version_name = "Тип 23 «Дюк»" } } }
+			ship = { name = "HMS Portland" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = ENG version_name = "Тип 23 «Дюк»" } } }
+			ship = { name = "HMS Richmond" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = ENG version_name = "Тип 23 «Дюк»" } } }
+			ship = { name = "HMS St Albans" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = ENG version_name = "Тип 23 «Дюк»" } } }
+			ship = { name = "HMS Somerset" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = ENG version_name = "Тип 23 «Дюк»" } } }
+			ship = { name = "HMS Sutherland" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = ENG version_name = "Тип 23 «Дюк»" } } }
+		}
+		task_force = {
+			name = "Подводные силы"
+			location = 6395
+			ship = { name = "HMS Astute" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_4 = { amount = 1 owner = ENG version_name = "Тип «Астьют»" } } }
+			ship = { name = "HMS Ambush" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_4 = { amount = 1 owner = ENG version_name = "Тип «Астьют»" } } }
+			ship = { name = "HMS Artful" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_4 = { amount = 1 owner = ENG version_name = "Тип «Астьют»" } } }
+			ship = { name = "HMS Audacious" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_4 = { amount = 1 owner = ENG version_name = "Тип «Астьют»" } } }
+			ship = { name = "HMS Anson" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_4 = { amount = 1 owner = ENG version_name = "Тип «Астьют»" } } }
+			ship = { name = "HMS Agamemnon" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_4 = { amount = 1 owner = ENG version_name = "Тип «Астьют»" } } }
+			ship = { name = "HMS Vanguard" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_3 = { amount = 1 owner = ENG version_name = "Тип «Вэнгард»" } } }
+			ship = { name = "HMS Victorious" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_3 = { amount = 1 owner = ENG version_name = "Тип «Вэнгард»" } } }
+			ship = { name = "HMS Vigilant" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_3 = { amount = 1 owner = ENG version_name = "Тип «Вэнгард»" } } }
+			ship = { name = "HMS Vengeance" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_3 = { amount = 1 owner = ENG version_name = "Тип «Вэнгард»" } } }
+		}
+	}
+}

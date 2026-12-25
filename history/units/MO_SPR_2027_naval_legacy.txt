@@ -1,0 +1,34 @@
+# Испания: военно-морской флот на 1 января 2027 года
+units = {
+	fleet = {
+		name = "Военно-морские силы Испании"
+		naval_base = 279
+		task_force = {
+			name = "Экспедиционная группа"
+			location = 279
+			ship = { name = "Juan Carlos I" definition = carrier equipment = { carrier_2 = { amount = 1 owner = SPR } } }
+			ship = { name = "Santa María" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = SPR } } }
+			ship = { name = "Victoria" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = SPR } } }
+			ship = { name = "Numancia" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = SPR } } }
+			ship = { name = "Reina Sofía" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = SPR } } }
+			ship = { name = "Navarra" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = SPR } } }
+			ship = { name = "Canarias" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = SPR } } }
+		}
+		task_force = {
+			name = "Эскорт"
+			location = 758
+			ship = { name = "Álvaro de Bazán" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = SPR } } }
+			ship = { name = "Almirante Juan de Borbón" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = SPR } } }
+			ship = { name = "Blas de Lezo" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = SPR } } }
+			ship = { name = "Méndez Núñez" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = SPR } } }
+			ship = { name = "Cristóbal Colón" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = SPR } } }
+		}
+		task_force = {
+			name = "Подводные силы"
+			location = 962
+			ship = { name = "Isaac Peral" definition = submarine equipment = { submarine_4 = { amount = 1 owner = SPR } } }
+			ship = { name = "Narciso Monturiol" definition = submarine equipment = { submarine_4 = { amount = 1 owner = SPR } } }
+			ship = { name = "Galerna" definition = submarine equipment = { submarine_2 = { amount = 1 owner = SPR } } }
+		}
+	}
+}

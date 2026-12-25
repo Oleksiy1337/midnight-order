@@ -1,0 +1,47 @@
+# Италия: военно-морской флот на 1 января 2027 года
+units = {
+	fleet = {
+		name = "Военно-морские силы Италии"
+		naval_base = 11837
+		task_force = {
+			name = "Авианосная группа"
+			location = 11837
+			ship = { name = "Cavour" definition = carrier start_experience_factor = 0.2 equipment = { ship_hull_carrier_2 = { amount = 1 owner = ITA version_name = "Тип «Кавур» и «Триест»" } } air_wings = { cv_small_plane_airframe_4 = { owner = "ITA" amount = 12 version_name = "F-35B" } } }
+			ship = { name = "Trieste" definition = carrier start_experience_factor = 0.2 equipment = { ship_hull_carrier_2 = { amount = 1 owner = ITA version_name = "Тип «Кавур» и «Триест»" } } air_wings = { cv_small_plane_airframe_4 = { owner = "ITA" amount = 6 version_name = "F-35B" } } }
+			ship = { name = "Andrea Doria" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_4 = { amount = 1 owner = ITA version_name = "Тип «Андреа Дориа»" } } }
+			ship = { name = "Caio Duilio" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_4 = { amount = 1 owner = ITA version_name = "Тип «Андреа Дориа»" } } }
+			ship = { name = "Carlo Bergamini" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_4 = { amount = 1 owner = ITA version_name = "Тип «Карло Бергамини»" } } }
+			ship = { name = "Virginio Fasan" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_4 = { amount = 1 owner = ITA version_name = "Тип «Карло Бергамини»" } } }
+			ship = { name = "Carlo Margottini" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_4 = { amount = 1 owner = ITA version_name = "Тип «Карло Бергамини»" } } }
+			ship = { name = "Carabiniere" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_4 = { amount = 1 owner = ITA version_name = "Тип «Карло Бергамини»" } } }
+			ship = { name = "Alpino" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_4 = { amount = 1 owner = ITA version_name = "Тип «Карло Бергамини»" } } }
+			ship = { name = "Paolo Thaon di Revel" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_4 = { amount = 1 owner = ITA version_name = "Тип «Таон ди Ревель»" } } }
+			ship = { name = "Francesco Morosini" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_4 = { amount = 1 owner = ITA version_name = "Тип «Таон ди Ревель»" } } }
+			ship = { name = "Raimondo Montecuccoli" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_4 = { amount = 1 owner = ITA version_name = "Тип «Таон ди Ревель»" } } }
+			ship = { name = "Marcantonio Colonna" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_4 = { amount = 1 owner = ITA version_name = "Тип «Таон ди Ревель»" } } }
+		}
+		task_force = {
+			name = "Северная эскадра"
+			location = 6788
+			ship = { name = "Luigi Rizzo" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_4 = { amount = 1 owner = ITA version_name = "Тип «Карло Бергамини»" } } }
+			ship = { name = "Federico Martinengo" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_4 = { amount = 1 owner = ITA version_name = "Тип «Карло Бергамини»" } } }
+			ship = { name = "Antonio Marceglia" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_4 = { amount = 1 owner = ITA version_name = "Тип «Карло Бергамини»" } } }
+			ship = { name = "Spartaco Schergat" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_4 = { amount = 1 owner = ITA version_name = "Тип «Карло Бергамини»" } } }
+			ship = { name = "Emilio Bianchi" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_4 = { amount = 1 owner = ITA version_name = "Тип «Карло Бергамини»" } } }
+			ship = { name = "Grecale" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = ITA version_name = "Тип «Маэстрале»" } } }
+			ship = { name = "Libeccio" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = ITA version_name = "Тип «Маэстрале»" } } }
+		}
+		task_force = {
+			name = "Подводные силы"
+			location = 11837
+			ship = { name = "Salvatore Todaro" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_4 = { amount = 1 owner = ITA version_name = "Тип «Тодаро»" } } }
+			ship = { name = "Scirè" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_4 = { amount = 1 owner = ITA version_name = "Тип «Тодаро»" } } }
+			ship = { name = "Pietro Venuti" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_4 = { amount = 1 owner = ITA version_name = "Тип «Тодаро»" } } }
+			ship = { name = "Romeo Romei" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_4 = { amount = 1 owner = ITA version_name = "Тип «Тодаро»" } } }
+			ship = { name = "Salvatore Pelosi" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_2 = { amount = 1 owner = ITA version_name = "Тип «Сауро»" } } }
+			ship = { name = "Giuliano Prini" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_2 = { amount = 1 owner = ITA version_name = "Тип «Сауро»" } } }
+			ship = { name = "Primo Longobardo" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_2 = { amount = 1 owner = ITA version_name = "Тип «Сауро»" } } }
+			ship = { name = "Gianfranco Gazzana Priaroggia" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_2 = { amount = 1 owner = ITA version_name = "Тип «Сауро»" } } }
+		}
+	}
+}

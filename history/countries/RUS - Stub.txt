@@ -711,17 +711,17 @@ if = {
 }
 set_convoys = 220
 add_equipment_to_stockpile = { type = artillery_equipment_3 amount = 43 producer = RUS }
-add_equipment_to_stockpile = { type = infantry_equipment_2 amount = 7600 producer = RUS }
-add_equipment_to_stockpile = { type = mechanized_equipment_2 amount = 640 producer = RUS }
-add_equipment_to_stockpile = { type = mo_apc_eq_2015 amount = 1100 producer = RUS }
+add_equipment_to_stockpile = { type = infantry_equipment_2 amount = 7800 producer = RUS }
+add_equipment_to_stockpile = { type = mechanized_equipment_2 amount = 660 producer = RUS }
+add_equipment_to_stockpile = { type = mo_apc_eq_2015 amount = 1200 producer = RUS }
 add_equipment_to_stockpile = { type = mo_arty_2024_gmlrs amount = 270 producer = RUS }
 add_equipment_to_stockpile = { type = mo_drone_fiber_2027 amount = 2300 producer = RUS }
 add_equipment_to_stockpile = { type = mo_antidrone_eq_2027 amount = 43 producer = RUS }
-add_equipment_to_stockpile = { type = mo_mbt_2024 amount = 540 producer = RUS }
+add_equipment_to_stockpile = { type = mo_mbt_2024 amount = 560 producer = RUS }
 add_equipment_to_stockpile = { type = mo_mrap_eq_2015 amount = 34 producer = RUS }
 add_equipment_to_stockpile = { type = mo_sam_2000 amount = 40 producer = RUS }
 add_equipment_to_stockpile = { type = mo_usv_2018 amount = 6 producer = RUS }
-add_equipment_to_stockpile = { type = motorized_equipment_1 amount = 580 producer = RUS }
+add_equipment_to_stockpile = { type = motorized_equipment_1 amount = 590 producer = RUS }
 add_equipment_to_stockpile = { type = support_equipment_1 amount = 1100 producer = RUS }
 add_equipment_to_stockpile = { type = mo_mbt_1980 amount = 900 producer = RUS }
 add_equipment_to_stockpile = { type = mo_mbt_2000 amount = 600 producer = RUS }

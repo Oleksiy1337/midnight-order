@@ -1,0 +1,35 @@
+# Канада: военно-морской флот на 1 января 2027 года
+units = {
+	fleet = {
+		name = "Атлантический флот Канады"
+		naval_base = 7361
+		task_force = {
+			name = "Атлантическая эскадра"
+			location = 7361
+			ship = { name = "HMCS Halifax" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = CAN } } }
+			ship = { name = "HMCS Ville de Québec" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = CAN } } }
+			ship = { name = "HMCS Toronto" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = CAN } } }
+			ship = { name = "HMCS Montréal" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = CAN } } }
+			ship = { name = "HMCS Fredericton" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = CAN } } }
+			ship = { name = "HMCS Charlottetown" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = CAN } } }
+			ship = { name = "HMCS St. John's" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = CAN } } }
+			ship = { name = "HMCS Windsor" definition = submarine equipment = { submarine_2 = { amount = 1 owner = CAN } } }
+		}
+	}
+	fleet = {
+		name = "Тихоокеанский флот Канады"
+		naval_base = 7259
+		task_force = {
+			name = "Тихоокеанская эскадра"
+			location = 7259
+			ship = { name = "HMCS Vancouver" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = CAN } } }
+			ship = { name = "HMCS Regina" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = CAN } } }
+			ship = { name = "HMCS Calgary" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = CAN } } }
+			ship = { name = "HMCS Winnipeg" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = CAN } } }
+			ship = { name = "HMCS Ottawa" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = CAN } } }
+			ship = { name = "HMCS Victoria" definition = submarine equipment = { submarine_2 = { amount = 1 owner = CAN } } }
+			ship = { name = "HMCS Corner Brook" definition = submarine equipment = { submarine_2 = { amount = 1 owner = CAN } } }
+			ship = { name = "HMCS Chicoutimi" definition = submarine equipment = { submarine_2 = { amount = 1 owner = CAN } } }
+		}
+	}
+}

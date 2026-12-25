@@ -1,0 +1,252 @@
+# Мьянма: сухопутные силы на 1 января 2027 года. Замысел и источники: docs/ARMIES.md
+division_template = {
+	name = "Лёгкая пехотная дивизия"
+
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 0 y = 3 }
+		infantry = { x = 0 y = 4 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		artillery_brigade = { x = 2 y = 0 }
+		artillery_brigade = { x = 2 y = 1 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+	}
+}
+
+division_template = {
+	name = "Бронетанковая бригада"
+
+	regiments = {
+		medium_armor = { x = 0 y = 0 }
+		medium_armor = { x = 0 y = 1 }
+		medium_armor = { x = 0 y = 2 }
+		mo_apc_infantry = { x = 1 y = 0 }
+		artillery_brigade = { x = 2 y = 0 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+	}
+}
+
+division_template = {
+	name = "Гарнизонная бригада"
+
+	regiments = {
+		mo_territorial = { x = 0 y = 0 }
+		mo_territorial = { x = 0 y = 1 }
+		mo_territorial = { x = 0 y = 2 }
+		mo_territorial = { x = 0 y = 3 }
+		mo_territorial = { x = 0 y = 4 }
+	}
+	support = {
+		military_police = { x = 0 y = 0 }
+	}
+}
+
+units = {
+	division = {
+		name = "66-я лёгкая пехотная дивизия"
+		location = 4626
+		division_template = "Лёгкая пехотная дивизия"
+		force_equipment_variants = { infantry_equipment_0 = { owner = "BRM" } }
+		start_experience_factor = 0.25
+		start_equipment_factor = 0.8
+	}
+	division = {
+		name = "Командование операций Нейпьидо"
+		location = 4626
+		division_template = "Лёгкая пехотная дивизия"
+		force_equipment_variants = { infantry_equipment_0 = { owner = "BRM" } }
+		start_experience_factor = 0.25
+		start_equipment_factor = 0.8
+	}
+	division = {
+		name = "33-я лёгкая пехотная дивизия"
+		location = 1492
+		division_template = "Лёгкая пехотная дивизия"
+		force_equipment_variants = { infantry_equipment_0 = { owner = "BRM" } }
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.8
+	}
+	division = {
+		name = "99-я лёгкая пехотная дивизия"
+		location = 1492
+		division_template = "Лёгкая пехотная дивизия"
+		force_equipment_variants = { infantry_equipment_0 = { owner = "BRM" } }
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.8
+	}
+	division = {
+		name = "Центральное командование"
+		location = 1492
+		division_template = "Лёгкая пехотная дивизия"
+		force_equipment_variants = { infantry_equipment_0 = { owner = "BRM" } }
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.8
+	}
+	division = {
+		name = "101-я лёгкая пехотная дивизия"
+		location = 10386
+		division_template = "Лёгкая пехотная дивизия"
+		force_equipment_variants = { infantry_equipment_0 = { owner = "BRM" } }
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.8
+	}
+	division = {
+		name = "Северо-Западное командование"
+		location = 10386
+		division_template = "Лёгкая пехотная дивизия"
+		force_equipment_variants = { infantry_equipment_0 = { owner = "BRM" } }
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.8
+	}
+	division = {
+		name = "11-я лёгкая пехотная дивизия"
+		location = 1330
+		division_template = "Лёгкая пехотная дивизия"
+		force_equipment_variants = { infantry_equipment_0 = { owner = "BRM" } }
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.8
+	}
+	division = {
+		name = "77-я лёгкая пехотная дивизия"
+		location = 1330
+		division_template = "Лёгкая пехотная дивизия"
+		force_equipment_variants = { infantry_equipment_0 = { owner = "BRM" } }
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.8
+	}
+	division = {
+		name = "Южное командование"
+		location = 10344
+		division_template = "Лёгкая пехотная дивизия"
+		force_equipment_variants = { infantry_equipment_0 = { owner = "BRM" } }
+		start_experience_factor = 0.25
+		start_equipment_factor = 0.8
+	}
+	division = {
+		name = "22-я лёгкая пехотная дивизия"
+		location = 1403
+		division_template = "Лёгкая пехотная дивизия"
+		force_equipment_variants = { infantry_equipment_0 = { owner = "BRM" } }
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.8
+	}
+	division = {
+		name = "44-я лёгкая пехотная дивизия"
+		location = 1403
+		division_template = "Лёгкая пехотная дивизия"
+		force_equipment_variants = { infantry_equipment_0 = { owner = "BRM" } }
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.8
+	}
+	division = {
+		name = "55-я лёгкая пехотная дивизия"
+		location = 1403
+		division_template = "Лёгкая пехотная дивизия"
+		force_equipment_variants = { infantry_equipment_0 = { owner = "BRM" } }
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.8
+	}
+	division = {
+		name = "88-я лёгкая пехотная дивизия"
+		location = 1170
+		division_template = "Лёгкая пехотная дивизия"
+		force_equipment_variants = { infantry_equipment_0 = { owner = "BRM" } }
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.8
+	}
+	division = {
+		name = "Северо-Восточное командование"
+		location = 1170
+		division_template = "Лёгкая пехотная дивизия"
+		force_equipment_variants = { infantry_equipment_0 = { owner = "BRM" } }
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.8
+	}
+	division = {
+		name = "1-е командование военных операций"
+		location = 1566
+		division_template = "Лёгкая пехотная дивизия"
+		force_equipment_variants = { infantry_equipment_0 = { owner = "BRM" } }
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.8
+	}
+	division = {
+		name = "Прибрежное командование"
+		location = 4275
+		division_template = "Лёгкая пехотная дивизия"
+		force_equipment_variants = { infantry_equipment_0 = { owner = "BRM" } }
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.8
+	}
+	division = {
+		name = "15-е командование военных операций"
+		location = 12090
+		division_template = "Лёгкая пехотная дивизия"
+		force_equipment_variants = { infantry_equipment_0 = { owner = "BRM" } }
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.8
+	}
+	division = {
+		name = "1-е бронетанковое командование"
+		location = 1492
+		division_template = "Бронетанковая бригада"
+		force_equipment_variants = { mo_mbt_1980 = { owner = "BRM" } infantry_equipment_0 = { owner = "BRM" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 0.8
+	}
+	division = {
+		name = "2-е бронетанковое командование"
+		location = 12127
+		division_template = "Бронетанковая бригада"
+		force_equipment_variants = { mo_mbt_1980 = { owner = "BRM" } infantry_equipment_0 = { owner = "BRM" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 0.8
+	}
+	division = {
+		name = "Янгонское командование"
+		location = 1330
+		division_template = "Гарнизонная бригада"
+		force_equipment_variants = { infantry_equipment_0 = { owner = "BRM" } }
+		start_experience_factor = 0.05
+		start_equipment_factor = 0.8
+	}
+	division = {
+		name = "Юго-Западное командование"
+		location = 7254
+		division_template = "Гарнизонная бригада"
+		force_equipment_variants = { infantry_equipment_0 = { owner = "BRM" } }
+		start_experience_factor = 0.05
+		start_equipment_factor = 0.8
+	}
+}
+
+# Заводы, которые уже работают на армию
+instant_effect = {
+	add_equipment_production = {
+		equipment = {
+			type = infantry_equipment_2
+			creator = "BRM"
+		}
+		requested_factories = 1
+		progress = 0.2
+		efficiency = 60
+	}
+	add_equipment_production = {
+		equipment = {
+			type = artillery_equipment_2
+			creator = "BRM"
+		}
+		requested_factories = 1
+		progress = 0.2
+		efficiency = 60
+	}
+}

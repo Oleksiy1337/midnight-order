@@ -1,0 +1,609 @@
+# КНДР: сухопутные силы на 1 января 2027 года. Замысел и источники: docs/ARMIES.md
+division_template = {
+	name = "Пехотная дивизия"
+
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 0 y = 3 }
+		infantry = { x = 0 y = 4 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+		infantry = { x = 1 y = 3 }
+		artillery_brigade = { x = 2 y = 0 }
+		artillery_brigade = { x = 2 y = 1 }
+		artillery_brigade = { x = 2 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+		artillery = { x = 0 y = 2 }
+	}
+}
+
+division_template = {
+	name = "Пехотная дивизия первого эшелона"
+
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 0 y = 3 }
+		infantry = { x = 0 y = 4 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+		infantry = { x = 1 y = 3 }
+		mo_spg_battalion = { x = 2 y = 0 }
+		mo_spg_battalion = { x = 2 y = 1 }
+		mo_spg_battalion = { x = 2 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+		artillery = { x = 0 y = 2 }
+	}
+}
+
+division_template = {
+	name = "Танковая дивизия"
+
+	regiments = {
+		medium_armor = { x = 0 y = 0 }
+		medium_armor = { x = 0 y = 1 }
+		medium_armor = { x = 0 y = 2 }
+		medium_armor = { x = 0 y = 3 }
+		medium_armor = { x = 0 y = 4 }
+		mechanized = { x = 1 y = 0 }
+		mechanized = { x = 1 y = 1 }
+		mo_spg_battalion = { x = 2 y = 0 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+		maintenance_company = { x = 0 y = 2 }
+	}
+}
+
+division_template = {
+	name = "Механизированная бригада"
+
+	regiments = {
+		mo_apc_infantry = { x = 0 y = 0 }
+		mo_apc_infantry = { x = 0 y = 1 }
+		mo_apc_infantry = { x = 0 y = 2 }
+		mo_apc_infantry = { x = 0 y = 3 }
+		medium_armor = { x = 1 y = 0 }
+		mo_spg_battalion = { x = 2 y = 0 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+	}
+}
+
+division_template = {
+	name = "Корпус «Штурм»: бригада"
+
+	regiments = {
+		paratrooper = { x = 0 y = 0 }
+		paratrooper = { x = 0 y = 1 }
+		paratrooper = { x = 0 y = 2 }
+		mo_assault_infantry = { x = 0 y = 3 }
+		mo_assault_infantry = { x = 0 y = 4 }
+		mo_drone_battalion = { x = 1 y = 0 }
+		artillery_brigade = { x = 2 y = 0 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+		mo_drone_company = { x = 0 y = 2 }
+	}
+}
+
+division_template = {
+	name = "Артиллерийский корпус"
+
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		mo_spg_battalion = { x = 1 y = 0 }
+		mo_spg_battalion = { x = 1 y = 1 }
+		mo_spg_battalion = { x = 1 y = 2 }
+		mo_mlrs_battalion = { x = 1 y = 3 }
+		mo_mlrs_battalion = { x = 1 y = 4 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+	}
+}
+
+division_template = {
+	name = "Бригада Рабоче-крестьянской гвардии"
+
+	regiments = {
+		mo_territorial = { x = 0 y = 0 }
+		mo_territorial = { x = 0 y = 1 }
+		mo_territorial = { x = 0 y = 2 }
+		mo_territorial = { x = 0 y = 3 }
+		mo_territorial = { x = 0 y = 4 }
+	}
+	support = {
+		military_police = { x = 0 y = 0 }
+	}
+}
+
+units = {
+	division = {
+		name = "II корпус: 6-я дивизия"
+		location = 12040
+		division_template = "Пехотная дивизия первого эшелона"
+		force_equipment_variants = { infantry_equipment_1 = { owner = "NKO" } mo_arty_1960 = { owner = "NKO" } artillery_equipment_1 = { owner = "NKO" } }
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "II корпус: 3-я дивизия"
+		location = 12040
+		division_template = "Пехотная дивизия первого эшелона"
+		force_equipment_variants = { infantry_equipment_1 = { owner = "NKO" } mo_arty_1960 = { owner = "NKO" } artillery_equipment_1 = { owner = "NKO" } }
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "II корпус: 8-я дивизия"
+		location = 12040
+		division_template = "Пехотная дивизия первого эшелона"
+		force_equipment_variants = { infantry_equipment_1 = { owner = "NKO" } mo_arty_1960 = { owner = "NKO" } artillery_equipment_1 = { owner = "NKO" } }
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "II корпус: 15-я дивизия"
+		location = 12040
+		division_template = "Пехотная дивизия первого эшелона"
+		force_equipment_variants = { infantry_equipment_1 = { owner = "NKO" } mo_arty_1960 = { owner = "NKO" } artillery_equipment_1 = { owner = "NKO" } }
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "IV корпус: 26-я дивизия"
+		location = 1003
+		division_template = "Пехотная дивизия первого эшелона"
+		force_equipment_variants = { infantry_equipment_1 = { owner = "NKO" } mo_arty_1960 = { owner = "NKO" } artillery_equipment_1 = { owner = "NKO" } }
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "IV корпус: 28-я дивизия"
+		location = 1003
+		division_template = "Пехотная дивизия первого эшелона"
+		force_equipment_variants = { infantry_equipment_1 = { owner = "NKO" } mo_arty_1960 = { owner = "NKO" } artillery_equipment_1 = { owner = "NKO" } }
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "IV корпус: 33-я дивизия"
+		location = 1003
+		division_template = "Пехотная дивизия первого эшелона"
+		force_equipment_variants = { infantry_equipment_1 = { owner = "NKO" } mo_arty_1960 = { owner = "NKO" } artillery_equipment_1 = { owner = "NKO" } }
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "V корпус: 4-я дивизия"
+		location = 3187
+		division_template = "Пехотная дивизия первого эшелона"
+		force_equipment_variants = { infantry_equipment_1 = { owner = "NKO" } mo_arty_1960 = { owner = "NKO" } artillery_equipment_1 = { owner = "NKO" } }
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "V корпус: 5-я дивизия"
+		location = 3187
+		division_template = "Пехотная дивизия первого эшелона"
+		force_equipment_variants = { infantry_equipment_1 = { owner = "NKO" } mo_arty_1960 = { owner = "NKO" } artillery_equipment_1 = { owner = "NKO" } }
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "V корпус: 12-я дивизия"
+		location = 3187
+		division_template = "Пехотная дивизия первого эшелона"
+		force_equipment_variants = { infantry_equipment_1 = { owner = "NKO" } mo_arty_1960 = { owner = "NKO" } artillery_equipment_1 = { owner = "NKO" } }
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "V корпус: 25-я дивизия"
+		location = 3187
+		division_template = "Пехотная дивизия первого эшелона"
+		force_equipment_variants = { infantry_equipment_1 = { owner = "NKO" } mo_arty_1960 = { owner = "NKO" } artillery_equipment_1 = { owner = "NKO" } }
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "I корпус: 1-я дивизия"
+		location = 848
+		division_template = "Пехотная дивизия первого эшелона"
+		force_equipment_variants = { infantry_equipment_1 = { owner = "NKO" } mo_arty_1960 = { owner = "NKO" } artillery_equipment_1 = { owner = "NKO" } }
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "I корпус: 2-я дивизия"
+		location = 848
+		division_template = "Пехотная дивизия первого эшелона"
+		force_equipment_variants = { infantry_equipment_1 = { owner = "NKO" } mo_arty_1960 = { owner = "NKO" } artillery_equipment_1 = { owner = "NKO" } }
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "I корпус: 13-я дивизия"
+		location = 848
+		division_template = "Пехотная дивизия первого эшелона"
+		force_equipment_variants = { infantry_equipment_1 = { owner = "NKO" } mo_arty_1960 = { owner = "NKO" } artillery_equipment_1 = { owner = "NKO" } }
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "I корпус: 46-я дивизия"
+		location = 848
+		division_template = "Пехотная дивизия первого эшелона"
+		force_equipment_variants = { infantry_equipment_1 = { owner = "NKO" } mo_arty_1960 = { owner = "NKO" } artillery_equipment_1 = { owner = "NKO" } }
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "620-й артиллерийский корпус: 1-я группа"
+		location = 10065
+		division_template = "Артиллерийский корпус"
+		force_equipment_variants = { infantry_equipment_1 = { owner = "NKO" } mo_arty_1960 = { owner = "NKO" } }
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "620-й артиллерийский корпус: 2-я группа"
+		location = 10065
+		division_template = "Артиллерийский корпус"
+		force_equipment_variants = { infantry_equipment_1 = { owner = "NKO" } mo_arty_1960 = { owner = "NKO" } }
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "105-я гвардейская танковая дивизия «Сеул»"
+		location = 4052
+		division_template = "Танковая дивизия"
+		force_equipment_variants = { mo_mbt_2000 = { owner = "NKO" } infantry_equipment_1 = { owner = "NKO" } mo_arty_1960 = { owner = "NKO" } }
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "820-й танковый корпус: 1-я дивизия"
+		location = 10065
+		division_template = "Танковая дивизия"
+		force_equipment_variants = { mo_mbt_2000 = { owner = "NKO" } infantry_equipment_1 = { owner = "NKO" } mo_arty_1960 = { owner = "NKO" } }
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "820-й танковый корпус: 2-я дивизия"
+		location = 10065
+		division_template = "Танковая дивизия"
+		force_equipment_variants = { mo_mbt_2000 = { owner = "NKO" } infantry_equipment_1 = { owner = "NKO" } mo_arty_1960 = { owner = "NKO" } }
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "815-й механизированный корпус: 26-я бригада"
+		location = 10065
+		division_template = "Механизированная бригада"
+		force_equipment_variants = { mo_mbt_1980 = { owner = "NKO" } infantry_equipment_1 = { owner = "NKO" } mo_arty_1960 = { owner = "NKO" } mo_apc_eq_1978 = { owner = "NKO" } }
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "815-й механизированный корпус: 27-я бригада"
+		location = 10065
+		division_template = "Механизированная бригада"
+		force_equipment_variants = { mo_mbt_1980 = { owner = "NKO" } infantry_equipment_1 = { owner = "NKO" } mo_arty_1960 = { owner = "NKO" } mo_apc_eq_1978 = { owner = "NKO" } }
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "815-й механизированный корпус: 29-я бригада"
+		location = 10065
+		division_template = "Механизированная бригада"
+		force_equipment_variants = { mo_mbt_1980 = { owner = "NKO" } infantry_equipment_1 = { owner = "NKO" } mo_arty_1960 = { owner = "NKO" } mo_apc_eq_1978 = { owner = "NKO" } }
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "806-й механизированный корпус: 3-я бригада"
+		location = 848
+		division_template = "Механизированная бригада"
+		force_equipment_variants = { mo_mbt_1980 = { owner = "NKO" } infantry_equipment_1 = { owner = "NKO" } mo_arty_1960 = { owner = "NKO" } mo_apc_eq_1978 = { owner = "NKO" } }
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "806-й механизированный корпус: 7-я бригада"
+		location = 848
+		division_template = "Механизированная бригада"
+		force_equipment_variants = { mo_mbt_1980 = { owner = "NKO" } infantry_equipment_1 = { owner = "NKO" } mo_arty_1960 = { owner = "NKO" } mo_apc_eq_1978 = { owner = "NKO" } }
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "425-й механизированный корпус: 1-я бригада"
+		location = 4052
+		division_template = "Механизированная бригада"
+		force_equipment_variants = { mo_mbt_1980 = { owner = "NKO" } infantry_equipment_1 = { owner = "NKO" } mo_arty_1960 = { owner = "NKO" } mo_apc_eq_1978 = { owner = "NKO" } }
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "425-й механизированный корпус: 2-я бригада"
+		location = 4052
+		division_template = "Механизированная бригада"
+		force_equipment_variants = { mo_mbt_1980 = { owner = "NKO" } infantry_equipment_1 = { owner = "NKO" } mo_arty_1960 = { owner = "NKO" } mo_apc_eq_1978 = { owner = "NKO" } }
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "Командование обороны Пхеньяна: 1-я дивизия"
+		location = 4052
+		division_template = "Пехотная дивизия"
+		force_equipment_variants = { infantry_equipment_1 = { owner = "NKO" } artillery_equipment_1 = { owner = "NKO" } }
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "Командование обороны Пхеньяна: 2-я дивизия"
+		location = 4052
+		division_template = "Пехотная дивизия"
+		force_equipment_variants = { infantry_equipment_1 = { owner = "NKO" } artillery_equipment_1 = { owner = "NKO" } }
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "Гвардейское командование"
+		location = 4052
+		division_template = "Пехотная дивизия"
+		force_equipment_variants = { infantry_equipment_1 = { owner = "NKO" } artillery_equipment_1 = { owner = "NKO" } }
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "III корпус: 34-я дивизия"
+		location = 3189
+		division_template = "Пехотная дивизия"
+		force_equipment_variants = { infantry_equipment_1 = { owner = "NKO" } artillery_equipment_1 = { owner = "NKO" } }
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "III корпус: 32-я дивизия"
+		location = 3189
+		division_template = "Пехотная дивизия"
+		force_equipment_variants = { infantry_equipment_1 = { owner = "NKO" } artillery_equipment_1 = { owner = "NKO" } }
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "VII корпус: 10-я дивизия"
+		location = 6928
+		division_template = "Пехотная дивизия"
+		force_equipment_variants = { infantry_equipment_1 = { owner = "NKO" } artillery_equipment_1 = { owner = "NKO" } }
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "VII корпус: 20-я дивизия"
+		location = 6928
+		division_template = "Пехотная дивизия"
+		force_equipment_variants = { infantry_equipment_1 = { owner = "NKO" } artillery_equipment_1 = { owner = "NKO" } }
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "VII корпус: 41-я дивизия"
+		location = 6928
+		division_template = "Пехотная дивизия"
+		force_equipment_variants = { infantry_equipment_1 = { owner = "NKO" } artillery_equipment_1 = { owner = "NKO" } }
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "VIII корпус: 24-я дивизия"
+		location = 11835
+		division_template = "Пехотная дивизия"
+		force_equipment_variants = { infantry_equipment_1 = { owner = "NKO" } artillery_equipment_1 = { owner = "NKO" } }
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "VIII корпус: 47-я дивизия"
+		location = 11835
+		division_template = "Пехотная дивизия"
+		force_equipment_variants = { infantry_equipment_1 = { owner = "NKO" } artillery_equipment_1 = { owner = "NKO" } }
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "IX корпус: 24-я горная дивизия"
+		location = 6822
+		division_template = "Пехотная дивизия"
+		force_equipment_variants = { infantry_equipment_1 = { owner = "NKO" } artillery_equipment_1 = { owner = "NKO" } }
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "IX корпус: 42-я дивизия"
+		location = 6822
+		division_template = "Пехотная дивизия"
+		force_equipment_variants = { infantry_equipment_1 = { owner = "NKO" } artillery_equipment_1 = { owner = "NKO" } }
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "XII корпус: 43-я дивизия"
+		location = 906
+		division_template = "Пехотная дивизия"
+		force_equipment_variants = { infantry_equipment_1 = { owner = "NKO" } artillery_equipment_1 = { owner = "NKO" } }
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "XI корпус: 91-я бригада"
+		location = 3173
+		division_template = "Корпус «Штурм»: бригада"
+		force_equipment_variants = { infantry_equipment_2 = { owner = "NKO" } artillery_equipment_1 = { owner = "NKO" } }
+		start_experience_factor = 0.4
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "XI корпус: 92-я бригада"
+		location = 3173
+		division_template = "Корпус «Штурм»: бригада"
+		force_equipment_variants = { infantry_equipment_2 = { owner = "NKO" } artillery_equipment_1 = { owner = "NKO" } }
+		start_experience_factor = 0.4
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "XI корпус: 93-я бригада"
+		location = 3173
+		division_template = "Корпус «Штурм»: бригада"
+		force_equipment_variants = { infantry_equipment_2 = { owner = "NKO" } artillery_equipment_1 = { owner = "NKO" } }
+		start_experience_factor = 0.4
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "XI корпус: 94-я бригада"
+		location = 4052
+		division_template = "Корпус «Штурм»: бригада"
+		force_equipment_variants = { infantry_equipment_2 = { owner = "NKO" } artillery_equipment_1 = { owner = "NKO" } }
+		start_experience_factor = 0.4
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "XI корпус: 95-я бригада"
+		location = 4052
+		division_template = "Корпус «Штурм»: бригада"
+		force_equipment_variants = { infantry_equipment_2 = { owner = "NKO" } artillery_equipment_1 = { owner = "NKO" } }
+		start_experience_factor = 0.4
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "Рабоче-крестьянская гвардия: Пхёнан"
+		location = 9790
+		division_template = "Бригада Рабоче-крестьянской гвардии"
+		force_equipment_variants = { infantry_equipment_0 = { owner = "NKO" } }
+		start_experience_factor = 0.05
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "Рабоче-крестьянская гвардия: Хамгён"
+		location = 6928
+		division_template = "Бригада Рабоче-крестьянской гвардии"
+		force_equipment_variants = { infantry_equipment_0 = { owner = "NKO" } }
+		start_experience_factor = 0.05
+		start_equipment_factor = 0.85
+	}
+}
+
+# Заводы, которые уже работают на армию
+instant_effect = {
+	add_equipment_production = {
+		equipment = {
+			type = infantry_equipment_2
+			creator = "NKO"
+		}
+		requested_factories = 2
+		progress = 0.2
+		efficiency = 50
+	}
+	add_equipment_production = {
+		equipment = {
+			type = mo_mbt_2000
+			creator = "NKO"
+		}
+		requested_factories = 2
+		progress = 0.2
+		efficiency = 50
+	}
+	add_equipment_production = {
+		equipment = {
+			type = mo_apc_eq_1990
+			creator = "NKO"
+		}
+		requested_factories = 2
+		progress = 0.2
+		efficiency = 50
+	}
+	add_equipment_production = {
+		equipment = {
+			type = support_equipment_1
+			creator = "NKO"
+		}
+		requested_factories = 2
+		progress = 0.2
+		efficiency = 50
+	}
+	add_equipment_production = {
+		equipment = {
+			type = artillery_equipment_3
+			creator = "NKO"
+		}
+		requested_factories = 1
+		progress = 0.2
+		efficiency = 50
+	}
+	add_equipment_production = {
+		equipment = {
+			type = mo_arty_1990
+			creator = "NKO"
+		}
+		requested_factories = 1
+		progress = 0.2
+		efficiency = 50
+	}
+	add_equipment_production = {
+		equipment = {
+			type = motorized_equipment_1
+			creator = "NKO"
+		}
+		requested_factories = 1
+		progress = 0.2
+		efficiency = 50
+	}
+	add_equipment_production = {
+		equipment = {
+			type = mechanized_equipment_2
+			creator = "NKO"
+		}
+		requested_factories = 1
+		progress = 0.2
+		efficiency = 50
+	}
+	add_equipment_production = {
+		equipment = {
+			type = mo_drone_fpv_2024
+			creator = "NKO"
+		}
+		requested_factories = 1
+		progress = 0.2
+		efficiency = 50
+	}
+	add_equipment_production = {
+		equipment = {
+			type = mo_mlrs_2020
+			creator = "NKO"
+		}
+		requested_factories = 1
+		progress = 0.2
+		efficiency = 50
+	}
+}

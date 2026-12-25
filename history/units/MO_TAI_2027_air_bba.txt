@@ -1,0 +1,21 @@
+# Тайвань: военно-воздушные силы на 1 января 2027 года
+air_wings = {
+	1157 = { # Tainan
+		small_plane_airframe_1 = { owner = "TAI" amount = 48 version_name = "F-CK-1 Ching-kuo" }
+		small_plane_airframe_2 = { owner = "TAI" amount = 24 version_name = "F-16V" }
+	}
+	1155 = { # Hsinchu
+		small_plane_airframe_1 = { owner = "TAI" amount = 48 version_name = "Mirage 2000" }
+	}
+	600 = { # Hualian
+		small_plane_airframe_2 = { owner = "TAI" amount = 96 version_name = "F-16V" }
+	}
+	1156 = { # Taichung
+		small_plane_airframe_1 = { owner = "TAI" amount = 48 version_name = "F-CK-1 Ching-kuo" }
+		small_plane_airframe_2 = { owner = "TAI" amount = 24 version_name = "F-16V" }
+	}
+	599 = { # Kaohsiung
+		large_plane_maritime_patrol_plane_airframe_1 = { owner = "TAI" amount = 12 version_name = "P-3C Orion" }
+		transport_plane_equipment_1 = { owner = "TAI" amount = 12 }
+	}
+}

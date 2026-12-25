@@ -1,0 +1,916 @@
+# Китай: сухопутные силы на 1 января 2027 года. Замысел и источники: docs/ARMIES.md
+division_template = {
+	name = "Тяжёлая общевойсковая бригада"
+
+	regiments = {
+		medium_armor = { x = 0 y = 0 }
+		medium_armor = { x = 0 y = 1 }
+		medium_armor = { x = 0 y = 2 }
+		mechanized = { x = 1 y = 0 }
+		mechanized = { x = 1 y = 1 }
+		mechanized = { x = 1 y = 2 }
+		mechanized = { x = 1 y = 3 }
+		mo_spg_battalion = { x = 2 y = 0 }
+		mo_spg_battalion = { x = 2 y = 1 }
+		mo_sam_battalion = { x = 2 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+		mo_drone_company = { x = 0 y = 2 }
+		mo_ew_company = { x = 0 y = 3 }
+		logistics_company = { x = 0 y = 4 }
+	}
+}
+
+division_template = {
+	name = "Средняя общевойсковая бригада"
+
+	regiments = {
+		mo_apc_infantry = { x = 0 y = 0 }
+		mo_apc_infantry = { x = 0 y = 1 }
+		mo_apc_infantry = { x = 0 y = 2 }
+		mo_apc_infantry = { x = 0 y = 3 }
+		mo_apc_infantry = { x = 0 y = 4 }
+		infantry = { x = 1 y = 0 }
+		mo_spg_battalion = { x = 2 y = 0 }
+		mo_spg_battalion = { x = 2 y = 1 }
+		mo_sam_battalion = { x = 2 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+		mo_drone_company = { x = 0 y = 2 }
+		mo_ew_company = { x = 0 y = 3 }
+		logistics_company = { x = 0 y = 4 }
+	}
+}
+
+division_template = {
+	name = "Лёгкая общевойсковая бригада"
+
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 0 y = 3 }
+		mo_mrap_infantry = { x = 1 y = 0 }
+		mo_mrap_infantry = { x = 1 y = 1 }
+		artillery_brigade = { x = 2 y = 0 }
+		artillery_brigade = { x = 2 y = 1 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+		mo_drone_company = { x = 0 y = 2 }
+		mo_ew_company = { x = 0 y = 3 }
+	}
+}
+
+division_template = {
+	name = "Горная общевойсковая бригада"
+
+	regiments = {
+		mountaineers = { x = 0 y = 0 }
+		mountaineers = { x = 0 y = 1 }
+		mountaineers = { x = 0 y = 2 }
+		mountaineers = { x = 0 y = 3 }
+		mo_mrap_infantry = { x = 1 y = 0 }
+		mo_mrap_infantry = { x = 1 y = 1 }
+		artillery_brigade = { x = 2 y = 0 }
+		artillery_brigade = { x = 2 y = 1 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+		mo_drone_company = { x = 0 y = 2 }
+		logistics_company = { x = 0 y = 3 }
+	}
+}
+
+division_template = {
+	name = "Амфибийная общевойсковая бригада"
+
+	regiments = {
+		marine = { x = 0 y = 0 }
+		marine = { x = 0 y = 1 }
+		marine = { x = 0 y = 2 }
+		mechanized = { x = 1 y = 0 }
+		mechanized = { x = 1 y = 1 }
+		mechanized = { x = 1 y = 2 }
+		medium_armor = { x = 2 y = 0 }
+		mo_spg_battalion = { x = 3 y = 0 }
+		mo_spg_battalion = { x = 3 y = 1 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+		mo_drone_company = { x = 0 y = 2 }
+		mo_ew_company = { x = 0 y = 3 }
+	}
+}
+
+division_template = {
+	name = "Воздушно-десантная бригада"
+
+	regiments = {
+		paratrooper = { x = 0 y = 0 }
+		paratrooper = { x = 0 y = 1 }
+		paratrooper = { x = 0 y = 2 }
+		paratrooper = { x = 0 y = 3 }
+		mechanized = { x = 1 y = 0 }
+		mechanized = { x = 1 y = 1 }
+		artillery_brigade = { x = 2 y = 0 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+		mo_drone_company = { x = 0 y = 2 }
+		mo_heli_transport_company = { x = 0 y = 3 }
+	}
+}
+
+division_template = {
+	name = "Бригада морской пехоты"
+
+	regiments = {
+		marine = { x = 0 y = 0 }
+		marine = { x = 0 y = 1 }
+		marine = { x = 0 y = 2 }
+		marine = { x = 0 y = 3 }
+		mechanized = { x = 1 y = 0 }
+		mechanized = { x = 1 y = 1 }
+		artillery_brigade = { x = 2 y = 0 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+		mo_drone_company = { x = 0 y = 2 }
+		mo_usv_company = { x = 0 y = 3 }
+	}
+}
+
+division_template = {
+	name = "Бригада пограничной обороны"
+
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 0 y = 3 }
+		infantry = { x = 0 y = 4 }
+		artillery_brigade = { x = 1 y = 0 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+	}
+}
+
+division_template = {
+	name = "Бригада беспилотных систем"
+
+	regiments = {
+		mo_drone_battalion = { x = 0 y = 0 }
+		mo_drone_battalion = { x = 0 y = 1 }
+		mo_drone_battalion = { x = 0 y = 2 }
+		mo_drone_battalion = { x = 0 y = 3 }
+		mo_mrap_infantry = { x = 0 y = 4 }
+	}
+	support = {
+		recon = { x = 0 y = 0 }
+		mo_ew_company = { x = 0 y = 1 }
+	}
+}
+
+units = {
+	division = {
+		name = "73-я группа армий: 14-я бригада"
+		location = 12084
+		division_template = "Амфибийная общевойсковая бригада"
+		force_equipment_variants = { mo_mbt_2024 = { owner = "CHI" } infantry_equipment_3 = { owner = "CHI" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "73-я группа армий: 91-я бригада"
+		location = 12084
+		division_template = "Амфибийная общевойсковая бригада"
+		force_equipment_variants = { mo_mbt_2024 = { owner = "CHI" } infantry_equipment_3 = { owner = "CHI" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "73-я группа армий: 3-я бригада"
+		location = 7071
+		division_template = "Средняя общевойсковая бригада"
+		force_equipment_variants = { infantry_equipment_3 = { owner = "CHI" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "73-я группа армий: 145-я бригада"
+		location = 7071
+		division_template = "Средняя общевойсковая бригада"
+		force_equipment_variants = { infantry_equipment_3 = { owner = "CHI" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "73-я группа армий: 86-я бригада"
+		location = 4196
+		division_template = "Тяжёлая общевойсковая бригада"
+		force_equipment_variants = { mo_mbt_2024 = { owner = "CHI" } infantry_equipment_3 = { owner = "CHI" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "72-я группа армий: 5-я бригада"
+		location = 7191
+		division_template = "Амфибийная общевойсковая бригада"
+		force_equipment_variants = { mo_mbt_2024 = { owner = "CHI" } infantry_equipment_3 = { owner = "CHI" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "72-я группа армий: 124-я бригада"
+		location = 7191
+		division_template = "Амфибийная общевойсковая бригада"
+		force_equipment_variants = { mo_mbt_2024 = { owner = "CHI" } infantry_equipment_3 = { owner = "CHI" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "72-я группа армий: 10-я бригада"
+		location = 9974
+		division_template = "Тяжёлая общевойсковая бригада"
+		force_equipment_variants = { mo_mbt_2024 = { owner = "CHI" } infantry_equipment_3 = { owner = "CHI" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "72-я группа армий: 85-я бригада"
+		location = 11991
+		division_template = "Средняя общевойсковая бригада"
+		force_equipment_variants = { infantry_equipment_3 = { owner = "CHI" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "72-я группа армий: 90-я бригада"
+		location = 11991
+		division_template = "Средняя общевойсковая бригада"
+		force_equipment_variants = { infantry_equipment_3 = { owner = "CHI" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "71-я группа армий: 2-я бригада"
+		location = 11973
+		division_template = "Тяжёлая общевойсковая бригада"
+		force_equipment_variants = { mo_mbt_2024 = { owner = "CHI" } infantry_equipment_3 = { owner = "CHI" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "71-я группа армий: 35-я бригада"
+		location = 11973
+		division_template = "Тяжёлая общевойсковая бригада"
+		force_equipment_variants = { mo_mbt_2024 = { owner = "CHI" } infantry_equipment_3 = { owner = "CHI" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "71-я группа армий: 178-я бригада"
+		location = 11913
+		division_template = "Средняя общевойсковая бригада"
+		force_equipment_variants = { infantry_equipment_3 = { owner = "CHI" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "71-я группа армий: 179-я бригада"
+		location = 11913
+		division_template = "Средняя общевойсковая бригада"
+		force_equipment_variants = { infantry_equipment_3 = { owner = "CHI" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "71-я группа армий: 160-я бригада"
+		location = 7222
+		division_template = "Тяжёлая общевойсковая бригада"
+		force_equipment_variants = { mo_mbt_2024 = { owner = "CHI" } infantry_equipment_3 = { owner = "CHI" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "74-я группа армий: 1-я бригада"
+		location = 7108
+		division_template = "Амфибийная общевойсковая бригада"
+		force_equipment_variants = { mo_mbt_2024 = { owner = "CHI" } infantry_equipment_3 = { owner = "CHI" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "74-я группа армий: 125-я бригада"
+		location = 7108
+		division_template = "Амфибийная общевойсковая бригада"
+		force_equipment_variants = { mo_mbt_2024 = { owner = "CHI" } infantry_equipment_3 = { owner = "CHI" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "74-я группа армий: 132-я бригада"
+		location = 1047
+		division_template = "Средняя общевойсковая бригада"
+		force_equipment_variants = { infantry_equipment_3 = { owner = "CHI" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "74-я группа армий: 163-я бригада"
+		location = 1047
+		division_template = "Средняя общевойсковая бригада"
+		force_equipment_variants = { infantry_equipment_3 = { owner = "CHI" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "74-я группа армий: 16-я бригада"
+		location = 1047
+		division_template = "Тяжёлая общевойсковая бригада"
+		force_equipment_variants = { mo_mbt_2024 = { owner = "CHI" } infantry_equipment_3 = { owner = "CHI" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "75-я группа армий: 37-я бригада"
+		location = 1319
+		division_template = "Средняя общевойсковая бригада"
+		force_equipment_variants = { infantry_equipment_3 = { owner = "CHI" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "75-я группа армий: 42-я бригада"
+		location = 1319
+		division_template = "Средняя общевойсковая бригада"
+		force_equipment_variants = { infantry_equipment_3 = { owner = "CHI" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "75-я группа армий: 31-я бригада"
+		location = 1319
+		division_template = "Горная общевойсковая бригада"
+		force_equipment_variants = { infantry_equipment_3 = { owner = "CHI" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "75-я группа армий: 32-я бригада"
+		location = 1319
+		division_template = "Горная общевойсковая бригада"
+		force_equipment_variants = { infantry_equipment_3 = { owner = "CHI" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "75-я группа армий: 123-я бригада"
+		location = 10404
+		division_template = "Тяжёлая общевойсковая бригада"
+		force_equipment_variants = { mo_mbt_2024 = { owner = "CHI" } infantry_equipment_3 = { owner = "CHI" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "76-я группа армий: 12-я бригада"
+		location = 2022
+		division_template = "Тяжёлая общевойсковая бригада"
+		force_equipment_variants = { mo_mbt_2024 = { owner = "CHI" } infantry_equipment_3 = { owner = "CHI" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "76-я группа армий: 62-я бригада"
+		location = 2022
+		division_template = "Тяжёлая общевойсковая бригада"
+		force_equipment_variants = { mo_mbt_2024 = { owner = "CHI" } infantry_equipment_3 = { owner = "CHI" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "76-я группа армий: 56-я бригада"
+		location = 10490
+		division_template = "Средняя общевойсковая бригада"
+		force_equipment_variants = { infantry_equipment_3 = { owner = "CHI" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "76-я группа армий: 182-я бригада"
+		location = 10490
+		division_template = "Средняя общевойсковая бригада"
+		force_equipment_variants = { infantry_equipment_3 = { owner = "CHI" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "77-я группа армий: 139-я бригада"
+		location = 6999
+		division_template = "Тяжёлая общевойсковая бригада"
+		force_equipment_variants = { mo_mbt_2024 = { owner = "CHI" } infantry_equipment_3 = { owner = "CHI" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "77-я группа армий: 40-я бригада"
+		location = 4925
+		division_template = "Горная общевойсковая бригада"
+		force_equipment_variants = { infantry_equipment_3 = { owner = "CHI" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "77-я группа армий: 55-я бригада"
+		location = 4925
+		division_template = "Горная общевойсковая бригада"
+		force_equipment_variants = { infantry_equipment_3 = { owner = "CHI" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "77-я группа армий: 150-я бригада"
+		location = 4925
+		division_template = "Средняя общевойсковая бригада"
+		force_equipment_variants = { infantry_equipment_3 = { owner = "CHI" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "78-я группа армий: 8-я бригада"
+		location = 10433
+		division_template = "Тяжёлая общевойсковая бригада"
+		force_equipment_variants = { mo_mbt_2024 = { owner = "CHI" } infantry_equipment_3 = { owner = "CHI" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "78-я группа армий: 202-я бригада"
+		location = 10433
+		division_template = "Тяжёлая общевойсковая бригада"
+		force_equipment_variants = { mo_mbt_2024 = { owner = "CHI" } infantry_equipment_3 = { owner = "CHI" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "78-я группа армий: 48-я бригада"
+		location = 1567
+		division_template = "Средняя общевойсковая бригада"
+		force_equipment_variants = { infantry_equipment_3 = { owner = "CHI" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "78-я группа армий: 115-я бригада"
+		location = 1567
+		division_template = "Средняя общевойсковая бригада"
+		force_equipment_variants = { infantry_equipment_3 = { owner = "CHI" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "79-я группа армий: 46-я бригада"
+		location = 11771
+		division_template = "Тяжёлая общевойсковая бригада"
+		force_equipment_variants = { mo_mbt_2024 = { owner = "CHI" } infantry_equipment_3 = { owner = "CHI" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "79-я группа армий: 116-я бригада"
+		location = 11771
+		division_template = "Тяжёлая общевойсковая бригада"
+		force_equipment_variants = { mo_mbt_2024 = { owner = "CHI" } infantry_equipment_3 = { owner = "CHI" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "79-я группа армий: 119-я бригада"
+		location = 11771
+		division_template = "Средняя общевойсковая бригада"
+		force_equipment_variants = { infantry_equipment_3 = { owner = "CHI" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "79-я группа армий: 190-я бригада"
+		location = 11771
+		division_template = "Средняя общевойсковая бригада"
+		force_equipment_variants = { infantry_equipment_3 = { owner = "CHI" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "80-я группа армий: 47-я бригада"
+		location = 7089
+		division_template = "Тяжёлая общевойсковая бригада"
+		force_equipment_variants = { mo_mbt_2024 = { owner = "CHI" } infantry_equipment_3 = { owner = "CHI" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "80-я группа армий: 69-я бригада"
+		location = 7089
+		division_template = "Тяжёлая общевойсковая бригада"
+		force_equipment_variants = { mo_mbt_2024 = { owner = "CHI" } infantry_equipment_3 = { owner = "CHI" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "80-я группа армий: 118-я бригада"
+		location = 7089
+		division_template = "Средняя общевойсковая бригада"
+		force_equipment_variants = { infantry_equipment_3 = { owner = "CHI" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "80-я группа армий: 138-я бригада"
+		location = 7089
+		division_template = "Средняя общевойсковая бригада"
+		force_equipment_variants = { infantry_equipment_3 = { owner = "CHI" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "81-я группа армий: 7-я бригада"
+		location = 6904
+		division_template = "Тяжёлая общевойсковая бригада"
+		force_equipment_variants = { mo_mbt_2024 = { owner = "CHI" } infantry_equipment_3 = { owner = "CHI" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "81-я группа армий: 195-я бригада"
+		location = 6904
+		division_template = "Тяжёлая общевойсковая бригада"
+		force_equipment_variants = { mo_mbt_2024 = { owner = "CHI" } infantry_equipment_3 = { owner = "CHI" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "81-я группа армий: 70-я бригада"
+		location = 6904
+		division_template = "Средняя общевойсковая бригада"
+		force_equipment_variants = { infantry_equipment_3 = { owner = "CHI" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "81-я группа армий: 162-я бригада"
+		location = 6904
+		division_template = "Средняя общевойсковая бригада"
+		force_equipment_variants = { infantry_equipment_3 = { owner = "CHI" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "82-я группа армий: 6-я бригада"
+		location = 7109
+		division_template = "Тяжёлая общевойсковая бригада"
+		force_equipment_variants = { mo_mbt_2024 = { owner = "CHI" } infantry_equipment_3 = { owner = "CHI" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "82-я группа армий: 151-я бригада"
+		location = 7109
+		division_template = "Тяжёлая общевойсковая бригада"
+		force_equipment_variants = { mo_mbt_2024 = { owner = "CHI" } infantry_equipment_3 = { owner = "CHI" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "82-я группа армий: 127-я бригада"
+		location = 4190
+		division_template = "Средняя общевойсковая бригада"
+		force_equipment_variants = { infantry_equipment_3 = { owner = "CHI" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "82-я группа армий: 188-я бригада"
+		location = 4190
+		division_template = "Средняя общевойсковая бригада"
+		force_equipment_variants = { infantry_equipment_3 = { owner = "CHI" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "83-я группа армий: 11-я бригада"
+		location = 1139
+		division_template = "Тяжёлая общевойсковая бригада"
+		force_equipment_variants = { mo_mbt_2024 = { owner = "CHI" } infantry_equipment_3 = { owner = "CHI" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "83-я группа армий: 58-я бригада"
+		location = 1139
+		division_template = "Тяжёлая общевойсковая бригада"
+		force_equipment_variants = { mo_mbt_2024 = { owner = "CHI" } infantry_equipment_3 = { owner = "CHI" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "83-я группа армий: 60-я бригада"
+		location = 11931
+		division_template = "Средняя общевойсковая бригада"
+		force_equipment_variants = { infantry_equipment_3 = { owner = "CHI" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "83-я группа армий: 129-я бригада"
+		location = 11931
+		division_template = "Средняя общевойсковая бригада"
+		force_equipment_variants = { infantry_equipment_3 = { owner = "CHI" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "127-я воздушно-десантная бригада"
+		location = 4619
+		division_template = "Воздушно-десантная бригада"
+		force_equipment_variants = { infantry_equipment_3 = { owner = "CHI" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "128-я воздушно-десантная бригада"
+		location = 4619
+		division_template = "Воздушно-десантная бригада"
+		force_equipment_variants = { infantry_equipment_3 = { owner = "CHI" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "131-я воздушно-десантная бригада"
+		location = 4619
+		division_template = "Воздушно-десантная бригада"
+		force_equipment_variants = { infantry_equipment_3 = { owner = "CHI" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "134-я воздушно-десантная бригада"
+		location = 4619
+		division_template = "Воздушно-десантная бригада"
+		force_equipment_variants = { infantry_equipment_3 = { owner = "CHI" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "1-я бригада морской пехоты"
+		location = 11981
+		division_template = "Бригада морской пехоты"
+		force_equipment_variants = { infantry_equipment_3 = { owner = "CHI" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "2-я бригада морской пехоты"
+		location = 11981
+		division_template = "Бригада морской пехоты"
+		force_equipment_variants = { infantry_equipment_3 = { owner = "CHI" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "3-я бригада морской пехоты"
+		location = 11986
+		division_template = "Бригада морской пехоты"
+		force_equipment_variants = { infantry_equipment_3 = { owner = "CHI" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "4-я бригада морской пехоты"
+		location = 11986
+		division_template = "Бригада морской пехоты"
+		force_equipment_variants = { infantry_equipment_3 = { owner = "CHI" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "5-я бригада морской пехоты"
+		location = 10000
+		division_template = "Бригада морской пехоты"
+		force_equipment_variants = { infantry_equipment_3 = { owner = "CHI" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "6-я бригада морской пехоты"
+		location = 1038
+		division_template = "Бригада морской пехоты"
+		force_equipment_variants = { infantry_equipment_3 = { owner = "CHI" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "4-я синьцзянская дивизия"
+		location = 4709
+		division_template = "Горная общевойсковая бригада"
+		force_equipment_variants = { infantry_equipment_3 = { owner = "CHI" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "6-я синьцзянская дивизия"
+		location = 4709
+		division_template = "Горная общевойсковая бригада"
+		force_equipment_variants = { infantry_equipment_3 = { owner = "CHI" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "8-я синьцзянская дивизия"
+		location = 2015
+		division_template = "Горная общевойсковая бригада"
+		force_equipment_variants = { infantry_equipment_3 = { owner = "CHI" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "11-я синьцзянская дивизия"
+		location = 2015
+		division_template = "Горная общевойсковая бригада"
+		force_equipment_variants = { infantry_equipment_3 = { owner = "CHI" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "52-я горная бригада"
+		location = 5033
+		division_template = "Горная общевойсковая бригада"
+		force_equipment_variants = { infantry_equipment_3 = { owner = "CHI" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "53-я горная бригада"
+		location = 5033
+		division_template = "Горная общевойсковая бригада"
+		force_equipment_variants = { infantry_equipment_3 = { owner = "CHI" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "54-я горная бригада"
+		location = 2014
+		division_template = "Горная общевойсковая бригада"
+		force_equipment_variants = { infantry_equipment_3 = { owner = "CHI" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "Пекинский гарнизон"
+		location = 11761
+		division_template = "Бригада пограничной обороны"
+		force_equipment_variants = { infantry_equipment_1 = { owner = "CHI" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "Бригада беспилотных систем Восточного командования"
+		location = 4196
+		division_template = "Бригада беспилотных систем"
+		force_equipment_variants = { infantry_equipment_3 = { owner = "CHI" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 1.0
+	}
+}
+
+# Заводы, которые уже работают на армию
+instant_effect = {
+	add_equipment_production = {
+		equipment = {
+			type = mo_mbt_2024
+			creator = "CHI"
+		}
+		requested_factories = 10
+		progress = 0.2
+		efficiency = 80
+	}
+	add_equipment_production = {
+		equipment = {
+			type = mechanized_equipment_3
+			creator = "CHI"
+		}
+		requested_factories = 10
+		progress = 0.2
+		efficiency = 80
+	}
+	add_equipment_production = {
+		equipment = {
+			type = mo_apc_eq_2015
+			creator = "CHI"
+		}
+		requested_factories = 8
+		progress = 0.2
+		efficiency = 80
+	}
+	add_equipment_production = {
+		equipment = {
+			type = mo_infantry_eq_2027
+			creator = "CHI"
+		}
+		requested_factories = 7
+		progress = 0.2
+		efficiency = 80
+	}
+	add_equipment_production = {
+		equipment = {
+			type = support_equipment_1
+			creator = "CHI"
+		}
+		requested_factories = 5
+		progress = 0.2
+		efficiency = 80
+	}
+	add_equipment_production = {
+		equipment = {
+			type = mo_arty_2024_gmlrs
+			creator = "CHI"
+		}
+		requested_factories = 3
+		progress = 0.2
+		efficiency = 80
+	}
+	add_equipment_production = {
+		equipment = {
+			type = mo_drone_fpv_2024
+			creator = "CHI"
+		}
+		requested_factories = 2
+		progress = 0.2
+		efficiency = 80
+	}
+	add_equipment_production = {
+		equipment = {
+			type = motorized_equipment_1
+			creator = "CHI"
+		}
+		requested_factories = 2
+		progress = 0.2
+		efficiency = 80
+	}
+	add_equipment_production = {
+		equipment = {
+			type = mo_sam_2027
+			creator = "CHI"
+		}
+		requested_factories = 2
+		progress = 0.2
+		efficiency = 80
+	}
+	add_equipment_production = {
+		equipment = {
+			type = mo_mrap_eq_2015
+			creator = "CHI"
+		}
+		requested_factories = 2
+		progress = 0.2
+		efficiency = 80
+	}
+	add_equipment_production = {
+		equipment = {
+			type = artillery_equipment_3
+			creator = "CHI"
+		}
+		requested_factories = 2
+		progress = 0.2
+		efficiency = 80
+	}
+	add_equipment_production = {
+		equipment = {
+			type = mo_heli_util_eq_2015
+			creator = "CHI"
+		}
+		requested_factories = 1
+		progress = 0.2
+		efficiency = 80
+	}
+	add_equipment_production = {
+		equipment = {
+			type = mo_usv_2018
+			creator = "CHI"
+		}
+		requested_factories = 1
+		progress = 0.2
+		efficiency = 80
+	}
+}

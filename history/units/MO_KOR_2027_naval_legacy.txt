@@ -1,0 +1,72 @@
+# Южная Корея: военно-морской флот на 1 января 2027 года
+units = {
+	fleet = {
+		name = "Флот Республики Корея"
+		naval_base = 4056
+		task_force = {
+			name = "Мобильный флот"
+			location = 1177
+			ship = { name = "ROKS Седжон Великий" definition = heavy_cruiser equipment = { heavy_cruiser_4 = { amount = 1 owner = KOR } } }
+			ship = { name = "ROKS Юльгок Ли И" definition = heavy_cruiser equipment = { heavy_cruiser_4 = { amount = 1 owner = KOR } } }
+			ship = { name = "ROKS Соэ Ю Соннён" definition = heavy_cruiser equipment = { heavy_cruiser_4 = { amount = 1 owner = KOR } } }
+			ship = { name = "ROKS Чонджо Великий" definition = heavy_cruiser equipment = { heavy_cruiser_4 = { amount = 1 owner = KOR } } }
+			ship = { name = "ROKS Тасан Чон Ягён" definition = heavy_cruiser equipment = { heavy_cruiser_4 = { amount = 1 owner = KOR } } }
+			ship = { name = "ROKS Чхунмугон Ли Сунсин" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = KOR } } }
+			ship = { name = "ROKS Мунму Великий" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = KOR } } }
+			ship = { name = "ROKS Тэ Чоён" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = KOR } } }
+			ship = { name = "ROKS Ван Гон" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = KOR } } }
+			ship = { name = "ROKS Кан Гамчхан" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = KOR } } }
+			ship = { name = "ROKS Чхве Ён" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = KOR } } }
+			ship = { name = "ROKS Токто" definition = carrier equipment = { carrier_1 = { amount = 1 owner = KOR } } }
+			ship = { name = "ROKS Марадо" definition = carrier equipment = { carrier_1 = { amount = 1 owner = KOR } } }
+		}
+		task_force = {
+			name = "2-й флот"
+			location = 3308
+			ship = { name = "ROKS Ыльчи Мундок" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = KOR } } }
+			ship = { name = "ROKS Ян Манчхун" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = KOR } } }
+			ship = { name = "ROKS Инчхон" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = KOR } } }
+			ship = { name = "ROKS Кёнгидо" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = KOR } } }
+			ship = { name = "ROKS Канвон" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = KOR } } }
+			ship = { name = "ROKS Чхунбук" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = KOR } } }
+			ship = { name = "ROKS Кванджу" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = KOR } } }
+			ship = { name = "ROKS Тэгу" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = KOR } } }
+			ship = { name = "ROKS Чхуннам" definition = destroyer equipment = { destroyer_4 = { amount = 1 owner = KOR } } }
+			ship = { name = "ROKS Кёнбук" definition = destroyer equipment = { destroyer_4 = { amount = 1 owner = KOR } } }
+		}
+		task_force = {
+			name = "1-й флот"
+			location = 4056
+			ship = { name = "ROKS Квангэтхо Великий" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = KOR } } }
+			ship = { name = "ROKS Кённам" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = KOR } } }
+			ship = { name = "ROKS Сеул" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = KOR } } }
+			ship = { name = "ROKS Тонхэ" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = KOR } } }
+			ship = { name = "ROKS Тэджон" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = KOR } } }
+			ship = { name = "ROKS Пхохан" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = KOR } } }
+			ship = { name = "ROKS Чхонан" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = KOR } } }
+			ship = { name = "ROKS Чхунчхон" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = KOR } } }
+		}
+		task_force = {
+			name = "Подводные силы"
+			location = 4056
+			ship = { name = "ROKS Тосан Ан Чханхо" definition = submarine equipment = { submarine_4 = { amount = 1 owner = KOR } } }
+			ship = { name = "ROKS Ан Му" definition = submarine equipment = { submarine_4 = { amount = 1 owner = KOR } } }
+			ship = { name = "ROKS Син Чхэхо" definition = submarine equipment = { submarine_4 = { amount = 1 owner = KOR } } }
+			ship = { name = "ROKS Сон Вониль" definition = submarine equipment = { submarine_3 = { amount = 1 owner = KOR } } }
+			ship = { name = "ROKS Чон Джи" definition = submarine equipment = { submarine_3 = { amount = 1 owner = KOR } } }
+			ship = { name = "ROKS Ан Джунгын" definition = submarine equipment = { submarine_3 = { amount = 1 owner = KOR } } }
+			ship = { name = "ROKS Ким Джваджин" definition = submarine equipment = { submarine_3 = { amount = 1 owner = KOR } } }
+			ship = { name = "ROKS Юн Бонгиль" definition = submarine equipment = { submarine_3 = { amount = 1 owner = KOR } } }
+			ship = { name = "ROKS Ю Гвансун" definition = submarine equipment = { submarine_3 = { amount = 1 owner = KOR } } }
+			ship = { name = "ROKS Хон Помдо" definition = submarine equipment = { submarine_3 = { amount = 1 owner = KOR } } }
+			ship = { name = "ROKS Ли Помсок" definition = submarine equipment = { submarine_3 = { amount = 1 owner = KOR } } }
+			ship = { name = "ROKS Син Дольсок" definition = submarine equipment = { submarine_3 = { amount = 1 owner = KOR } } }
+			ship = { name = "ROKS Чан Бого" definition = submarine equipment = { submarine_2 = { amount = 1 owner = KOR } } }
+			ship = { name = "ROKS Ли Чхон" definition = submarine equipment = { submarine_2 = { amount = 1 owner = KOR } } }
+			ship = { name = "ROKS Чхве Мусон" definition = submarine equipment = { submarine_2 = { amount = 1 owner = KOR } } }
+			ship = { name = "ROKS Пак Ви" definition = submarine equipment = { submarine_2 = { amount = 1 owner = KOR } } }
+			ship = { name = "ROKS Ли Джонму" definition = submarine equipment = { submarine_2 = { amount = 1 owner = KOR } } }
+			ship = { name = "ROKS Чон Ун" definition = submarine equipment = { submarine_2 = { amount = 1 owner = KOR } } }
+		}
+	}
+}

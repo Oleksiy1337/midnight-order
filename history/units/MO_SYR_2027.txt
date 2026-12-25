@@ -1,0 +1,228 @@
+# Сирия: сухопутные силы на 1 января 2027 года. Замысел и источники: docs/ARMIES.md
+division_template = {
+	name = "Дивизия новой армии"
+
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 0 y = 3 }
+		motorized = { x = 1 y = 0 }
+		motorized = { x = 1 y = 1 }
+		artillery_brigade = { x = 2 y = 0 }
+	}
+	support = {
+		recon = { x = 0 y = 0 }
+		mo_drone_company = { x = 0 y = 1 }
+	}
+}
+
+division_template = {
+	name = "Бригада северо-востока"
+
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 0 y = 3 }
+		artillery_brigade = { x = 1 y = 0 }
+	}
+	support = {
+		recon = { x = 0 y = 0 }
+		mo_drone_company = { x = 0 y = 1 }
+	}
+}
+
+division_template = {
+	name = "Танковая бригада"
+
+	regiments = {
+		medium_armor = { x = 0 y = 0 }
+		medium_armor = { x = 0 y = 1 }
+		medium_armor = { x = 0 y = 2 }
+		motorized = { x = 1 y = 0 }
+		artillery_brigade = { x = 2 y = 0 }
+	}
+	support = {
+		recon = { x = 0 y = 0 }
+	}
+}
+
+units = {
+	division = {
+		name = "44-я дивизия"
+		location = 4111
+		division_template = "Дивизия новой армии"
+		force_equipment_variants = { infantry_equipment_0 = { owner = "SYR" } }
+		start_experience_factor = 0.25
+		start_equipment_factor = 0.75
+	}
+	division = {
+		name = "70-я дивизия"
+		location = 4111
+		division_template = "Дивизия новой армии"
+		force_equipment_variants = { infantry_equipment_0 = { owner = "SYR" } }
+		start_experience_factor = 0.25
+		start_equipment_factor = 0.75
+	}
+	division = {
+		name = "90-я дивизия"
+		location = 4111
+		division_template = "Дивизия новой армии"
+		force_equipment_variants = { infantry_equipment_0 = { owner = "SYR" } }
+		start_experience_factor = 0.25
+		start_equipment_factor = 0.75
+	}
+	division = {
+		name = "40-я дивизия"
+		location = 1074
+		division_template = "Дивизия новой армии"
+		force_equipment_variants = { infantry_equipment_0 = { owner = "SYR" } }
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.75
+	}
+	division = {
+		name = "52-я дивизия"
+		location = 1056
+		division_template = "Дивизия новой армии"
+		force_equipment_variants = { infantry_equipment_0 = { owner = "SYR" } }
+		start_experience_factor = 0.25
+		start_equipment_factor = 0.75
+	}
+	division = {
+		name = "54-я дивизия"
+		location = 1056
+		division_template = "Дивизия новой армии"
+		force_equipment_variants = { infantry_equipment_0 = { owner = "SYR" } }
+		start_experience_factor = 0.25
+		start_equipment_factor = 0.75
+	}
+	division = {
+		name = "62-я дивизия"
+		location = 14599
+		division_template = "Дивизия новой армии"
+		force_equipment_variants = { infantry_equipment_0 = { owner = "SYR" } }
+		start_experience_factor = 0.25
+		start_equipment_factor = 0.75
+	}
+	division = {
+		name = "74-я дивизия"
+		location = 14599
+		division_template = "Дивизия новой армии"
+		force_equipment_variants = { infantry_equipment_0 = { owner = "SYR" } }
+		start_experience_factor = 0.25
+		start_equipment_factor = 0.75
+	}
+	division = {
+		name = "50-я дивизия"
+		location = 1088
+		division_template = "Дивизия новой армии"
+		force_equipment_variants = { infantry_equipment_0 = { owner = "SYR" } }
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.75
+	}
+	division = {
+		name = "56-я дивизия"
+		location = 1088
+		division_template = "Дивизия новой армии"
+		force_equipment_variants = { infantry_equipment_0 = { owner = "SYR" } }
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.75
+	}
+	division = {
+		name = "64-я дивизия"
+		location = 11127
+		division_template = "Дивизия новой армии"
+		force_equipment_variants = { infantry_equipment_0 = { owner = "SYR" } }
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.75
+	}
+	division = {
+		name = "82-я дивизия"
+		location = 11127
+		division_template = "Дивизия новой армии"
+		force_equipment_variants = { infantry_equipment_0 = { owner = "SYR" } }
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.75
+	}
+	division = {
+		name = "84-я дивизия"
+		location = 11127
+		division_template = "Дивизия новой армии"
+		force_equipment_variants = { infantry_equipment_0 = { owner = "SYR" } }
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.75
+	}
+	division = {
+		name = "60-я дивизия"
+		location = 12473
+		division_template = "Дивизия новой армии"
+		force_equipment_variants = { infantry_equipment_0 = { owner = "SYR" } }
+		start_experience_factor = 0.25
+		start_equipment_factor = 0.75
+	}
+	division = {
+		name = "72-я дивизия"
+		location = 12473
+		division_template = "Дивизия новой армии"
+		force_equipment_variants = { infantry_equipment_0 = { owner = "SYR" } }
+		start_experience_factor = 0.25
+		start_equipment_factor = 0.75
+	}
+	division = {
+		name = "80-я дивизия"
+		location = 12473
+		division_template = "Дивизия новой армии"
+		force_equipment_variants = { infantry_equipment_0 = { owner = "SYR" } }
+		start_experience_factor = 0.25
+		start_equipment_factor = 0.75
+	}
+	division = {
+		name = "66-я дивизия"
+		location = 3127
+		division_template = "Дивизия новой армии"
+		force_equipment_variants = { infantry_equipment_0 = { owner = "SYR" } }
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.75
+	}
+	division = {
+		name = "86-я дивизия"
+		location = 6312
+		division_template = "Дивизия новой армии"
+		force_equipment_variants = { infantry_equipment_0 = { owner = "SYR" } }
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.75
+	}
+	division = {
+		name = "Дивизия Хасаки: 1-я бригада"
+		location = 3129
+		division_template = "Бригада северо-востока"
+		force_equipment_variants = { infantry_equipment_0 = { owner = "SYR" } }
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.75
+	}
+	division = {
+		name = "Дивизия Хасаки: 2-я бригада"
+		location = 3129
+		division_template = "Бригада северо-востока"
+		force_equipment_variants = { infantry_equipment_0 = { owner = "SYR" } }
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.75
+	}
+	division = {
+		name = "Дивизия Хасаки: 3-я бригада"
+		location = 3129
+		division_template = "Бригада северо-востока"
+		force_equipment_variants = { infantry_equipment_0 = { owner = "SYR" } }
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.75
+	}
+	division = {
+		name = "Танковая бригада новой армии"
+		location = 4111
+		division_template = "Танковая бригада"
+		force_equipment_variants = { mo_mbt_1980 = { owner = "SYR" } infantry_equipment_0 = { owner = "SYR" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 0.75
+	}
+}

@@ -1,0 +1,15 @@
+# Болгария: военно-морской флот на 1 января 2027 года
+units = {
+	fleet = {
+		name = "Военно-морские силы Болгарии"
+		naval_base = 9783
+		task_force = {
+			name = "Фрегаты"
+			location = 9783
+			ship = { name = "Дръзки" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = BUL } } }
+			ship = { name = "Верни" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = BUL } } }
+			ship = { name = "Горди" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = BUL } } }
+			ship = { name = "Храбри" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = BUL } } }
+		}
+	}
+}

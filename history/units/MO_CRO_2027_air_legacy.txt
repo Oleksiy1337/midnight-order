@@ -1,0 +1,6 @@
+# Хорватия: военно-воздушные силы на 1 января 2027 года
+air_wings = {
+	126 = { # Slavonia
+		fighter_equipment_1 = { owner = "CRO" amount = 12 } # Mirage 2000
+	}
+}

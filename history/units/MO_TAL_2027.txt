@@ -1,0 +1,155 @@
+# Афганистан: сухопутные силы на 1 января 2027 года. Замысел и источники: docs/ARMIES.md
+division_template = {
+	name = "Бригада корпуса"
+
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 0 y = 3 }
+		motorized = { x = 1 y = 0 }
+		artillery_brigade = { x = 2 y = 0 }
+	}
+	support = {
+		recon = { x = 0 y = 0 }
+	}
+}
+
+units = {
+	division = {
+		name = "313-й центральный корпус: 1-я бригада"
+		location = 10737
+		division_template = "Бригада корпуса"
+		force_equipment_variants = { infantry_equipment_0 = { owner = "TAL" } }
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.75
+	}
+	division = {
+		name = "313-й центральный корпус: 2-я бригада"
+		location = 10737
+		division_template = "Бригада корпуса"
+		force_equipment_variants = { infantry_equipment_0 = { owner = "TAL" } }
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.75
+	}
+	division = {
+		name = "Бригада «Бадри-313»"
+		location = 10737
+		division_template = "Бригада корпуса"
+		force_equipment_variants = { infantry_equipment_0 = { owner = "TAL" } }
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.75
+	}
+	division = {
+		name = "201-й корпус «Халид бин Валид»: 1-я бригада"
+		location = 12831
+		division_template = "Бригада корпуса"
+		force_equipment_variants = { infantry_equipment_0 = { owner = "TAL" } }
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.75
+	}
+	division = {
+		name = "201-й корпус «Халид бин Валид»: 2-я бригада"
+		location = 12831
+		division_template = "Бригада корпуса"
+		force_equipment_variants = { infantry_equipment_0 = { owner = "TAL" } }
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.75
+	}
+	division = {
+		name = "203-й корпус «Мансури»: 1-я бригада"
+		location = 6114
+		division_template = "Бригада корпуса"
+		force_equipment_variants = { infantry_equipment_0 = { owner = "TAL" } }
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.75
+	}
+	division = {
+		name = "203-й корпус «Мансури»: 2-я бригада"
+		location = 6114
+		division_template = "Бригада корпуса"
+		force_equipment_variants = { infantry_equipment_0 = { owner = "TAL" } }
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.75
+	}
+	division = {
+		name = "203-й корпус «Мансури»: 3-я бригада"
+		location = 6114
+		division_template = "Бригада корпуса"
+		force_equipment_variants = { infantry_equipment_0 = { owner = "TAL" } }
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.75
+	}
+	division = {
+		name = "205-й корпус «Аль-Бадр»: 1-я бригада"
+		location = 5064
+		division_template = "Бригада корпуса"
+		force_equipment_variants = { infantry_equipment_0 = { owner = "TAL" } }
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.75
+	}
+	division = {
+		name = "205-й корпус «Аль-Бадр»: 2-я бригада"
+		location = 5064
+		division_template = "Бригада корпуса"
+		force_equipment_variants = { infantry_equipment_0 = { owner = "TAL" } }
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.75
+	}
+	division = {
+		name = "205-й корпус «Аль-Бадр»: 3-я бригада"
+		location = 5064
+		division_template = "Бригада корпуса"
+		force_equipment_variants = { infantry_equipment_0 = { owner = "TAL" } }
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.75
+	}
+	division = {
+		name = "215-й корпус «Азам»"
+		location = 4949
+		division_template = "Бригада корпуса"
+		force_equipment_variants = { infantry_equipment_0 = { owner = "TAL" } }
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.75
+	}
+	division = {
+		name = "207-й корпус «Аль-Фарук»: 1-я бригада"
+		location = 4893
+		division_template = "Бригада корпуса"
+		force_equipment_variants = { infantry_equipment_0 = { owner = "TAL" } }
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.75
+	}
+	division = {
+		name = "207-й корпус «Аль-Фарук»: 2-я бригада"
+		location = 4893
+		division_template = "Бригада корпуса"
+		force_equipment_variants = { infantry_equipment_0 = { owner = "TAL" } }
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.75
+	}
+	division = {
+		name = "209-й корпус «Аль-Фатх»"
+		location = 6186
+		division_template = "Бригада корпуса"
+		force_equipment_variants = { infantry_equipment_0 = { owner = "TAL" } }
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.75
+	}
+	division = {
+		name = "217-й корпус «Омари»"
+		location = 12248
+		division_template = "Бригада корпуса"
+		force_equipment_variants = { infantry_equipment_0 = { owner = "TAL" } }
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.75
+	}
+	division = {
+		name = "Восточная пограничная бригада"
+		location = 10826
+		division_template = "Бригада корпуса"
+		force_equipment_variants = { infantry_equipment_0 = { owner = "TAL" } }
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.75
+	}
+}

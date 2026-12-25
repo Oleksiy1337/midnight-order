@@ -1,0 +1,21 @@
+# Пакистан: военно-воздушные силы на 1 января 2027 года
+air_wings = {
+	563 = { # Central Punjab
+		small_plane_airframe_2 = { owner = "PAK" amount = 36 version_name = "J-10C" }
+		small_plane_airframe_2 = { owner = "PAK" amount = 24 version_name = "F-16C" }
+		small_plane_airframe_2 = { owner = "PAK" amount = 48 version_name = "F-16C" }
+		small_plane_airframe_0 = { owner = "PAK" amount = 36 version_name = "F-7 / МиГ-21" }
+	}
+	422 = { # Punjab
+		small_plane_airframe_2 = { owner = "PAK" amount = 48 version_name = "JF-17" }
+		transport_plane_equipment_1 = { owner = "PAK" amount = 24 }
+	}
+	418 = { # Khyber Pakhtunkhwa
+		small_plane_airframe_2 = { owner = "PAK" amount = 48 version_name = "JF-17" }
+	}
+	426 = { # Sindh
+		small_plane_airframe_2 = { owner = "PAK" amount = 48 version_name = "JF-17" }
+		small_plane_airframe_1 = { owner = "PAK" amount = 48 version_name = "Mirage 2000" }
+		large_plane_maritime_patrol_plane_airframe_1 = { owner = "PAK" amount = 6 version_name = "P-3C Orion" }
+	}
+}

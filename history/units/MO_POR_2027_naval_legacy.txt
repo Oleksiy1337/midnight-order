@@ -1,0 +1,18 @@
+# Португалия: военно-морской флот на 1 января 2027 года
+units = {
+	fleet = {
+		name = "Военно-морские силы Португалии"
+		naval_base = 11805
+		task_force = {
+			name = "Эскадра"
+			location = 11805
+			ship = { name = "NRP Vasco da Gama" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = POR } } }
+			ship = { name = "NRP Álvares Cabral" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = POR } } }
+			ship = { name = "NRP Corte-Real" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = POR } } }
+			ship = { name = "NRP Bartolomeu Dias" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = POR } } }
+			ship = { name = "NRP D. Francisco de Almeida" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = POR } } }
+			ship = { name = "NRP Tridente" definition = submarine equipment = { submarine_3 = { amount = 1 owner = POR } } }
+			ship = { name = "NRP Arpão" definition = submarine equipment = { submarine_3 = { amount = 1 owner = POR } } }
+		}
+	}
+}

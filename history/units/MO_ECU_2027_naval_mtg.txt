@@ -1,0 +1,19 @@
+# Эквадор: военно-морской флот на 1 января 2027 года
+units = {
+	fleet = {
+		name = "Военно-морские силы Эквадора"
+		naval_base = 8252
+		task_force = {
+			name = "Главные силы"
+			location = 8252
+			ship = { name = "BAE Esmeraldas" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = ECU version_name = "Тип «Эсмеральдас»" } } }
+			ship = { name = "BAE Manabí" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = ECU version_name = "Тип «Эсмеральдас»" } } }
+			ship = { name = "BAE Los Ríos" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = ECU version_name = "Тип «Эсмеральдас»" } } }
+			ship = { name = "BAE El Oro" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = ECU version_name = "Тип «Эсмеральдас»" } } }
+			ship = { name = "BAE Galápagos" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = ECU version_name = "Тип «Эсмеральдас»" } } }
+			ship = { name = "BAE Loja" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = ECU version_name = "Тип «Эсмеральдас»" } } }
+			ship = { name = "BAE Shyri" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_1 = { amount = 1 owner = ECU version_name = "Тип «Шири»" } } }
+			ship = { name = "BAE Huancavilca" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_1 = { amount = 1 owner = ECU version_name = "Тип «Шири»" } } }
+		}
+	}
+}

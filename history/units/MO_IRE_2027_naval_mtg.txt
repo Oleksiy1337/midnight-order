@@ -1,0 +1,15 @@
+# Ирландия: военно-морской флот на 1 января 2027 года
+units = {
+	fleet = {
+		name = "Военно-морская служба Ирландии"
+		naval_base = 7394
+		task_force = {
+			name = "Патрульные силы"
+			location = 7394
+			ship = { name = "LÉ Samuel Beckett" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = IRE version_name = "Тип «Сэмюэл Беккет»" } } }
+			ship = { name = "LÉ James Joyce" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = IRE version_name = "Тип «Сэмюэл Беккет»" } } }
+			ship = { name = "LÉ William Butler Yeats" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = IRE version_name = "Тип «Сэмюэл Беккет»" } } }
+			ship = { name = "LÉ George Bernard Shaw" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = IRE version_name = "Тип «Сэмюэл Беккет»" } } }
+		}
+	}
+}

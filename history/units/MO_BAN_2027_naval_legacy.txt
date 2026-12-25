@@ -1,0 +1,22 @@
+# Бангладеш: военно-морской флот на 1 января 2027 года
+units = {
+	fleet = {
+		name = "Военно-морские силы Бангладеш"
+		naval_base = 7179
+		task_force = {
+			name = "Главные силы"
+			location = 7179
+			ship = { name = "BNS Bangabandhu" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = BAN } } }
+			ship = { name = "BNS Abu Bakar" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = BAN } } }
+			ship = { name = "BNS Ali Haider" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = BAN } } }
+			ship = { name = "BNS Umar Farooq" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = BAN } } }
+			ship = { name = "BNS Abu Ubaidah" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = BAN } } }
+			ship = { name = "BNS Shadhinota" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = BAN } } }
+			ship = { name = "BNS Prottoy" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = BAN } } }
+			ship = { name = "BNS Sangram" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = BAN } } }
+			ship = { name = "BNS Prottasha" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = BAN } } }
+			ship = { name = "BNS Nabajatra" definition = submarine equipment = { submarine_1 = { amount = 1 owner = BAN } } }
+			ship = { name = "BNS Joyjatra" definition = submarine equipment = { submarine_1 = { amount = 1 owner = BAN } } }
+		}
+	}
+}

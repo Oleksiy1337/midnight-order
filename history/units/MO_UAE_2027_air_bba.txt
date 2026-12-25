@@ -1,0 +1,9 @@
+# ОАЭ: военно-воздушные силы на 1 января 2027 года
+air_wings = {
+	180 = { # Abu Dhabi
+		small_plane_airframe_2 = { owner = "UAE" amount = 72 version_name = "F-16V" }
+		small_plane_airframe_1 = { owner = "UAE" amount = 48 version_name = "Mirage 2000" }
+		small_plane_airframe_3 = { owner = "UAE" amount = 6 version_name = "Rafale F4" }
+		transport_plane_equipment_2 = { owner = "UAE" amount = 12 }
+	}
+}

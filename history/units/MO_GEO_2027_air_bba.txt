@@ -1,0 +1,6 @@
+# Грузия: военно-воздушные силы на 1 января 2027 года
+air_wings = {
+	707 = { # Western Georgia
+		small_plane_cas_airframe_1 = { owner = "GEO" amount = 8 version_name = "Су-25" }
+	}
+}

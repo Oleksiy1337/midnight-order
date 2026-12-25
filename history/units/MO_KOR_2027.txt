@@ -1,0 +1,509 @@
+# Южная Корея: сухопутные силы на 1 января 2027 года. Замысел и источники: docs/ARMIES.md
+division_template = {
+	name = "Механизированная дивизия"
+
+	regiments = {
+		medium_armor = { x = 0 y = 0 }
+		medium_armor = { x = 0 y = 1 }
+		medium_armor = { x = 0 y = 2 }
+		medium_armor = { x = 0 y = 3 }
+		mechanized = { x = 1 y = 0 }
+		mechanized = { x = 1 y = 1 }
+		mechanized = { x = 1 y = 2 }
+		mechanized = { x = 1 y = 3 }
+		mechanized = { x = 1 y = 4 }
+		mo_spg_battalion = { x = 2 y = 0 }
+		mo_spg_battalion = { x = 2 y = 1 }
+		mo_spg_battalion = { x = 2 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+		mo_drone_company = { x = 0 y = 2 }
+		mo_ew_company = { x = 0 y = 3 }
+		logistics_company = { x = 0 y = 4 }
+	}
+}
+
+division_template = {
+	name = "Пехотная дивизия"
+
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 0 y = 3 }
+		infantry = { x = 0 y = 4 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		mo_mrap_infantry = { x = 2 y = 0 }
+		medium_armor = { x = 3 y = 0 }
+		mo_spg_battalion = { x = 4 y = 0 }
+		mo_spg_battalion = { x = 4 y = 1 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+		mo_drone_company = { x = 0 y = 2 }
+		mo_ew_company = { x = 0 y = 3 }
+	}
+}
+
+division_template = {
+	name = "Резервная дивизия"
+
+	regiments = {
+		mo_territorial = { x = 0 y = 0 }
+		mo_territorial = { x = 0 y = 1 }
+		mo_territorial = { x = 0 y = 2 }
+		mo_territorial = { x = 0 y = 3 }
+		mo_territorial = { x = 0 y = 4 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		artillery_brigade = { x = 2 y = 0 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		military_police = { x = 0 y = 1 }
+	}
+}
+
+division_template = {
+	name = "Бронетанковая бригада"
+
+	regiments = {
+		medium_armor = { x = 0 y = 0 }
+		medium_armor = { x = 0 y = 1 }
+		medium_armor = { x = 0 y = 2 }
+		mechanized = { x = 1 y = 0 }
+		mo_spg_battalion = { x = 2 y = 0 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+		mo_drone_company = { x = 0 y = 2 }
+		maintenance_company = { x = 0 y = 3 }
+	}
+}
+
+division_template = {
+	name = "Дивизия морской пехоты"
+
+	regiments = {
+		marine = { x = 0 y = 0 }
+		marine = { x = 0 y = 1 }
+		marine = { x = 0 y = 2 }
+		marine = { x = 0 y = 3 }
+		marine = { x = 0 y = 4 }
+		mechanized = { x = 1 y = 0 }
+		mechanized = { x = 1 y = 1 }
+		medium_armor = { x = 2 y = 0 }
+		mo_spg_battalion = { x = 3 y = 0 }
+		mo_spg_battalion = { x = 3 y = 1 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+		mo_drone_company = { x = 0 y = 2 }
+	}
+}
+
+division_template = {
+	name = "Бригада специального назначения"
+
+	regiments = {
+		paratrooper = { x = 0 y = 0 }
+		paratrooper = { x = 0 y = 1 }
+		paratrooper = { x = 0 y = 2 }
+		paratrooper = { x = 0 y = 3 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+		mo_drone_company = { x = 0 y = 2 }
+	}
+}
+
+units = {
+	division = {
+		name = "1-я пехотная дивизия"
+		location = 7221
+		division_template = "Пехотная дивизия"
+		force_equipment_variants = { mo_mbt_2000 = { owner = "KOR" } infantry_equipment_2 = { owner = "KOR" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "9-я пехотная дивизия"
+		location = 7221
+		division_template = "Пехотная дивизия"
+		force_equipment_variants = { mo_mbt_2000 = { owner = "KOR" } infantry_equipment_2 = { owner = "KOR" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "17-я пехотная дивизия"
+		location = 7221
+		division_template = "Пехотная дивизия"
+		force_equipment_variants = { mo_mbt_2000 = { owner = "KOR" } infantry_equipment_2 = { owner = "KOR" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "25-я пехотная дивизия"
+		location = 7125
+		division_template = "Пехотная дивизия"
+		force_equipment_variants = { mo_mbt_2000 = { owner = "KOR" } infantry_equipment_2 = { owner = "KOR" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "28-я пехотная дивизия"
+		location = 7125
+		division_template = "Пехотная дивизия"
+		force_equipment_variants = { mo_mbt_2000 = { owner = "KOR" } infantry_equipment_2 = { owner = "KOR" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "5-я пехотная дивизия"
+		location = 7125
+		division_template = "Пехотная дивизия"
+		force_equipment_variants = { mo_mbt_2000 = { owner = "KOR" } infantry_equipment_2 = { owner = "KOR" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "6-я пехотная дивизия"
+		location = 7125
+		division_template = "Пехотная дивизия"
+		force_equipment_variants = { mo_mbt_2000 = { owner = "KOR" } infantry_equipment_2 = { owner = "KOR" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "3-я пехотная дивизия"
+		location = 4004
+		division_template = "Пехотная дивизия"
+		force_equipment_variants = { mo_mbt_2000 = { owner = "KOR" } infantry_equipment_2 = { owner = "KOR" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "7-я пехотная дивизия"
+		location = 4004
+		division_template = "Пехотная дивизия"
+		force_equipment_variants = { mo_mbt_2000 = { owner = "KOR" } infantry_equipment_2 = { owner = "KOR" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "15-я пехотная дивизия"
+		location = 4004
+		division_template = "Пехотная дивизия"
+		force_equipment_variants = { mo_mbt_2000 = { owner = "KOR" } infantry_equipment_2 = { owner = "KOR" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "21-я пехотная дивизия"
+		location = 11958
+		division_template = "Пехотная дивизия"
+		force_equipment_variants = { mo_mbt_2000 = { owner = "KOR" } infantry_equipment_2 = { owner = "KOR" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "12-я пехотная дивизия"
+		location = 11958
+		division_template = "Пехотная дивизия"
+		force_equipment_variants = { mo_mbt_2000 = { owner = "KOR" } infantry_equipment_2 = { owner = "KOR" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "22-я пехотная дивизия"
+		location = 11958
+		division_template = "Пехотная дивизия"
+		force_equipment_variants = { mo_mbt_2000 = { owner = "KOR" } infantry_equipment_2 = { owner = "KOR" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "Столичная механизированная дивизия «Тигр»"
+		location = 7221
+		division_template = "Механизированная дивизия"
+		force_equipment_variants = { mo_mbt_2024 = { owner = "KOR" } infantry_equipment_2 = { owner = "KOR" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "8-я механизированная дивизия"
+		location = 7221
+		division_template = "Механизированная дивизия"
+		force_equipment_variants = { mo_mbt_2024 = { owner = "KOR" } infantry_equipment_2 = { owner = "KOR" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "11-я механизированная дивизия"
+		location = 7221
+		division_template = "Механизированная дивизия"
+		force_equipment_variants = { mo_mbt_2024 = { owner = "KOR" } infantry_equipment_2 = { owner = "KOR" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "1-я бронетанковая бригада"
+		location = 7221
+		division_template = "Бронетанковая бригада"
+		force_equipment_variants = { mo_mbt_2024 = { owner = "KOR" } infantry_equipment_2 = { owner = "KOR" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "2-я бронетанковая бригада"
+		location = 7221
+		division_template = "Бронетанковая бригада"
+		force_equipment_variants = { mo_mbt_2024 = { owner = "KOR" } infantry_equipment_2 = { owner = "KOR" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "5-я бронетанковая бригада"
+		location = 7221
+		division_template = "Бронетанковая бригада"
+		force_equipment_variants = { mo_mbt_2024 = { owner = "KOR" } infantry_equipment_2 = { owner = "KOR" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "3-я бронетанковая бригада"
+		location = 1148
+		division_template = "Бронетанковая бригада"
+		force_equipment_variants = { mo_mbt_2024 = { owner = "KOR" } infantry_equipment_2 = { owner = "KOR" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "102-я бронетанковая бригада"
+		location = 1148
+		division_template = "Бронетанковая бригада"
+		force_equipment_variants = { mo_mbt_2024 = { owner = "KOR" } infantry_equipment_2 = { owner = "KOR" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "1-я дивизия морской пехоты"
+		location = 3276
+		division_template = "Дивизия морской пехоты"
+		force_equipment_variants = { mo_mbt_2000 = { owner = "KOR" } infantry_equipment_2 = { owner = "KOR" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "2-я бригада морской пехоты"
+		location = 3308
+		division_template = "Дивизия морской пехоты"
+		force_equipment_variants = { mo_mbt_2000 = { owner = "KOR" } infantry_equipment_2 = { owner = "KOR" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "1-я бригада специального назначения"
+		location = 7221
+		division_template = "Бригада специального назначения"
+		force_equipment_variants = { infantry_equipment_2 = { owner = "KOR" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "3-я бригада специального назначения"
+		location = 7221
+		division_template = "Бригада специального назначения"
+		force_equipment_variants = { infantry_equipment_2 = { owner = "KOR" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "7-я бригада специального назначения"
+		location = 4126
+		division_template = "Бригада специального назначения"
+		force_equipment_variants = { infantry_equipment_2 = { owner = "KOR" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "11-я бригада специального назначения"
+		location = 4126
+		division_template = "Бригада специального назначения"
+		force_equipment_variants = { infantry_equipment_2 = { owner = "KOR" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "32-я пехотная дивизия"
+		location = 7204
+		division_template = "Резервная дивизия"
+		force_equipment_variants = { infantry_equipment_1 = { owner = "KOR" } }
+		start_experience_factor = 0.1
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "37-я пехотная дивизия"
+		location = 7204
+		division_template = "Резервная дивизия"
+		force_equipment_variants = { infantry_equipment_1 = { owner = "KOR" } }
+		start_experience_factor = 0.1
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "31-я пехотная дивизия"
+		location = 10110
+		division_template = "Резервная дивизия"
+		force_equipment_variants = { infantry_equipment_1 = { owner = "KOR" } }
+		start_experience_factor = 0.1
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "35-я пехотная дивизия"
+		location = 4126
+		division_template = "Резервная дивизия"
+		force_equipment_variants = { infantry_equipment_1 = { owner = "KOR" } }
+		start_experience_factor = 0.1
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "53-я пехотная дивизия"
+		location = 4056
+		division_template = "Резервная дивизия"
+		force_equipment_variants = { infantry_equipment_1 = { owner = "KOR" } }
+		start_experience_factor = 0.1
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "39-я пехотная дивизия"
+		location = 12060
+		division_template = "Резервная дивизия"
+		force_equipment_variants = { infantry_equipment_1 = { owner = "KOR" } }
+		start_experience_factor = 0.1
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "50-я пехотная дивизия"
+		location = 4086
+		division_template = "Резервная дивизия"
+		force_equipment_variants = { infantry_equipment_1 = { owner = "KOR" } }
+		start_experience_factor = 0.1
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "51-я пехотная дивизия"
+		location = 7221
+		division_template = "Резервная дивизия"
+		force_equipment_variants = { infantry_equipment_1 = { owner = "KOR" } }
+		start_experience_factor = 0.1
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "52-я пехотная дивизия"
+		location = 7221
+		division_template = "Резервная дивизия"
+		force_equipment_variants = { infantry_equipment_1 = { owner = "KOR" } }
+		start_experience_factor = 0.1
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "56-я пехотная дивизия"
+		location = 7221
+		division_template = "Резервная дивизия"
+		force_equipment_variants = { infantry_equipment_1 = { owner = "KOR" } }
+		start_experience_factor = 0.1
+		start_equipment_factor = 1.0
+	}
+}
+
+# Заводы, которые уже работают на армию
+instant_effect = {
+	add_equipment_production = {
+		equipment = {
+			type = mo_mbt_2024
+			creator = "KOR"
+		}
+		requested_factories = 3
+		progress = 0.2
+		efficiency = 60
+	}
+	add_equipment_production = {
+		equipment = {
+			type = mo_infantry_eq_2027
+			creator = "KOR"
+		}
+		requested_factories = 2
+		progress = 0.2
+		efficiency = 60
+	}
+	add_equipment_production = {
+		equipment = {
+			type = mechanized_equipment_3
+			creator = "KOR"
+		}
+		requested_factories = 2
+		progress = 0.2
+		efficiency = 60
+	}
+	add_equipment_production = {
+		equipment = {
+			type = support_equipment_1
+			creator = "KOR"
+		}
+		requested_factories = 2
+		progress = 0.2
+		efficiency = 60
+	}
+	add_equipment_production = {
+		equipment = {
+			type = mo_arty_2024_gmlrs
+			creator = "KOR"
+		}
+		requested_factories = 1
+		progress = 0.2
+		efficiency = 60
+	}
+	add_equipment_production = {
+		equipment = {
+			type = mo_drone_fpv_2024
+			creator = "KOR"
+		}
+		requested_factories = 1
+		progress = 0.2
+		efficiency = 60
+	}
+	add_equipment_production = {
+		equipment = {
+			type = mo_mrap_eq_2015
+			creator = "KOR"
+		}
+		requested_factories = 1
+		progress = 0.2
+		efficiency = 60
+	}
+	add_equipment_production = {
+		equipment = {
+			type = motorized_equipment_1
+			creator = "KOR"
+		}
+		requested_factories = 1
+		progress = 0.2
+		efficiency = 60
+	}
+	add_equipment_production = {
+		equipment = {
+			type = artillery_equipment_3
+			creator = "KOR"
+		}
+		requested_factories = 1
+		progress = 0.2
+		efficiency = 60
+	}
+}

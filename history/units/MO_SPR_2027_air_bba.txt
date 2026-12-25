@@ -1,0 +1,19 @@
+# Испания: военно-воздушные силы на 1 января 2027 года
+air_wings = {
+	93 = { # Andalucia
+		small_plane_airframe_3 = { owner = "SPR" amount = 36 version_name = "Typhoon" }
+	}
+	970 = { # Castilla-La Manca
+		small_plane_airframe_3 = { owner = "SPR" amount = 36 version_name = "Typhoon" }
+	}
+	91 = { # Madrid
+		small_plane_airframe_2 = { owner = "SPR" amount = 36 version_name = "F/A-18C Hornet" }
+		transport_plane_equipment_2 = { owner = "SPR" amount = 14 }
+	}
+	87 = { # Aragon
+		small_plane_airframe_2 = { owner = "SPR" amount = 36 version_name = "F/A-18C Hornet" }
+	}
+	95 = { # Canary Islands
+		small_plane_airframe_2 = { owner = "SPR" amount = 18 version_name = "F/A-18C Hornet" }
+	}
+}

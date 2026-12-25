@@ -1,0 +1,24 @@
+# Сингапур: военно-морской флот на 1 января 2027 года
+units = {
+	fleet = {
+		name = "Военно-морские силы Сингапура"
+		naval_base = 12299
+		task_force = {
+			name = "Эскадра"
+			location = 12299
+			ship = { name = "RSS Formidable" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_4 = { amount = 1 owner = SIN version_name = "Тип «Формидабл»" } } }
+			ship = { name = "RSS Intrepid" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_4 = { amount = 1 owner = SIN version_name = "Тип «Формидабл»" } } }
+			ship = { name = "RSS Steadfast" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_4 = { amount = 1 owner = SIN version_name = "Тип «Формидабл»" } } }
+			ship = { name = "RSS Tenacious" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_4 = { amount = 1 owner = SIN version_name = "Тип «Формидабл»" } } }
+			ship = { name = "RSS Stalwart" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_4 = { amount = 1 owner = SIN version_name = "Тип «Формидабл»" } } }
+			ship = { name = "RSS Supreme" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_4 = { amount = 1 owner = SIN version_name = "Тип «Формидабл»" } } }
+			ship = { name = "RSS Victory" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = SIN version_name = "Тип «Виктори»" } } }
+			ship = { name = "RSS Valour" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = SIN version_name = "Тип «Виктори»" } } }
+			ship = { name = "RSS Vigilance" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = SIN version_name = "Тип «Виктори»" } } }
+			ship = { name = "RSS Invincible" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_4 = { amount = 1 owner = SIN version_name = "Тип «Инвинсибл»" } } }
+			ship = { name = "RSS Impeccable" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_4 = { amount = 1 owner = SIN version_name = "Тип «Инвинсибл»" } } }
+			ship = { name = "RSS Illustrious" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_4 = { amount = 1 owner = SIN version_name = "Тип «Инвинсибл»" } } }
+			ship = { name = "RSS Inimitable" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_4 = { amount = 1 owner = SIN version_name = "Тип «Инвинсибл»" } } }
+		}
+	}
+}

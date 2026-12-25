@@ -1,0 +1,14 @@
+# Хорватия: военно-морской флот на 1 января 2027 года
+units = {
+	fleet = {
+		name = "Военно-морские силы Хорватии"
+		naval_base = 3924
+		task_force = {
+			name = "Ракетные катера"
+			location = 3924
+			ship = { name = "Kralj Petar Krešimir IV" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_1 = { amount = 1 owner = CRO version_name = "Тип «Кральевица»" } } }
+			ship = { name = "Kralj Dmitar Zvonimir" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_1 = { amount = 1 owner = CRO version_name = "Тип «Кральевица»" } } }
+			ship = { name = "Vukovar" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_1 = { amount = 1 owner = CRO version_name = "Тип «Кральевица»" } } }
+		}
+	}
+}

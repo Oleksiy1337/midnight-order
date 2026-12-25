@@ -1,0 +1,40 @@
+# Германия: военно-морской флот на 1 января 2027 года
+units = {
+	fleet = {
+		name = "Флот ФРГ"
+		naval_base = 9347
+		task_force = {
+			name = "Фрегаты"
+			location = 9347
+			ship = { name = "Баден-Вюртемберг" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_4 = { amount = 1 owner = GER version_name = "Тип 125 «Баден-Вюртемберг»" } } }
+			ship = { name = "Северный Рейн-Вестфалия" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_4 = { amount = 1 owner = GER version_name = "Тип 125 «Баден-Вюртемберг»" } } }
+			ship = { name = "Саксония-Анхальт" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_4 = { amount = 1 owner = GER version_name = "Тип 125 «Баден-Вюртемберг»" } } }
+			ship = { name = "Рейнланд-Пфальц" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_4 = { amount = 1 owner = GER version_name = "Тип 125 «Баден-Вюртемберг»" } } }
+			ship = { name = "Саксония" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = GER version_name = "Тип 124 «Саксония»" } } }
+			ship = { name = "Гамбург" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = GER version_name = "Тип 124 «Саксония»" } } }
+			ship = { name = "Гессен" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = GER version_name = "Тип 124 «Саксония»" } } }
+			ship = { name = "Бранденбург" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = GER version_name = "Тип 123 «Бранденбург»" } } }
+			ship = { name = "Шлезвиг-Гольштейн" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = GER version_name = "Тип 123 «Бранденбург»" } } }
+			ship = { name = "Бавария" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = GER version_name = "Тип 123 «Бранденбург»" } } }
+			ship = { name = "Мекленбург-Передняя Померания" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = GER version_name = "Тип 123 «Бранденбург»" } } }
+		}
+		task_force = {
+			name = "Корветы и подводные лодки"
+			location = 321
+			ship = { name = "Брауншвейг" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = GER version_name = "Тип 130 «Брауншвейг»" } } }
+			ship = { name = "Магдебург" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = GER version_name = "Тип 130 «Брауншвейг»" } } }
+			ship = { name = "Эрфурт" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = GER version_name = "Тип 130 «Брауншвейг»" } } }
+			ship = { name = "Ольденбург" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = GER version_name = "Тип 130 «Брауншвейг»" } } }
+			ship = { name = "Людвигсхафен" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = GER version_name = "Тип 130 «Брауншвейг»" } } }
+			ship = { name = "Кёльн" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = GER version_name = "Тип 130 «Брауншвейг»" } } }
+			ship = { name = "Эмден" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = GER version_name = "Тип 130 «Брауншвейг»" } } }
+			ship = { name = "Карлсруэ" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = GER version_name = "Тип 130 «Брауншвейг»" } } }
+			ship = { name = "U-31" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_4 = { amount = 1 owner = GER version_name = "Тип 212A" } } }
+			ship = { name = "U-32" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_4 = { amount = 1 owner = GER version_name = "Тип 212A" } } }
+			ship = { name = "U-33" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_4 = { amount = 1 owner = GER version_name = "Тип 212A" } } }
+			ship = { name = "U-34" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_4 = { amount = 1 owner = GER version_name = "Тип 212A" } } }
+			ship = { name = "U-35" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_4 = { amount = 1 owner = GER version_name = "Тип 212A" } } }
+			ship = { name = "U-36" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_4 = { amount = 1 owner = GER version_name = "Тип 212A" } } }
+		}
+	}
+}

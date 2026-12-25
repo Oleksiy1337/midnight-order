@@ -1,0 +1,19 @@
+# Италия: военно-воздушные силы на 1 января 2027 года
+air_wings = {
+	957 = { # Puglia
+		small_plane_airframe_3 = { owner = "ITA" amount = 36 version_name = "Typhoon" }
+		small_plane_airframe_4 = { owner = "ITA" amount = 24 version_name = "F-35A" }
+	}
+	81 = { # Lazio
+		small_plane_airframe_3 = { owner = "ITA" amount = 36 version_name = "Typhoon" }
+		transport_plane_equipment_1 = { owner = "ITA" amount = 24 }
+	}
+	80 = { # Lombardia
+		small_plane_airframe_4 = { owner = "ITA" amount = 24 version_name = "F-35A" }
+		medium_plane_airframe_1 = { owner = "ITA" amount = 12 version_name = "Tornado IDS" }
+	}
+	83 = { # Sicilia
+		small_plane_airframe_3 = { owner = "ITA" amount = 24 version_name = "Typhoon" }
+		large_plane_maritime_patrol_plane_airframe_1 = { owner = "ITA" amount = 6 version_name = "P-3C Orion" }
+	}
+}

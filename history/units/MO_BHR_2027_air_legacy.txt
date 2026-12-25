@@ -1,0 +1,6 @@
+# Бахрейн: военно-воздушные силы на 1 января 2027 года
+air_wings = {
+	423 = { # Bahrain
+		fighter_equipment_2 = { owner = "BHR" amount = 32 } # F-16V
+	}
+}

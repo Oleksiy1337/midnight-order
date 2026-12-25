@@ -25,3 +25,414 @@ add_ideas = {
 }
 
 recruit_character = NOR_jonas_gahr_store
+
+# --- Армия на 1 января 2027 года: начало ---
+set_oob = "MO_NRY_2027"
+if = {
+	limit = { has_dlc = "By Blood Alone" }
+	set_air_oob = "MO_NRY_2027_air_bba"
+	else = { set_air_oob = "MO_NRY_2027_air_legacy" }
+}
+if = {
+	limit = { has_dlc = "Man the Guns" }
+	set_naval_oob = "MO_NRY_2027_naval_mtg"
+	else = { set_naval_oob = "MO_NRY_2027_naval_legacy" }
+}
+set_technology = {
+	gw_artillery = 1
+	interwar_antitank = 1
+	rocket_artillery = 1
+	interwar_artillery = 1
+	rocket_artillery2 = 1
+	antitank1 = 1
+	interwar_antiair = 1
+	antiair1 = 1
+	antitank2 = 1
+	artillery1 = 1
+	antiair2 = 1
+	antiair3 = 1
+	artillery2 = 1
+	artillery3 = 1
+	antiair4 = 1
+	artillery4 = 1
+	basic_fire_control_system = 1
+	mechanical_computing = 1
+	radio = 1
+	radio_detection = 1
+	basic_fortification_tech = 1
+	coastal_fort_tech_1 = 1
+	electronic_mechanical_engineering = 1
+	basic_decryption = 1
+	basic_encryption = 1
+	cavity_magnatron = 1
+	computing_machine = 1
+	improved_fire_control_system = 1
+	improved_radio = 1
+	land_fort_tech_1 = 1
+	advanced_fire_control_system = 1
+	advanced_radio = 1
+	atomic_research = 1
+	centimetric_radar = 1
+	coastal_fort_tech_2 = 1
+	improved_computing_machine = 1
+	improved_decryption = 1
+	improved_encryption = 1
+	land_fort_tech_2 = 1
+	phased_array = 1
+	advanced_computing_machine = 1
+	advanced_decryption = 1
+	advanced_encryption = 1
+	experimental_rockets = 1
+	monopulse_radar = 1
+	concentrated_industry = 1
+	excavation1 = 1
+	basic_machine_tools = 1
+	construction1 = 1
+	fuel_refining = 1
+	fuel_silos = 1
+	synth_oil_experiments = 1
+	infantry_weapons = 1
+	support_weapons = 1
+	tech_trucks = 1
+	mechanised_infantry = 1
+	infantry_weapons1 = 1
+	marines = 1
+	paratroopers = 1
+	tech_mountaineers = 1
+	motorised_infantry = 1
+	support_weapons2 = 1
+	infantry_weapons2 = 1
+	marines2 = 1
+	paratroopers2 = 1
+	tech_mountaineers2 = 1
+	mechanised_infantry2 = 1
+	support_weapons3 = 1
+	night_vision = 1
+	advanced_infantry_weapons = 1
+	marines3 = 1
+	mechanised_infantry3 = 1
+	paratroopers3 = 1
+	support_weapons4 = 1
+	tech_mountaineers3 = 1
+	mo_heli_util_1960 = 1
+	mo_inf_small_arms_1960 = 1
+	mo_heli_atk_1967 = 1
+	mo_arty_towed_1960 = 1
+	mo_manpads_shorad_2020 = 1
+	mo_apc_1970 = 1
+	mo_heli_util_1978 = 1
+	mo_coastal_ashm_1990 = 1
+	mo_heli_atk_1980 = 1
+	mo_inf_small_arms_1980 = 1
+	mo_sam_long_range_2024 = 1
+	mo_apc_1990 = 1
+	mo_arty_spg_1990 = 1
+	mo_inf_atgm_1990 = 1
+	mo_mrap_1990 = 1
+	mo_precision_mlrs_2021 = 1
+	mo_heli_atk_1995 = 1
+	mo_heli_util_1995 = 1
+	mo_inf_small_arms_2000 = 1
+	mo_heli_atk_2010 = 1
+	mo_inf_manpads_2010 = 1
+	mo_uav_recon_2020 = 1
+	mo_apc_2015 = 1
+	mo_heli_util_2015 = 1
+	mo_mot_log_2015 = 1
+	mo_mrap_2015 = 1
+	mo_inf_optics_2018 = 1
+	mo_tactical_ew_2021 = 1
+	mo_arty_counterbattery_2018 = 1
+	mo_fpv_drones_2023 = 1
+	mo_automated_lines_2022 = 1
+	mo_satcom_grid_2023 = 1
+	basic_train = 1
+	tech_support = 1
+	tech_engineers = 1
+	tech_field_hospital = 1
+	tech_logistics_company = 1
+	tech_maintenance_company = 1
+	tech_military_police = 1
+	tech_recon = 1
+	tech_signal_company = 1
+	tech_engineers2 = 1
+	tech_field_hospital2 = 1
+	tech_logistics_company2 = 1
+	tech_maintenance_company2 = 1
+	tech_military_police2 = 1
+	tech_recon2 = 1
+	tech_signal_company2 = 1
+	wartime_train = 1
+	tech_engineers3 = 1
+	tech_field_hospital3 = 1
+	tech_logistics_company3 = 1
+	tech_maintenance_company3 = 1
+	tech_military_police3 = 1
+	tech_recon3 = 1
+	tech_signal_company3 = 1
+}
+if = {
+	limit = { has_dlc = "No Step Back" }
+	set_technology = {
+		gwtank_chassis = 1
+		armor_tech_1 = 1
+		basic_medium_tank_chassis = 1
+		engine_tech_1 = 1
+		armor_tech_2 = 1
+		engine_tech_2 = 1
+		armor_tech_3 = 1
+		engine_tech_3 = 1
+		improved_medium_tank_chassis = 1
+		advanced_medium_tank_chassis = 1
+		armor_tech_4 = 1
+		engine_tech_4 = 1
+	}
+	else = {
+		set_technology = {
+			gwtank = 1
+			basic_medium_tank = 1
+			improved_medium_tank = 1
+			advanced_medium_tank = 1
+		}
+	}
+}
+if = {
+	limit = { has_dlc = "By Blood Alone" }
+	set_technology = {
+		aa_lmg = 1
+		engines_1 = 1
+		iw_large_airframe = 1
+		iw_medium_airframe = 1
+		iw_small_airframe = 1
+		bba_early_transport_plane = 1
+		engines_2 = 1
+		photo_reconnaisance = 1
+		early_bombs = 1
+		basic_medium_airframe = 1
+		basic_small_airframe = 1
+		aa_hmg = 1
+		basic_large_airframe = 1
+		air_torpedoe_1 = 1
+		engines_3 = 1
+		aircraft_construction = 1
+		armor_piercing_bombs = 1
+		range_improvements = 1
+		aa_cannon_1 = 1
+		bba_improved_transport_plane = 1
+		improved_large_airframe = 1
+		engines_4 = 1
+		improved_medium_airframe = 1
+		improved_small_airframe = 1
+		survivability_studies = 1
+		advanced_small_airframe = 1
+		air_torpedoe_2 = 1
+		aa_cannon_2 = 1
+		modern_small_airframe = 1
+	}
+	else = {
+		set_technology = {
+			early_fighter = 1
+			strategic_bomber1 = 1
+			CAS1 = 1
+			fighter1 = 1
+			tactical_bomber1 = 1
+			CAS2 = 1
+			early_bomber = 1
+			early_transport_plane = 1
+			strategic_bomber2 = 1
+			heavy_fighter1 = 1
+			naval_bomber1 = 1
+			scout_plane1 = 1
+			strategic_bomber3 = 1
+			CAS3 = 1
+			fighter2 = 1
+			tactical_bomber2 = 1
+			fighter3 = 1
+			heavy_fighter2 = 1
+			improved_transport_plane = 1
+			naval_bomber2 = 1
+			scout_plane2 = 1
+			jet_fighter1 = 1
+		}
+	}
+}
+if = {
+	limit = { has_dlc = "Man the Guns" }
+	set_technology = {
+		improved_heavy_armor_scheme = 1
+		early_ship_hull_carrier = 1
+		early_ship_hull_cruiser = 1
+		early_ship_hull_heavy = 1
+		early_ship_hull_light = 1
+		early_ship_hull_submarine = 1
+		basic_cruiser_armor_scheme = 1
+		basic_depth_charges = 1
+		smoke_generator = 1
+		sonar = 1
+		basic_ship_hull_carrier = 1
+		basic_ship_hull_cruiser = 1
+		basic_ship_hull_heavy = 1
+		basic_ship_hull_light = 1
+		basic_ship_hull_submarine = 1
+		basic_heavy_armor_scheme = 1
+		improved_depth_charges = 1
+		improved_sonar = 1
+		advanced_depth_charges = 1
+		advanced_sonar = 1
+		basic_submarine_snorkel = 1
+		improved_ship_hull_carrier = 1
+		improved_ship_hull_cruiser = 1
+		improved_ship_hull_heavy = 1
+		improved_ship_hull_light = 1
+		improved_ship_hull_submarine = 1
+		advanced_ship_hull_carrier = 1
+		advanced_ship_hull_cruiser = 1
+		advanced_ship_hull_heavy = 1
+		advanced_ship_hull_light = 1
+		advanced_ship_hull_submarine = 1
+		damage_control_1 = 1
+		damage_control_2 = 1
+		damage_control_3 = 1
+		fire_control_methods_1 = 1
+		fire_control_methods_2 = 1
+		fire_control_methods_3 = 1
+		basic_battery = 1
+		basic_naval_mines = 1
+		basic_torpedo = 1
+		mtg_transport = 1
+		submarine_mine_laying = 1
+		basic_heavy_battery = 1
+		basic_heavy_shell = 1
+		basic_light_battery = 1
+		basic_light_shell = 1
+		improved_naval_mines = 1
+		improved_ship_torpedo_launcher = 1
+		magnetic_detonator = 1
+		basic_dp_light_battery = 1
+		degaussing = 1
+		improved_heavy_battery = 1
+		improved_light_battery = 1
+		advanced_naval_mines = 1
+		advanced_ship_torpedo_launcher = 1
+		improved_dp_light_battery = 1
+		improved_submarine_mine_laying = 1
+		mtg_landing_craft = 1
+		homing_torpedo = 1
+		improved_heavy_shell = 1
+		improved_light_shell = 1
+	}
+	else = {
+		set_technology = {
+			early_battlecruiser = 1
+			early_battleship = 1
+			early_carrier = 1
+			early_destroyer = 1
+			early_heavy_cruiser = 1
+			early_light_cruiser = 1
+			early_submarine = 1
+			transport = 1
+			basic_battleship = 1
+			basic_carrier = 1
+			basic_destroyer = 1
+			basic_heavy_cruiser = 1
+			basic_light_cruiser = 1
+			basic_submarine = 1
+			basic_battlecruiser = 1
+			improved_battleship = 1
+			improved_carrier = 1
+			improved_destroyer = 1
+			improved_heavy_cruiser = 1
+			improved_light_cruiser = 1
+			improved_submarine = 1
+			landing_craft = 1
+		}
+	}
+}
+if = {
+	limit = { has_dlc = "By Blood Alone" }
+	create_equipment_variant = {
+		name = "F-35A"
+		type = small_plane_airframe_4
+		parent_version = 0
+		modules = {
+			fixed_main_weapon_slot = mo_aam_bvr_3
+			fixed_auxiliary_weapon_slot_1 = mo_agm_2
+			fixed_auxiliary_weapon_slot_2 = mo_kab_1
+			fixed_auxiliary_weapon_slot_3 = empty
+			engine_type_slot = mo_jet_engine_4_1x
+		}
+	}
+	create_equipment_variant = {
+		name = "P-8A Poseidon"
+		type = large_plane_maritime_patrol_plane_airframe_2
+		parent_version = 0
+		modules = {
+			fixed_main_weapon_slot = mo_ashm_2
+			fixed_auxiliary_weapon_slot_1 = mo_ashm_2
+			fixed_auxiliary_weapon_slot_2 = empty
+			fixed_auxiliary_weapon_slot_3 = empty
+			fixed_auxiliary_weapon_slot_4 = empty
+			engine_type_slot = mo_jet_engine_4_4x
+		}
+	}
+}
+if = {
+	limit = { has_dlc = "Man the Guns" }
+	create_equipment_variant = {
+		name = "Тип «Фритьоф Нансен»"
+		type = ship_hull_light_4
+		parent_version = 0
+		modules = {
+			fixed_ship_battery_slot = dp_light_battery_3
+			fixed_ship_anti_air_slot = ship_anti_air_3
+			fixed_ship_fire_control_system_slot = ship_fire_control_system_3
+			fixed_ship_radar_slot = ship_sonar_3
+			fixed_ship_torpedo_slot = ship_torpedo_3
+			fixed_ship_engine_slot = light_ship_engine_4
+			front_1_custom_slot = ship_anti_air_3
+			mid_1_custom_slot = ship_torpedo_3
+			mid_2_custom_slot = ship_torpedo_3
+			rear_1_custom_slot = ship_depth_charge_3
+		}
+	}
+	create_equipment_variant = {
+		name = "Тип «Шёльд»"
+		type = ship_hull_light_3
+		parent_version = 0
+		modules = {
+			fixed_ship_battery_slot = dp_light_battery_3
+			fixed_ship_anti_air_slot = ship_anti_air_3
+			fixed_ship_fire_control_system_slot = ship_fire_control_system_2
+			fixed_ship_radar_slot = ship_radar_3
+			fixed_ship_torpedo_slot = ship_torpedo_3
+			fixed_ship_engine_slot = light_ship_engine_3
+			front_1_custom_slot = ship_anti_air_3
+			mid_1_custom_slot = ship_torpedo_3
+			rear_1_custom_slot = ship_depth_charge_3
+		}
+	}
+	create_equipment_variant = {
+		name = "Тип «Ула»"
+		type = ship_hull_submarine_3
+		parent_version = 0
+		modules = {
+			fixed_ship_torpedo_slot = ship_torpedo_sub_3
+			fixed_ship_engine_slot = sub_ship_engine_3
+			rear_1_custom_slot = ship_torpedo_sub_3
+			front_1_custom_slot = ship_torpedo_sub_3
+			mid_1_custom_slot = ship_sub_snorkel_1
+		}
+	}
+}
+set_convoys = 250
+add_equipment_to_stockpile = { type = artillery_equipment_3 amount = 14 producer = NRY }
+add_equipment_to_stockpile = { type = infantry_equipment_3 amount = 360 producer = NRY }
+add_equipment_to_stockpile = { type = mechanized_equipment_3 amount = 16 producer = NRY }
+add_equipment_to_stockpile = { type = mo_apc_eq_2015 amount = 24 producer = NRY }
+add_equipment_to_stockpile = { type = mo_arty_2024_gmlrs amount = 7 producer = NRY }
+add_equipment_to_stockpile = { type = mo_drone_fpv_2024 amount = 36 producer = NRY }
+add_equipment_to_stockpile = { type = mo_mbt_2024 amount = 16 producer = NRY }
+add_equipment_to_stockpile = { type = mo_mrap_eq_2015 amount = 8 producer = NRY }
+add_equipment_to_stockpile = { type = motorized_equipment_1 amount = 13 producer = NRY }
+add_equipment_to_stockpile = { type = support_equipment_1 amount = 57 producer = NRY }
+# --- Армия на 1 января 2027 года: конец ---

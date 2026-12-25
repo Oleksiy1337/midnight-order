@@ -1,0 +1,20 @@
+# Швеция: военно-морской флот на 1 января 2027 года
+units = {
+	fleet = {
+		name = "Военно-морские силы Швеции"
+		naval_base = 11215
+		task_force = {
+			name = "Корветы"
+			location = 11215
+			ship = { name = "HSwMS Visby" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = SWE version_name = "Тип «Висбю»" } } }
+			ship = { name = "HSwMS Helsingborg" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = SWE version_name = "Тип «Висбю»" } } }
+			ship = { name = "HSwMS Härnösand" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = SWE version_name = "Тип «Висбю»" } } }
+			ship = { name = "HSwMS Nyköping" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = SWE version_name = "Тип «Висбю»" } } }
+			ship = { name = "HSwMS Karlstad" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = SWE version_name = "Тип «Висбю»" } } }
+			ship = { name = "HSwMS Gotland" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_3 = { amount = 1 owner = SWE version_name = "Тип «Готланд»" } } }
+			ship = { name = "HSwMS Uppland" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_3 = { amount = 1 owner = SWE version_name = "Тип «Готланд»" } } }
+			ship = { name = "HSwMS Halland" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_3 = { amount = 1 owner = SWE version_name = "Тип «Готланд»" } } }
+			ship = { name = "HSwMS Södermanland" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_3 = { amount = 1 owner = SWE version_name = "Тип «Готланд»" } } }
+		}
+	}
+}

@@ -1,0 +1,15 @@
+# Катар: военно-морской флот на 1 января 2027 года
+units = {
+	fleet = {
+		name = "Военно-морские силы Катара"
+		naval_base = 3738
+		task_force = {
+			name = "Корветы"
+			location = 3738
+			ship = { name = "Аз-Зубара" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_4 = { amount = 1 owner = QAT version_name = "Тип «Аз-Зубара»" } } }
+			ship = { name = "Аль-Хаур" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_4 = { amount = 1 owner = QAT version_name = "Тип «Аз-Зубара»" } } }
+			ship = { name = "Дамса" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_4 = { amount = 1 owner = QAT version_name = "Тип «Аз-Зубара»" } } }
+			ship = { name = "Сумайсима" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_4 = { amount = 1 owner = QAT version_name = "Тип «Аз-Зубара»" } } }
+		}
+	}
+}

@@ -1,0 +1,35 @@
+# Канада: военно-морской флот на 1 января 2027 года
+units = {
+	fleet = {
+		name = "Атлантический флот Канады"
+		naval_base = 7361
+		task_force = {
+			name = "Атлантическая эскадра"
+			location = 7361
+			ship = { name = "HMCS Halifax" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = CAN version_name = "Тип «Галифакс»" } } }
+			ship = { name = "HMCS Ville de Québec" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = CAN version_name = "Тип «Галифакс»" } } }
+			ship = { name = "HMCS Toronto" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = CAN version_name = "Тип «Галифакс»" } } }
+			ship = { name = "HMCS Montréal" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = CAN version_name = "Тип «Галифакс»" } } }
+			ship = { name = "HMCS Fredericton" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = CAN version_name = "Тип «Галифакс»" } } }
+			ship = { name = "HMCS Charlottetown" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = CAN version_name = "Тип «Галифакс»" } } }
+			ship = { name = "HMCS St. John's" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = CAN version_name = "Тип «Галифакс»" } } }
+			ship = { name = "HMCS Windsor" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_2 = { amount = 1 owner = CAN version_name = "Тип «Виктория»" } } }
+		}
+	}
+	fleet = {
+		name = "Тихоокеанский флот Канады"
+		naval_base = 7259
+		task_force = {
+			name = "Тихоокеанская эскадра"
+			location = 7259
+			ship = { name = "HMCS Vancouver" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = CAN version_name = "Тип «Галифакс»" } } }
+			ship = { name = "HMCS Regina" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = CAN version_name = "Тип «Галифакс»" } } }
+			ship = { name = "HMCS Calgary" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = CAN version_name = "Тип «Галифакс»" } } }
+			ship = { name = "HMCS Winnipeg" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = CAN version_name = "Тип «Галифакс»" } } }
+			ship = { name = "HMCS Ottawa" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = CAN version_name = "Тип «Галифакс»" } } }
+			ship = { name = "HMCS Victoria" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_2 = { amount = 1 owner = CAN version_name = "Тип «Виктория»" } } }
+			ship = { name = "HMCS Corner Brook" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_2 = { amount = 1 owner = CAN version_name = "Тип «Виктория»" } } }
+			ship = { name = "HMCS Chicoutimi" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_2 = { amount = 1 owner = CAN version_name = "Тип «Виктория»" } } }
+		}
+	}
+}

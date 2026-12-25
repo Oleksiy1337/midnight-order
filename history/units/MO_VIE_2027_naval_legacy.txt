@@ -1,0 +1,27 @@
+# Вьетнам: военно-морской флот на 1 января 2027 года
+units = {
+	fleet = {
+		name = "Военно-морские силы Вьетнама"
+		naval_base = 4401
+		task_force = {
+			name = "Главные силы"
+			location = 4401
+			ship = { name = "Динь Тьен Хоанг" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = VIE } } }
+			ship = { name = "Ли Тхай То" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = VIE } } }
+			ship = { name = "Чан Хынг Дао" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = VIE } } }
+			ship = { name = "Куанг Чунг" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = VIE } } }
+			ship = { name = "№377" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = VIE } } }
+			ship = { name = "№378" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = VIE } } }
+			ship = { name = "№379" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = VIE } } }
+			ship = { name = "№380" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = VIE } } }
+			ship = { name = "№382" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = VIE } } }
+			ship = { name = "№383" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = VIE } } }
+			ship = { name = "Ханой" definition = submarine equipment = { submarine_3 = { amount = 1 owner = VIE } } }
+			ship = { name = "Хошимин" definition = submarine equipment = { submarine_3 = { amount = 1 owner = VIE } } }
+			ship = { name = "Хайфон" definition = submarine equipment = { submarine_3 = { amount = 1 owner = VIE } } }
+			ship = { name = "Дананг" definition = submarine equipment = { submarine_3 = { amount = 1 owner = VIE } } }
+			ship = { name = "Кханьхоа" definition = submarine equipment = { submarine_3 = { amount = 1 owner = VIE } } }
+			ship = { name = "Бариа-Вунгтау" definition = submarine equipment = { submarine_3 = { amount = 1 owner = VIE } } }
+		}
+	}
+}

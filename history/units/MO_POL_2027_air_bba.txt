@@ -1,0 +1,18 @@
+# Польша: военно-воздушные силы на 1 января 2027 года
+air_wings = {
+	111 = { # Wielkopolska
+		small_plane_airframe_2 = { owner = "POL" amount = 48 version_name = "F-16C" }
+		small_plane_airframe_4 = { owner = "POL" amount = 12 version_name = "F-35A" }
+	}
+	433 = { # Lodz
+		small_plane_airframe_4 = { owner = "POL" amount = 12 version_name = "F-35A" }
+		transport_plane_equipment_1 = { owner = "POL" amount = 12 }
+	}
+	114 = { # Masovia
+		small_plane_airframe_1 = { owner = "POL" amount = 48 version_name = "FA-50" }
+		small_plane_airframe_1 = { owner = "POL" amount = 12 version_name = "МиГ-29" }
+	}
+	113 = { # Pomerelia
+		large_plane_maritime_patrol_plane_airframe_1 = { owner = "POL" amount = 4 version_name = "P-3C Orion" }
+	}
+}

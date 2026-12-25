@@ -1,0 +1,15 @@
+# Канада: военно-воздушные силы на 1 января 2027 года
+air_wings = {
+	755 = { # Alberta
+		small_plane_airframe_2 = { owner = "CAN" amount = 36 version_name = "F/A-18C Hornet" }
+	}
+	762 = { # Eastern Quebec
+		small_plane_airframe_2 = { owner = "CAN" amount = 36 version_name = "F/A-18C Hornet" }
+	}
+	763 = { # Ontario
+		transport_plane_equipment_2 = { owner = "CAN" amount = 24 }
+	}
+	760 = { # Nova Scotia
+		large_plane_maritime_patrol_plane_airframe_1 = { owner = "CAN" amount = 12 version_name = "P-3C Orion" }
+	}
+}

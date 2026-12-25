@@ -1,0 +1,10 @@
+# Румыния: военно-воздушные силы на 1 января 2027 года
+air_wings = {
+	150 = { # Wallachia
+		small_plane_airframe_2 = { owner = "ROM" amount = 36 version_name = "F-16AM" }
+		transport_plane_equipment_1 = { owner = "ROM" amount = 8 }
+	}
+	151 = { # Transylvania
+		small_plane_airframe_2 = { owner = "ROM" amount = 18 version_name = "F-16AM" }
+	}
+}

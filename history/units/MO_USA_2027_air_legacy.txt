@@ -1,0 +1,96 @@
+# США: военно-воздушные силы на 1 января 2027 года
+air_wings = {
+	773 = { # Virginia
+		jet_fighter_equipment_1 = { owner = "USA" amount = 48 } # F-22A
+		jet_fighter_equipment_1 = { owner = "USA" amount = 48 } # F-35A
+	}
+	805 = { # Utah
+		jet_fighter_equipment_1 = { owner = "USA" amount = 96 } # F-35A
+	}
+	814 = { # Alaska
+		jet_fighter_equipment_1 = { owner = "USA" amount = 48 } # F-22A
+		jet_fighter_equipment_1 = { owner = "USA" amount = 48 } # F-35A
+	}
+	795 = { # Florida
+		jet_fighter_equipment_1 = { owner = "USA" amount = 72 } # F-35A
+		fighter_equipment_3 = { owner = "USA" amount = 36 } # F-15EX Eagle II
+		strat_bomber_equipment_2 = { owner = "USA" amount = 48 } # P-8A Poseidon
+	}
+	807 = { # Nevada
+		fighter_equipment_2 = { owner = "USA" amount = 72 } # F-16V
+		jet_fighter_equipment_1 = { owner = "USA" amount = 24 } # F-35A
+	}
+	806 = { # Arizona
+		jet_fighter_equipment_1 = { owner = "USA" amount = 48 } # F-35A
+		fighter_equipment_2 = { owner = "USA" amount = 72 } # F-16V
+		CAS_equipment_2 = { owner = "USA" amount = 48 } # A-10C Thunderbolt II
+	}
+	783 = { # Missouri
+		fighter_equipment_2 = { owner = "USA" amount = 96 } # F-16V
+		strat_bomber_equipment_2 = { owner = "USA" amount = 18 } # B-2A Spirit
+	}
+	790 = { # North Carolina
+		tac_bomber_equipment_2 = { owner = "USA" amount = 72 } # F-15E Strike Eagle
+	}
+	808 = { # Idaho
+		tac_bomber_equipment_2 = { owner = "USA" amount = 48 } # F-15E Strike Eagle
+	}
+	810 = { # Oregon
+		fighter_equipment_3 = { owner = "USA" amount = 36 } # F-15EX Eagle II
+	}
+	797 = { # Louisiana
+		strat_bomber_equipment_1 = { owner = "USA" amount = 48 } # B-52H / B-1B
+	}
+	786 = { # South Dakota
+		strat_bomber_equipment_3 = { owner = "USA" amount = 8 } # B-21 Raider
+		strat_bomber_equipment_1 = { owner = "USA" amount = 36 } # B-52H / B-1B
+	}
+	811 = { # California
+		fighter_equipment_3 = { owner = "USA" amount = 72 } # F/A-18F Super Hornet
+		strat_bomber_equipment_2 = { owner = "USA" amount = 24 } # P-8A Poseidon
+	}
+	800 = { # Texas
+		transport_plane_equipment_2 = { owner = "USA" amount = 48 } # C-17 / C-130J
+	}
+	791 = { # South Carolina
+		transport_plane_equipment_2 = { owner = "USA" amount = 48 } # C-17 / C-130J
+	}
+	809 = { # Washington
+		transport_plane_equipment_2 = { owner = "USA" amount = 48 } # C-17 / C-130J
+	}
+	618 = { # Okinawa
+		fighter_equipment_3 = { owner = "USA" amount = 36 } # F-15EX Eagle II
+		jet_fighter_equipment_1 = { owner = "USA" amount = 24 } # F-35A
+	}
+	615 = { # Kanto
+		fighter_equipment_2 = { owner = "USA" amount = 48 } # F-16V
+		transport_plane_equipment_2 = { owner = "USA" amount = 12 } # C-17 / C-130J
+	}
+	604 = { # Gyeonggi
+		fighter_equipment_2 = { owner = "USA" amount = 72 } # F-16V
+		CAS_equipment_2 = { owner = "USA" amount = 24 } # A-10C Thunderbolt II
+	}
+	966 = { # Koln-Bonn
+		fighter_equipment_2 = { owner = "USA" amount = 72 } # F-16V
+		transport_plane_equipment_2 = { owner = "USA" amount = 12 } # C-17 / C-130J
+	}
+	14 = { # East of England
+		jet_fighter_equipment_1 = { owner = "USA" amount = 48 } # F-35A
+		tac_bomber_equipment_2 = { owner = "USA" amount = 48 } # F-15E Strike Eagle
+	}
+	78 = { # Veneto
+		fighter_equipment_2 = { owner = "USA" amount = 48 } # F-16V
+	}
+	181 = { # Qatar
+		tac_bomber_equipment_2 = { owner = "USA" amount = 36 } # F-15E Strike Eagle
+		transport_plane_equipment_2 = { owner = "USA" amount = 12 } # C-17 / C-130J
+	}
+	180 = { # Abu Dhabi
+		jet_fighter_equipment_1 = { owner = "USA" amount = 24 } # F-35A
+		fighter_equipment_2 = { owner = "USA" amount = 24 } # F-16V
+	}
+	817 = { # Hawaii
+		jet_fighter_equipment_1 = { owner = "USA" amount = 24 } # F-22A
+		transport_plane_equipment_2 = { owner = "USA" amount = 12 } # C-17 / C-130J
+	}
+}

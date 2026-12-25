@@ -1,0 +1,355 @@
+# Германия: сухопутные силы на 1 января 2027 года. Замысел и источники: docs/ARMIES.md
+division_template = {
+	name = "Бронетанковая бригада"
+
+	regiments = {
+		medium_armor = { x = 0 y = 0 }
+		medium_armor = { x = 0 y = 1 }
+		mechanized = { x = 1 y = 0 }
+		mechanized = { x = 1 y = 1 }
+		mo_spg_battalion = { x = 2 y = 0 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+		mo_drone_company = { x = 0 y = 2 }
+		maintenance_company = { x = 0 y = 3 }
+	}
+}
+
+division_template = {
+	name = "Механизированная бригада"
+
+	regiments = {
+		mechanized = { x = 0 y = 0 }
+		mechanized = { x = 0 y = 1 }
+		mechanized = { x = 0 y = 2 }
+		medium_armor = { x = 1 y = 0 }
+		mo_spg_battalion = { x = 2 y = 0 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+		mo_drone_company = { x = 0 y = 2 }
+		logistics_company = { x = 0 y = 3 }
+	}
+}
+
+division_template = {
+	name = "Моторизованная бригада"
+
+	regiments = {
+		mo_apc_infantry = { x = 0 y = 0 }
+		mo_apc_infantry = { x = 0 y = 1 }
+		mo_apc_infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		mo_spg_battalion = { x = 2 y = 0 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+		mo_drone_company = { x = 0 y = 2 }
+		logistics_company = { x = 0 y = 3 }
+	}
+}
+
+division_template = {
+	name = "Лёгкая пехотная бригада"
+
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		mo_mrap_infantry = { x = 1 y = 0 }
+		artillery_brigade = { x = 2 y = 0 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+		mo_drone_company = { x = 0 y = 2 }
+		field_hospital = { x = 0 y = 3 }
+	}
+}
+
+division_template = {
+	name = "Воздушно-десантная бригада"
+
+	regiments = {
+		paratrooper = { x = 0 y = 0 }
+		paratrooper = { x = 0 y = 1 }
+		paratrooper = { x = 0 y = 2 }
+		mo_mrap_infantry = { x = 1 y = 0 }
+		artillery_brigade = { x = 2 y = 0 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+		mo_drone_company = { x = 0 y = 2 }
+	}
+}
+
+division_template = {
+	name = "Горная бригада"
+
+	regiments = {
+		mountaineers = { x = 0 y = 0 }
+		mountaineers = { x = 0 y = 1 }
+		mountaineers = { x = 0 y = 2 }
+		mo_mrap_infantry = { x = 1 y = 0 }
+		artillery_brigade = { x = 2 y = 0 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+		mo_drone_company = { x = 0 y = 2 }
+	}
+}
+
+division_template = {
+	name = "Бригада морской пехоты"
+
+	regiments = {
+		marine = { x = 0 y = 0 }
+		marine = { x = 0 y = 1 }
+		marine = { x = 0 y = 2 }
+		mo_apc_infantry = { x = 1 y = 0 }
+		artillery_brigade = { x = 2 y = 0 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+		mo_drone_company = { x = 0 y = 2 }
+	}
+}
+
+division_template = {
+	name = "Резервная бригада"
+
+	regiments = {
+		mo_territorial = { x = 0 y = 0 }
+		mo_territorial = { x = 0 y = 1 }
+		mo_territorial = { x = 0 y = 2 }
+		mo_territorial = { x = 0 y = 3 }
+		artillery_brigade = { x = 1 y = 0 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+	}
+}
+
+units = {
+	division = {
+		name = "9-я танковая учебная бригада"
+		location = 6377
+		division_template = "Бронетанковая бригада"
+		force_equipment_variants = { infantry_equipment_2 = { owner = "GER" } mo_mbt_2024 = { owner = "GER" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 0.95
+	}
+	division = {
+		name = "21-я танковая бригада"
+		location = 6377
+		division_template = "Бронетанковая бригада"
+		force_equipment_variants = { infantry_equipment_2 = { owner = "GER" } mo_mbt_2024 = { owner = "GER" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 0.95
+	}
+	division = {
+		name = "41-я мотопехотная бригада"
+		location = 6377
+		division_template = "Бронетанковая бригада"
+		force_equipment_variants = { infantry_equipment_2 = { owner = "GER" } mo_mbt_2024 = { owner = "GER" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 0.95
+	}
+	division = {
+		name = "12-я танковая бригада"
+		location = 9557
+		division_template = "Бронетанковая бригада"
+		force_equipment_variants = { infantry_equipment_2 = { owner = "GER" } mo_mbt_2024 = { owner = "GER" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 0.95
+	}
+	division = {
+		name = "37-я мотопехотная бригада"
+		location = 9557
+		division_template = "Бронетанковая бригада"
+		force_equipment_variants = { infantry_equipment_2 = { owner = "GER" } mo_mbt_2024 = { owner = "GER" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 0.95
+	}
+	division = {
+		name = "Танковая бригада тяжёлых сил"
+		location = 514
+		division_template = "Бронетанковая бригада"
+		force_equipment_variants = { infantry_equipment_2 = { owner = "GER" } mo_mbt_2024 = { owner = "GER" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 0.95
+	}
+	division = {
+		name = "45-я танковая бригада «Литва»"
+		location = 6296
+		division_template = "Бронетанковая бригада"
+		force_equipment_variants = { infantry_equipment_2 = { owner = "GER" } mo_mbt_2024 = { owner = "GER" } }
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.95
+	}
+	division = {
+		name = "Франко-германская бригада"
+		location = 9517
+		division_template = "Моторизованная бригада"
+		force_equipment_variants = { infantry_equipment_2 = { owner = "GER" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 0.95
+	}
+	division = {
+		name = "10-я бригада средних сил"
+		location = 9517
+		division_template = "Моторизованная бригада"
+		force_equipment_variants = { infantry_equipment_2 = { owner = "GER" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 0.95
+	}
+	division = {
+		name = "23-я горнопехотная бригада"
+		location = 692
+		division_template = "Горная бригада"
+		force_equipment_variants = { infantry_equipment_2 = { owner = "GER" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 0.95
+	}
+	division = {
+		name = "1-я воздушно-десантная бригада"
+		location = 6488
+		division_template = "Воздушно-десантная бригада"
+		force_equipment_variants = { infantry_equipment_2 = { owner = "GER" } }
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.95
+	}
+	division = {
+		name = "26-я воздушно-десантная бригада"
+		location = 309
+		division_template = "Воздушно-десантная бригада"
+		force_equipment_variants = { infantry_equipment_2 = { owner = "GER" } }
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.95
+	}
+	division = {
+		name = "Дивизия территориальной обороны: Восток"
+		location = 6521
+		division_template = "Резервная бригада"
+		force_equipment_variants = { infantry_equipment_1 = { owner = "GER" } }
+		start_experience_factor = 0.05
+		start_equipment_factor = 0.95
+	}
+	division = {
+		name = "Дивизия территориальной обороны: Запад"
+		location = 587
+		division_template = "Резервная бригада"
+		force_equipment_variants = { infantry_equipment_1 = { owner = "GER" } }
+		start_experience_factor = 0.05
+		start_equipment_factor = 0.95
+	}
+	division = {
+		name = "Дивизия территориальной обороны: Юг"
+		location = 692
+		division_template = "Резервная бригада"
+		force_equipment_variants = { infantry_equipment_1 = { owner = "GER" } }
+		start_experience_factor = 0.05
+		start_equipment_factor = 0.95
+	}
+}
+
+# Заводы, которые уже работают на армию
+instant_effect = {
+	add_equipment_production = {
+		equipment = {
+			type = mo_mbt_2024
+			creator = "GER"
+		}
+		requested_factories = 3
+		progress = 0.2
+		efficiency = 60
+	}
+	add_equipment_production = {
+		equipment = {
+			type = mechanized_equipment_3
+			creator = "GER"
+		}
+		requested_factories = 2
+		progress = 0.2
+		efficiency = 60
+	}
+	add_equipment_production = {
+		equipment = {
+			type = mo_infantry_eq_2027
+			creator = "GER"
+		}
+		requested_factories = 2
+		progress = 0.2
+		efficiency = 60
+	}
+	add_equipment_production = {
+		equipment = {
+			type = support_equipment_1
+			creator = "GER"
+		}
+		requested_factories = 1
+		progress = 0.2
+		efficiency = 60
+	}
+	add_equipment_production = {
+		equipment = {
+			type = mo_apc_eq_2015
+			creator = "GER"
+		}
+		requested_factories = 1
+		progress = 0.2
+		efficiency = 60
+	}
+	add_equipment_production = {
+		equipment = {
+			type = mo_drone_fpv_2024
+			creator = "GER"
+		}
+		requested_factories = 1
+		progress = 0.2
+		efficiency = 60
+	}
+	add_equipment_production = {
+		equipment = {
+			type = mo_arty_2024_gmlrs
+			creator = "GER"
+		}
+		requested_factories = 1
+		progress = 0.2
+		efficiency = 60
+	}
+	add_equipment_production = {
+		equipment = {
+			type = artillery_equipment_3
+			creator = "GER"
+		}
+		requested_factories = 1
+		progress = 0.2
+		efficiency = 60
+	}
+	add_equipment_production = {
+		equipment = {
+			type = mo_mrap_eq_2015
+			creator = "GER"
+		}
+		requested_factories = 1
+		progress = 0.2
+		efficiency = 60
+	}
+	add_equipment_production = {
+		equipment = {
+			type = motorized_equipment_1
+			creator = "GER"
+		}
+		requested_factories = 1
+		progress = 0.2
+		efficiency = 60
+	}
+}

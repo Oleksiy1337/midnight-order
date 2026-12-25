@@ -1,0 +1,8 @@
+# Болгария: военно-воздушные силы на 1 января 2027 года
+air_wings = {
+	153 = { # Sofia
+		small_plane_airframe_2 = { owner = "BUL" amount = 8 version_name = "F-16V" }
+		small_plane_airframe_1 = { owner = "BUL" amount = 12 version_name = "МиГ-29" }
+		small_plane_cas_airframe_1 = { owner = "BUL" amount = 12 version_name = "Су-25" }
+	}
+}

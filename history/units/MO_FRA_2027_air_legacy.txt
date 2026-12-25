@@ -1,0 +1,26 @@
+# Франция: военно-воздушные силы на 1 января 2027 года
+air_wings = {
+	305 = { # Champagne-Ardennes
+		fighter_equipment_3 = { owner = "FRA" amount = 48 } # Rafale F4
+		fighter_equipment_1 = { owner = "FRA" amount = 24 } # Mirage 2000
+	}
+	58 = { # Bourgogne
+		fighter_equipment_1 = { owner = "FRA" amount = 24 } # Mirage 2000
+	}
+	60 = { # Aquitaine
+		fighter_equipment_3 = { owner = "FRA" amount = 48 } # Rafale F4
+	}
+	59 = { # Loire
+		transport_plane_equipment_2 = { owner = "FRA" amount = 36 } # A400M
+	}
+	64 = { # Bretagne
+		strat_bomber_equipment_1 = { owner = "FRA" amount = 18 } # P-3C Orion
+		fighter_equipment_3 = { owner = "FRA" amount = 12 } # Rafale F4
+	}
+	63 = { # Provence
+		fighter_equipment_3 = { owner = "FRA" amount = 48 } # Rafale F4
+	}
+	69 = { # French Polynesia
+		transport_plane_equipment_2 = { owner = "FRA" amount = 4 } # A400M
+	}
+}

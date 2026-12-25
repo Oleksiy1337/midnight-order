@@ -1,0 +1,46 @@
+# Тайвань: военно-морской флот на 1 января 2027 года
+units = {
+	fleet = {
+		name = "Флот Китайской Республики"
+		naval_base = 11914
+		task_force = {
+			name = "Главные силы флота"
+			location = 11914
+			ship = { name = "ROCS Цзилун" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = TAI version_name = "Тип «Цзилун»" } } }
+			ship = { name = "ROCS Суао" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = TAI version_name = "Тип «Цзилун»" } } }
+			ship = { name = "ROCS Цзоин" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = TAI version_name = "Тип «Цзилун»" } } }
+			ship = { name = "ROCS Магун" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = TAI version_name = "Тип «Цзилун»" } } }
+			ship = { name = "ROCS Чэнгун" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = TAI version_name = "Тип «Чэнгун»" } } }
+			ship = { name = "ROCS Чжэнхэ" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = TAI version_name = "Тип «Чэнгун»" } } }
+			ship = { name = "ROCS Цзигуан" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = TAI version_name = "Тип «Чэнгун»" } } }
+			ship = { name = "ROCS Юэфэй" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = TAI version_name = "Тип «Чэнгун»" } } }
+			ship = { name = "ROCS Цзыи" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = TAI version_name = "Тип «Чэнгун»" } } }
+			ship = { name = "ROCS Баньчао" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = TAI version_name = "Тип «Чэнгун»" } } }
+			ship = { name = "ROCS Чжанцянь" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = TAI version_name = "Тип «Чэнгун»" } } }
+			ship = { name = "ROCS Тяньдань" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = TAI version_name = "Тип «Чэнгун»" } } }
+			ship = { name = "ROCS Кандин" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = TAI version_name = "Тип «Кандин»" } } }
+			ship = { name = "ROCS Синин" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = TAI version_name = "Тип «Кандин»" } } }
+			ship = { name = "ROCS Куньмин" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = TAI version_name = "Тип «Кандин»" } } }
+			ship = { name = "ROCS Дихуа" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = TAI version_name = "Тип «Кандин»" } } }
+			ship = { name = "ROCS Учан" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = TAI version_name = "Тип «Кандин»" } } }
+			ship = { name = "ROCS Чэндэ" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = TAI version_name = "Тип «Кандин»" } } }
+		}
+		task_force = {
+			name = "Корветы"
+			location = 14701
+			ship = { name = "ROCS Тоцзян" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = TAI version_name = "Тип «Тоцзян»" } } }
+			ship = { name = "ROCS Тацзян" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = TAI version_name = "Тип «Тоцзян»" } } }
+			ship = { name = "ROCS Фуцзян" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = TAI version_name = "Тип «Тоцзян»" } } }
+			ship = { name = "ROCS Сюйцзян" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = TAI version_name = "Тип «Тоцзян»" } } }
+			ship = { name = "ROCS Уцзян" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = TAI version_name = "Тип «Тоцзян»" } } }
+			ship = { name = "ROCS Аньцзян" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = TAI version_name = "Тип «Тоцзян»" } } }
+		}
+		task_force = {
+			name = "Подводные силы"
+			location = 11914
+			ship = { name = "ROCS Хайкунь" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_4 = { amount = 1 owner = TAI version_name = "Тип «Хайкунь»" } } }
+			ship = { name = "ROCS Хайлун" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_2 = { amount = 1 owner = TAI version_name = "Тип «Хайлун»" } } }
+			ship = { name = "ROCS Хайху" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_2 = { amount = 1 owner = TAI version_name = "Тип «Хайлун»" } } }
+		}
+	}
+}

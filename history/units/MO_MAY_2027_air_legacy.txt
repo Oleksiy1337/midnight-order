@@ -1,0 +1,12 @@
+# Малайзия: военно-воздушные силы на 1 января 2027 года
+air_wings = {
+	529 = { # Eastern Malaya
+		fighter_equipment_2 = { owner = "MAY" amount = 18 } # Су-30МК
+	}
+	528 = { # Western Malaya
+		fighter_equipment_2 = { owner = "MAY" amount = 8 } # F/A-18C Hornet
+	}
+	525 = { # Sarawak
+		CAS_equipment_1 = { owner = "MAY" amount = 12 } # Hawk 200
+	}
+}

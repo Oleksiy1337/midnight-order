@@ -1,0 +1,500 @@
+# Турция: сухопутные силы на 1 января 2027 года. Замысел и источники: docs/ARMIES.md
+division_template = {
+	name = "Бронетанковая бригада"
+
+	regiments = {
+		medium_armor = { x = 0 y = 0 }
+		medium_armor = { x = 0 y = 1 }
+		mechanized = { x = 1 y = 0 }
+		mechanized = { x = 1 y = 1 }
+		mo_spg_battalion = { x = 2 y = 0 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+		mo_drone_company = { x = 0 y = 2 }
+		maintenance_company = { x = 0 y = 3 }
+	}
+}
+
+division_template = {
+	name = "Механизированная бригада"
+
+	regiments = {
+		mechanized = { x = 0 y = 0 }
+		mechanized = { x = 0 y = 1 }
+		mechanized = { x = 0 y = 2 }
+		medium_armor = { x = 1 y = 0 }
+		mo_spg_battalion = { x = 2 y = 0 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+		mo_drone_company = { x = 0 y = 2 }
+		logistics_company = { x = 0 y = 3 }
+	}
+}
+
+division_template = {
+	name = "Моторизованная бригада"
+
+	regiments = {
+		mo_apc_infantry = { x = 0 y = 0 }
+		mo_apc_infantry = { x = 0 y = 1 }
+		mo_apc_infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		mo_spg_battalion = { x = 2 y = 0 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+		mo_drone_company = { x = 0 y = 2 }
+		logistics_company = { x = 0 y = 3 }
+	}
+}
+
+division_template = {
+	name = "Лёгкая пехотная бригада"
+
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		mo_mrap_infantry = { x = 1 y = 0 }
+		artillery_brigade = { x = 2 y = 0 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+		mo_drone_company = { x = 0 y = 2 }
+		field_hospital = { x = 0 y = 3 }
+	}
+}
+
+division_template = {
+	name = "Воздушно-десантная бригада"
+
+	regiments = {
+		paratrooper = { x = 0 y = 0 }
+		paratrooper = { x = 0 y = 1 }
+		paratrooper = { x = 0 y = 2 }
+		mo_mrap_infantry = { x = 1 y = 0 }
+		artillery_brigade = { x = 2 y = 0 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+		mo_drone_company = { x = 0 y = 2 }
+	}
+}
+
+division_template = {
+	name = "Бригада коммандос"
+
+	regiments = {
+		mountaineers = { x = 0 y = 0 }
+		mountaineers = { x = 0 y = 1 }
+		mountaineers = { x = 0 y = 2 }
+		mountaineers = { x = 0 y = 3 }
+		mo_mrap_infantry = { x = 1 y = 0 }
+		artillery_brigade = { x = 2 y = 0 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+		mo_drone_company = { x = 0 y = 2 }
+	}
+}
+
+division_template = {
+	name = "Бригада морской пехоты"
+
+	regiments = {
+		marine = { x = 0 y = 0 }
+		marine = { x = 0 y = 1 }
+		marine = { x = 0 y = 2 }
+		mo_apc_infantry = { x = 1 y = 0 }
+		artillery_brigade = { x = 2 y = 0 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+		mo_drone_company = { x = 0 y = 2 }
+	}
+}
+
+division_template = {
+	name = "Резервная бригада"
+
+	regiments = {
+		mo_territorial = { x = 0 y = 0 }
+		mo_territorial = { x = 0 y = 1 }
+		mo_territorial = { x = 0 y = 2 }
+		mo_territorial = { x = 0 y = 3 }
+		artillery_brigade = { x = 1 y = 0 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+	}
+}
+
+units = {
+	division = {
+		name = "1-я бронетанковая бригада"
+		location = 6895
+		division_template = "Бронетанковая бригада"
+		force_equipment_variants = { mo_mbt_2000 = { owner = "TUR" } infantry_equipment_2 = { owner = "TUR" } mechanized_equipment_1 = { owner = "TUR" } }
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.95
+	}
+	division = {
+		name = "3-я бронетанковая бригада"
+		location = 6895
+		division_template = "Бронетанковая бригада"
+		force_equipment_variants = { mo_mbt_2000 = { owner = "TUR" } infantry_equipment_2 = { owner = "TUR" } mechanized_equipment_1 = { owner = "TUR" } }
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.95
+	}
+	division = {
+		name = "54-я механизированная бригада"
+		location = 11842
+		division_template = "Механизированная бригада"
+		force_equipment_variants = { mo_mbt_2000 = { owner = "TUR" } infantry_equipment_2 = { owner = "TUR" } mechanized_equipment_1 = { owner = "TUR" } }
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.95
+	}
+	division = {
+		name = "55-я механизированная бригада"
+		location = 11842
+		division_template = "Механизированная бригада"
+		force_equipment_variants = { mo_mbt_2000 = { owner = "TUR" } infantry_equipment_2 = { owner = "TUR" } mechanized_equipment_1 = { owner = "TUR" } }
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.95
+	}
+	division = {
+		name = "65-я механизированная бригада"
+		location = 922
+		division_template = "Механизированная бригада"
+		force_equipment_variants = { mo_mbt_2000 = { owner = "TUR" } infantry_equipment_2 = { owner = "TUR" } mechanized_equipment_1 = { owner = "TUR" } }
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.95
+	}
+	division = {
+		name = "2-я бронетанковая бригада"
+		location = 9833
+		division_template = "Бронетанковая бригада"
+		force_equipment_variants = { mo_mbt_2000 = { owner = "TUR" } infantry_equipment_2 = { owner = "TUR" } mechanized_equipment_1 = { owner = "TUR" } }
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.95
+	}
+	division = {
+		name = "66-я механизированная бригада"
+		location = 9833
+		division_template = "Механизированная бригада"
+		force_equipment_variants = { mo_mbt_2000 = { owner = "TUR" } infantry_equipment_2 = { owner = "TUR" } mechanized_equipment_1 = { owner = "TUR" } }
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.95
+	}
+	division = {
+		name = "18-я механизированная бригада"
+		location = 6912
+		division_template = "Механизированная бригада"
+		force_equipment_variants = { mo_mbt_2000 = { owner = "TUR" } infantry_equipment_2 = { owner = "TUR" } mechanized_equipment_1 = { owner = "TUR" } }
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.95
+	}
+	division = {
+		name = "57-я учебная артиллерийская бригада"
+		location = 4112
+		division_template = "Лёгкая пехотная бригада"
+		force_equipment_variants = { infantry_equipment_2 = { owner = "TUR" } }
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.95
+	}
+	division = {
+		name = "19-я пехотная бригада"
+		location = 4112
+		division_template = "Лёгкая пехотная бригада"
+		force_equipment_variants = { infantry_equipment_2 = { owner = "TUR" } }
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.95
+	}
+	division = {
+		name = "Бригада амфибийной пехоты"
+		location = 4112
+		division_template = "Бригада морской пехоты"
+		force_equipment_variants = { infantry_equipment_2 = { owner = "TUR" } }
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.95
+	}
+	division = {
+		name = "1-я бригада коммандос"
+		location = 6977
+		division_template = "Воздушно-десантная бригада"
+		force_equipment_variants = { infantry_equipment_2 = { owner = "TUR" } }
+		start_experience_factor = 0.4
+		start_equipment_factor = 0.95
+	}
+	division = {
+		name = "28-я механизированная бригада"
+		location = 11747
+		division_template = "Механизированная бригада"
+		force_equipment_variants = { mo_mbt_2000 = { owner = "TUR" } infantry_equipment_2 = { owner = "TUR" } mechanized_equipment_1 = { owner = "TUR" } }
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.95
+	}
+	division = {
+		name = "39-я механизированная бригада"
+		location = 12029
+		division_template = "Бронетанковая бригада"
+		force_equipment_variants = { mo_mbt_2000 = { owner = "TUR" } infantry_equipment_2 = { owner = "TUR" } mechanized_equipment_1 = { owner = "TUR" } }
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.95
+	}
+	division = {
+		name = "5-я бронетанковая бригада"
+		location = 9893
+		division_template = "Бронетанковая бригада"
+		force_equipment_variants = { mo_mbt_2000 = { owner = "TUR" } infantry_equipment_2 = { owner = "TUR" } mechanized_equipment_1 = { owner = "TUR" } }
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.95
+	}
+	division = {
+		name = "106-я артиллерийская бригада"
+		location = 11746
+		division_template = "Бронетанковая бригада"
+		force_equipment_variants = { mo_mbt_2000 = { owner = "TUR" } infantry_equipment_2 = { owner = "TUR" } mechanized_equipment_1 = { owner = "TUR" } }
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.95
+	}
+	division = {
+		name = "20-я бронетанковая бригада"
+		location = 9823
+		division_template = "Механизированная бригада"
+		force_equipment_variants = { mo_mbt_2000 = { owner = "TUR" } infantry_equipment_2 = { owner = "TUR" } mechanized_equipment_1 = { owner = "TUR" } }
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.95
+	}
+	division = {
+		name = "70-я механизированная бригада"
+		location = 12387
+		division_template = "Механизированная бригада"
+		force_equipment_variants = { mo_mbt_2000 = { owner = "TUR" } infantry_equipment_2 = { owner = "TUR" } mechanized_equipment_1 = { owner = "TUR" } }
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.95
+	}
+	division = {
+		name = "172-я бронетанковая бригада"
+		location = 12387
+		division_template = "Механизированная бригада"
+		force_equipment_variants = { mo_mbt_2000 = { owner = "TUR" } infantry_equipment_2 = { owner = "TUR" } mechanized_equipment_1 = { owner = "TUR" } }
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.95
+	}
+	division = {
+		name = "2-я бригада коммандос"
+		location = 4512
+		division_template = "Бригада коммандос"
+		force_equipment_variants = { infantry_equipment_2 = { owner = "TUR" } }
+		start_experience_factor = 0.4
+		start_equipment_factor = 0.95
+	}
+	division = {
+		name = "3-я бригада коммандос"
+		location = 4512
+		division_template = "Бригада коммандос"
+		force_equipment_variants = { infantry_equipment_2 = { owner = "TUR" } }
+		start_experience_factor = 0.4
+		start_equipment_factor = 0.95
+	}
+	division = {
+		name = "6-я бригада коммандос"
+		location = 6935
+		division_template = "Бригада коммандос"
+		force_equipment_variants = { infantry_equipment_2 = { owner = "TUR" } }
+		start_experience_factor = 0.4
+		start_equipment_factor = 0.95
+	}
+	division = {
+		name = "10-я пехотная бригада"
+		location = 6935
+		division_template = "Бригада коммандос"
+		force_equipment_variants = { infantry_equipment_2 = { owner = "TUR" } }
+		start_experience_factor = 0.4
+		start_equipment_factor = 0.95
+	}
+	division = {
+		name = "21-я пограничная бригада"
+		location = 6935
+		division_template = "Бригада коммандос"
+		force_equipment_variants = { infantry_equipment_2 = { owner = "TUR" } }
+		start_experience_factor = 0.4
+		start_equipment_factor = 0.95
+	}
+	division = {
+		name = "4-я пехотная бригада"
+		location = 1005
+		division_template = "Бригада коммандос"
+		force_equipment_variants = { infantry_equipment_2 = { owner = "TUR" } }
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.95
+	}
+	division = {
+		name = "9-я бригада коммандос"
+		location = 1005
+		division_template = "Бригада коммандос"
+		force_equipment_variants = { infantry_equipment_2 = { owner = "TUR" } }
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.95
+	}
+	division = {
+		name = "14-я механизированная бригада"
+		location = 1005
+		division_template = "Бронетанковая бригада"
+		force_equipment_variants = { mo_mbt_2000 = { owner = "TUR" } infantry_equipment_2 = { owner = "TUR" } mechanized_equipment_1 = { owner = "TUR" } }
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.95
+	}
+	division = {
+		name = "4-я бронетанковая бригада"
+		location = 1005
+		division_template = "Бронетанковая бригада"
+		force_equipment_variants = { mo_mbt_2000 = { owner = "TUR" } infantry_equipment_2 = { owner = "TUR" } mechanized_equipment_1 = { owner = "TUR" } }
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.95
+	}
+	division = {
+		name = "51-я бригада коммандос"
+		location = 876
+		division_template = "Бригада коммандос"
+		force_equipment_variants = { infantry_equipment_2 = { owner = "TUR" } }
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.95
+	}
+	division = {
+		name = "49-я бригада коммандос"
+		location = 876
+		division_template = "Бригада коммандос"
+		force_equipment_variants = { infantry_equipment_2 = { owner = "TUR" } }
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.95
+	}
+	division = {
+		name = "Гарнизон черноморского побережья"
+		location = 11881
+		division_template = "Лёгкая пехотная бригада"
+		force_equipment_variants = { infantry_equipment_2 = { owner = "TUR" } }
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.95
+	}
+	division = {
+		name = "28-я механизированная дивизия"
+		location = 7193
+		division_template = "Механизированная бригада"
+		force_equipment_variants = { mo_mbt_2000 = { owner = "TUR" } infantry_equipment_2 = { owner = "TUR" } mechanized_equipment_1 = { owner = "TUR" } }
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.95
+	}
+	division = {
+		name = "39-я механизированная дивизия"
+		location = 7193
+		division_template = "Механизированная бригада"
+		force_equipment_variants = { mo_mbt_2000 = { owner = "TUR" } infantry_equipment_2 = { owner = "TUR" } mechanized_equipment_1 = { owner = "TUR" } }
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.95
+	}
+}
+
+# Заводы, которые уже работают на армию
+instant_effect = {
+	add_equipment_production = {
+		equipment = {
+			type = mo_mbt_2024
+			creator = "TUR"
+		}
+		requested_factories = 2
+		progress = 0.2
+		efficiency = 60
+	}
+	add_equipment_production = {
+		equipment = {
+			type = mechanized_equipment_3
+			creator = "TUR"
+		}
+		requested_factories = 2
+		progress = 0.2
+		efficiency = 60
+	}
+	add_equipment_production = {
+		equipment = {
+			type = mo_infantry_eq_2027
+			creator = "TUR"
+		}
+		requested_factories = 2
+		progress = 0.2
+		efficiency = 60
+	}
+	add_equipment_production = {
+		equipment = {
+			type = support_equipment_1
+			creator = "TUR"
+		}
+		requested_factories = 2
+		progress = 0.2
+		efficiency = 60
+	}
+	add_equipment_production = {
+		equipment = {
+			type = mo_drone_fpv_2024
+			creator = "TUR"
+		}
+		requested_factories = 1
+		progress = 0.2
+		efficiency = 60
+	}
+	add_equipment_production = {
+		equipment = {
+			type = mo_arty_2024_gmlrs
+			creator = "TUR"
+		}
+		requested_factories = 1
+		progress = 0.2
+		efficiency = 60
+	}
+	add_equipment_production = {
+		equipment = {
+			type = mo_mrap_eq_2015
+			creator = "TUR"
+		}
+		requested_factories = 1
+		progress = 0.2
+		efficiency = 60
+	}
+	add_equipment_production = {
+		equipment = {
+			type = artillery_equipment_3
+			creator = "TUR"
+		}
+		requested_factories = 1
+		progress = 0.2
+		efficiency = 60
+	}
+	add_equipment_production = {
+		equipment = {
+			type = motorized_equipment_1
+			creator = "TUR"
+		}
+		requested_factories = 1
+		progress = 0.2
+		efficiency = 60
+	}
+	add_equipment_production = {
+		equipment = {
+			type = mo_apc_eq_2015
+			creator = "TUR"
+		}
+		requested_factories = 1
+		progress = 0.2
+		efficiency = 60
+	}
+}

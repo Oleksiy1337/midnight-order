@@ -1,0 +1,13 @@
+# Мьянма: военно-воздушные силы на 1 января 2027 года
+air_wings = {
+	505 = { # Upper Burma
+		small_plane_airframe_2 = { owner = "BRM" amount = 6 version_name = "Су-30МК" }
+		small_plane_airframe_1 = { owner = "BRM" amount = 24 version_name = "МиГ-29" }
+		small_plane_airframe_0 = { owner = "BRM" amount = 12 version_name = "F-7 / МиГ-21" }
+		small_plane_cas_airframe_1 = { owner = "BRM" amount = 24 version_name = "Yak-130" }
+	}
+	504 = { # Lower Burma
+		small_plane_airframe_2 = { owner = "BRM" amount = 6 version_name = "JF-17" }
+		small_plane_cas_airframe_1 = { owner = "BRM" amount = 12 version_name = "Q-5 / Су-25" }
+	}
+}

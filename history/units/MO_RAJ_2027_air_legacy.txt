@@ -1,0 +1,48 @@
+# Индия: военно-воздушные силы на 1 января 2027 года
+air_wings = {
+	429 = { # Eastern Punjab
+		fighter_equipment_3 = { owner = "RAJ" amount = 24 } # Rafale F4
+		fighter_equipment_2 = { owner = "RAJ" amount = 48 } # Су-30МКИ
+		fighter_equipment_1 = { owner = "RAJ" amount = 24 } # МиГ-29
+	}
+	431 = { # Haryana
+		fighter_equipment_2 = { owner = "RAJ" amount = 24 } # Су-30МКИ
+		transport_plane_equipment_2 = { owner = "RAJ" amount = 24 } # C-17 / C-130J
+	}
+	444 = { # Awadh
+		fighter_equipment_2 = { owner = "RAJ" amount = 48 } # Су-30МКИ
+	}
+	984 = { # West-Rajasthan
+		fighter_equipment_2 = { owner = "RAJ" amount = 36 } # Tejas Mk.1A
+		fighter_equipment_2 = { owner = "RAJ" amount = 36 } # Су-30МКИ
+		CAS_equipment_1 = { owner = "RAJ" amount = 24 } # Jaguar
+	}
+	432 = { # East-Rajasthan
+		CAS_equipment_1 = { owner = "RAJ" amount = 24 } # Jaguar
+	}
+	436 = { # East Gujarat
+		CAS_equipment_1 = { owner = "RAJ" amount = 48 } # Jaguar
+		fighter_equipment_1 = { owner = "RAJ" amount = 24 } # МиГ-29
+	}
+	473 = { # Assam
+		fighter_equipment_2 = { owner = "RAJ" amount = 72 } # Су-30МКИ
+	}
+	455 = { # Gorkhaland
+		fighter_equipment_3 = { owner = "RAJ" amount = 24 } # Rafale F4
+	}
+	469 = { # Maharashtra
+		fighter_equipment_2 = { owner = "RAJ" amount = 48 } # Су-30МКИ
+	}
+	438 = { # West-Madhya-Pradesh
+		fighter_equipment_1 = { owner = "RAJ" amount = 48 } # Mirage 2000
+	}
+	464 = { # Kongu Nadu
+		fighter_equipment_2 = { owner = "RAJ" amount = 24 } # Tejas Mk.1A
+	}
+	462 = { # Tamil Nadu
+		strat_bomber_equipment_2 = { owner = "RAJ" amount = 12 } # P-8A Poseidon
+	}
+	427 = { # Jammu Kashmir
+		fighter_equipment_1 = { owner = "RAJ" amount = 24 } # МиГ-29
+	}
+}

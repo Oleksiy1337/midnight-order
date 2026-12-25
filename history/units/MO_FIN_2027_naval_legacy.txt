@@ -1,0 +1,19 @@
+# Финляндия: военно-морской флот на 1 января 2027 года
+units = {
+	fleet = {
+		name = "Военно-морские силы Финляндии"
+		naval_base = 3083
+		task_force = {
+			name = "Береговой флот"
+			location = 3083
+			ship = { name = "Hamina" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = FIN } } }
+			ship = { name = "Tornio" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = FIN } } }
+			ship = { name = "Hanko" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = FIN } } }
+			ship = { name = "Pori" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = FIN } } }
+			ship = { name = "Rauma" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = FIN } } }
+			ship = { name = "Raahe" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = FIN } } }
+			ship = { name = "Porvoo" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = FIN } } }
+			ship = { name = "Naantali" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = FIN } } }
+		}
+	}
+}

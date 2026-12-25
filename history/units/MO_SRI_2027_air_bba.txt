@@ -1,0 +1,8 @@
+# Шри-Ланка: военно-воздушные силы на 1 января 2027 года
+air_wings = {
+	483 = { # Sinhalese Coast
+		small_plane_airframe_0 = { owner = "SRI" amount = 5 version_name = "Kfir" }
+		small_plane_airframe_0 = { owner = "SRI" amount = 6 version_name = "F-7 / МиГ-21" }
+		transport_plane_equipment_1 = { owner = "SRI" amount = 6 }
+	}
+}

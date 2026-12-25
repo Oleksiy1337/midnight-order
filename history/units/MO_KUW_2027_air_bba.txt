@@ -1,0 +1,7 @@
+# Кувейт: военно-воздушные силы на 1 января 2027 года
+air_wings = {
+	172 = { # Kuwait
+		small_plane_airframe_3 = { owner = "KUW" amount = 28 version_name = "Typhoon" }
+		small_plane_airframe_3 = { owner = "KUW" amount = 28 version_name = "F/A-18F Super Hornet" }
+	}
+}

@@ -1,0 +1,8 @@
+# Узбекистан: военно-воздушные силы на 1 января 2027 года
+air_wings = {
+	726 = { # Transoxiana
+		fighter_equipment_1 = { owner = "UZB" amount = 24 } # МиГ-29
+		CAS_equipment_1 = { owner = "UZB" amount = 12 } # Су-25
+		fighter_equipment_1 = { owner = "UZB" amount = 12 } # Су-27
+	}
+}

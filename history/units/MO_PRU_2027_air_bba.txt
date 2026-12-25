@@ -1,0 +1,11 @@
+# Перу: военно-воздушные силы на 1 января 2027 года
+air_wings = {
+	903 = { # Northern Peru
+		small_plane_airframe_1 = { owner = "PRU" amount = 12 version_name = "МиГ-29" }
+		small_plane_cas_airframe_1 = { owner = "PRU" amount = 12 version_name = "Су-25" }
+	}
+	904 = { # Coastal Peru
+		small_plane_airframe_1 = { owner = "PRU" amount = 12 version_name = "Mirage 2000" }
+		transport_plane_equipment_1 = { owner = "PRU" amount = 6 }
+	}
+}

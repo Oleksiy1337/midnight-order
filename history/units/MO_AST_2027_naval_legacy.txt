@@ -1,0 +1,33 @@
+# Австралия: военно-морской флот на 1 января 2027 года
+units = {
+	fleet = {
+		name = "Королевский ВМФ Австралии"
+		naval_base = 12406
+		task_force = {
+			name = "Амфибийная группа"
+			location = 12406
+			ship = { name = "HMAS Canberra" definition = carrier equipment = { carrier_1 = { amount = 1 owner = AST } } }
+			ship = { name = "HMAS Adelaide" definition = carrier equipment = { carrier_1 = { amount = 1 owner = AST } } }
+			ship = { name = "HMAS Hobart" definition = destroyer equipment = { destroyer_4 = { amount = 1 owner = AST } } }
+			ship = { name = "HMAS Brisbane" definition = destroyer equipment = { destroyer_4 = { amount = 1 owner = AST } } }
+			ship = { name = "HMAS Sydney" definition = destroyer equipment = { destroyer_4 = { amount = 1 owner = AST } } }
+			ship = { name = "HMAS Arunta" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = AST } } }
+			ship = { name = "HMAS Parramatta" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = AST } } }
+			ship = { name = "HMAS Warramunga" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = AST } } }
+		}
+		task_force = {
+			name = "Западная эскадра"
+			location = 8228
+			ship = { name = "HMAS Stuart" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = AST } } }
+			ship = { name = "HMAS Ballarat" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = AST } } }
+			ship = { name = "HMAS Toowoomba" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = AST } } }
+			ship = { name = "HMAS Perth" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = AST } } }
+			ship = { name = "HMAS Collins" definition = submarine equipment = { submarine_3 = { amount = 1 owner = AST } } }
+			ship = { name = "HMAS Farncomb" definition = submarine equipment = { submarine_3 = { amount = 1 owner = AST } } }
+			ship = { name = "HMAS Waller" definition = submarine equipment = { submarine_3 = { amount = 1 owner = AST } } }
+			ship = { name = "HMAS Dechaineux" definition = submarine equipment = { submarine_3 = { amount = 1 owner = AST } } }
+			ship = { name = "HMAS Sheean" definition = submarine equipment = { submarine_3 = { amount = 1 owner = AST } } }
+			ship = { name = "HMAS Rankin" definition = submarine equipment = { submarine_3 = { amount = 1 owner = AST } } }
+		}
+	}
+}

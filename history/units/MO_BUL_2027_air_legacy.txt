@@ -1,0 +1,8 @@
+# Болгария: военно-воздушные силы на 1 января 2027 года
+air_wings = {
+	153 = { # Sofia
+		fighter_equipment_2 = { owner = "BUL" amount = 8 } # F-16V
+		fighter_equipment_1 = { owner = "BUL" amount = 12 } # МиГ-29
+		CAS_equipment_1 = { owner = "BUL" amount = 12 } # Су-25
+	}
+}

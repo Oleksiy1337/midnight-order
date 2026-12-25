@@ -1,0 +1,211 @@
+# Армения: сухопутные силы на 1 января 2027 года. Замысел и источники: docs/ARMIES.md
+division_template = {
+	name = "Бронетанковая бригада"
+
+	regiments = {
+		medium_armor = { x = 0 y = 0 }
+		medium_armor = { x = 0 y = 1 }
+		mechanized = { x = 1 y = 0 }
+		mechanized = { x = 1 y = 1 }
+		mo_spg_battalion = { x = 2 y = 0 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+		mo_drone_company = { x = 0 y = 2 }
+		maintenance_company = { x = 0 y = 3 }
+	}
+}
+
+division_template = {
+	name = "Мотострелковая бригада"
+
+	regiments = {
+		mechanized = { x = 0 y = 0 }
+		mo_apc_infantry = { x = 0 y = 1 }
+		mo_apc_infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		medium_armor = { x = 2 y = 0 }
+		mo_spg_battalion = { x = 3 y = 0 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+	}
+}
+
+division_template = {
+	name = "Моторизованная бригада"
+
+	regiments = {
+		mo_apc_infantry = { x = 0 y = 0 }
+		mo_apc_infantry = { x = 0 y = 1 }
+		mo_apc_infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		mo_spg_battalion = { x = 2 y = 0 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+		mo_drone_company = { x = 0 y = 2 }
+		logistics_company = { x = 0 y = 3 }
+	}
+}
+
+division_template = {
+	name = "Лёгкая пехотная бригада"
+
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		mo_mrap_infantry = { x = 1 y = 0 }
+		artillery_brigade = { x = 2 y = 0 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+		mo_drone_company = { x = 0 y = 2 }
+		field_hospital = { x = 0 y = 3 }
+	}
+}
+
+division_template = {
+	name = "Воздушно-десантная бригада"
+
+	regiments = {
+		paratrooper = { x = 0 y = 0 }
+		paratrooper = { x = 0 y = 1 }
+		paratrooper = { x = 0 y = 2 }
+		mo_mrap_infantry = { x = 1 y = 0 }
+		artillery_brigade = { x = 2 y = 0 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+		mo_drone_company = { x = 0 y = 2 }
+	}
+}
+
+division_template = {
+	name = "Горнострелковая бригада"
+
+	regiments = {
+		mountaineers = { x = 0 y = 0 }
+		mountaineers = { x = 0 y = 1 }
+		mountaineers = { x = 0 y = 2 }
+		mountaineers = { x = 0 y = 3 }
+		artillery_brigade = { x = 1 y = 0 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+	}
+}
+
+division_template = {
+	name = "Бригада морской пехоты"
+
+	regiments = {
+		marine = { x = 0 y = 0 }
+		marine = { x = 0 y = 1 }
+		marine = { x = 0 y = 2 }
+		mo_apc_infantry = { x = 1 y = 0 }
+		artillery_brigade = { x = 2 y = 0 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+		mo_drone_company = { x = 0 y = 2 }
+	}
+}
+
+division_template = {
+	name = "Резервная бригада"
+
+	regiments = {
+		mo_territorial = { x = 0 y = 0 }
+		mo_territorial = { x = 0 y = 1 }
+		mo_territorial = { x = 0 y = 2 }
+		mo_territorial = { x = 0 y = 3 }
+		artillery_brigade = { x = 1 y = 0 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+	}
+}
+
+units = {
+	division = {
+		name = "1-й армейский корпус: 1-я бригада"
+		location = 12320
+		division_template = "Мотострелковая бригада"
+		force_equipment_variants = { mo_mbt_1980 = { owner = "ARM" } infantry_equipment_0 = { owner = "ARM" } mechanized_equipment_1 = { owner = "ARM" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "Мотострелковая бригада Еревана"
+		location = 12320
+		division_template = "Мотострелковая бригада"
+		force_equipment_variants = { mo_mbt_1980 = { owner = "ARM" } infantry_equipment_0 = { owner = "ARM" } mechanized_equipment_1 = { owner = "ARM" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "3-й армейский корпус: 1-я бригада"
+		location = 4660
+		division_template = "Мотострелковая бригада"
+		force_equipment_variants = { mo_mbt_1980 = { owner = "ARM" } infantry_equipment_0 = { owner = "ARM" } mechanized_equipment_1 = { owner = "ARM" } }
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "3-й армейский корпус: 2-я бригада"
+		location = 4660
+		division_template = "Мотострелковая бригада"
+		force_equipment_variants = { mo_mbt_1980 = { owner = "ARM" } infantry_equipment_0 = { owner = "ARM" } mechanized_equipment_1 = { owner = "ARM" } }
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "2-й армейский корпус: 1-я бригада"
+		location = 6642
+		division_template = "Мотострелковая бригада"
+		force_equipment_variants = { mo_mbt_1980 = { owner = "ARM" } infantry_equipment_0 = { owner = "ARM" } mechanized_equipment_1 = { owner = "ARM" } }
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "2-й армейский корпус: 2-я бригада"
+		location = 6642
+		division_template = "Мотострелковая бригада"
+		force_equipment_variants = { mo_mbt_1980 = { owner = "ARM" } infantry_equipment_0 = { owner = "ARM" } mechanized_equipment_1 = { owner = "ARM" } }
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "4-й армейский корпус: 1-я бригада"
+		location = 12441
+		division_template = "Мотострелковая бригада"
+		force_equipment_variants = { mo_mbt_1980 = { owner = "ARM" } infantry_equipment_0 = { owner = "ARM" } mechanized_equipment_1 = { owner = "ARM" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "5-й армейский корпус: 1-я бригада"
+		location = 12380
+		division_template = "Горнострелковая бригада"
+		force_equipment_variants = { infantry_equipment_0 = { owner = "ARM" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "Силы специального назначения"
+		location = 12320
+		division_template = "Воздушно-десантная бригада"
+		force_equipment_variants = { infantry_equipment_0 = { owner = "ARM" } }
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.85
+	}
+}

@@ -1,0 +1,27 @@
+# Малайзия: военно-морской флот на 1 января 2027 года
+units = {
+	fleet = {
+		name = "Королевский флот Малайзии"
+		naval_base = 3382
+		task_force = {
+			name = "Главные силы"
+			location = 3382
+			ship = { name = "KD Lekiu" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = MAY } } }
+			ship = { name = "KD Jebat" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = MAY } } }
+			ship = { name = "KD Kasturi" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = MAY } } }
+			ship = { name = "KD Lekir" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = MAY } } }
+			ship = { name = "KD Kedah" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = MAY } } }
+			ship = { name = "KD Pahang" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = MAY } } }
+			ship = { name = "KD Perak" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = MAY } } }
+			ship = { name = "KD Terengganu" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = MAY } } }
+			ship = { name = "KD Kelantan" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = MAY } } }
+			ship = { name = "KD Selangor" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = MAY } } }
+		}
+		task_force = {
+			name = "Подводные силы"
+			location = 10212
+			ship = { name = "KD Tunku Abdul Rahman" definition = submarine equipment = { submarine_3 = { amount = 1 owner = MAY } } }
+			ship = { name = "KD Tun Abdul Razak" definition = submarine equipment = { submarine_3 = { amount = 1 owner = MAY } } }
+		}
+	}
+}

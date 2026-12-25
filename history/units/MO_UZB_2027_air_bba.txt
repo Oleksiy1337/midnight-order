@@ -1,0 +1,8 @@
+# Узбекистан: военно-воздушные силы на 1 января 2027 года
+air_wings = {
+	726 = { # Transoxiana
+		small_plane_airframe_1 = { owner = "UZB" amount = 24 version_name = "МиГ-29" }
+		small_plane_cas_airframe_1 = { owner = "UZB" amount = 12 version_name = "Су-25" }
+		small_plane_airframe_1 = { owner = "UZB" amount = 12 version_name = "Су-27" }
+	}
+}

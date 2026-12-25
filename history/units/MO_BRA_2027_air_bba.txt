@@ -1,0 +1,21 @@
+# Бразилия: военно-воздушные силы на 1 января 2027 года
+air_wings = {
+	885 = { # Goias
+		small_plane_airframe_3 = { owner = "BRA" amount = 12 version_name = "Gripen E" }
+	}
+	879 = { # Rio Grande do Sul
+		small_plane_airframe_0 = { owner = "BRA" amount = 24 version_name = "F-5E" }
+		small_plane_cas_airframe_1 = { owner = "BRA" amount = 12 version_name = "AMX / A-4" }
+	}
+	883 = { # Rio de Janerio
+		small_plane_airframe_0 = { owner = "BRA" amount = 12 version_name = "F-5E" }
+		transport_plane_equipment_1 = { owner = "BRA" amount = 24 }
+		large_plane_maritime_patrol_plane_airframe_1 = { owner = "BRA" amount = 8 version_name = "P-3C Orion" }
+	}
+	892 = { # Amazonas
+		small_plane_cas_airframe_1 = { owner = "BRA" amount = 36 version_name = "Super Tucano" }
+	}
+	889 = { # Ceara
+		small_plane_cas_airframe_1 = { owner = "BRA" amount = 24 version_name = "Super Tucano" }
+	}
+}
