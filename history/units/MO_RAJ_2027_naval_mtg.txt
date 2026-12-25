@@ -6,7 +6,7 @@ units = {
 		task_force = {
 			name = "Авианосная группа «Викрамадитья»"
 			location = 1349
-			ship = { name = "INS Vikramaditya" definition = carrier start_experience_factor = 0.2 equipment = { ship_hull_carrier_2 = { amount = 1 owner = RAJ version_name = "Тип «Викрант» и «Викрамадитья»" } } air_wings = { cv_small_plane_airframe_2 = { owner = "RAJ" amount = 24 version_name = "МиГ-29К / Rafale M" } } }
+			ship = { name = "INS Vikramaditya" definition = carrier start_experience_factor = 0.2 equipment = { ship_hull_carrier_2 = { amount = 1 owner = RAJ version_name = "Тип «Викрант» и «Викрамадитья»" } } }
 			ship = { name = "INS Kolkata" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = RAJ version_name = "Тип «Калькутта»" } } }
 			ship = { name = "INS Kochi" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = RAJ version_name = "Тип «Калькутта»" } } }
 			ship = { name = "INS Chennai" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = RAJ version_name = "Тип «Калькутта»" } } }
@@ -44,7 +44,7 @@ units = {
 		task_force = {
 			name = "Авианосная группа «Викрант»"
 			location = 10255
-			ship = { name = "INS Vikrant" definition = carrier start_experience_factor = 0.2 equipment = { ship_hull_carrier_2 = { amount = 1 owner = RAJ version_name = "Тип «Викрант» и «Викрамадитья»" } } air_wings = { cv_small_plane_airframe_2 = { owner = "RAJ" amount = 24 version_name = "МиГ-29К / Rafale M" } } }
+			ship = { name = "INS Vikrant" definition = carrier start_experience_factor = 0.2 equipment = { ship_hull_carrier_2 = { amount = 1 owner = RAJ version_name = "Тип «Викрант» и «Викрамадитья»" } } }
 			ship = { name = "INS Visakhapatnam" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_4 = { amount = 1 owner = RAJ version_name = "Тип «Вишакхапатнам»" } } }
 			ship = { name = "INS Delhi" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = RAJ version_name = "Тип «Дели»" } } }
 			ship = { name = "INS Mysore" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = RAJ version_name = "Тип «Дели»" } } }

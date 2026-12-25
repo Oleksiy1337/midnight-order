@@ -78,4 +78,13 @@ air_wings = {
 		large_plane_airframe_1 = { owner = "CHI" amount = 24 version_name = "H-6K / H-6N" }
 		transport_plane_equipment_2 = { owner = "CHI" amount = 24 }
 	}
+	"Шаньдун" = {
+		cv_small_plane_airframe_2 = { owner = "CHI" amount = 30 version_name = "J-15T" }
+	}
+	"Фуцзянь" = {
+		cv_small_plane_airframe_2 = { owner = "CHI" amount = 40 version_name = "J-15T" }
+	}
+	"Ляонин" = {
+		cv_small_plane_airframe_2 = { owner = "CHI" amount = 24 version_name = "J-15T" }
+	}
 }

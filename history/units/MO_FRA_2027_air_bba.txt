@@ -23,4 +23,7 @@ air_wings = {
 	69 = { # French Polynesia
 		transport_plane_equipment_2 = { owner = "FRA" amount = 4 }
 	}
+	"Charles de Gaulle" = {
+		cv_small_plane_airframe_2 = { owner = "FRA" amount = 30 version_name = "Rafale M" }
+	}
 }

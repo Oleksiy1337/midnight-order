@@ -16,4 +16,10 @@ air_wings = {
 		fighter_equipment_3 = { owner = "ITA" amount = 24 } # Typhoon
 		strat_bomber_equipment_1 = { owner = "ITA" amount = 6 } # P-3C Orion
 	}
+	"Cavour" = {
+		cv_fighter_equipment_3 = { owner = "ITA" amount = 12 }
+	}
+	"Trieste" = {
+		cv_fighter_equipment_3 = { owner = "ITA" amount = 6 }
+	}
 }

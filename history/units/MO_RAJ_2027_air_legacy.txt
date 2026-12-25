@@ -45,4 +45,10 @@ air_wings = {
 	427 = { # Jammu Kashmir
 		fighter_equipment_1 = { owner = "RAJ" amount = 24 } # МиГ-29
 	}
+	"INS Vikramaditya" = {
+		cv_fighter_equipment_2 = { owner = "RAJ" amount = 24 }
+	}
+	"INS Vikrant" = {
+		cv_fighter_equipment_2 = { owner = "RAJ" amount = 24 }
+	}
 }

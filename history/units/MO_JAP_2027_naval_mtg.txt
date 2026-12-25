@@ -6,7 +6,7 @@ units = {
 		task_force = {
 			name = "1-я флотилия эскорта"
 			location = 9998
-			ship = { name = "JS Идзумо" definition = carrier start_experience_factor = 0.2 equipment = { ship_hull_carrier_2 = { amount = 1 owner = JAP version_name = "Тип «Идзумо»" } } air_wings = { cv_small_plane_airframe_4 = { owner = "JAP" amount = 12 version_name = "F-35B" } } }
+			ship = { name = "JS Идзумо" definition = carrier start_experience_factor = 0.2 equipment = { ship_hull_carrier_2 = { amount = 1 owner = JAP version_name = "Тип «Идзумо»" } } }
 			ship = { name = "JS Мая" definition = heavy_cruiser start_experience_factor = 0.2 equipment = { ship_hull_cruiser_4 = { amount = 1 owner = JAP version_name = "Тип «Майя» и «Атаго»" } } }
 			ship = { name = "JS Кирисима" definition = heavy_cruiser start_experience_factor = 0.2 equipment = { ship_hull_cruiser_3 = { amount = 1 owner = JAP version_name = "Тип «Конго»" } } }
 			ship = { name = "JS Асахи" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_4 = { amount = 1 owner = JAP version_name = "Тип «Асахи» и «Акидзуки»" } } }
@@ -40,7 +40,7 @@ units = {
 		task_force = {
 			name = "4-я флотилия эскорта"
 			location = 1092
-			ship = { name = "JS Кага" definition = carrier start_experience_factor = 0.2 equipment = { ship_hull_carrier_2 = { amount = 1 owner = JAP version_name = "Тип «Идзумо»" } } air_wings = { cv_small_plane_airframe_4 = { owner = "JAP" amount = 12 version_name = "F-35B" } } }
+			ship = { name = "JS Кага" definition = carrier start_experience_factor = 0.2 equipment = { ship_hull_carrier_2 = { amount = 1 owner = JAP version_name = "Тип «Идзумо»" } } }
 			ship = { name = "JS Тёкай" definition = heavy_cruiser start_experience_factor = 0.2 equipment = { ship_hull_cruiser_3 = { amount = 1 owner = JAP version_name = "Тип «Конго»" } } }
 			ship = { name = "JS Судзуцуки" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_4 = { amount = 1 owner = JAP version_name = "Тип «Асахи» и «Акидзуки»" } } }
 			ship = { name = "JS Инадзума" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = JAP version_name = "Тип «Таканами» и «Мурасаме»" } } }

@@ -78,4 +78,13 @@ air_wings = {
 		strat_bomber_equipment_1 = { owner = "CHI" amount = 24 } # H-6K / H-6N
 		transport_plane_equipment_2 = { owner = "CHI" amount = 24 } # Y-20
 	}
+	"Шаньдун" = {
+		cv_fighter_equipment_2 = { owner = "CHI" amount = 30 }
+	}
+	"Фуцзянь" = {
+		cv_fighter_equipment_2 = { owner = "CHI" amount = 40 }
+	}
+	"Ляонин" = {
+		cv_fighter_equipment_2 = { owner = "CHI" amount = 24 }
+	}
 }

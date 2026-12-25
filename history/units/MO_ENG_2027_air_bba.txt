@@ -16,4 +16,10 @@ air_wings = {
 	26 = { # Falkland Islands
 		small_plane_airframe_3 = { owner = "ENG" amount = 4 version_name = "Typhoon" }
 	}
+	"HMS Prince of Wales" = {
+		cv_small_plane_airframe_4 = { owner = "ENG" amount = 24 version_name = "F-35B" }
+	}
+	"HMS Queen Elizabeth" = {
+		cv_small_plane_airframe_4 = { owner = "ENG" amount = 12 version_name = "F-35B" }
+	}
 }

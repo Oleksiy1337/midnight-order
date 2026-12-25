@@ -6,7 +6,7 @@ units = {
 		task_force = {
 			name = "Авианосная группа"
 			location = 911
-			ship = { name = "Charles de Gaulle" definition = carrier start_experience_factor = 0.2 equipment = { ship_hull_carrier_3 = { amount = 1 owner = FRA version_name = "Тип «Шарль де Голль»" } } air_wings = { cv_small_plane_airframe_2 = { owner = "FRA" amount = 30 version_name = "Rafale M" } } }
+			ship = { name = "Charles de Gaulle" definition = carrier start_experience_factor = 0.2 equipment = { ship_hull_carrier_3 = { amount = 1 owner = FRA version_name = "Тип «Шарль де Голль»" } } }
 			ship = { name = "Forbin" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_4 = { amount = 1 owner = FRA version_name = "Тип «Форбен»" } } }
 			ship = { name = "Chevalier Paul" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_4 = { amount = 1 owner = FRA version_name = "Тип «Форбен»" } } }
 			ship = { name = "Provence" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_4 = { amount = 1 owner = FRA version_name = "Тип «Аквитания»" } } }

@@ -45,4 +45,10 @@ air_wings = {
 	427 = { # Jammu Kashmir
 		small_plane_airframe_1 = { owner = "RAJ" amount = 24 version_name = "МиГ-29" }
 	}
+	"INS Vikramaditya" = {
+		cv_small_plane_airframe_2 = { owner = "RAJ" amount = 24 version_name = "МиГ-29К / Rafale M" }
+	}
+	"INS Vikrant" = {
+		cv_small_plane_airframe_2 = { owner = "RAJ" amount = 24 version_name = "МиГ-29К / Rafale M" }
+	}
 }

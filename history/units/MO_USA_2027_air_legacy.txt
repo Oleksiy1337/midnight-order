@@ -93,4 +93,47 @@ air_wings = {
 		jet_fighter_equipment_1 = { owner = "USA" amount = 24 } # F-22A
 		transport_plane_equipment_2 = { owner = "USA" amount = 12 } # C-17 / C-130J
 	}
+	"USS Gerald R. Ford" = {
+		cv_fighter_equipment_3 = { owner = "USA" amount = 40 }
+		cv_fighter_equipment_3 = { owner = "USA" amount = 10 }
+	}
+	"USS Harry S. Truman" = {
+		cv_fighter_equipment_3 = { owner = "USA" amount = 50 }
+	}
+	"USS George H. W. Bush" = {
+		cv_fighter_equipment_3 = { owner = "USA" amount = 50 }
+	}
+	"USS Iwo Jima" = {
+		cv_fighter_equipment_3 = { owner = "USA" amount = 10 }
+	}
+	"USS Theodore Roosevelt" = {
+		cv_fighter_equipment_3 = { owner = "USA" amount = 50 }
+	}
+	"USS Carl Vinson" = {
+		cv_fighter_equipment_3 = { owner = "USA" amount = 40 }
+		cv_fighter_equipment_3 = { owner = "USA" amount = 10 }
+	}
+	"USS Ronald Reagan" = {
+		cv_fighter_equipment_3 = { owner = "USA" amount = 40 }
+	}
+	"USS Makin Island" = {
+		cv_fighter_equipment_3 = { owner = "USA" amount = 10 }
+	}
+	"USS Abraham Lincoln" = {
+		cv_fighter_equipment_3 = { owner = "USA" amount = 40 }
+		cv_fighter_equipment_3 = { owner = "USA" amount = 10 }
+	}
+	"USS Dwight D. Eisenhower" = {
+		cv_fighter_equipment_3 = { owner = "USA" amount = 50 }
+	}
+	"USS George Washington" = {
+		cv_fighter_equipment_3 = { owner = "USA" amount = 40 }
+		cv_fighter_equipment_3 = { owner = "USA" amount = 10 }
+	}
+	"USS Tripoli" = {
+		cv_fighter_equipment_3 = { owner = "USA" amount = 20 }
+	}
+	"USS America" = {
+		cv_fighter_equipment_3 = { owner = "USA" amount = 20 }
+	}
 }

@@ -6,8 +6,8 @@ units = {
 		task_force = {
 			name = "Авианосная группа «Принс оф Уэйлс»"
 			location = 9458
-			ship = { name = "HMS Prince of Wales" definition = carrier equipment = { carrier_3 = { amount = 1 owner = ENG } } air_wings = { cv_fighter_equipment_3 = { owner = "ENG" amount = 24 } } }
-			ship = { name = "HMS Queen Elizabeth" definition = carrier equipment = { carrier_3 = { amount = 1 owner = ENG } } air_wings = { cv_fighter_equipment_3 = { owner = "ENG" amount = 12 } } }
+			ship = { name = "HMS Prince of Wales" definition = carrier equipment = { carrier_3 = { amount = 1 owner = ENG } } }
+			ship = { name = "HMS Queen Elizabeth" definition = carrier equipment = { carrier_3 = { amount = 1 owner = ENG } } }
 			ship = { name = "HMS Daring" definition = destroyer equipment = { destroyer_4 = { amount = 1 owner = ENG } } }
 			ship = { name = "HMS Dauntless" definition = destroyer equipment = { destroyer_4 = { amount = 1 owner = ENG } } }
 			ship = { name = "HMS Diamond" definition = destroyer equipment = { destroyer_4 = { amount = 1 owner = ENG } } }

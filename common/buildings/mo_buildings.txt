@@ -109,8 +109,7 @@ buildings = {
 
 		country_modifiers = {
 			modifiers = {
-				static_anti_air_damage_factor = 0.03
-				static_anti_air_hit_chance_factor = 0.03
+				industry_air_damage_factor = -0.02
 				mo_survival_bmd_buildings = 4
 			}
 		}
@@ -228,7 +227,7 @@ buildings = {
 		country_modifiers = {
 			modifiers = {
 				surrender_limit = 0.01
-				intelligence_agency_defense = 0.05
+				encryption_factor = 0.02
 				mo_survival_command_buildings = 5
 			}
 		}

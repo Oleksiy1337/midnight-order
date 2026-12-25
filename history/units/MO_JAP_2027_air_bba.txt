@@ -24,4 +24,10 @@ air_wings = {
 	612 = { # Kansai
 		large_plane_maritime_patrol_plane_airframe_2 = { owner = "JAP" amount = 24 version_name = "P-8A Poseidon" }
 	}
+	"JS Идзумо" = {
+		cv_small_plane_airframe_4 = { owner = "JAP" amount = 12 version_name = "F-35B" }
+	}
+	"JS Кага" = {
+		cv_small_plane_airframe_4 = { owner = "JAP" amount = 12 version_name = "F-35B" }
+	}
 }
