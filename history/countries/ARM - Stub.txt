@@ -28,6 +28,8 @@ recruit_character = ARM_nikol_pashinyan
 
 # --- Армия на 1 января 2027 года: начало ---
 set_oob = "MO_ARM_2027"
+# Призыв действует и в мирное время
+add_ideas = extensive_conscription
 if = {
 	limit = { has_dlc = "By Blood Alone" }
 	set_air_oob = "MO_ARM_2027_air_bba"

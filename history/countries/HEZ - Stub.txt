@@ -26,6 +26,8 @@ add_ideas = {
 
 # --- Армия на 1 января 2027 года: начало ---
 set_oob = "MO_HEZ_2027"
+# Призыв действует и в мирное время
+add_ideas = service_by_requirement
 set_technology = {
 	gw_artillery = 1
 	interwar_antitank = 1

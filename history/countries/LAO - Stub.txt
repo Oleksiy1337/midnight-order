@@ -26,6 +26,8 @@ add_ideas = {
 
 # --- Армия на 1 января 2027 года: начало ---
 set_oob = "MO_LAO_2027"
+# Призыв действует и в мирное время
+add_ideas = limited_conscription
 if = {
 	limit = { has_dlc = "By Blood Alone" }
 	set_air_oob = "MO_LAO_2027_air_bba"

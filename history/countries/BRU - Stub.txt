@@ -26,6 +26,8 @@ add_ideas = {
 
 # --- Армия на 1 января 2027 года: начало ---
 set_oob = "MO_BRU_2027"
+# Призыв действует и в мирное время
+add_ideas = limited_conscription
 if = {
 	limit = { has_dlc = "Man the Guns" }
 	set_naval_oob = "MO_BRU_2027_naval_mtg"

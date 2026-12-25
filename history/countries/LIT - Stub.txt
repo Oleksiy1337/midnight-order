@@ -28,6 +28,8 @@ recruit_character = LIT_mindaugas_sinkevicius
 
 # --- Армия на 1 января 2027 года: начало ---
 set_oob = "MO_LIT_2027"
+# Призыв действует и в мирное время
+add_ideas = limited_conscription
 set_technology = {
 	gw_artillery = 1
 	interwar_antitank = 1
