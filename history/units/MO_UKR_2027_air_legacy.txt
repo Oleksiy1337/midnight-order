@@ -1,0 +1,29 @@
+# Украина: военно-воздушные силы на 1 января 2027 года
+air_wings = {
+	1089 = { # Poltava
+		fighter_equipment_1 = { owner = "UKR" amount = 24 } # МиГ-29МУ2 / Су-27М1
+		CAS_equipment_1 = { owner = "UKR" amount = 12 } # Су-25М1
+	}
+	1090 = { # Kirovohrad
+		CAS_equipment_1 = { owner = "UKR" amount = 12 } # Су-25М1
+		fighter_equipment_2 = { owner = "UKR" amount = 12 } # F-16AM
+	}
+	1250 = { # Khmelnytskyi
+		tac_bomber_equipment_1 = { owner = "UKR" amount = 12 } # Су-24М
+		fighter_equipment_2 = { owner = "UKR" amount = 12 } # F-16AM
+	}
+	1247 = { # Ivano-Frankivsk
+		fighter_equipment_1 = { owner = "UKR" amount = 24 } # МиГ-29МУ2 / Су-27М1
+		fighter_equipment_2 = { owner = "UKR" amount = 12 } # F-16AM
+	}
+	1110 = { # Volyn
+		fighter_equipment_2 = { owner = "UKR" amount = 12 } # Mirage 2000-5F
+	}
+	695 = { # Odesa
+		fighter_equipment_1 = { owner = "UKR" amount = 12 } # МиГ-29МУ2 / Су-27М1
+	}
+	698 = { # Kyiv
+		fighter_equipment_1 = { owner = "UKR" amount = 12 } # МиГ-29МУ2 / Су-27М1
+		transport_plane_equipment_1 = { owner = "UKR" amount = 12 } # Ан-26 / Ил-76
+	}
+}

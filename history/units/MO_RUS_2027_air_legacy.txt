@@ -1,0 +1,91 @@
+# Россия: военно-воздушные силы на 1 января 2027 года
+air_wings = {
+	657 = { # Lipetsk
+		jet_fighter_equipment_1 = { owner = "RUS" amount = 12 } # Су-57
+		tac_bomber_equipment_2 = { owner = "RUS" amount = 36 } # Су-34М
+	}
+	656 = { # Voronezh
+		tac_bomber_equipment_2 = { owner = "RUS" amount = 72 } # Су-34М
+		fighter_equipment_2 = { owner = "RUS" amount = 36 } # Су-30СМ2 / Су-35С
+	}
+	653 = { # Kursk
+		fighter_equipment_2 = { owner = "RUS" amount = 48 } # Су-30СМ2 / Су-35С
+	}
+	667 = { # Rostov
+		fighter_equipment_2 = { owner = "RUS" amount = 48 } # Су-30СМ2 / Су-35С
+		tac_bomber_equipment_2 = { owner = "RUS" amount = 36 } # Су-34М
+		CAS_equipment_1 = { owner = "RUS" amount = 72 } # Су-25СМ3
+	}
+	665 = { # Volgograd
+		tac_bomber_equipment_0 = { owner = "RUS" amount = 48 } # Су-24М
+		tac_bomber_equipment_2 = { owner = "RUS" amount = 24 } # Су-34М
+	}
+	668 = { # North Krasnodar
+		fighter_equipment_2 = { owner = "RUS" amount = 48 } # Су-30СМ2 / Су-35С
+		CAS_equipment_1 = { owner = "RUS" amount = 48 } # Су-25СМ3
+		fighter_equipment_1 = { owner = "RUS" amount = 36 } # Су-27СМ3 / МиГ-29СМТ
+	}
+	671 = { # Dagestan
+		jet_fighter_equipment_1 = { owner = "RUS" amount = 12 } # Су-57
+		heavy_fighter_equipment_1 = { owner = "RUS" amount = 24 } # МиГ-31БМ
+	}
+	669 = { # Crimea
+		fighter_equipment_2 = { owner = "RUS" amount = 36 } # Су-30СМ2 / Су-35С
+		fighter_equipment_1 = { owner = "RUS" amount = 36 } # Су-27СМ3 / МиГ-29СМТ
+		CAS_equipment_1 = { owner = "RUS" amount = 24 } # Су-25СМ3
+	}
+	642 = { # Kaliningrad
+		fighter_equipment_1 = { owner = "RUS" amount = 24 } # Су-27СМ3 / МиГ-29СМТ
+		tac_bomber_equipment_0 = { owner = "RUS" amount = 12 } # Су-24М
+	}
+	643 = { # Murmansk
+		heavy_fighter_equipment_1 = { owner = "RUS" amount = 24 } # МиГ-31БМ
+		strat_bomber_equipment_1 = { owner = "RUS" amount = 24 } # Ту-22М3М
+		cv_fighter_equipment_2 = { owner = "RUS" amount = 24 } # Су-33 / МиГ-29К
+		strat_bomber_equipment_1 = { owner = "RUS" amount = 12 } # Ил-38Н / Ту-142М
+	}
+	644 = { # Leningrad
+		fighter_equipment_2 = { owner = "RUS" amount = 24 } # Су-30СМ2 / Су-35С
+		fighter_equipment_1 = { owner = "RUS" amount = 24 } # Су-27СМ3 / МиГ-29СМТ
+	}
+	649 = { # Tver
+		transport_plane_equipment_2 = { owner = "RUS" amount = 24 } # Ил-76МД-90А
+		fighter_equipment_1 = { owner = "RUS" amount = 24 } # Су-27СМ3 / МиГ-29СМТ
+	}
+	1130 = { # Saratov
+		strat_bomber_equipment_2 = { owner = "RUS" amount = 36 } # Ту-95МС / Ту-160М
+	}
+	1129 = { # Pskov
+		transport_plane_equipment_2 = { owner = "RUS" amount = 24 } # Ил-76МД-90А
+	}
+	1118 = { # Orenburg
+		transport_plane_equipment_2 = { owner = "RUS" amount = 24 } # Ил-76МД-90А
+	}
+	658 = { # Perm
+		heavy_fighter_equipment_1 = { owner = "RUS" amount = 24 } # МиГ-31БМ
+	}
+	660 = { # Nizhny Novgorod
+		heavy_fighter_equipment_1 = { owner = "RUS" amount = 24 } # МиГ-31БМ
+	}
+	685 = { # Irkutsk
+		strat_bomber_equipment_1 = { owner = "RUS" amount = 24 } # Ту-22М3М
+	}
+	1069 = { # Amur
+		strat_bomber_equipment_2 = { owner = "RUS" amount = 24 } # Ту-95МС / Ту-160М
+	}
+	1070 = { # Transbaikal
+		fighter_equipment_2 = { owner = "RUS" amount = 24 } # Су-30СМ2 / Су-35С
+	}
+	687 = { # Khabarovsk
+		fighter_equipment_2 = { owner = "RUS" amount = 36 } # Су-30СМ2 / Су-35С
+	}
+	692 = { # Primorye
+		fighter_equipment_2 = { owner = "RUS" amount = 24 } # Су-30СМ2 / Су-35С
+		heavy_fighter_equipment_1 = { owner = "RUS" amount = 12 } # МиГ-31БМ
+		CAS_equipment_1 = { owner = "RUS" amount = 12 } # Су-25СМ3
+	}
+	1137 = { # Kamchatka
+		heavy_fighter_equipment_1 = { owner = "RUS" amount = 12 } # МиГ-31БМ
+		strat_bomber_equipment_1 = { owner = "RUS" amount = 12 } # Ил-38Н / Ту-142М
+	}
+}

@@ -1,0 +1,91 @@
+# Россия: военно-воздушные силы на 1 января 2027 года
+air_wings = {
+	657 = { # Lipetsk
+		small_plane_airframe_4 = { owner = "RUS" amount = 12 version_name = "Су-57" }
+		medium_plane_airframe_2 = { owner = "RUS" amount = 36 version_name = "Су-34М" }
+	}
+	656 = { # Voronezh
+		medium_plane_airframe_2 = { owner = "RUS" amount = 72 version_name = "Су-34М" }
+		small_plane_airframe_2 = { owner = "RUS" amount = 36 version_name = "Су-30СМ2 / Су-35С" }
+	}
+	653 = { # Kursk
+		small_plane_airframe_2 = { owner = "RUS" amount = 48 version_name = "Су-30СМ2 / Су-35С" }
+	}
+	667 = { # Rostov
+		small_plane_airframe_2 = { owner = "RUS" amount = 48 version_name = "Су-30СМ2 / Су-35С" }
+		medium_plane_airframe_2 = { owner = "RUS" amount = 36 version_name = "Су-34М" }
+		small_plane_cas_airframe_1 = { owner = "RUS" amount = 72 version_name = "Су-25СМ3" }
+	}
+	665 = { # Volgograd
+		medium_plane_airframe_0 = { owner = "RUS" amount = 48 version_name = "Су-24М" }
+		medium_plane_airframe_2 = { owner = "RUS" amount = 24 version_name = "Су-34М" }
+	}
+	668 = { # North Krasnodar
+		small_plane_airframe_2 = { owner = "RUS" amount = 48 version_name = "Су-30СМ2 / Су-35С" }
+		small_plane_cas_airframe_1 = { owner = "RUS" amount = 48 version_name = "Су-25СМ3" }
+		small_plane_airframe_1 = { owner = "RUS" amount = 36 version_name = "Су-27СМ3 / МиГ-29СМТ" }
+	}
+	671 = { # Dagestan
+		small_plane_airframe_4 = { owner = "RUS" amount = 12 version_name = "Су-57" }
+		medium_plane_fighter_airframe_1 = { owner = "RUS" amount = 24 version_name = "МиГ-31БМ" }
+	}
+	669 = { # Crimea
+		small_plane_airframe_2 = { owner = "RUS" amount = 36 version_name = "Су-30СМ2 / Су-35С" }
+		small_plane_airframe_1 = { owner = "RUS" amount = 36 version_name = "Су-27СМ3 / МиГ-29СМТ" }
+		small_plane_cas_airframe_1 = { owner = "RUS" amount = 24 version_name = "Су-25СМ3" }
+	}
+	642 = { # Kaliningrad
+		small_plane_airframe_1 = { owner = "RUS" amount = 24 version_name = "Су-27СМ3 / МиГ-29СМТ" }
+		medium_plane_airframe_0 = { owner = "RUS" amount = 12 version_name = "Су-24М" }
+	}
+	643 = { # Murmansk
+		medium_plane_fighter_airframe_1 = { owner = "RUS" amount = 24 version_name = "МиГ-31БМ" }
+		large_plane_airframe_1 = { owner = "RUS" amount = 24 version_name = "Ту-22М3М" }
+		cv_small_plane_airframe_2 = { owner = "RUS" amount = 24 version_name = "Су-33 / МиГ-29К" }
+		large_plane_maritime_patrol_plane_airframe_1 = { owner = "RUS" amount = 12 version_name = "Ил-38Н / Ту-142М" }
+	}
+	644 = { # Leningrad
+		small_plane_airframe_2 = { owner = "RUS" amount = 24 version_name = "Су-30СМ2 / Су-35С" }
+		small_plane_airframe_1 = { owner = "RUS" amount = 24 version_name = "Су-27СМ3 / МиГ-29СМТ" }
+	}
+	649 = { # Tver
+		transport_plane_equipment_2 = { owner = "RUS" amount = 24 }
+		small_plane_airframe_1 = { owner = "RUS" amount = 24 version_name = "Су-27СМ3 / МиГ-29СМТ" }
+	}
+	1130 = { # Saratov
+		large_plane_airframe_2 = { owner = "RUS" amount = 36 version_name = "Ту-95МС / Ту-160М" }
+	}
+	1129 = { # Pskov
+		transport_plane_equipment_2 = { owner = "RUS" amount = 24 }
+	}
+	1118 = { # Orenburg
+		transport_plane_equipment_2 = { owner = "RUS" amount = 24 }
+	}
+	658 = { # Perm
+		medium_plane_fighter_airframe_1 = { owner = "RUS" amount = 24 version_name = "МиГ-31БМ" }
+	}
+	660 = { # Nizhny Novgorod
+		medium_plane_fighter_airframe_1 = { owner = "RUS" amount = 24 version_name = "МиГ-31БМ" }
+	}
+	685 = { # Irkutsk
+		large_plane_airframe_1 = { owner = "RUS" amount = 24 version_name = "Ту-22М3М" }
+	}
+	1069 = { # Amur
+		large_plane_airframe_2 = { owner = "RUS" amount = 24 version_name = "Ту-95МС / Ту-160М" }
+	}
+	1070 = { # Transbaikal
+		small_plane_airframe_2 = { owner = "RUS" amount = 24 version_name = "Су-30СМ2 / Су-35С" }
+	}
+	687 = { # Khabarovsk
+		small_plane_airframe_2 = { owner = "RUS" amount = 36 version_name = "Су-30СМ2 / Су-35С" }
+	}
+	692 = { # Primorye
+		small_plane_airframe_2 = { owner = "RUS" amount = 24 version_name = "Су-30СМ2 / Су-35С" }
+		medium_plane_fighter_airframe_1 = { owner = "RUS" amount = 12 version_name = "МиГ-31БМ" }
+		small_plane_cas_airframe_1 = { owner = "RUS" amount = 12 version_name = "Су-25СМ3" }
+	}
+	1137 = { # Kamchatka
+		medium_plane_fighter_airframe_1 = { owner = "RUS" amount = 12 version_name = "МиГ-31БМ" }
+		large_plane_maritime_patrol_plane_airframe_1 = { owner = "RUS" amount = 12 version_name = "Ил-38Н / Ту-142М" }
+	}
+}

@@ -1,0 +1,155 @@
+# Россия: военно-морской флот на 1 января 2027 года
+units = {
+	fleet = {
+		name = "Северный флот"
+		naval_base = 3134
+		task_force = {
+			name = "Ударная группа Северного флота"
+			location = 3134
+			ship = { name = "Адмирал Нахимов" definition = battle_cruiser equipment = { battle_cruiser_2 = { amount = 1 owner = RUS } } }
+			ship = { name = "Пётр Великий" definition = battle_cruiser equipment = { battle_cruiser_2 = { amount = 1 owner = RUS } } }
+			ship = { name = "Маршал Устинов" definition = heavy_cruiser equipment = { heavy_cruiser_2 = { amount = 1 owner = RUS } } }
+			ship = { name = "Адмирал Горшков" definition = destroyer equipment = { destroyer_4 = { amount = 1 owner = RUS } } }
+			ship = { name = "Адмирал Касатонов" definition = destroyer equipment = { destroyer_4 = { amount = 1 owner = RUS } } }
+			ship = { name = "Адмирал Головко" definition = destroyer equipment = { destroyer_4 = { amount = 1 owner = RUS } } }
+			ship = { name = "Адмирал Исаков" definition = destroyer equipment = { destroyer_4 = { amount = 1 owner = RUS } } }
+			ship = { name = "Североморск" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = RUS } } }
+			ship = { name = "Вице-адмирал Кулаков" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = RUS } } }
+			ship = { name = "Адмирал Левченко" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = RUS } } }
+		}
+		task_force = {
+			name = "Подводные силы Северного флота"
+			location = 3134
+			ship = { name = "Юрий Долгорукий" definition = submarine equipment = { submarine_4 = { amount = 1 owner = RUS } } }
+			ship = { name = "Князь Владимир" definition = submarine equipment = { submarine_4 = { amount = 1 owner = RUS } } }
+			ship = { name = "Князь Пожарский" definition = submarine equipment = { submarine_4 = { amount = 1 owner = RUS } } }
+			ship = { name = "Верхотурье" definition = submarine equipment = { submarine_2 = { amount = 1 owner = RUS } } }
+			ship = { name = "Тула" definition = submarine equipment = { submarine_2 = { amount = 1 owner = RUS } } }
+			ship = { name = "Брянск" definition = submarine equipment = { submarine_2 = { amount = 1 owner = RUS } } }
+			ship = { name = "Карелия" definition = submarine equipment = { submarine_2 = { amount = 1 owner = RUS } } }
+			ship = { name = "Новомосковск" definition = submarine equipment = { submarine_2 = { amount = 1 owner = RUS } } }
+			ship = { name = "Северодвинск" definition = submarine equipment = { submarine_4 = { amount = 1 owner = RUS } } }
+			ship = { name = "Казань" definition = submarine equipment = { submarine_4 = { amount = 1 owner = RUS } } }
+			ship = { name = "Архангельск" definition = submarine equipment = { submarine_4 = { amount = 1 owner = RUS } } }
+			ship = { name = "Пантера" definition = submarine equipment = { submarine_3 = { amount = 1 owner = RUS } } }
+			ship = { name = "Тигр" definition = submarine equipment = { submarine_3 = { amount = 1 owner = RUS } } }
+			ship = { name = "Гепард" definition = submarine equipment = { submarine_3 = { amount = 1 owner = RUS } } }
+			ship = { name = "Вепрь" definition = submarine equipment = { submarine_3 = { amount = 1 owner = RUS } } }
+			ship = { name = "Смоленск" definition = submarine equipment = { submarine_3 = { amount = 1 owner = RUS } } }
+			ship = { name = "Орёл" definition = submarine equipment = { submarine_3 = { amount = 1 owner = RUS } } }
+			ship = { name = "Великие Луки" definition = submarine equipment = { submarine_3 = { amount = 1 owner = RUS } } }
+			ship = { name = "Владикавказ" definition = submarine equipment = { submarine_3 = { amount = 1 owner = RUS } } }
+			ship = { name = "Магнитогорск" definition = submarine equipment = { submarine_3 = { amount = 1 owner = RUS } } }
+		}
+	}
+	fleet = {
+		name = "Балтийский флот"
+		naval_base = 6332
+		task_force = {
+			name = "Надводные силы Балтийского флота"
+			location = 6332
+			ship = { name = "Стерегущий" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = RUS } } }
+			ship = { name = "Сообразительный" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = RUS } } }
+			ship = { name = "Бойкий" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = RUS } } }
+			ship = { name = "Стойкий" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = RUS } } }
+			ship = { name = "Меркурий" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = RUS } } }
+			ship = { name = "Мытищи" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = RUS } } }
+			ship = { name = "Советск" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = RUS } } }
+			ship = { name = "Одинцово" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = RUS } } }
+			ship = { name = "Зелёный Дол" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = RUS } } }
+			ship = { name = "Серпухов" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = RUS } } }
+			ship = { name = "Буря" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = RUS } } }
+			ship = { name = "Ярослав Мудрый" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = RUS } } }
+		}
+		task_force = {
+			name = "Подводные силы Балтийского флота"
+			location = 3151
+			ship = { name = "Можайск" definition = submarine equipment = { submarine_3 = { amount = 1 owner = RUS } } }
+			ship = { name = "Дмитров" definition = submarine equipment = { submarine_3 = { amount = 1 owner = RUS } } }
+			ship = { name = "Кронштадт" definition = submarine equipment = { submarine_3 = { amount = 1 owner = RUS } } }
+		}
+	}
+	fleet = {
+		name = "Черноморский флот"
+		naval_base = 11668
+		task_force = {
+			name = "Группа крылатых ракет"
+			location = 11668
+			ship = { name = "Адмирал Эссен" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = RUS } } }
+			ship = { name = "Адмирал Макаров" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = RUS } } }
+			ship = { name = "Вышний Волочёк" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = RUS } } }
+			ship = { name = "Орехово-Зуево" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = RUS } } }
+			ship = { name = "Ингушетия" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = RUS } } }
+			ship = { name = "Грайворон" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = RUS } } }
+			ship = { name = "Амур" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = RUS } } }
+			ship = { name = "Туча" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = RUS } } }
+			ship = { name = "Тайфун" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = RUS } } }
+		}
+		task_force = {
+			name = "Подводные силы Черноморского флота"
+			location = 11668
+			ship = { name = "Новороссийск" definition = submarine equipment = { submarine_3 = { amount = 1 owner = RUS } } }
+			ship = { name = "Старый Оскол" definition = submarine equipment = { submarine_3 = { amount = 1 owner = RUS } } }
+			ship = { name = "Краснодар" definition = submarine equipment = { submarine_3 = { amount = 1 owner = RUS } } }
+			ship = { name = "Колпино" definition = submarine equipment = { submarine_3 = { amount = 1 owner = RUS } } }
+		}
+	}
+	fleet = {
+		name = "Каспийская флотилия"
+		naval_base = 3668
+		task_force = {
+			name = "Каспийская флотилия"
+			location = 3668
+			ship = { name = "Дагестан" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = RUS } } }
+			ship = { name = "Татарстан" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = RUS } } }
+			ship = { name = "Град Свияжск" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = RUS } } }
+			ship = { name = "Углич" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = RUS } } }
+			ship = { name = "Великий Устюг" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = RUS } } }
+		}
+	}
+	fleet = {
+		name = "Тихоокеанский флот"
+		naval_base = 957
+		task_force = {
+			name = "Приморская флотилия"
+			location = 957
+			ship = { name = "Варяг" definition = heavy_cruiser equipment = { heavy_cruiser_2 = { amount = 1 owner = RUS } } }
+			ship = { name = "Маршал Шапошников" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = RUS } } }
+			ship = { name = "Адмирал Пантелеев" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = RUS } } }
+			ship = { name = "Адмирал Трибуц" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = RUS } } }
+			ship = { name = "Совершенный" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = RUS } } }
+			ship = { name = "Громкий" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = RUS } } }
+			ship = { name = "Герой РФ Алдар Цыденжапов" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = RUS } } }
+			ship = { name = "Резкий" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = RUS } } }
+			ship = { name = "Грозный" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = RUS } } }
+			ship = { name = "Ржев" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = RUS } } }
+			ship = { name = "Удомля" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = RUS } } }
+			ship = { name = "Уссурийск" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = RUS } } }
+			ship = { name = "Павловск" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = RUS } } }
+			ship = { name = "Петропавловск-Камчатский" definition = submarine equipment = { submarine_3 = { amount = 1 owner = RUS } } }
+			ship = { name = "Волхов" definition = submarine equipment = { submarine_3 = { amount = 1 owner = RUS } } }
+			ship = { name = "Магадан" definition = submarine equipment = { submarine_3 = { amount = 1 owner = RUS } } }
+			ship = { name = "Уфа" definition = submarine equipment = { submarine_3 = { amount = 1 owner = RUS } } }
+			ship = { name = "Можайский" definition = submarine equipment = { submarine_3 = { amount = 1 owner = RUS } } }
+			ship = { name = "Якутск" definition = submarine equipment = { submarine_3 = { amount = 1 owner = RUS } } }
+		}
+		task_force = {
+			name = "Подводные силы на Камчатке"
+			location = 7878
+			ship = { name = "Александр Невский" definition = submarine equipment = { submarine_4 = { amount = 1 owner = RUS } } }
+			ship = { name = "Владимир Мономах" definition = submarine equipment = { submarine_4 = { amount = 1 owner = RUS } } }
+			ship = { name = "Князь Олег" definition = submarine equipment = { submarine_4 = { amount = 1 owner = RUS } } }
+			ship = { name = "Генералиссимус Суворов" definition = submarine equipment = { submarine_4 = { amount = 1 owner = RUS } } }
+			ship = { name = "Император Александр III" definition = submarine equipment = { submarine_4 = { amount = 1 owner = RUS } } }
+			ship = { name = "Новосибирск" definition = submarine equipment = { submarine_4 = { amount = 1 owner = RUS } } }
+			ship = { name = "Красноярск" definition = submarine equipment = { submarine_4 = { amount = 1 owner = RUS } } }
+			ship = { name = "Пермь" definition = submarine equipment = { submarine_4 = { amount = 1 owner = RUS } } }
+			ship = { name = "Томск" definition = submarine equipment = { submarine_3 = { amount = 1 owner = RUS } } }
+			ship = { name = "Омск" definition = submarine equipment = { submarine_3 = { amount = 1 owner = RUS } } }
+			ship = { name = "Иркутск" definition = submarine equipment = { submarine_3 = { amount = 1 owner = RUS } } }
+			ship = { name = "Челябинск" definition = submarine equipment = { submarine_3 = { amount = 1 owner = RUS } } }
+			ship = { name = "Кузбасс" definition = submarine equipment = { submarine_3 = { amount = 1 owner = RUS } } }
+			ship = { name = "Самара" definition = submarine equipment = { submarine_3 = { amount = 1 owner = RUS } } }
+		}
+	}
+}

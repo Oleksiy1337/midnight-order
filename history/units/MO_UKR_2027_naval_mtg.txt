@@ -1,0 +1,16 @@
+# Украина: военно-морской флот на 1 января 2027 года
+units = {
+	fleet = {
+		name = "Военно-морские силы Украины"
+		naval_base = 11670
+		task_force = {
+			name = "Дивизион надводных кораблей"
+			location = 11670
+			ship = { name = "Гетман Иван Мазепа" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = UKR version_name = "Корвет «Гетман Иван Мазепа»" } } }
+			ship = { name = "Славянск" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_1 = { amount = 1 owner = UKR version_name = "Катера «Гюрза-М» и Island" } } }
+			ship = { name = "Старобельск" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_1 = { amount = 1 owner = UKR version_name = "Катера «Гюрза-М» и Island" } } }
+			ship = { name = "Сумы" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_1 = { amount = 1 owner = UKR version_name = "Катера «Гюрза-М» и Island" } } }
+			ship = { name = "Фастов" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_1 = { amount = 1 owner = UKR version_name = "Катера «Гюрза-М» и Island" } } }
+		}
+	}
+}

@@ -1,0 +1,155 @@
+# Россия: военно-морской флот на 1 января 2027 года
+units = {
+	fleet = {
+		name = "Северный флот"
+		naval_base = 3134
+		task_force = {
+			name = "Ударная группа Северного флота"
+			location = 3134
+			ship = { name = "Адмирал Нахимов" definition = battle_cruiser start_experience_factor = 0.2 equipment = { ship_hull_heavy_3 = { amount = 1 owner = RUS version_name = "Проект 1144М «Орлан»" } } }
+			ship = { name = "Пётр Великий" definition = battle_cruiser start_experience_factor = 0.2 equipment = { ship_hull_heavy_3 = { amount = 1 owner = RUS version_name = "Проект 1144М «Орлан»" } } }
+			ship = { name = "Маршал Устинов" definition = heavy_cruiser start_experience_factor = 0.2 equipment = { ship_hull_cruiser_2 = { amount = 1 owner = RUS version_name = "Проект 1164 «Атлант»" } } }
+			ship = { name = "Адмирал Горшков" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_4 = { amount = 1 owner = RUS version_name = "Проект 22350 «Адмирал Горшков»" } } }
+			ship = { name = "Адмирал Касатонов" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_4 = { amount = 1 owner = RUS version_name = "Проект 22350 «Адмирал Горшков»" } } }
+			ship = { name = "Адмирал Головко" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_4 = { amount = 1 owner = RUS version_name = "Проект 22350 «Адмирал Горшков»" } } }
+			ship = { name = "Адмирал Исаков" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_4 = { amount = 1 owner = RUS version_name = "Проект 22350 «Адмирал Горшков»" } } }
+			ship = { name = "Североморск" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = RUS version_name = "Проект 1155 «Фрегат»" } } }
+			ship = { name = "Вице-адмирал Кулаков" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = RUS version_name = "Проект 1155 «Фрегат»" } } }
+			ship = { name = "Адмирал Левченко" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = RUS version_name = "Проект 1155 «Фрегат»" } } }
+		}
+		task_force = {
+			name = "Подводные силы Северного флота"
+			location = 3134
+			ship = { name = "Юрий Долгорукий" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_4 = { amount = 1 owner = RUS version_name = "Проект 955А «Борей-А»" } } }
+			ship = { name = "Князь Владимир" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_4 = { amount = 1 owner = RUS version_name = "Проект 955А «Борей-А»" } } }
+			ship = { name = "Князь Пожарский" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_4 = { amount = 1 owner = RUS version_name = "Проект 955А «Борей-А»" } } }
+			ship = { name = "Верхотурье" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_2 = { amount = 1 owner = RUS version_name = "Проект 667БДРМ «Дельфин»" } } }
+			ship = { name = "Тула" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_2 = { amount = 1 owner = RUS version_name = "Проект 667БДРМ «Дельфин»" } } }
+			ship = { name = "Брянск" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_2 = { amount = 1 owner = RUS version_name = "Проект 667БДРМ «Дельфин»" } } }
+			ship = { name = "Карелия" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_2 = { amount = 1 owner = RUS version_name = "Проект 667БДРМ «Дельфин»" } } }
+			ship = { name = "Новомосковск" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_2 = { amount = 1 owner = RUS version_name = "Проект 667БДРМ «Дельфин»" } } }
+			ship = { name = "Северодвинск" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_4 = { amount = 1 owner = RUS version_name = "Проект 885М «Ясень-М»" } } }
+			ship = { name = "Казань" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_4 = { amount = 1 owner = RUS version_name = "Проект 885М «Ясень-М»" } } }
+			ship = { name = "Архангельск" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_4 = { amount = 1 owner = RUS version_name = "Проект 885М «Ясень-М»" } } }
+			ship = { name = "Пантера" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_3 = { amount = 1 owner = RUS version_name = "Проект 971 «Щука-Б»" } } }
+			ship = { name = "Тигр" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_3 = { amount = 1 owner = RUS version_name = "Проект 971 «Щука-Б»" } } }
+			ship = { name = "Гепард" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_3 = { amount = 1 owner = RUS version_name = "Проект 971 «Щука-Б»" } } }
+			ship = { name = "Вепрь" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_3 = { amount = 1 owner = RUS version_name = "Проект 971 «Щука-Б»" } } }
+			ship = { name = "Смоленск" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_3 = { amount = 1 owner = RUS version_name = "Проект 949А «Антей»" } } }
+			ship = { name = "Орёл" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_3 = { amount = 1 owner = RUS version_name = "Проект 949А «Антей»" } } }
+			ship = { name = "Великие Луки" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_3 = { amount = 1 owner = RUS version_name = "Проект 636.3 «Варшавянка»" } } }
+			ship = { name = "Владикавказ" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_3 = { amount = 1 owner = RUS version_name = "Проект 636.3 «Варшавянка»" } } }
+			ship = { name = "Магнитогорск" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_3 = { amount = 1 owner = RUS version_name = "Проект 636.3 «Варшавянка»" } } }
+		}
+	}
+	fleet = {
+		name = "Балтийский флот"
+		naval_base = 6332
+		task_force = {
+			name = "Надводные силы Балтийского флота"
+			location = 6332
+			ship = { name = "Стерегущий" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = RUS version_name = "Проект 20380 «Стерегущий»" } } }
+			ship = { name = "Сообразительный" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = RUS version_name = "Проект 20380 «Стерегущий»" } } }
+			ship = { name = "Бойкий" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = RUS version_name = "Проект 20380 «Стерегущий»" } } }
+			ship = { name = "Стойкий" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = RUS version_name = "Проект 20380 «Стерегущий»" } } }
+			ship = { name = "Меркурий" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = RUS version_name = "Проект 20380 «Стерегущий»" } } }
+			ship = { name = "Мытищи" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = RUS version_name = "Проект 22800 «Каракурт»" } } }
+			ship = { name = "Советск" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = RUS version_name = "Проект 22800 «Каракурт»" } } }
+			ship = { name = "Одинцово" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = RUS version_name = "Проект 22800 «Каракурт»" } } }
+			ship = { name = "Зелёный Дол" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = RUS version_name = "Проект 22800 «Каракурт»" } } }
+			ship = { name = "Серпухов" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = RUS version_name = "Проект 22800 «Каракурт»" } } }
+			ship = { name = "Буря" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = RUS version_name = "Проект 22800 «Каракурт»" } } }
+			ship = { name = "Ярослав Мудрый" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = RUS version_name = "Проект 11356Р «Буревестник»" } } }
+		}
+		task_force = {
+			name = "Подводные силы Балтийского флота"
+			location = 3151
+			ship = { name = "Можайск" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_3 = { amount = 1 owner = RUS version_name = "Проект 636.3 «Варшавянка»" } } }
+			ship = { name = "Дмитров" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_3 = { amount = 1 owner = RUS version_name = "Проект 636.3 «Варшавянка»" } } }
+			ship = { name = "Кронштадт" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_3 = { amount = 1 owner = RUS version_name = "Проект 636.3 «Варшавянка»" } } }
+		}
+	}
+	fleet = {
+		name = "Черноморский флот"
+		naval_base = 11668
+		task_force = {
+			name = "Группа крылатых ракет"
+			location = 11668
+			ship = { name = "Адмирал Эссен" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = RUS version_name = "Проект 11356Р «Буревестник»" } } }
+			ship = { name = "Адмирал Макаров" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = RUS version_name = "Проект 11356Р «Буревестник»" } } }
+			ship = { name = "Вышний Волочёк" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = RUS version_name = "Проект 22800 «Каракурт»" } } }
+			ship = { name = "Орехово-Зуево" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = RUS version_name = "Проект 22800 «Каракурт»" } } }
+			ship = { name = "Ингушетия" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = RUS version_name = "Проект 22800 «Каракурт»" } } }
+			ship = { name = "Грайворон" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = RUS version_name = "Проект 22800 «Каракурт»" } } }
+			ship = { name = "Амур" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = RUS version_name = "Проект 22800 «Каракурт»" } } }
+			ship = { name = "Туча" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = RUS version_name = "Проект 22800 «Каракурт»" } } }
+			ship = { name = "Тайфун" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = RUS version_name = "Проект 22800 «Каракурт»" } } }
+		}
+		task_force = {
+			name = "Подводные силы Черноморского флота"
+			location = 11668
+			ship = { name = "Новороссийск" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_3 = { amount = 1 owner = RUS version_name = "Проект 636.3 «Варшавянка»" } } }
+			ship = { name = "Старый Оскол" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_3 = { amount = 1 owner = RUS version_name = "Проект 636.3 «Варшавянка»" } } }
+			ship = { name = "Краснодар" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_3 = { amount = 1 owner = RUS version_name = "Проект 636.3 «Варшавянка»" } } }
+			ship = { name = "Колпино" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_3 = { amount = 1 owner = RUS version_name = "Проект 636.3 «Варшавянка»" } } }
+		}
+	}
+	fleet = {
+		name = "Каспийская флотилия"
+		naval_base = 3668
+		task_force = {
+			name = "Каспийская флотилия"
+			location = 3668
+			ship = { name = "Дагестан" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = RUS version_name = "Проект 22800 «Каракурт»" } } }
+			ship = { name = "Татарстан" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = RUS version_name = "Проект 22800 «Каракурт»" } } }
+			ship = { name = "Град Свияжск" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = RUS version_name = "Проект 22800 «Каракурт»" } } }
+			ship = { name = "Углич" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = RUS version_name = "Проект 22800 «Каракурт»" } } }
+			ship = { name = "Великий Устюг" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = RUS version_name = "Проект 22800 «Каракурт»" } } }
+		}
+	}
+	fleet = {
+		name = "Тихоокеанский флот"
+		naval_base = 957
+		task_force = {
+			name = "Приморская флотилия"
+			location = 957
+			ship = { name = "Варяг" definition = heavy_cruiser start_experience_factor = 0.2 equipment = { ship_hull_cruiser_2 = { amount = 1 owner = RUS version_name = "Проект 1164 «Атлант»" } } }
+			ship = { name = "Маршал Шапошников" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = RUS version_name = "Проект 1155 «Фрегат»" } } }
+			ship = { name = "Адмирал Пантелеев" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = RUS version_name = "Проект 1155 «Фрегат»" } } }
+			ship = { name = "Адмирал Трибуц" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = RUS version_name = "Проект 1155 «Фрегат»" } } }
+			ship = { name = "Совершенный" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = RUS version_name = "Проект 20380 «Стерегущий»" } } }
+			ship = { name = "Громкий" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = RUS version_name = "Проект 20380 «Стерегущий»" } } }
+			ship = { name = "Герой РФ Алдар Цыденжапов" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = RUS version_name = "Проект 20380 «Стерегущий»" } } }
+			ship = { name = "Резкий" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = RUS version_name = "Проект 20380 «Стерегущий»" } } }
+			ship = { name = "Грозный" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_3 = { amount = 1 owner = RUS version_name = "Проект 20380 «Стерегущий»" } } }
+			ship = { name = "Ржев" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = RUS version_name = "Проект 22800 «Каракурт»" } } }
+			ship = { name = "Удомля" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = RUS version_name = "Проект 22800 «Каракурт»" } } }
+			ship = { name = "Уссурийск" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = RUS version_name = "Проект 22800 «Каракурт»" } } }
+			ship = { name = "Павловск" definition = destroyer start_experience_factor = 0.2 equipment = { ship_hull_light_2 = { amount = 1 owner = RUS version_name = "Проект 22800 «Каракурт»" } } }
+			ship = { name = "Петропавловск-Камчатский" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_3 = { amount = 1 owner = RUS version_name = "Проект 636.3 «Варшавянка»" } } }
+			ship = { name = "Волхов" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_3 = { amount = 1 owner = RUS version_name = "Проект 636.3 «Варшавянка»" } } }
+			ship = { name = "Магадан" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_3 = { amount = 1 owner = RUS version_name = "Проект 636.3 «Варшавянка»" } } }
+			ship = { name = "Уфа" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_3 = { amount = 1 owner = RUS version_name = "Проект 636.3 «Варшавянка»" } } }
+			ship = { name = "Можайский" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_3 = { amount = 1 owner = RUS version_name = "Проект 636.3 «Варшавянка»" } } }
+			ship = { name = "Якутск" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_3 = { amount = 1 owner = RUS version_name = "Проект 636.3 «Варшавянка»" } } }
+		}
+		task_force = {
+			name = "Подводные силы на Камчатке"
+			location = 7878
+			ship = { name = "Александр Невский" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_4 = { amount = 1 owner = RUS version_name = "Проект 955А «Борей-А»" } } }
+			ship = { name = "Владимир Мономах" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_4 = { amount = 1 owner = RUS version_name = "Проект 955А «Борей-А»" } } }
+			ship = { name = "Князь Олег" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_4 = { amount = 1 owner = RUS version_name = "Проект 955А «Борей-А»" } } }
+			ship = { name = "Генералиссимус Суворов" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_4 = { amount = 1 owner = RUS version_name = "Проект 955А «Борей-А»" } } }
+			ship = { name = "Император Александр III" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_4 = { amount = 1 owner = RUS version_name = "Проект 955А «Борей-А»" } } }
+			ship = { name = "Новосибирск" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_4 = { amount = 1 owner = RUS version_name = "Проект 885М «Ясень-М»" } } }
+			ship = { name = "Красноярск" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_4 = { amount = 1 owner = RUS version_name = "Проект 885М «Ясень-М»" } } }
+			ship = { name = "Пермь" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_4 = { amount = 1 owner = RUS version_name = "Проект 885М «Ясень-М»" } } }
+			ship = { name = "Томск" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_3 = { amount = 1 owner = RUS version_name = "Проект 949А «Антей»" } } }
+			ship = { name = "Омск" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_3 = { amount = 1 owner = RUS version_name = "Проект 949А «Антей»" } } }
+			ship = { name = "Иркутск" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_3 = { amount = 1 owner = RUS version_name = "Проект 949А «Антей»" } } }
+			ship = { name = "Челябинск" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_3 = { amount = 1 owner = RUS version_name = "Проект 949А «Антей»" } } }
+			ship = { name = "Кузбасс" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_3 = { amount = 1 owner = RUS version_name = "Проект 971 «Щука-Б»" } } }
+			ship = { name = "Самара" definition = submarine start_experience_factor = 0.2 equipment = { ship_hull_submarine_3 = { amount = 1 owner = RUS version_name = "Проект 971 «Щука-Б»" } } }
+		}
+	}
+}

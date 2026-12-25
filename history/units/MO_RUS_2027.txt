@@ -1,0 +1,1350 @@
+# Россия: сухопутные силы на 1 января 2027 года. Замысел и источники: docs/ARMIES.md
+division_template = {
+	name = "Мотострелковая дивизия"
+
+	regiments = {
+		mechanized = { x = 0 y = 0 }
+		mechanized = { x = 0 y = 1 }
+		mechanized = { x = 0 y = 2 }
+		mo_apc_infantry = { x = 1 y = 0 }
+		mo_apc_infantry = { x = 1 y = 1 }
+		mo_apc_infantry = { x = 1 y = 2 }
+		medium_armor = { x = 2 y = 0 }
+		medium_armor = { x = 2 y = 1 }
+		mo_spg_battalion = { x = 3 y = 0 }
+		mo_spg_battalion = { x = 3 y = 1 }
+		mo_sam_battalion = { x = 3 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+		mo_drone_company = { x = 0 y = 2 }
+		mo_ew_company = { x = 0 y = 3 }
+		logistics_company = { x = 0 y = 4 }
+	}
+}
+
+division_template = {
+	name = "Танковая дивизия"
+
+	regiments = {
+		medium_armor = { x = 0 y = 0 }
+		medium_armor = { x = 0 y = 1 }
+		medium_armor = { x = 0 y = 2 }
+		medium_armor = { x = 0 y = 3 }
+		mechanized = { x = 1 y = 0 }
+		mechanized = { x = 1 y = 1 }
+		mechanized = { x = 1 y = 2 }
+		mo_spg_battalion = { x = 2 y = 0 }
+		mo_spg_battalion = { x = 2 y = 1 }
+		mo_sam_battalion = { x = 2 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+		mo_drone_company = { x = 0 y = 2 }
+		mo_ew_company = { x = 0 y = 3 }
+		maintenance_company = { x = 0 y = 4 }
+	}
+}
+
+division_template = {
+	name = "Мотострелковая бригада"
+
+	regiments = {
+		mechanized = { x = 0 y = 0 }
+		mo_apc_infantry = { x = 0 y = 1 }
+		mo_apc_infantry = { x = 0 y = 2 }
+		mo_apc_infantry = { x = 0 y = 3 }
+		medium_armor = { x = 1 y = 0 }
+		mo_spg_battalion = { x = 2 y = 0 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+		mo_drone_company = { x = 0 y = 2 }
+		mo_ew_company = { x = 0 y = 3 }
+	}
+}
+
+division_template = {
+	name = "Танковая бригада"
+
+	regiments = {
+		medium_armor = { x = 0 y = 0 }
+		medium_armor = { x = 0 y = 1 }
+		medium_armor = { x = 0 y = 2 }
+		mechanized = { x = 1 y = 0 }
+		mechanized = { x = 1 y = 1 }
+		mo_spg_battalion = { x = 2 y = 0 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+		mo_drone_company = { x = 0 y = 2 }
+		maintenance_company = { x = 0 y = 3 }
+	}
+}
+
+division_template = {
+	name = "Стрелковая бригада"
+
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		mo_assault_infantry = { x = 0 y = 3 }
+		motorized = { x = 1 y = 0 }
+		artillery_brigade = { x = 2 y = 0 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		mo_drone_company = { x = 0 y = 1 }
+		mo_antidrone_company = { x = 0 y = 2 }
+	}
+	priority = 0
+}
+
+division_template = {
+	name = "Штурмовая бригада"
+
+	regiments = {
+		mo_assault_infantry = { x = 0 y = 0 }
+		mo_assault_infantry = { x = 0 y = 1 }
+		mo_assault_infantry = { x = 0 y = 2 }
+		mo_assault_infantry = { x = 0 y = 3 }
+		mo_mrap_infantry = { x = 1 y = 0 }
+		mo_drone_battalion = { x = 1 y = 1 }
+		mo_spg_battalion = { x = 2 y = 0 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+		mo_drone_company = { x = 0 y = 2 }
+		mo_ew_company = { x = 0 y = 3 }
+	}
+}
+
+division_template = {
+	name = "Воздушно-десантная дивизия"
+
+	regiments = {
+		paratrooper = { x = 0 y = 0 }
+		paratrooper = { x = 0 y = 1 }
+		paratrooper = { x = 0 y = 2 }
+		paratrooper = { x = 0 y = 3 }
+		mechanized = { x = 1 y = 0 }
+		mechanized = { x = 1 y = 1 }
+		mechanized = { x = 1 y = 2 }
+		medium_armor = { x = 2 y = 0 }
+		mo_spg_battalion = { x = 3 y = 0 }
+		mo_spg_battalion = { x = 3 y = 1 }
+		mo_sam_battalion = { x = 3 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+		mo_drone_company = { x = 0 y = 2 }
+		mo_ew_company = { x = 0 y = 3 }
+		logistics_company = { x = 0 y = 4 }
+	}
+}
+
+division_template = {
+	name = "Десантно-штурмовая бригада"
+
+	regiments = {
+		paratrooper = { x = 0 y = 0 }
+		paratrooper = { x = 0 y = 1 }
+		paratrooper = { x = 0 y = 2 }
+		mo_apc_infantry = { x = 1 y = 0 }
+		mo_apc_infantry = { x = 1 y = 1 }
+		mo_spg_battalion = { x = 2 y = 0 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+		mo_drone_company = { x = 0 y = 2 }
+	}
+}
+
+division_template = {
+	name = "Дивизия морской пехоты"
+
+	regiments = {
+		marine = { x = 0 y = 0 }
+		marine = { x = 0 y = 1 }
+		marine = { x = 0 y = 2 }
+		marine = { x = 0 y = 3 }
+		mo_apc_infantry = { x = 1 y = 0 }
+		mo_apc_infantry = { x = 1 y = 1 }
+		mo_apc_infantry = { x = 1 y = 2 }
+		medium_armor = { x = 2 y = 0 }
+		mo_spg_battalion = { x = 3 y = 0 }
+		mo_spg_battalion = { x = 3 y = 1 }
+		mo_sam_battalion = { x = 3 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+		mo_drone_company = { x = 0 y = 2 }
+		mo_ew_company = { x = 0 y = 3 }
+		logistics_company = { x = 0 y = 4 }
+	}
+}
+
+division_template = {
+	name = "Бригада морской пехоты"
+
+	regiments = {
+		marine = { x = 0 y = 0 }
+		marine = { x = 0 y = 1 }
+		marine = { x = 0 y = 2 }
+		mo_apc_infantry = { x = 1 y = 0 }
+		mo_apc_infantry = { x = 1 y = 1 }
+		mo_spg_battalion = { x = 2 y = 0 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+		mo_drone_company = { x = 0 y = 2 }
+		mo_usv_company = { x = 0 y = 3 }
+	}
+}
+
+division_template = {
+	name = "Бригада беспилотных систем"
+
+	regiments = {
+		mo_drone_battalion = { x = 0 y = 0 }
+		mo_drone_battalion = { x = 0 y = 1 }
+		mo_drone_battalion = { x = 0 y = 2 }
+		mo_drone_battalion = { x = 0 y = 3 }
+		mo_mrap_infantry = { x = 0 y = 4 }
+	}
+	support = {
+		recon = { x = 0 y = 0 }
+		mo_ew_company = { x = 0 y = 1 }
+	}
+}
+
+division_template = {
+	name = "Арктическая бригада"
+
+	regiments = {
+		mountaineers = { x = 0 y = 0 }
+		mountaineers = { x = 0 y = 1 }
+		mountaineers = { x = 0 y = 2 }
+		mo_apc_infantry = { x = 1 y = 0 }
+		mo_apc_infantry = { x = 1 y = 1 }
+		mo_spg_battalion = { x = 2 y = 0 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+		logistics_company = { x = 0 y = 2 }
+	}
+}
+
+division_template = {
+	name = "Горная бригада"
+
+	regiments = {
+		mountaineers = { x = 0 y = 0 }
+		mountaineers = { x = 0 y = 1 }
+		mountaineers = { x = 0 y = 2 }
+		mountaineers = { x = 0 y = 3 }
+		mo_apc_infantry = { x = 1 y = 0 }
+		mo_spg_battalion = { x = 2 y = 0 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+		mo_drone_company = { x = 0 y = 2 }
+	}
+}
+
+division_template = {
+	name = "Бригада Росгвардии"
+
+	regiments = {
+		motorized = { x = 0 y = 0 }
+		motorized = { x = 0 y = 1 }
+		motorized = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+	}
+	support = {
+		military_police = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+	}
+	priority = 0
+}
+
+units = {
+	division = {
+		name = "72-я мотострелковая дивизия"
+		location = 6330
+		division_template = "Мотострелковая дивизия"
+		force_equipment_variants = { mo_mbt_2000 = { owner = "RUS" } mechanized_equipment_2 = { owner = "RUS" } infantry_equipment_2 = { owner = "RUS" } mo_apc_eq_2015 = { owner = "RUS" } }
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "128-я мотострелковая бригада"
+		location = 9542
+		division_template = "Мотострелковая бригада"
+		force_equipment_variants = { mo_mbt_2000 = { owner = "RUS" } mechanized_equipment_1 = { owner = "RUS" } infantry_equipment_2 = { owner = "RUS" } mo_apc_eq_2015 = { owner = "RUS" } }
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "18-я гвардейская мотострелковая дивизия"
+		location = 11526
+		division_template = "Мотострелковая дивизия"
+		force_equipment_variants = { mo_mbt_2000 = { owner = "RUS" } mechanized_equipment_2 = { owner = "RUS" } infantry_equipment_2 = { owner = "RUS" } mo_apc_eq_2015 = { owner = "RUS" } }
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "106-я гвардейская воздушно-десантная дивизия"
+		location = 15422
+		division_template = "Воздушно-десантная дивизия"
+		force_equipment_variants = { mo_mbt_2024 = { owner = "RUS" } mechanized_equipment_2 = { owner = "RUS" } infantry_equipment_3 = { owner = "RUS" } }
+		start_experience_factor = 0.5
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "76-я гвардейская десантно-штурмовая дивизия"
+		location = 15422
+		division_template = "Воздушно-десантная дивизия"
+		force_equipment_variants = { mo_mbt_2024 = { owner = "RUS" } mechanized_equipment_2 = { owner = "RUS" } infantry_equipment_3 = { owner = "RUS" } }
+		start_experience_factor = 0.5
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "83-я гвардейская десантно-штурмовая бригада"
+		location = 6543
+		division_template = "Десантно-штурмовая бригада"
+		force_equipment_variants = { infantry_equipment_3 = { owner = "RUS" } mo_apc_eq_2015 = { owner = "RUS" } }
+		start_experience_factor = 0.45
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "11-я гвардейская десантно-штурмовая бригада"
+		location = 6543
+		division_template = "Десантно-штурмовая бригада"
+		force_equipment_variants = { infantry_equipment_3 = { owner = "RUS" } mo_apc_eq_2015 = { owner = "RUS" } }
+		start_experience_factor = 0.45
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "80-я арктическая мотострелковая бригада"
+		location = 6543
+		division_template = "Мотострелковая бригада"
+		force_equipment_variants = { mo_mbt_2000 = { owner = "RUS" } mechanized_equipment_1 = { owner = "RUS" } infantry_equipment_2 = { owner = "RUS" } mo_apc_eq_2015 = { owner = "RUS" } }
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "1-я бригада территориальных войск"
+		location = 343
+		division_template = "Стрелковая бригада"
+		force_equipment_variants = { infantry_equipment_1 = { owner = "RUS" } artillery_equipment_1 = { owner = "RUS" } }
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "2-я бригада территориальных войск"
+		location = 343
+		division_template = "Стрелковая бригада"
+		force_equipment_variants = { infantry_equipment_1 = { owner = "RUS" } artillery_equipment_1 = { owner = "RUS" } }
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "3-я бригада территориальных войск"
+		location = 14448
+		division_template = "Стрелковая бригада"
+		force_equipment_variants = { infantry_equipment_1 = { owner = "RUS" } artillery_equipment_1 = { owner = "RUS" } }
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "4-я бригада территориальных войск"
+		location = 371
+		division_template = "Стрелковая бригада"
+		force_equipment_variants = { infantry_equipment_1 = { owner = "RUS" } artillery_equipment_1 = { owner = "RUS" } }
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "5-я бригада территориальных войск"
+		location = 14298
+		division_template = "Стрелковая бригада"
+		force_equipment_variants = { infantry_equipment_1 = { owner = "RUS" } artillery_equipment_1 = { owner = "RUS" } }
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "69-я гвардейская мотострелковая дивизия"
+		location = 9449
+		division_template = "Мотострелковая дивизия"
+		force_equipment_variants = { mo_mbt_2000 = { owner = "RUS" } mechanized_equipment_2 = { owner = "RUS" } infantry_equipment_2 = { owner = "RUS" } mo_apc_eq_2015 = { owner = "RUS" } }
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "71-я гвардейская мотострелковая дивизия"
+		location = 9449
+		division_template = "Мотострелковая дивизия"
+		force_equipment_variants = { mo_mbt_2000 = { owner = "RUS" } mechanized_equipment_2 = { owner = "RUS" } infantry_equipment_2 = { owner = "RUS" } mo_apc_eq_2015 = { owner = "RUS" } }
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "25-я гвардейская мотострелковая бригада"
+		location = 9449
+		division_template = "Мотострелковая бригада"
+		force_equipment_variants = { mo_mbt_2000 = { owner = "RUS" } mechanized_equipment_1 = { owner = "RUS" } infantry_equipment_2 = { owner = "RUS" } mo_apc_eq_2015 = { owner = "RUS" } }
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "40-я гвардейская бригада морской пехоты"
+		location = 9449
+		division_template = "Бригада морской пехоты"
+		force_equipment_variants = { infantry_equipment_3 = { owner = "RUS" } mo_apc_eq_2015 = { owner = "RUS" } }
+		start_experience_factor = 0.45
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "Центр беспилотных систем «Рубикон»"
+		location = 11526
+		division_template = "Бригада беспилотных систем"
+		force_equipment_variants = { infantry_equipment_2 = { owner = "RUS" } }
+		start_experience_factor = 0.5
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "68-я гвардейская мотострелковая дивизия"
+		location = 6517
+		division_template = "Мотострелковая дивизия"
+		force_equipment_variants = { mo_mbt_2000 = { owner = "RUS" } mechanized_equipment_2 = { owner = "RUS" } infantry_equipment_2 = { owner = "RUS" } mo_apc_eq_2015 = { owner = "RUS" } }
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "27-я гвардейская мотострелковая бригада"
+		location = 6517
+		division_template = "Мотострелковая бригада"
+		force_equipment_variants = { mo_mbt_2000 = { owner = "RUS" } mechanized_equipment_1 = { owner = "RUS" } infantry_equipment_2 = { owner = "RUS" } mo_apc_eq_2015 = { owner = "RUS" } }
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "2-я гвардейская Таманская мотострелковая дивизия"
+		location = 6432
+		division_template = "Мотострелковая дивизия"
+		force_equipment_variants = { mo_mbt_2000 = { owner = "RUS" } mechanized_equipment_2 = { owner = "RUS" } infantry_equipment_2 = { owner = "RUS" } mo_apc_eq_2015 = { owner = "RUS" } }
+		start_experience_factor = 0.45
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "4-я гвардейская Кантемировская танковая дивизия"
+		location = 6432
+		division_template = "Танковая дивизия"
+		force_equipment_variants = { mo_mbt_2024 = { owner = "RUS" } mechanized_equipment_2 = { owner = "RUS" } infantry_equipment_2 = { owner = "RUS" } }
+		start_experience_factor = 0.45
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "47-я гвардейская танковая дивизия"
+		location = 6432
+		division_template = "Танковая дивизия"
+		force_equipment_variants = { mo_mbt_2024 = { owner = "RUS" } mechanized_equipment_2 = { owner = "RUS" } infantry_equipment_2 = { owner = "RUS" } }
+		start_experience_factor = 0.45
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "3-я мотострелковая дивизия «Висленская»"
+		location = 3492
+		division_template = "Мотострелковая дивизия"
+		force_equipment_variants = { mo_mbt_2000 = { owner = "RUS" } mechanized_equipment_2 = { owner = "RUS" } infantry_equipment_2 = { owner = "RUS" } mo_apc_eq_2015 = { owner = "RUS" } }
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "144-я гвардейская мотострелковая дивизия"
+		location = 3492
+		division_template = "Мотострелковая дивизия"
+		force_equipment_variants = { mo_mbt_2000 = { owner = "RUS" } mechanized_equipment_2 = { owner = "RUS" } infantry_equipment_2 = { owner = "RUS" } mo_apc_eq_2015 = { owner = "RUS" } }
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "67-я мотострелковая дивизия"
+		location = 570
+		division_template = "Мотострелковая дивизия"
+		force_equipment_variants = { mo_mbt_2000 = { owner = "RUS" } mechanized_equipment_2 = { owner = "RUS" } infantry_equipment_2 = { owner = "RUS" } mo_apc_eq_2015 = { owner = "RUS" } }
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "20-я гвардейская мотострелковая дивизия"
+		location = 570
+		division_template = "Мотострелковая дивизия"
+		force_equipment_variants = { mo_mbt_2000 = { owner = "RUS" } mechanized_equipment_2 = { owner = "RUS" } infantry_equipment_2 = { owner = "RUS" } mo_apc_eq_2015 = { owner = "RUS" } }
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "164-я мотострелковая бригада"
+		location = 570
+		division_template = "Мотострелковая бригада"
+		force_equipment_variants = { mo_mbt_2000 = { owner = "RUS" } mechanized_equipment_1 = { owner = "RUS" } infantry_equipment_2 = { owner = "RUS" } mo_apc_eq_2015 = { owner = "RUS" } }
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "169-я мотострелковая бригада"
+		location = 570
+		division_template = "Мотострелковая бригада"
+		force_equipment_variants = { mo_mbt_2000 = { owner = "RUS" } mechanized_equipment_1 = { owner = "RUS" } infantry_equipment_2 = { owner = "RUS" } mo_apc_eq_2015 = { owner = "RUS" } }
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "25-я бригада беспилотных систем"
+		location = 570
+		division_template = "Бригада беспилотных систем"
+		force_equipment_variants = { infantry_equipment_2 = { owner = "RUS" } }
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "4-я гвардейская мотострелковая бригада"
+		location = 11513
+		division_template = "Мотострелковая бригада"
+		force_equipment_variants = { mo_mbt_2000 = { owner = "RUS" } mechanized_equipment_1 = { owner = "RUS" } infantry_equipment_2 = { owner = "RUS" } mo_apc_eq_2015 = { owner = "RUS" } }
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "88-я мотострелковая бригада"
+		location = 11513
+		division_template = "Мотострелковая бригада"
+		force_equipment_variants = { mo_mbt_2000 = { owner = "RUS" } mechanized_equipment_1 = { owner = "RUS" } infantry_equipment_2 = { owner = "RUS" } mo_apc_eq_2015 = { owner = "RUS" } }
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "123-я мотострелковая бригада"
+		location = 11513
+		division_template = "Мотострелковая бригада"
+		force_equipment_variants = { mo_mbt_2000 = { owner = "RUS" } mechanized_equipment_1 = { owner = "RUS" } infantry_equipment_2 = { owner = "RUS" } mo_apc_eq_2015 = { owner = "RUS" } }
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "7-я мотострелковая бригада"
+		location = 11513
+		division_template = "Мотострелковая бригада"
+		force_equipment_variants = { mo_mbt_2000 = { owner = "RUS" } mechanized_equipment_1 = { owner = "RUS" } infantry_equipment_2 = { owner = "RUS" } mo_apc_eq_2015 = { owner = "RUS" } }
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "85-я мотострелковая бригада"
+		location = 11513
+		division_template = "Мотострелковая бригада"
+		force_equipment_variants = { mo_mbt_2000 = { owner = "RUS" } mechanized_equipment_1 = { owner = "RUS" } infantry_equipment_2 = { owner = "RUS" } mo_apc_eq_2015 = { owner = "RUS" } }
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "98-я гвардейская воздушно-десантная дивизия"
+		location = 16479
+		division_template = "Воздушно-десантная дивизия"
+		force_equipment_variants = { mo_mbt_2024 = { owner = "RUS" } mechanized_equipment_2 = { owner = "RUS" } infantry_equipment_3 = { owner = "RUS" } }
+		start_experience_factor = 0.5
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "6-я мотострелковая дивизия"
+		location = 16479
+		division_template = "Мотострелковая дивизия"
+		force_equipment_variants = { mo_mbt_2000 = { owner = "RUS" } mechanized_equipment_2 = { owner = "RUS" } infantry_equipment_2 = { owner = "RUS" } mo_apc_eq_2015 = { owner = "RUS" } }
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "150-я мотострелковая дивизия «Идрицко-Берлинская»"
+		location = 16479
+		division_template = "Мотострелковая дивизия"
+		force_equipment_variants = { mo_mbt_2000 = { owner = "RUS" } mechanized_equipment_2 = { owner = "RUS" } infantry_equipment_2 = { owner = "RUS" } mo_apc_eq_2015 = { owner = "RUS" } }
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "72-я мотострелковая бригада"
+		location = 16479
+		division_template = "Мотострелковая бригада"
+		force_equipment_variants = { mo_mbt_2000 = { owner = "RUS" } mechanized_equipment_1 = { owner = "RUS" } infantry_equipment_2 = { owner = "RUS" } mo_apc_eq_2015 = { owner = "RUS" } }
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "78-й полк «Север-Ахмат»"
+		location = 16479
+		division_template = "Мотострелковая бригада"
+		force_equipment_variants = { mo_mbt_2000 = { owner = "RUS" } mechanized_equipment_1 = { owner = "RUS" } infantry_equipment_2 = { owner = "RUS" } mo_apc_eq_2015 = { owner = "RUS" } }
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "Добровольческий корпус: бригада «Ветераны»"
+		location = 16479
+		division_template = "Штурмовая бригада"
+		force_equipment_variants = { infantry_equipment_2 = { owner = "RUS" } }
+		start_experience_factor = 0.4
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "Добровольческий корпус: бригада «Пятнашка»"
+		location = 16479
+		division_template = "Штурмовая бригада"
+		force_equipment_variants = { infantry_equipment_2 = { owner = "RUS" } }
+		start_experience_factor = 0.4
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "1-я гвардейская Славянская мотострелковая бригада"
+		location = 16475
+		division_template = "Мотострелковая бригада"
+		force_equipment_variants = { mo_mbt_2000 = { owner = "RUS" } mechanized_equipment_1 = { owner = "RUS" } infantry_equipment_2 = { owner = "RUS" } mo_apc_eq_2015 = { owner = "RUS" } }
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "9-я мотострелковая бригада"
+		location = 16475
+		division_template = "Мотострелковая бригада"
+		force_equipment_variants = { mo_mbt_2000 = { owner = "RUS" } mechanized_equipment_1 = { owner = "RUS" } infantry_equipment_2 = { owner = "RUS" } mo_apc_eq_2015 = { owner = "RUS" } }
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "132-я гвардейская мотострелковая бригада"
+		location = 16475
+		division_template = "Мотострелковая бригада"
+		force_equipment_variants = { mo_mbt_2000 = { owner = "RUS" } mechanized_equipment_1 = { owner = "RUS" } infantry_equipment_2 = { owner = "RUS" } mo_apc_eq_2015 = { owner = "RUS" } }
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "109-й мотострелковый полк"
+		location = 16475
+		division_template = "Мотострелковая бригада"
+		force_equipment_variants = { mo_mbt_2000 = { owner = "RUS" } mechanized_equipment_1 = { owner = "RUS" } infantry_equipment_2 = { owner = "RUS" } mo_apc_eq_2015 = { owner = "RUS" } }
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "6-я бригада территориальных войск"
+		location = 16475
+		division_template = "Стрелковая бригада"
+		force_equipment_variants = { infantry_equipment_1 = { owner = "RUS" } artillery_equipment_1 = { owner = "RUS" } }
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "7-я бригада территориальных войск"
+		location = 16475
+		division_template = "Стрелковая бригада"
+		force_equipment_variants = { infantry_equipment_1 = { owner = "RUS" } artillery_equipment_1 = { owner = "RUS" } }
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "90-я гвардейская танковая дивизия"
+		location = 16467
+		division_template = "Танковая дивизия"
+		force_equipment_variants = { mo_mbt_2024 = { owner = "RUS" } mechanized_equipment_2 = { owner = "RUS" } infantry_equipment_2 = { owner = "RUS" } }
+		start_experience_factor = 0.45
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "27-я гвардейская мотострелковая дивизия"
+		location = 16467
+		division_template = "Мотострелковая дивизия"
+		force_equipment_variants = { mo_mbt_2000 = { owner = "RUS" } mechanized_equipment_2 = { owner = "RUS" } infantry_equipment_2 = { owner = "RUS" } mo_apc_eq_2015 = { owner = "RUS" } }
+		start_experience_factor = 0.4
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "15-я гвардейская мотострелковая бригада «Чёрные гусары»"
+		location = 16467
+		division_template = "Мотострелковая бригада"
+		force_equipment_variants = { mo_mbt_2000 = { owner = "RUS" } mechanized_equipment_1 = { owner = "RUS" } infantry_equipment_2 = { owner = "RUS" } mo_apc_eq_2015 = { owner = "RUS" } }
+		start_experience_factor = 0.4
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "30-я мотострелковая бригада"
+		location = 16467
+		division_template = "Мотострелковая бригада"
+		force_equipment_variants = { mo_mbt_2000 = { owner = "RUS" } mechanized_equipment_1 = { owner = "RUS" } infantry_equipment_2 = { owner = "RUS" } mo_apc_eq_2015 = { owner = "RUS" } }
+		start_experience_factor = 0.4
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "21-я гвардейская мотострелковая бригада"
+		location = 16467
+		division_template = "Мотострелковая бригада"
+		force_equipment_variants = { mo_mbt_2000 = { owner = "RUS" } mechanized_equipment_1 = { owner = "RUS" } infantry_equipment_2 = { owner = "RUS" } mo_apc_eq_2015 = { owner = "RUS" } }
+		start_experience_factor = 0.4
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "35-я гвардейская мотострелковая бригада"
+		location = 16467
+		division_template = "Мотострелковая бригада"
+		force_equipment_variants = { mo_mbt_2000 = { owner = "RUS" } mechanized_equipment_1 = { owner = "RUS" } infantry_equipment_2 = { owner = "RUS" } mo_apc_eq_2015 = { owner = "RUS" } }
+		start_experience_factor = 0.4
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "74-я гвардейская мотострелковая бригада"
+		location = 16467
+		division_template = "Мотострелковая бригада"
+		force_equipment_variants = { mo_mbt_2000 = { owner = "RUS" } mechanized_equipment_1 = { owner = "RUS" } infantry_equipment_2 = { owner = "RUS" } mo_apc_eq_2015 = { owner = "RUS" } }
+		start_experience_factor = 0.4
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "61-я Киркенесская бригада морской пехоты"
+		location = 16467
+		division_template = "Бригада морской пехоты"
+		force_equipment_variants = { infantry_equipment_3 = { owner = "RUS" } mo_apc_eq_2015 = { owner = "RUS" } }
+		start_experience_factor = 0.45
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "55-я горная мотострелковая бригада"
+		location = 6776
+		division_template = "Мотострелковая бригада"
+		force_equipment_variants = { mo_mbt_2000 = { owner = "RUS" } mechanized_equipment_1 = { owner = "RUS" } infantry_equipment_2 = { owner = "RUS" } mo_apc_eq_2015 = { owner = "RUS" } }
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "110-я мотострелковая бригада"
+		location = 6776
+		division_template = "Мотострелковая бригада"
+		force_equipment_variants = { mo_mbt_2000 = { owner = "RUS" } mechanized_equipment_1 = { owner = "RUS" } infantry_equipment_2 = { owner = "RUS" } mo_apc_eq_2015 = { owner = "RUS" } }
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "114-я гвардейская мотострелковая бригада"
+		location = 6776
+		division_template = "Мотострелковая бригада"
+		force_equipment_variants = { mo_mbt_2000 = { owner = "RUS" } mechanized_equipment_1 = { owner = "RUS" } infantry_equipment_2 = { owner = "RUS" } mo_apc_eq_2015 = { owner = "RUS" } }
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "5-я гвардейская мотострелковая бригада"
+		location = 6776
+		division_template = "Мотострелковая бригада"
+		force_equipment_variants = { mo_mbt_2000 = { owner = "RUS" } mechanized_equipment_1 = { owner = "RUS" } infantry_equipment_2 = { owner = "RUS" } mo_apc_eq_2015 = { owner = "RUS" } }
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "55-я гвардейская дивизия морской пехоты"
+		location = 6776
+		division_template = "Дивизия морской пехоты"
+		force_equipment_variants = { mo_mbt_2024 = { owner = "RUS" } infantry_equipment_3 = { owner = "RUS" } mo_apc_eq_2015 = { owner = "RUS" } }
+		start_experience_factor = 0.5
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "120-я гвардейская дивизия морской пехоты"
+		location = 6776
+		division_template = "Дивизия морской пехоты"
+		force_equipment_variants = { mo_mbt_2024 = { owner = "RUS" } infantry_equipment_3 = { owner = "RUS" } mo_apc_eq_2015 = { owner = "RUS" } }
+		start_experience_factor = 0.5
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "Добровольческий корпус: бригада «Восток»"
+		location = 6776
+		division_template = "Штурмовая бригада"
+		force_equipment_variants = { infantry_equipment_2 = { owner = "RUS" } }
+		start_experience_factor = 0.4
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "50-я бригада беспилотных систем «Варяг»"
+		location = 6776
+		division_template = "Бригада беспилотных систем"
+		force_equipment_variants = { infantry_equipment_2 = { owner = "RUS" } }
+		start_experience_factor = 0.5
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "127-я гвардейская мотострелковая дивизия"
+		location = 3399
+		division_template = "Мотострелковая дивизия"
+		force_equipment_variants = { mo_mbt_2000 = { owner = "RUS" } mechanized_equipment_2 = { owner = "RUS" } infantry_equipment_2 = { owner = "RUS" } mo_apc_eq_2015 = { owner = "RUS" } }
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "36-я гвардейская мотострелковая бригада"
+		location = 3399
+		division_template = "Мотострелковая бригада"
+		force_equipment_variants = { mo_mbt_2000 = { owner = "RUS" } mechanized_equipment_1 = { owner = "RUS" } infantry_equipment_2 = { owner = "RUS" } mo_apc_eq_2015 = { owner = "RUS" } }
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "37-я гвардейская мотострелковая бригада"
+		location = 3399
+		division_template = "Мотострелковая бригада"
+		force_equipment_variants = { mo_mbt_2000 = { owner = "RUS" } mechanized_equipment_1 = { owner = "RUS" } infantry_equipment_2 = { owner = "RUS" } mo_apc_eq_2015 = { owner = "RUS" } }
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "38-я гвардейская мотострелковая бригада"
+		location = 3399
+		division_template = "Мотострелковая бригада"
+		force_equipment_variants = { mo_mbt_2000 = { owner = "RUS" } mechanized_equipment_1 = { owner = "RUS" } infantry_equipment_2 = { owner = "RUS" } mo_apc_eq_2015 = { owner = "RUS" } }
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "57-я гвардейская мотострелковая бригада"
+		location = 3399
+		division_template = "Мотострелковая бригада"
+		force_equipment_variants = { mo_mbt_2000 = { owner = "RUS" } mechanized_equipment_1 = { owner = "RUS" } infantry_equipment_2 = { owner = "RUS" } mo_apc_eq_2015 = { owner = "RUS" } }
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "60-я мотострелковая бригада"
+		location = 3399
+		division_template = "Мотострелковая бригада"
+		force_equipment_variants = { mo_mbt_2000 = { owner = "RUS" } mechanized_equipment_1 = { owner = "RUS" } infantry_equipment_2 = { owner = "RUS" } mo_apc_eq_2015 = { owner = "RUS" } }
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "64-я гвардейская мотострелковая бригада"
+		location = 3399
+		division_template = "Мотострелковая бригада"
+		force_equipment_variants = { mo_mbt_2000 = { owner = "RUS" } mechanized_equipment_1 = { owner = "RUS" } infantry_equipment_2 = { owner = "RUS" } mo_apc_eq_2015 = { owner = "RUS" } }
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "69-я бригада прикрытия"
+		location = 3399
+		division_template = "Мотострелковая бригада"
+		force_equipment_variants = { mo_mbt_2000 = { owner = "RUS" } mechanized_equipment_1 = { owner = "RUS" } infantry_equipment_2 = { owner = "RUS" } mo_apc_eq_2015 = { owner = "RUS" } }
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "5-я гвардейская танковая бригада"
+		location = 3399
+		division_template = "Танковая бригада"
+		force_equipment_variants = { mo_mbt_2000 = { owner = "RUS" } mechanized_equipment_1 = { owner = "RUS" } infantry_equipment_2 = { owner = "RUS" } }
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "«Рубикон»: отряд «Восток-17»"
+		location = 3399
+		division_template = "Бригада беспилотных систем"
+		force_equipment_variants = { infantry_equipment_2 = { owner = "RUS" } }
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "42-я гвардейская мотострелковая дивизия"
+		location = 16533
+		division_template = "Мотострелковая дивизия"
+		force_equipment_variants = { mo_mbt_2000 = { owner = "RUS" } mechanized_equipment_2 = { owner = "RUS" } infantry_equipment_2 = { owner = "RUS" } mo_apc_eq_2015 = { owner = "RUS" } }
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "19-я мотострелковая дивизия"
+		location = 16533
+		division_template = "Мотострелковая дивизия"
+		force_equipment_variants = { mo_mbt_2000 = { owner = "RUS" } mechanized_equipment_2 = { owner = "RUS" } infantry_equipment_2 = { owner = "RUS" } mo_apc_eq_2015 = { owner = "RUS" } }
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "136-я гвардейская мотострелковая бригада"
+		location = 16533
+		division_template = "Мотострелковая бригада"
+		force_equipment_variants = { mo_mbt_2000 = { owner = "RUS" } mechanized_equipment_1 = { owner = "RUS" } infantry_equipment_2 = { owner = "RUS" } mo_apc_eq_2015 = { owner = "RUS" } }
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "7-я гвардейская десантно-штурмовая дивизия"
+		location = 16533
+		division_template = "Воздушно-десантная дивизия"
+		force_equipment_variants = { mo_mbt_2024 = { owner = "RUS" } mechanized_equipment_2 = { owner = "RUS" } infantry_equipment_3 = { owner = "RUS" } }
+		start_experience_factor = 0.5
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "47-я мотострелковая дивизия"
+		location = 14439
+		division_template = "Мотострелковая дивизия"
+		force_equipment_variants = { mo_mbt_2000 = { owner = "RUS" } mechanized_equipment_2 = { owner = "RUS" } infantry_equipment_2 = { owner = "RUS" } mo_apc_eq_2015 = { owner = "RUS" } }
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "8-я бригада территориальных войск"
+		location = 14439
+		division_template = "Стрелковая бригада"
+		force_equipment_variants = { infantry_equipment_1 = { owner = "RUS" } artillery_equipment_1 = { owner = "RUS" } }
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "9-я бригада территориальных войск"
+		location = 14439
+		division_template = "Стрелковая бригада"
+		force_equipment_variants = { infantry_equipment_1 = { owner = "RUS" } artillery_equipment_1 = { owner = "RUS" } }
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "10-я бригада территориальных войск"
+		location = 14440
+		division_template = "Стрелковая бригада"
+		force_equipment_variants = { infantry_equipment_1 = { owner = "RUS" } artillery_equipment_1 = { owner = "RUS" } }
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "11-я бригада территориальных войск"
+		location = 14440
+		division_template = "Стрелковая бригада"
+		force_equipment_variants = { infantry_equipment_1 = { owner = "RUS" } artillery_equipment_1 = { owner = "RUS" } }
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "104-я гвардейская десантно-штурмовая дивизия"
+		location = 737
+		division_template = "Воздушно-десантная дивизия"
+		force_equipment_variants = { mo_mbt_2024 = { owner = "RUS" } mechanized_equipment_2 = { owner = "RUS" } infantry_equipment_3 = { owner = "RUS" } }
+		start_experience_factor = 0.4
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "70-я мотострелковая дивизия"
+		location = 737
+		division_template = "Мотострелковая дивизия"
+		force_equipment_variants = { mo_mbt_2000 = { owner = "RUS" } mechanized_equipment_2 = { owner = "RUS" } infantry_equipment_2 = { owner = "RUS" } mo_apc_eq_2015 = { owner = "RUS" } }
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "34-я горная мотострелковая бригада"
+		location = 16526
+		division_template = "Мотострелковая бригада"
+		force_equipment_variants = { mo_mbt_2000 = { owner = "RUS" } mechanized_equipment_1 = { owner = "RUS" } infantry_equipment_2 = { owner = "RUS" } mo_apc_eq_2015 = { owner = "RUS" } }
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "205-я казачья мотострелковая бригада"
+		location = 16526
+		division_template = "Мотострелковая бригада"
+		force_equipment_variants = { mo_mbt_2000 = { owner = "RUS" } mechanized_equipment_1 = { owner = "RUS" } infantry_equipment_2 = { owner = "RUS" } mo_apc_eq_2015 = { owner = "RUS" } }
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "810-я гвардейская бригада морской пехоты"
+		location = 721
+		division_template = "Бригада морской пехоты"
+		force_equipment_variants = { infantry_equipment_3 = { owner = "RUS" } mo_apc_eq_2015 = { owner = "RUS" } }
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "12-я бригада территориальных войск"
+		location = 721
+		division_template = "Стрелковая бригада"
+		force_equipment_variants = { infantry_equipment_1 = { owner = "RUS" } artillery_equipment_1 = { owner = "RUS" } }
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "10-я бригада специального назначения"
+		location = 11700
+		division_template = "Десантно-штурмовая бригада"
+		force_equipment_variants = { infantry_equipment_3 = { owner = "RUS" } mo_apc_eq_2015 = { owner = "RUS" } }
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "126-я гвардейская бригада береговой обороны"
+		location = 705
+		division_template = "Мотострелковая бригада"
+		force_equipment_variants = { mo_mbt_2000 = { owner = "RUS" } mechanized_equipment_1 = { owner = "RUS" } infantry_equipment_2 = { owner = "RUS" } mo_apc_eq_2015 = { owner = "RUS" } }
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "13-я бригада территориальных войск"
+		location = 3722
+		division_template = "Стрелковая бригада"
+		force_equipment_variants = { infantry_equipment_1 = { owner = "RUS" } artillery_equipment_1 = { owner = "RUS" } }
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "116-я бригада особого назначения Росгвардии"
+		location = 6420
+		division_template = "Бригада Росгвардии"
+		force_equipment_variants = { infantry_equipment_1 = { owner = "RUS" } }
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "112-я бригада особого назначения Росгвардии"
+		location = 9461
+		division_template = "Бригада Росгвардии"
+		force_equipment_variants = { infantry_equipment_1 = { owner = "RUS" } }
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "14-я бригада территориальных войск"
+		location = 6474
+		division_template = "Стрелковая бригада"
+		force_equipment_variants = { infantry_equipment_1 = { owner = "RUS" } artillery_equipment_1 = { owner = "RUS" } }
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "Резерв Южного военного округа"
+		location = 9417
+		division_template = "Мотострелковая бригада"
+		force_equipment_variants = { mo_mbt_2000 = { owner = "RUS" } mechanized_equipment_1 = { owner = "RUS" } infantry_equipment_2 = { owner = "RUS" } mo_apc_eq_2015 = { owner = "RUS" } }
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "Резерв Московского военного округа: танковая бригада"
+		location = 413
+		division_template = "Танковая бригада"
+		force_equipment_variants = { mo_mbt_2000 = { owner = "RUS" } mechanized_equipment_1 = { owner = "RUS" } infantry_equipment_2 = { owner = "RUS" } }
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "79-я гвардейская мотострелковая бригада"
+		location = 6332
+		division_template = "Мотострелковая бригада"
+		force_equipment_variants = { mo_mbt_2000 = { owner = "RUS" } mechanized_equipment_1 = { owner = "RUS" } infantry_equipment_2 = { owner = "RUS" } mo_apc_eq_2015 = { owner = "RUS" } }
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "7-я гвардейская мотострелковая бригада"
+		location = 6332
+		division_template = "Мотострелковая бригада"
+		force_equipment_variants = { mo_mbt_2000 = { owner = "RUS" } mechanized_equipment_1 = { owner = "RUS" } infantry_equipment_2 = { owner = "RUS" } mo_apc_eq_2015 = { owner = "RUS" } }
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "Береговые войска Балтийского флота"
+		location = 6332
+		division_template = "Бригада морской пехоты"
+		force_equipment_variants = { infantry_equipment_3 = { owner = "RUS" } mo_apc_eq_2015 = { owner = "RUS" } }
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "Береговые войска Северного флота"
+		location = 3134
+		division_template = "Арктическая бригада"
+		force_equipment_variants = { infantry_equipment_2 = { owner = "RUS" } mo_apc_eq_2015 = { owner = "RUS" } }
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "Резерв Ленинградского военного округа"
+		location = 3151
+		division_template = "Мотострелковая бригада"
+		force_equipment_variants = { mo_mbt_2000 = { owner = "RUS" } mechanized_equipment_1 = { owner = "RUS" } infantry_equipment_2 = { owner = "RUS" } mo_apc_eq_2015 = { owner = "RUS" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "Гарнизон Пскова"
+		location = 11202
+		division_template = "Мотострелковая бригада"
+		force_equipment_variants = { mo_mbt_2000 = { owner = "RUS" } mechanized_equipment_1 = { owner = "RUS" } infantry_equipment_2 = { owner = "RUS" } mo_apc_eq_2015 = { owner = "RUS" } }
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "Гарнизон Карелии"
+		location = 11159
+		division_template = "Мотострелковая бригада"
+		force_equipment_variants = { mo_mbt_2000 = { owner = "RUS" } mechanized_equipment_1 = { owner = "RUS" } infantry_equipment_2 = { owner = "RUS" } mo_apc_eq_2015 = { owner = "RUS" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "Дивизия Росгвардии имени Дзержинского"
+		location = 6380
+		division_template = "Бригада Росгвардии"
+		force_equipment_variants = { infantry_equipment_1 = { owner = "RUS" } }
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "Резерв Московского военного округа"
+		location = 6414
+		division_template = "Мотострелковая бригада"
+		force_equipment_variants = { mo_mbt_2000 = { owner = "RUS" } mechanized_equipment_1 = { owner = "RUS" } infantry_equipment_2 = { owner = "RUS" } mo_apc_eq_2015 = { owner = "RUS" } }
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "46-я оперативная бригада Росгвардии"
+		location = 3672
+		division_template = "Бригада Росгвардии"
+		force_equipment_variants = { infantry_equipment_1 = { owner = "RUS" } }
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "4-я гвардейская военная база"
+		location = 9628
+		division_template = "Горная бригада"
+		force_equipment_variants = { infantry_equipment_2 = { owner = "RUS" } mo_apc_eq_2015 = { owner = "RUS" } }
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "8-я гвардейская горная мотострелковая бригада"
+		location = 3668
+		division_template = "Горная бригада"
+		force_equipment_variants = { infantry_equipment_2 = { owner = "RUS" } mo_apc_eq_2015 = { owner = "RUS" } }
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "7-я военная база"
+		location = 9663
+		division_template = "Мотострелковая бригада"
+		force_equipment_variants = { mo_mbt_2000 = { owner = "RUS" } mechanized_equipment_1 = { owner = "RUS" } infantry_equipment_2 = { owner = "RUS" } mo_apc_eq_2015 = { owner = "RUS" } }
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "Резерв Центрального военного округа"
+		location = 11225
+		division_template = "Мотострелковая бригада"
+		force_equipment_variants = { mo_mbt_2000 = { owner = "RUS" } mechanized_equipment_1 = { owner = "RUS" } infantry_equipment_2 = { owner = "RUS" } mo_apc_eq_2015 = { owner = "RUS" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "Гарнизон Екатеринбурга"
+		location = 1821
+		division_template = "Мотострелковая бригада"
+		force_equipment_variants = { mo_mbt_2000 = { owner = "RUS" } mechanized_equipment_1 = { owner = "RUS" } infantry_equipment_2 = { owner = "RUS" } mo_apc_eq_2015 = { owner = "RUS" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "Гарнизон 29-й армии"
+		location = 12641
+		division_template = "Мотострелковая бригада"
+		force_equipment_variants = { mo_mbt_2000 = { owner = "RUS" } mechanized_equipment_1 = { owner = "RUS" } infantry_equipment_2 = { owner = "RUS" } mo_apc_eq_2015 = { owner = "RUS" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "Резерв Восточного военного округа"
+		location = 12189
+		division_template = "Мотострелковая бригада"
+		force_equipment_variants = { mo_mbt_2000 = { owner = "RUS" } mechanized_equipment_1 = { owner = "RUS" } infantry_equipment_2 = { owner = "RUS" } mo_apc_eq_2015 = { owner = "RUS" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "Гарнизон 5-й армии"
+		location = 3977
+		division_template = "Мотострелковая бригада"
+		force_equipment_variants = { mo_mbt_2000 = { owner = "RUS" } mechanized_equipment_1 = { owner = "RUS" } infantry_equipment_2 = { owner = "RUS" } mo_apc_eq_2015 = { owner = "RUS" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "39-я мотострелковая бригада"
+		location = 12446
+		division_template = "Мотострелковая бригада"
+		force_equipment_variants = { mo_mbt_2000 = { owner = "RUS" } mechanized_equipment_1 = { owner = "RUS" } infantry_equipment_2 = { owner = "RUS" } mo_apc_eq_2015 = { owner = "RUS" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "18-я пулемётно-артиллерийская дивизия"
+		location = 14853
+		division_template = "Стрелковая бригада"
+		force_equipment_variants = { infantry_equipment_1 = { owner = "RUS" } artillery_equipment_1 = { owner = "RUS" } }
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "Гарнизон 36-й армии"
+		location = 7816
+		division_template = "Мотострелковая бригада"
+		force_equipment_variants = { mo_mbt_2000 = { owner = "RUS" } mechanized_equipment_1 = { owner = "RUS" } infantry_equipment_2 = { owner = "RUS" } mo_apc_eq_2015 = { owner = "RUS" } }
+		start_experience_factor = 0.15
+		start_equipment_factor = 0.85
+	}
+}
+
+# Заводы, которые уже работают на армию
+instant_effect = {
+	add_equipment_production = {
+		equipment = {
+			type = mo_mbt_2024
+			creator = "RUS"
+		}
+		requested_factories = 9
+		progress = 0.2
+		efficiency = 80
+	}
+	add_equipment_production = {
+		equipment = {
+			type = mo_apc_eq_2015
+			creator = "RUS"
+		}
+		requested_factories = 7
+		progress = 0.2
+		efficiency = 80
+	}
+	add_equipment_production = {
+		equipment = {
+			type = mechanized_equipment_2
+			creator = "RUS"
+		}
+		requested_factories = 5
+		progress = 0.2
+		efficiency = 80
+	}
+	add_equipment_production = {
+		equipment = {
+			type = support_equipment_1
+			creator = "RUS"
+		}
+		requested_factories = 4
+		progress = 0.2
+		efficiency = 80
+	}
+	add_equipment_production = {
+		equipment = {
+			type = mo_drone_fiber_2027
+			creator = "RUS"
+		}
+		requested_factories = 4
+		progress = 0.2
+		efficiency = 80
+	}
+	add_equipment_production = {
+		equipment = {
+			type = infantry_equipment_2
+			creator = "RUS"
+		}
+		requested_factories = 3
+		progress = 0.2
+		efficiency = 80
+	}
+	add_equipment_production = {
+		equipment = {
+			type = mo_arty_2024_gmlrs
+			creator = "RUS"
+		}
+		requested_factories = 2
+		progress = 0.2
+		efficiency = 80
+	}
+	add_equipment_production = {
+		equipment = {
+			type = motorized_equipment_1
+			creator = "RUS"
+		}
+		requested_factories = 2
+		progress = 0.2
+		efficiency = 80
+	}
+	add_equipment_production = {
+		equipment = {
+			type = mo_sam_2000
+			creator = "RUS"
+		}
+		requested_factories = 1
+		progress = 0.2
+		efficiency = 80
+	}
+	add_equipment_production = {
+		equipment = {
+			type = artillery_equipment_3
+			creator = "RUS"
+		}
+		requested_factories = 1
+		progress = 0.2
+		efficiency = 80
+	}
+	add_equipment_production = {
+		equipment = {
+			type = mo_mrap_eq_2015
+			creator = "RUS"
+		}
+		requested_factories = 1
+		progress = 0.2
+		efficiency = 80
+	}
+	add_equipment_production = {
+		equipment = {
+			type = mo_antidrone_eq_2027
+			creator = "RUS"
+		}
+		requested_factories = 1
+		progress = 0.2
+		efficiency = 80
+	}
+	add_equipment_production = {
+		equipment = {
+			type = mo_usv_2018
+			creator = "RUS"
+		}
+		requested_factories = 1
+		progress = 0.2
+		efficiency = 80
+	}
+}
